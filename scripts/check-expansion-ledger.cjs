@@ -1,6 +1,6 @@
 const fs=require('node:fs'),assert=require('node:assert/strict');
 const tracker=JSON.parse(fs.readFileSync('audits/seo-expansion-2000-20261121/project-status.json'));
-const expansion=[...require('../lib/destination-articles-expansion2000.cjs'),...require('../lib/destination-articles-expansion002.cjs'),...require('../lib/destination-articles-expansion003.cjs'),...require('../lib/destination-articles-expansion004.cjs')];
+const expansion=[...require('../lib/destination-articles-expansion2000.cjs'),...require('../lib/destination-articles-expansion002.cjs'),...require('../lib/destination-articles-expansion003.cjs'),...require('../lib/destination-articles-expansion004.cjs'),...require('../lib/destination-articles-expansion005.cjs')];
 const {words}=require('./audit-content-depth.cjs');
 assert.equal(tracker.targetNewPages,2000);assert.equal(tracker.proseWordsPerPage,2500);
 assert.equal(tracker.preparedArticles,expansion.length);assert.equal(tracker.selectedTopics.length,expansion.length);

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-22T13:27:42.468Z",
+  "checked": "2026-11-22T14:12:36.994Z",
   "stack": {
     "frontend": "Vanilla HTML/CSS/JavaScript; esbuild bundles Supabase client only",
     "rendering": "Build-time static HTML from a shared generator",
@@ -2247,7 +2247,7 @@
           "Town heritage"
         ]
       },
-      "htmlSHA256": "b038f0419bad16c4f645983fc5ba5e31c8467068d70dff7ff3902214ea16b0fa",
+      "htmlSHA256": "7356e6f2436c1b1ddc78b3b37544b96cc9d993a0ab33d69bdc741c6c044b7e76",
       "missing": [],
       "image": {
         "valid": true,
@@ -2602,7 +2602,7 @@
           "Crater-lake scenery"
         ]
       },
-      "htmlSHA256": "102dcbf3ebca965089bef3a0e242b4be9698c8101a01528390a0c766c9b6bfa7",
+      "htmlSHA256": "de13daff7d2b9e1bcbe759869dc35cf196810abe0b821f72bed0195fe7713e5a",
       "missing": [],
       "image": {
         "valid": true,
@@ -3666,7 +3666,7 @@
           "Religious museum"
         ]
       },
-      "htmlSHA256": "b06cf896a0b7c2fbed21932ed46b31a049ae757b991608e85e4bae7d123baed8",
+      "htmlSHA256": "b5a4088ffb32cbd6d4a0079b795b257b139024331dd21501331cc30833fc3d08",
       "missing": [],
       "image": {
         "valid": true,

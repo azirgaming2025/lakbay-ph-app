@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-11-22T14:17:16.125Z",
+  "publicationDate": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "target": "https://lakbay.online",
+  "authorization": "Continued creation and publication explicitly requested by the user.",
+  "pages": [
+    {
+      "id": "barasoain-church",
+      "slug": "barasoain-malolos-congress-constitution-museum-guide",
+      "url": "https://lakbay.online/articles/barasoain-malolos-congress-constitution-museum-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/barasoain-malolos-congress-constitution-museum-guide.html",
+      "sha256": "0c4f674225be8e24f67687925e442b0c4af614d5f3c4c30afaf0a7d15246f5d4"
+    },
+    {
+      "id": "san-agustin-manila",
+      "slug": "san-agustin-intramuros-painted-ceiling-museum-guide",
+      "url": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+      "sha256": "567c8221a402ab581fe3c96e0d7d95c4a74d0ee14a5451608fccfe3eba6bc1ae"
+    }
+  ],
+  "filesMatched": 6,
+  "priorSitemapEntriesRetained": 564,
+  "sitemapEntries": 566,
+  "sitemapCategories": {
+    "destinations": 284,
+    "provinceAndAreaGuides": 87,
+    "itineraries": 103,
+    "articles": 83,
+    "other": 9
+  },
+  "unchangedControls": 29,
+  "internalResourcesChecked": 227,
+  "errors": [],
+  "productionBrowserChecks": 4,
+  "allImagesLoaded": true,
+  "mobileWidth": 390,
+  "existingLiveImagesPreserved": true,
+  "scope": "Two new articles, two additive parent backlinks, guide directory additions and sitemap only",
+  "releaseArchive": "lakbay_expansion005_20261122_141514.zip",
+  "rollbackArchive": "lakbay_expansion005_rollback_20261122_141514.zip",
+  "searchConsoleSubmission": false
+}

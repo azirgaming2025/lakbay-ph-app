@@ -3,12 +3,12 @@
   "proseWordsPerPage": 2500,
   "targetProseWords": 5000000,
   "existingArticlesAtStart": 66,
-  "newlyPublished": 15,
-  "preparedArticles": 15,
-  "remainingToPublish": 1985,
-  "unassignedTopics": 1985,
+  "newlyPublished": 17,
+  "preparedArticles": 17,
+  "remainingToPublish": 1983,
+  "unassignedTopics": 1983,
   "publicationAuthorization": "User requested creation and upload to lakbay.online; publication of reviewed work authorized.",
-  "status": "Partially complete: fifteen reviewed 2500-word commissioned guides published and verified; 1985 requested guides remain unwritten and unpublished.",
+  "status": "Partially complete: seventeen reviewed 2500-word commissioned guides published and verified; 1983 requested guides remain unwritten and unpublished.",
   "qualityRequirements": [
     "Distinct useful reader intent",
     "Traceable facts and explicit verification limits",
@@ -153,6 +153,26 @@
       "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
       "release": 4,
       "publishedAt": "2026-11-22T13:36:31.383Z"
+    },
+    {
+      "id": "barasoain-church",
+      "slug": "barasoain-malolos-congress-constitution-museum-guide",
+      "keyword": "Barasoain Church history and museum guide",
+      "intent": "Connect the church, constitutional text and museum without collapsing the Congress, Constitution and Republic into one event.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
+      "release": 5,
+      "publishedAt": "2026-11-22T14:17:16.125Z"
+    },
+    {
+      "id": "san-agustin-manila",
+      "slug": "san-agustin-intramuros-painted-ceiling-museum-guide",
+      "keyword": "San Agustin Church and Museum guide",
+      "intent": "Offer a focused architectural-looking visit, distinguishing painted illusion from structure and church access from museum access; separate from the existing walls-and-gates walk.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
+      "release": 5,
+      "publishedAt": "2026-11-22T14:17:16.125Z"
     }
   ],
   "sourceReport": "source-review.json",
@@ -160,30 +180,30 @@
     "kaparkan-falls"
   ],
   "note": "No empty routes or placeholder articles generated for unassigned topics. Written, GitHub-saved and production-published counts are separate. Publication is not evidence of Google indexing or ranking.",
-  "lastCheckpoint": "2026-11-22T13:38:04.010Z",
-  "completedProseWords": 37500,
-  "remainingProseWords": 4962500,
-  "existingArticlesNow": 81,
-  "productionSitemapURLs": 564,
+  "lastCheckpoint": "2026-11-22T14:18:15.637Z",
+  "completedProseWords": 42500,
+  "remainingProseWords": 4957500,
+  "existingArticlesNow": 83,
+  "productionSitemapURLs": 566,
   "productionSitemapCategories": {
     "destinations": 284,
     "provinceAndAreaGuides": 87,
     "itineraries": 103,
-    "articles": 81,
+    "articles": 83,
     "other": 9
   },
   "validation": {
-    "testsPassed": 150,
+    "testsPassed": 158,
     "testsFailed": 0,
-    "localHTMLPagesChecked": 567,
+    "localHTMLPagesChecked": 569,
     "brokenLocalLinksOrAssets": 0,
-    "liveInternalResourcesChecked": 243,
+    "liveInternalResourcesChecked": 227,
     "liveErrors": 0,
-    "desktopAndMobilePages": 3,
-    "previousSitemapURLsRetained": 561
+    "desktopAndMobilePages": 2,
+    "previousSitemapURLsRetained": 564
   },
-  "nextAction": "Continue individually researching and writing distinct guides. Fifteen commissioned guides are published; 1985 remain. No unattended writing, production auto-deploy or Search Console indexing request is scheduled.",
-  "currentRelease": "audits/seo-expansion-004-20261122",
+  "nextAction": "Continue individually researching and writing distinct guides. Seventeen commissioned guides are published; 1983 remain. No unattended writing, production auto-deploy or Search Console indexing request is scheduled.",
+  "currentRelease": "audits/seo-expansion-005-20261122",
   "releases": [
     {
       "release": 1,
@@ -207,39 +227,45 @@
       "newArticles": 3,
       "verifiedAt": "2026-11-22T13:36:31.383Z",
       "report": "audits/seo-expansion-004-20261122/REPORT.md"
+    },
+    {
+      "release": 5,
+      "newArticles": 2,
+      "verifiedAt": "2026-11-22T14:17:16.125Z",
+      "report": "audits/seo-expansion-005-20261122/REPORT.md"
     }
   ],
-  "currentWork": "audits/seo-expansion-004-20261122",
-  "localArticles": 81,
+  "currentWork": "audits/seo-expansion-005-20261122",
+  "localArticles": 83,
   "githubRepository": "https://github.com/azirgaming2025/lakbay-ph-app",
   "githubBranch": "content/researched-guides-20261121",
   "currentWorkValidation": {
-    "testsPassed": 150,
+    "testsPassed": 158,
     "testsFailed": 0,
-    "localHTMLPagesChecked": 567,
+    "localHTMLPagesChecked": 569,
     "brokenLocalLinksOrAssets": 0,
-    "liveInternalResourcesChecked": 243,
+    "liveInternalResourcesChecked": 227,
     "liveErrors": 0,
-    "desktopAndMobilePages": 3,
-    "previousSitemapURLsRetained": 561,
-    "localSitemapURLs": 558,
-    "uniqueResourceTargets": 1142,
+    "desktopAndMobilePages": 2,
+    "previousSitemapURLsRetained": 564,
+    "localSitemapURLs": 560,
+    "uniqueResourceTargets": 1144,
     "productionChanged": true,
     "browser": {
       "environment": "production",
-      "pages": 3,
+      "pages": 2,
       "desktopAnd390PixelMobile": true,
       "imagesLoaded": true,
       "horizontalPageOverflow": false
     },
     "production": {
-      "filesMatched": 8,
-      "sitemapEntries": 564,
-      "priorSitemapEntriesRetained": 561,
-      "resourcesChecked": 243,
+      "filesMatched": 6,
+      "sitemapEntries": 566,
+      "priorSitemapEntriesRetained": 564,
+      "resourcesChecked": 227,
       "errors": 0,
       "imagesPreserved": true,
-      "browserChecks": 6
+      "browserChecks": 4
     }
   },
   "github": {
@@ -247,15 +273,15 @@
     "branch": "content/researched-guides-20261121",
     "pullRequest": "https://github.com/azirgaming2025/lakbay-ph-app/pull/1",
     "draft": true,
-    "verifiedSourceCommit": "f7eba079c973e4220cfb1bc33f68a5d4d7176d80",
-    "workflowRun": 45025926459,
+    "verifiedSourceCommit": "bab09ba04ace3fc727d36607cedf4afe8d7f35e8",
+    "workflowRun": 45028650705,
     "workflowConclusion": "success",
-    "testsPassed": 141,
+    "testsPassed": 150,
     "testsFailed": 0,
-    "savedWrittenGuides": 12,
+    "savedWrittenGuides": 15,
     "productionDeployment": true,
-    "publicationRecord": "audits/seo-expansion-004-20261122/publication-record.json",
-    "note": "This records the preceding verified source checkpoint. The batch-four commit and CI results are recorded separately after pushing."
+    "publicationRecord": "audits/seo-expansion-005-20261122/publication-record.json",
+    "note": "Preceding verified source checkpoint. The fifth-release source commit and CI evidence are recorded separately after push."
   },
   "backup": "F:/LakbayHostinger/github-source-20261122"
 }

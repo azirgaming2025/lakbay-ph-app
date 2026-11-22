@@ -1,0 +1,32 @@
+{
+  "images": [
+    {
+      "id": "barasoain-church",
+      "source": "https://commons.wikimedia.org/wiki/File:Barasoain_Church_2023.jpg",
+      "creator": "Tagaaplaya",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Facade of Barasoain Church as of November 2023",
+      "sourceDate": "Taken on 6 November 2023, 10:32:37 (according to Exif data)",
+      "retrievedDate": "2026-11-22",
+      "reuseEvidence": "Current Commons file-specific author/licence metadata; own-work attribution, CC BY-SA 4.0 permits commercial reuse subject to credit, licence link, modifications notice and ShareAlike obligations. Visible credits and crop notice retained.",
+      "visualReview": "Local and live photographs both displayed and inspected: exact named church exterior and tower layout; no interior depiction or present-access assertion.",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "localSHA256": "a3aabbf746975ef12b92b6d5e9a9881107135d8ee1e0c37c3c76980425f51c05"
+    },
+    {
+      "id": "san-agustin-manila",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Agustin_Church%2C_Intramuros%2C_Manila_City.jpg",
+      "creator": "Johngaje92",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "San Agustin Church, Intramuros, Manila City, is a UNESCO World Heritage Site listed church.",
+      "sourceDate": "Taken on 21 May 2026, 08:02:21 (according to Exif data)",
+      "retrievedDate": "2026-11-22",
+      "reuseEvidence": "Current Commons file-specific author/licence metadata; own-work attribution, CC BY-SA 4.0 permits commercial reuse subject to credit, licence link, modifications notice and ShareAlike obligations. Visible credits and crop notice retained.",
+      "visualReview": "Local and live photographs both displayed and inspected: exact named church exterior and tower layout; no interior depiction or present-access assertion.",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "localSHA256": "63db5b8c53ba58dde871b0a49eaee770bde8a187ec594910d3ff8467f174e833"
+    }
+  ]
+}

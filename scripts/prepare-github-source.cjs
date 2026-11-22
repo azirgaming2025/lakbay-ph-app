@@ -12,7 +12,7 @@ for(const p of walk(path.join(source,'tests')))files.push(normal(path.relative(s
 const rootAudits=['destination-seo-baseline.json','destination-seo-current-audit.json','destination-seo-manifest.json','destination-source-links.json'];
 files.push(...rootAudits.map(p=>'audits/'+p));
 const phases=fs.readdirSync(path.join(source,'audits')).filter(p=>/^phase\d+$/.test(p));
-const auditDirs=['completion',...phases,'content-depth-20261119','quality-longform-20261119','quality-longform-20261120','seo-series15-20261120','seo-expansion-2000-20261121','seo-expansion-002-20261121','seo-expansion-003-20261121','search-upgrade-20261119'];
+const auditDirs=['completion',...phases,'content-depth-20261119','quality-longform-20261119','quality-longform-20261120','seo-series15-20261120','seo-expansion-2000-20261121','seo-expansion-002-20261121','seo-expansion-003-20261121','seo-expansion-004-20261122','search-upgrade-20261119'];
 for(const dir of auditDirs){const folder=path.join(source,'audits',dir);if(!fs.existsSync(folder))continue;
  for(const p of walk(folder)){
   const rel=normal(path.relative(source,p));

@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-21T15:25:30.323Z",
+  "checked": "2026-11-22T13:27:42.468Z",
   "stack": {
     "frontend": "Vanilla HTML/CSS/JavaScript; esbuild bundles Supabase client only",
     "rendering": "Build-time static HTML from a shared generator",
@@ -2103,7 +2103,7 @@
           "Wartime history"
         ]
       },
-      "htmlSHA256": "4a07e754b124e9177e2d497f5644b2d83521408c2bd3cb1acffcfdc984caac18",
+      "htmlSHA256": "941356ba6f30e76e3c7c25d7b6ada76730e23476c39ed559e66657a43d881e2d",
       "missing": [],
       "image": {
         "valid": true,
@@ -3489,7 +3489,7 @@
           "Basilica precinct"
         ]
       },
-      "htmlSHA256": "6248db36225ccfeb6c3699771a3c422920c444e4ff1f8768a5aa3415c3d34f8a",
+      "htmlSHA256": "e0e2c97ea4329dcdcf044ae34f7c8af46d8776d213e9603f403f1bbf70e1911f",
       "missing": [],
       "image": {
         "valid": true,

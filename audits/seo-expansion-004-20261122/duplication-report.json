@@ -1,0 +1,131 @@
+{
+  "checkedDate": "2026-11-22",
+  "totalArticles": 81,
+  "newArticles": 3,
+  "exactDuplicateParagraphs": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "nearestPairs": [
+    {
+      "page": "baler-museums-town-history-siege-guide",
+      "other": "lake-sebu-tnalak-weaving-visitor-guide",
+      "sharedSevenWordSequences": 2,
+      "jaccard": 0.0007196833393306944
+    },
+    {
+      "page": "baclayon-church-bohol-conservation-museum-guide",
+      "other": "baler-museums-town-history-siege-guide",
+      "sharedSevenWordSequences": 3,
+      "jaccard": 0.0005955926146515784
+    },
+    {
+      "page": "baler-museums-town-history-siege-guide",
+      "other": "baclayon-church-bohol-conservation-museum-guide",
+      "sharedSevenWordSequences": 3,
+      "jaccard": 0.0005955926146515784
+    },
+    {
+      "page": "baler-museums-town-history-siege-guide",
+      "other": "callao-cave-archaeology-homo-luzonensis-guide",
+      "sharedSevenWordSequences": 2,
+      "jaccard": 0.0003977724741447892
+    },
+    {
+      "page": "baclayon-church-bohol-conservation-museum-guide",
+      "other": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "sharedSevenWordSequences": 2,
+      "jaccard": 0.0003956478733926805
+    },
+    {
+      "page": "baler-museums-town-history-siege-guide",
+      "other": "national-museum-davao-nature-textiles-art-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019868865487780648
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "hungduan-rice-terraces-water-forest-living-heritage",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.0001986491855383393
+    },
+    {
+      "page": "baclayon-church-bohol-conservation-museum-guide",
+      "other": "mount-pulag-first-trek-forests-grassland-planning",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.0001985308715505261
+    },
+    {
+      "page": "baler-museums-town-history-siege-guide",
+      "other": "rizal-calamba-house-museum-history-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.0001985308715505261
+    },
+    {
+      "page": "baclayon-church-bohol-conservation-museum-guide",
+      "other": "rizal-calamba-house-museum-history-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019837333862328903
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "mount-samat-bataan-memorial-colonnade-museum-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019833399444664816
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "fort-santiago-rizal-history",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "loboc-river-cruise-planning",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "bakhawan-ecopark-mangrove-walk",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "paoay-church-earthquake-baroque",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "miagao-church-facade-carvings",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "cagsawa-ruins-beyond-bell-tower",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "manila-spoliarium-hall-guide",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "capul-lighthouse-san-bernardino-strait",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "other": "tubbataha-liveaboard-permit-planning",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    }
+  ],
+  "limits": "Cross-catalogue local comparison; not a search-engine classification guarantee."
+}

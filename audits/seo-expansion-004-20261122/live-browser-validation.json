@@ -1,0 +1,131 @@
+{
+  "verifiedAt": "2026-11-22T13:36:57.435Z",
+  "checks": [
+    {
+      "mode": "desktop",
+      "canonical": "https://lakbay.online/articles/sampaloc-lake-san-pablo-ecology-shore-guide.html",
+      "credits": [
+        "Sampaloc Lake in a 2022 source photograph; visible water colour and floating objects are not a water-quality or swimming-safety assessment · Patrickroque01 · CC BY-SA 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Sampaloc Lake, San Pablo: Ecology and Lakeside Guide"
+      ],
+      "images": [
+        {
+          "alt": "Sampaloc Lake in San Pablo with floating white spheres and a mountain behind the shore",
+          "loaded": true,
+          "src": "/images/sampaloc-lake.jpg",
+          "width": 1000
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/sampaloc-lake-san-pablo-ecology-shore-guide.html",
+      "width": 1920
+    },
+    {
+      "mode": "desktop",
+      "canonical": "https://lakbay.online/articles/baclayon-church-bohol-conservation-museum-guide.html",
+      "credits": [
+        "Baclayon Church photographed on 14 February 2013, before the October earthquake; a historical view, not a current condition or access report · Philip Nalangan · CC BY 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Baclayon Church, Bohol: History and Conservation Guide"
+      ],
+      "images": [
+        {
+          "alt": "Stone façade, three arched entrances and bell tower of Baclayon Church in Bohol",
+          "loaded": true,
+          "src": "/images/editorial-completion/baclayon-church.webp",
+          "width": 1200
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/baclayon-church-bohol-conservation-museum-guide.html",
+      "width": 1920
+    },
+    {
+      "mode": "desktop",
+      "canonical": "https://lakbay.online/articles/baler-museums-town-history-siege-guide.html",
+      "credits": [
+        "Museo de Baler photographed in 2011; this is not the National Museum of the Philippines–Baler inaugurated in Barangay Reserva in 2026 · Devinceoy · CC BY-SA 3.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Baler Museums and Town History: A Heritage Visit Guide"
+      ],
+      "images": [
+        {
+          "alt": "Brick-fronted building with the Museo de Baler name above its entrance",
+          "loaded": true,
+          "src": "/images/museo-de-baler.jpg",
+          "width": 1000
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/baler-museums-town-history-siege-guide.html",
+      "width": 1920
+    },
+    {
+      "mode": "mobile",
+      "canonical": "https://lakbay.online/articles/sampaloc-lake-san-pablo-ecology-shore-guide.html",
+      "credits": [
+        "Sampaloc Lake in a 2022 source photograph; visible water colour and floating objects are not a water-quality or swimming-safety assessment · Patrickroque01 · CC BY-SA 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Sampaloc Lake, San Pablo: Ecology and Lakeside Guide"
+      ],
+      "images": [
+        {
+          "alt": "Sampaloc Lake in San Pablo with floating white spheres and a mountain behind the shore",
+          "loaded": true,
+          "src": "/images/sampaloc-lake.jpg",
+          "width": 1000
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/sampaloc-lake-san-pablo-ecology-shore-guide.html",
+      "width": 390
+    },
+    {
+      "mode": "mobile",
+      "canonical": "https://lakbay.online/articles/baclayon-church-bohol-conservation-museum-guide.html",
+      "credits": [
+        "Baclayon Church photographed on 14 February 2013, before the October earthquake; a historical view, not a current condition or access report · Philip Nalangan · CC BY 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Baclayon Church, Bohol: History and Conservation Guide"
+      ],
+      "images": [
+        {
+          "alt": "Stone façade, three arched entrances and bell tower of Baclayon Church in Bohol",
+          "loaded": true,
+          "src": "/images/editorial-completion/baclayon-church.webp",
+          "width": 1200
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/baclayon-church-bohol-conservation-museum-guide.html",
+      "width": 390
+    },
+    {
+      "mode": "mobile",
+      "canonical": "https://lakbay.online/articles/baler-museums-town-history-siege-guide.html",
+      "credits": [
+        "Museo de Baler photographed in 2011; this is not the National Museum of the Philippines–Baler inaugurated in Barangay Reserva in 2026 · Devinceoy · CC BY-SA 3.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Baler Museums and Town History: A Heritage Visit Guide"
+      ],
+      "images": [
+        {
+          "alt": "Brick-fronted building with the Museo de Baler name above its entrance",
+          "loaded": true,
+          "src": "/images/museo-de-baler.jpg",
+          "width": 1000
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/baler-museums-town-history-siege-guide.html",
+      "width": 390
+    }
+  ]
+}

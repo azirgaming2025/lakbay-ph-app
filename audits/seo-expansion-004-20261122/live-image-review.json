@@ -1,0 +1,59 @@
+{
+  "checkedDate": "2026-11-22",
+  "records": [
+    {
+      "id": "sampaloc-lake",
+      "file": "audits/seo-expansion-004-20261122/live-sampaloc-lake.jpg",
+      "route": "/images/sampaloc-lake.jpg",
+      "localSHA256": "48a693ff567205cb78a7127d20a1015240c85a15a1b29da820b4a86fb269b70b",
+      "liveSHA256": "13c303ea82d6d8a0c5c020418c42cad164a7262242f1580eafc04647b0894107",
+      "identical": false,
+      "bytes": 108042,
+      "checkedDate": "2026-11-22",
+      "source": "https://commons.wikimedia.org/wiki/File:Sampaloc_Lake%2C_Mount_Banahaw_with_balls_(San_Pablo%2C_Laguna%3B_10-08-2022).jpg",
+      "creator": "Patrickroque01",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 1000,
+      "height": 750,
+      "meanAbsoluteChannelDifference": 0.691604,
+      "visualReview": "Displayed live and local images reviewed as the same exact source photograph; encoded bytes differ. No inference about the re-encoding cause. Existing live image bytes will be preserved."
+    },
+    {
+      "id": "baclayon-church",
+      "file": "audits/seo-expansion-004-20261122/live-baclayon-church.webp",
+      "route": "/images/editorial-completion/baclayon-church.webp",
+      "localSHA256": "31109d0da6b0070cafd7d33ea472e644dc7ad90602c8e42cef26f4dc8c8b9a0e",
+      "liveSHA256": "31109d0da6b0070cafd7d33ea472e644dc7ad90602c8e42cef26f4dc8c8b9a0e",
+      "identical": true,
+      "bytes": 239208,
+      "checkedDate": "2026-11-22",
+      "source": "https://commons.wikimedia.org/wiki/File:Baclayon_Church_Bohol_5.jpg",
+      "creator": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "width": 1200,
+      "height": 803,
+      "meanAbsoluteChannelDifference": 0,
+      "visualReview": "Identical to the reviewed destination-specific licensed asset."
+    },
+    {
+      "id": "museo-de-baler",
+      "file": "audits/seo-expansion-004-20261122/live-museo-de-baler.jpg",
+      "route": "/images/museo-de-baler.jpg",
+      "localSHA256": "fed32ef3a743e8dd7b8648bd85222dfd34f3e9dfc124735e79d8352093edb9c5",
+      "liveSHA256": "3f01ba6aa93d9fe4d38632dfe2c4edf7479c311012257a58b0d90a62adbf3182",
+      "identical": false,
+      "bytes": 168281,
+      "checkedDate": "2026-11-22",
+      "source": "https://commons.wikimedia.org/wiki/File:Museo_De_Baler.JPG",
+      "creator": "Devinceoy",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 1000,
+      "height": 665,
+      "meanAbsoluteChannelDifference": 1.4552842105263157,
+      "visualReview": "Displayed live and local images reviewed as the same exact source photograph; encoded bytes differ. No inference about the re-encoding cause. Existing live image bytes will be preserved."
+    }
+  ]
+}

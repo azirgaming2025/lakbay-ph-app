@@ -7,7 +7,7 @@ import {createRequire} from 'node:module';
 import {staticSiteHandler} from '../lib/static-site-server.mjs';
 const require=createRequire(import.meta.url),fresh=require('../lib/destination-articles-expansion002.cjs');
 const {articles,routeFor,insertArticleLinks}=require('../lib/destination-articles.cjs'),{words}=require('../scripts/audit-content-depth.cjs'),{esc}=require('../lib/destination-seo.cjs');
-const following=require('../lib/destination-articles-expansion003.cjs');
+const following=[...require('../lib/destination-articles-expansion003.cjs'),...require('../lib/destination-articles-expansion004.cjs')];
 const base='audits/seo-expansion-002-20261121',baseline=JSON.parse(fs.readFileSync(base+'/baseline.json')),evidence=JSON.parse(fs.readFileSync(base+'/source-review.json'));
 const read=route=>fs.readFileSync('dist'+route+(route.endsWith('/')?'index.html':''),'utf8');
 

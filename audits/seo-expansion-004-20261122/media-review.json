@@ -1,0 +1,47 @@
+{
+  "checkedDate": "2026-11-22",
+  "images": [
+    {
+      "id": "sampaloc-lake",
+      "checkedDate": "2026-11-22",
+      "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata%7Curl%7Csize&titles=File%3ASampaloc+Lake%2C+Mount+Banahaw+with+balls+%28San+Pablo%2C+Laguna%3B+10-08-2022%29.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Sampaloc_Lake,_Mount_Banahaw_with_balls_(San_Pablo,_Laguna;_10-08-2022).jpg",
+      "creator": "Patrickroque01",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Sampaloc Lake with Mount Banahaw view in San Pablo City, Laguna",
+      "dateOriginal": "Taken on 8 October 2022 (according to Exif data)",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Sampaloc_Lake%2C_Mount_Banahaw_with_balls_%28San_Pablo%2C_Laguna%3B_10-08-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3552,
+      "height": 2664
+    },
+    {
+      "id": "baclayon-church",
+      "checkedDate": "2026-11-22",
+      "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata%7Curl%7Csize&titles=File%3ABaclayon+Church+Bohol+5.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Baclayon_Church_Bohol_5.jpg",
+      "creator": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "description": "Baclayon Church in Bohol, Philippines",
+      "dateOriginal": "2013-02-14",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Baclayon_Church_Bohol_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872,
+      "height": 2592
+    },
+    {
+      "id": "museo-de-baler",
+      "checkedDate": "2026-11-22",
+      "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata%7Curl%7Csize&titles=File%3AMuseo+De+Baler.JPG",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Museo_De_Baler.JPG",
+      "creator": "Devinceoy",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "description": "Located in the small town of Baler, Museo de Baler houses several historical artifacts that commemorates the Philippines’ first and longest colonizer, Spain.",
+      "dateOriginal": "2011-05-22 15:25:42",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/2/29/Museo_De_Baler.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3008,
+      "height": 2000
+    }
+  ]
+}

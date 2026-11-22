@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import {createHash} from 'node:crypto';
 import {createRequire} from 'node:module';
 const require=createRequire(import.meta.url),newArticles=require('../lib/destination-articles-longform.cjs');
-const followingArticles=[...require('../lib/destination-articles-learning-guides.cjs'),...require('../lib/destination-articles-series15.cjs'),...require('../lib/destination-articles-expansion2000.cjs'),...require('../lib/destination-articles-expansion002.cjs'),...require('../lib/destination-articles-expansion003.cjs')];
+const followingArticles=[...require('../lib/destination-articles-learning-guides.cjs'),...require('../lib/destination-articles-series15.cjs'),...require('../lib/destination-articles-expansion2000.cjs'),...require('../lib/destination-articles-expansion002.cjs'),...require('../lib/destination-articles-expansion003.cjs'),...require('../lib/destination-articles-expansion004.cjs')];
 const {articles,routeFor,insertArticleLinks}=require('../lib/destination-articles.cjs');
 const {words}=require('../scripts/audit-content-depth.cjs'),{esc}=require('../lib/destination-seo.cjs');
 const base='audits/quality-longform-20261119',baseline=JSON.parse(fs.readFileSync(base+'/baseline.json'));

@@ -3,12 +3,12 @@
   "proseWordsPerPage": 2500,
   "targetProseWords": 5000000,
   "existingArticlesAtStart": 66,
-  "newlyPublished": 12,
-  "preparedArticles": 12,
-  "remainingToPublish": 1988,
-  "unassignedTopics": 1988,
+  "newlyPublished": 15,
+  "preparedArticles": 15,
+  "remainingToPublish": 1985,
+  "unassignedTopics": 1985,
   "publicationAuthorization": "User requested creation and upload to lakbay.online; publication of reviewed work authorized.",
-  "status": "Partially complete: twelve reviewed 2500-word guides published and verified; 1988 requested guides remain unwritten and unpublished.",
+  "status": "Partially complete: fifteen reviewed 2500-word commissioned guides published and verified; 1985 requested guides remain unwritten and unpublished.",
   "qualityRequirements": [
     "Distinct useful reader intent",
     "Traceable facts and explicit verification limits",
@@ -123,6 +123,36 @@
       "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
       "release": 3,
       "publishedAt": "2026-11-22T13:02:00.684Z"
+    },
+    {
+      "id": "sampaloc-lake",
+      "slug": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "keyword": "Sampaloc Lake San Pablo guide",
+      "intent": "Connect a shoreline visit with lake ecology and dated monitoring evidence; distinguish observation from water-safety claims.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
+      "release": 4,
+      "publishedAt": "2026-11-22T13:36:31.383Z"
+    },
+    {
+      "id": "baclayon-church",
+      "slug": "baclayon-church-bohol-conservation-museum-guide",
+      "keyword": "Baclayon Church and Museum guide",
+      "intent": "Distinguish mission, parish and stone-building dates and explain conservation of church fabric versus movable collections; separate from the existing Bohol geology and river guides.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
+      "release": 4,
+      "publishedAt": "2026-11-22T13:36:31.383Z"
+    },
+    {
+      "id": "museo-de-baler",
+      "slug": "baler-museums-town-history-siege-guide",
+      "keyword": "Baler museums and history guide",
+      "intent": "Resolve museum-name and photograph confusion after the 2026 National Museum opening, then connect museum interpretation with the town’s historical sites.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
+      "release": 4,
+      "publishedAt": "2026-11-22T13:36:31.383Z"
     }
   ],
   "sourceReport": "source-review.json",
@@ -130,30 +160,30 @@
     "kaparkan-falls"
   ],
   "note": "No empty routes or placeholder articles generated for unassigned topics. Written, GitHub-saved and production-published counts are separate. Publication is not evidence of Google indexing or ranking.",
-  "lastCheckpoint": "2026-11-22T13:05:53.948Z",
-  "completedProseWords": 30000,
-  "remainingProseWords": 4970000,
-  "existingArticlesNow": 78,
-  "productionSitemapURLs": 561,
+  "lastCheckpoint": "2026-11-22T13:38:04.010Z",
+  "completedProseWords": 37500,
+  "remainingProseWords": 4962500,
+  "existingArticlesNow": 81,
+  "productionSitemapURLs": 564,
   "productionSitemapCategories": {
     "destinations": 284,
     "provinceAndAreaGuides": 87,
     "itineraries": 103,
-    "articles": 78,
+    "articles": 81,
     "other": 9
   },
   "validation": {
-    "testsPassed": 141,
+    "testsPassed": 150,
     "testsFailed": 0,
-    "localHTMLPagesChecked": 564,
+    "localHTMLPagesChecked": 567,
     "brokenLocalLinksOrAssets": 0,
-    "liveInternalResourcesChecked": 230,
+    "liveInternalResourcesChecked": 243,
     "liveErrors": 0,
-    "desktopAndMobilePages": 2,
-    "previousSitemapURLsRetained": 559
+    "desktopAndMobilePages": 3,
+    "previousSitemapURLsRetained": 561
   },
-  "nextAction": "Continue researching, writing and validating distinct additional guides. All twelve completed commissioned guides are published. No unattended writing task, production auto-deploy or Search Console indexing submission is scheduled.",
-  "currentRelease": "audits/seo-expansion-003-20261121",
+  "nextAction": "Continue individually researching and writing distinct guides. Fifteen commissioned guides are published; 1985 remain. No unattended writing, production auto-deploy or Search Console indexing request is scheduled.",
+  "currentRelease": "audits/seo-expansion-004-20261122",
   "releases": [
     {
       "release": 1,
@@ -171,35 +201,45 @@
       "newArticles": 2,
       "verifiedAt": "2026-11-22T13:02:00.684Z",
       "report": "audits/seo-expansion-003-20261121/REPORT.md"
+    },
+    {
+      "release": 4,
+      "newArticles": 3,
+      "verifiedAt": "2026-11-22T13:36:31.383Z",
+      "report": "audits/seo-expansion-004-20261122/REPORT.md"
     }
   ],
-  "currentWork": "audits/seo-expansion-003-20261121",
-  "localArticles": 78,
+  "currentWork": "audits/seo-expansion-004-20261122",
+  "localArticles": 81,
   "githubRepository": "https://github.com/azirgaming2025/lakbay-ph-app",
   "githubBranch": "content/researched-guides-20261121",
   "currentWorkValidation": {
-    "testsPassed": 141,
+    "testsPassed": 150,
     "testsFailed": 0,
-    "localHTMLPagesChecked": 564,
-    "localSitemapURLs": 555,
-    "uniqueResourceTargets": 1139,
+    "localHTMLPagesChecked": 567,
     "brokenLocalLinksOrAssets": 0,
+    "liveInternalResourcesChecked": 243,
+    "liveErrors": 0,
+    "desktopAndMobilePages": 3,
+    "previousSitemapURLsRetained": 561,
+    "localSitemapURLs": 558,
+    "uniqueResourceTargets": 1142,
     "productionChanged": true,
     "browser": {
-      "environment": "local preview",
-      "pages": 2,
+      "environment": "production",
+      "pages": 3,
       "desktopAnd390PixelMobile": true,
       "imagesLoaded": true,
       "horizontalPageOverflow": false
     },
     "production": {
-      "filesMatched": 6,
-      "sitemapEntries": 561,
-      "priorSitemapEntriesRetained": 559,
-      "resourcesChecked": 230,
+      "filesMatched": 8,
+      "sitemapEntries": 564,
+      "priorSitemapEntriesRetained": 561,
+      "resourcesChecked": 243,
       "errors": 0,
       "imagesPreserved": true,
-      "browserChecks": 4
+      "browserChecks": 6
     }
   },
   "github": {
@@ -207,14 +247,15 @@
     "branch": "content/researched-guides-20261121",
     "pullRequest": "https://github.com/azirgaming2025/lakbay-ph-app/pull/1",
     "draft": true,
-    "verifiedSourceCommit": "7d85e4824100a57d911f11c2909dbcad7d50379d",
-    "workflowRun": 45023690397,
+    "verifiedSourceCommit": "f7eba079c973e4220cfb1bc33f68a5d4d7176d80",
+    "workflowRun": 45025926459,
     "workflowConclusion": "success",
-    "testsPassed": 140,
+    "testsPassed": 141,
     "testsFailed": 0,
     "savedWrittenGuides": 12,
     "productionDeployment": true,
-    "publicationRecord": "audits/seo-expansion-003-20261121/publication-record.json"
+    "publicationRecord": "audits/seo-expansion-004-20261122/publication-record.json",
+    "note": "This records the preceding verified source checkpoint. The batch-four commit and CI results are recorded separately after pushing."
   },
   "backup": "F:/LakbayHostinger/github-source-20261122"
 }

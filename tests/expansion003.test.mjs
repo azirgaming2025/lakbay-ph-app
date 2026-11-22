@@ -8,12 +8,13 @@ import {execFileSync} from 'node:child_process';
 import {staticSiteHandler} from '../lib/static-site-server.mjs';
 const require=createRequire(import.meta.url),fresh=require('../lib/destination-articles-expansion003.cjs');
 const {articles,routeFor,insertArticleLinks}=require('../lib/destination-articles.cjs'),{words}=require('../scripts/audit-content-depth.cjs'),{esc}=require('../lib/destination-seo.cjs');
+const following=require('../lib/destination-articles-expansion004.cjs');
 const base='audits/seo-expansion-003-20261121',baseline=JSON.parse(fs.readFileSync(base+'/baseline.json')),evidence=JSON.parse(fs.readFileSync(base+'/source-review.json'));
 const read=route=>fs.readFileSync('dist'+route+(route.endsWith('/')?'index.html':''),'utf8');
 
 test('third expansion adds two actual reviewed manuscripts and keeps written and published counts separate',()=>{
  const ledger=JSON.parse(fs.readFileSync('audits/seo-expansion-2000-20261121/project-status.json'));
- assert.equal(fresh.length,2);assert.equal(articles.length,baseline.articleSlugs.length+2);
+ assert.equal(fresh.length,2);assert.equal(articles.length,baseline.articleSlugs.length+2+following.length);
  assert.equal(ledger.targetNewPages,2000);assert.equal(ledger.proseWordsPerPage,2500);
  assert.equal(ledger.preparedArticles,ledger.selectedTopics.length);assert.equal(ledger.unassignedTopics,2000-ledger.selectedTopics.length);
  assert.equal(ledger.remainingToPublish,2000-ledger.newlyPublished);assert(ledger.newlyPublished<=ledger.preparedArticles);
@@ -48,11 +49,11 @@ test('third expansion preserves canonical, unique metadata, one H1 and complete 
 
 test('third expansion keeps all 76 older articles and unrelated local HTML byte-identical',()=>{
  const changed=baseline.pages.filter(p=>createHash('sha256').update(fs.readFileSync(p.file)).digest('hex')!==p.hash).map(p=>p.file).sort();
- assert.deepEqual(changed,['dist/travel-guides.html',...fresh.map(a=>'dist/destinations/'+a.id+'/index.html')].sort());
+ assert.deepEqual(changed,['dist/travel-guides.html',...[...fresh,...following].map(a=>'dist/destinations/'+a.id+'/index.html')].sort());
  for(const a of fresh)assert.equal(read('/destinations/'+a.id+'/'),insertArticleLinks(fs.readFileSync(base+'/before-local/destinations/'+a.id+'/index.html','utf8'),a));
- let hub=read('/travel-guides.html');for(const a of fresh){hub=hub.replace('<li><a href="'+routeFor(a)+'">'+esc(a.title)+'</a><p>'+esc(a.description)+'</p></li>','');for(const [,u] of a.destinationLinks)assert(fs.existsSync('dist'+u+'index.html'));assert(fs.existsSync('dist'+a.related[0]+'index.html'));}
+ let hub=read('/travel-guides.html');for(const a of [...fresh,...following]){hub=hub.replace('<li><a href="'+routeFor(a)+'">'+esc(a.title)+'</a><p>'+esc(a.description)+'</p></li>','');for(const [,u] of a.destinationLinks)assert(fs.existsSync('dist'+u+'index.html'));assert(fs.existsSync('dist'+a.related[0]+'index.html'));}
  assert.equal(hub,fs.readFileSync(base+'/before-local/travel-guides.html','utf8'));
- assert.equal(read('/sitemap.xml'),baseline.sitemap.replace('</urlset>',fresh.map(a=>'<url><loc>https://lakbay.online'+routeFor(a)+'</loc></url>').join('\n')+'\n</urlset>'));
+ assert.equal(read('/sitemap.xml'),baseline.sitemap.replace('</urlset>',[...fresh,...following].map(a=>'<url><loc>https://lakbay.online'+routeFor(a)+'</loc></url>').join('\n')+'\n</urlset>'));
  assert.equal(read('/ads.txt').trim(),'google.com, pub-4109344249041101, DIRECT, f08c47fec0942fa0');
 });
 
@@ -80,7 +81,7 @@ test('GitHub quality workflow is pinned, uses dummy configuration and provides n
 test('expansion ledger check executes successfully against every commissioned manuscript',()=>{
  const report=JSON.parse(execFileSync(process.execPath,['scripts/check-expansion-ledger.cjs'],{encoding:'utf8'}));
  const publication=JSON.parse(fs.readFileSync(base+'/publication-record.json'));
- assert.equal(report.written,12);assert.equal(report.published,10+publication.pages.length);assert.equal(report.remainingToWrite,1988);assert.equal(report.remainingToPublish,2000-report.published);assert.equal(report.proseWords,30000);
+ const ledger=JSON.parse(fs.readFileSync('audits/seo-expansion-2000-20261121/project-status.json'));assert.equal(report.written,12+following.length);assert.equal(report.published,ledger.newlyPublished);assert(report.published>=10+publication.pages.length);assert.equal(report.remainingToWrite,2000-report.written);assert.equal(report.remainingToPublish,2000-report.published);assert.equal(report.proseWords,2500*report.written);
 });
 
 test('publication count is backed by two verified canonical pages and an additive production sitemap release',()=>{

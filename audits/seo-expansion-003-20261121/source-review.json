@@ -75,7 +75,7 @@
         "Live transport services, fares and times",
         "Current church, chapel and museum access arrangements"
       ],
-      "reviewDecision": "Reviewed manuscript; direct local HTTP and regression checks required before release",
+      "reviewDecision": "Published and verified 22 November 2026; see publication-record.json for canonical HTTP, content, resource and sitemap checks.",
       "editorialRecommendations": "Planning questions, visit sequences and observation exercises are original recommendations; no firsthand experience or operator endorsement."
     },
     {
@@ -152,7 +152,7 @@
         "Live transport services, fares and times",
         "Current museum admission and cross/elevator access"
       ],
-      "reviewDecision": "Reviewed manuscript; direct local HTTP and regression checks required before release",
+      "reviewDecision": "Published and verified 22 November 2026; see publication-record.json for canonical HTTP, content, resource and sitemap checks.",
       "editorialRecommendations": "Planning questions, visit sequences and observation exercises are original recommendations; no firsthand experience or operator endorsement."
     }
   ],

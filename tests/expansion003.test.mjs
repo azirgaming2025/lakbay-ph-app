@@ -79,5 +79,15 @@ test('GitHub quality workflow is pinned, uses dummy configuration and provides n
 
 test('expansion ledger check executes successfully against every commissioned manuscript',()=>{
  const report=JSON.parse(execFileSync(process.execPath,['scripts/check-expansion-ledger.cjs'],{encoding:'utf8'}));
- assert.equal(report.written,12);assert.equal(report.published,10);assert.equal(report.remainingToWrite,1988);assert.equal(report.remainingToPublish,1990);assert.equal(report.proseWords,30000);
+ const publication=JSON.parse(fs.readFileSync(base+'/publication-record.json'));
+ assert.equal(report.written,12);assert.equal(report.published,10+publication.pages.length);assert.equal(report.remainingToWrite,1988);assert.equal(report.remainingToPublish,2000-report.published);assert.equal(report.proseWords,30000);
+});
+
+test('publication count is backed by two verified canonical pages and an additive production sitemap release',()=>{
+ const p=JSON.parse(fs.readFileSync(base+'/publication-record.json'));
+ assert.equal(p.target,'https://lakbay.online');assert.equal(p.pages.length,2);assert.equal(p.filesMatched,6);assert.deepEqual(p.errors,[]);
+ assert.equal(p.sitemapEntries,p.priorSitemapEntriesRetained+2);assert.equal(p.sitemapEntries,Object.values(p.sitemapCategories).reduce((n,v)=>n+v,0));
+ assert.deepEqual(p.sitemapCategories,{destinations:284,provinceAndAreaGuides:87,itineraries:103,articles:78,other:9});
+ assert.equal(p.productionBrowserChecks,4);assert.equal(p.allImagesLoaded,true);assert.equal(p.mobileWidth,390);assert.equal(p.existingLiveImagesPreserved,true);assert.equal(p.searchConsoleSubmission,false);
+ for(const a of fresh){const page=p.pages.find(p=>p.slug===a.slug);assert(page);assert.equal(page.status,200);assert.equal(page.proseWords,2500);assert.equal(page.canonical,'https://lakbay.online'+routeFor(a));assert.equal(page.sha256,createHash('sha256').update(read(routeFor(a))).digest('hex'));}
 });

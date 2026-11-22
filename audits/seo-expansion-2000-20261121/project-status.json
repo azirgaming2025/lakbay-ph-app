@@ -3,12 +3,12 @@
   "proseWordsPerPage": 2500,
   "targetProseWords": 5000000,
   "existingArticlesAtStart": 66,
-  "newlyPublished": 10,
+  "newlyPublished": 12,
   "preparedArticles": 12,
-  "remainingToPublish": 1990,
+  "remainingToPublish": 1988,
   "unassignedTopics": 1988,
   "publicationAuthorization": "User requested creation and upload to lakbay.online; publication of reviewed work authorized.",
-  "status": "Partially complete: ten new guides published; two additional reviewed manuscripts prepared locally, not yet published.",
+  "status": "Partially complete: twelve reviewed 2500-word guides published and verified; 1988 requested guides remain unwritten and unpublished.",
   "qualityRequirements": [
     "Distinct useful reader intent",
     "Traceable facts and explicit verification limits",
@@ -110,8 +110,9 @@
       "keyword": "Santo Niño Cebu basilica guide",
       "intent": "Understand the different purposes of the chapel, museum and historical markers; plan a worship-sensitive visit rather than repeat the Cebu museum circuit.",
       "keywordVolume": null,
-      "status": "Reviewed 2500-word manuscript prepared; local validation and publication pending",
-      "release": 3
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
+      "release": 3,
+      "publishedAt": "2026-11-22T13:02:00.684Z"
     },
     {
       "id": "mount-samat-shrine",
@@ -119,8 +120,9 @@
       "keyword": "Mount Samat National Shrine guide",
       "intent": "Interpret the memorial landscape and distinguish wartime history, memorial construction and dated museum announcements without promising current facility access.",
       "keywordVolume": null,
-      "status": "Reviewed 2500-word manuscript prepared; local validation and publication pending",
-      "release": 3
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, credited images, sitemap and production desktop/mobile checks passed",
+      "release": 3,
+      "publishedAt": "2026-11-22T13:02:00.684Z"
     }
   ],
   "sourceReport": "source-review.json",
@@ -128,30 +130,30 @@
     "kaparkan-falls"
   ],
   "note": "No empty routes or placeholder articles generated for unassigned topics. Written, GitHub-saved and production-published counts are separate. Publication is not evidence of Google indexing or ranking.",
-  "lastCheckpoint": "2026-11-22T12:46:56.346Z",
+  "lastCheckpoint": "2026-11-22T13:05:53.948Z",
   "completedProseWords": 30000,
   "remainingProseWords": 4970000,
-  "existingArticlesNow": 76,
-  "productionSitemapURLs": 559,
+  "existingArticlesNow": 78,
+  "productionSitemapURLs": 561,
   "productionSitemapCategories": {
-    "other": 9,
-    "articles": 76,
     "destinations": 284,
     "provinceAndAreaGuides": 87,
-    "itineraries": 103
+    "itineraries": 103,
+    "articles": 78,
+    "other": 9
   },
   "validation": {
-    "testsPassed": 132,
+    "testsPassed": 141,
     "testsFailed": 0,
-    "localHTMLPagesChecked": 562,
+    "localHTMLPagesChecked": 564,
     "brokenLocalLinksOrAssets": 0,
-    "liveInternalResourcesChecked": 266,
+    "liveInternalResourcesChecked": 230,
     "liveErrors": 0,
-    "desktopAndMobilePages": 5,
-    "previousSitemapURLsRetained": 554
+    "desktopAndMobilePages": 2,
+    "previousSitemapURLsRetained": 559
   },
-  "nextAction": "Continue researching, writing and validating distinct additional guides. Two reviewed guides remain unpublished. No unattended writing task, production auto-deploy or Search Console indexing submission is scheduled.",
-  "currentRelease": "audits/seo-expansion-002-20261121",
+  "nextAction": "Continue researching, writing and validating distinct additional guides. All twelve completed commissioned guides are published. No unattended writing task, production auto-deploy or Search Console indexing submission is scheduled.",
+  "currentRelease": "audits/seo-expansion-003-20261121",
   "releases": [
     {
       "release": 1,
@@ -163,6 +165,12 @@
       "newArticles": 5,
       "verifiedAt": "2026-11-21T14:53:12.759Z",
       "report": "audits/seo-expansion-002-20261121/REPORT.md"
+    },
+    {
+      "release": 3,
+      "newArticles": 2,
+      "verifiedAt": "2026-11-22T13:02:00.684Z",
+      "report": "audits/seo-expansion-003-20261121/REPORT.md"
     }
   ],
   "currentWork": "audits/seo-expansion-003-20261121",
@@ -170,19 +178,28 @@
   "githubRepository": "https://github.com/azirgaming2025/lakbay-ph-app",
   "githubBranch": "content/researched-guides-20261121",
   "currentWorkValidation": {
-    "testsPassed": 140,
+    "testsPassed": 141,
     "testsFailed": 0,
     "localHTMLPagesChecked": 564,
     "localSitemapURLs": 555,
     "uniqueResourceTargets": 1139,
     "brokenLocalLinksOrAssets": 0,
-    "productionChanged": false,
+    "productionChanged": true,
     "browser": {
       "environment": "local preview",
       "pages": 2,
       "desktopAnd390PixelMobile": true,
       "imagesLoaded": true,
       "horizontalPageOverflow": false
+    },
+    "production": {
+      "filesMatched": 6,
+      "sitemapEntries": 561,
+      "priorSitemapEntriesRetained": 559,
+      "resourcesChecked": 230,
+      "errors": 0,
+      "imagesPreserved": true,
+      "browserChecks": 4
     }
   },
   "github": {
@@ -196,7 +213,8 @@
     "testsPassed": 140,
     "testsFailed": 0,
     "savedWrittenGuides": 12,
-    "productionDeployment": false
+    "productionDeployment": true,
+    "publicationRecord": "audits/seo-expansion-003-20261121/publication-record.json"
   },
   "backup": "F:/LakbayHostinger/github-source-20261122"
 }

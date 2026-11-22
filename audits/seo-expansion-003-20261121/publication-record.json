@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-11-22T13:02:00.684Z",
+  "publicationDate": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "target": "https://lakbay.online",
+  "authorization": "User explicitly requested: publish it to lakbay.online",
+  "pages": [
+    {
+      "id": "basilica-santo-nino-cebu",
+      "slug": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "url": "https://lakbay.online/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "sha256": "e3e743e61cbf9cd987f5fea55fdb9a58c75bf7d06b21a193718436ed06b0534a"
+    },
+    {
+      "id": "mount-samat-shrine",
+      "slug": "mount-samat-bataan-memorial-colonnade-museum-guide",
+      "url": "https://lakbay.online/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "sha256": "b847d7720f29eab4d2b7ad535166d6744dde4a2c5fda4a4f0f3f22a5db61502b"
+    }
+  ],
+  "filesMatched": 6,
+  "priorSitemapEntriesRetained": 559,
+  "sitemapEntries": 561,
+  "sitemapCategories": {
+    "destinations": 284,
+    "provinceAndAreaGuides": 87,
+    "itineraries": 103,
+    "articles": 78,
+    "other": 9
+  },
+  "unchangedControls": 24,
+  "internalResourcesChecked": 230,
+  "errors": [],
+  "productionBrowserChecks": 4,
+  "allImagesLoaded": true,
+  "mobileWidth": 390,
+  "existingLiveImagesPreserved": true,
+  "scope": "Two new articles, two additive destination backlinks, guide directory entries and sitemap only",
+  "releaseArchive": "lakbay_expansion003_20261122_125946.zip",
+  "rollbackArchive": "lakbay_expansion003_rollback_20261122_125946.zip",
+  "searchConsoleSubmission": false
+}

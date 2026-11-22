@@ -5,12 +5,12 @@ Static Philippine destination guides, accommodation listings and a trip planner 
 ## Verified checkpoint — 22 November 2026
 
 - 284 destination records; 87 province/area guides.
-- 78 local articles, including two newly reviewed 2,500-word guides that are not yet published.
-- Expansion commission: 2,000 new guides. Ten are published, twelve are written and 1,988 still need writing. There are 1,990 still to publish.
-- Local sitemap: 555 canonical URLs. Last verified production sitemap: 559 URLs, including six production-only URLs absent from this source snapshot.
-- 140 automated tests pass locally and in GitHub Actions, zero fail. No Google indexing or ranking result is asserted.
+- 78 published articles, including the newly verified Santo Niño Cebu and Mount Samat guides.
+- Expansion commission: 2,000 new guides. Twelve are written and published; 1,988 still need research, writing and publication.
+- Local sitemap: 555 canonical URLs. Verified production sitemap: 561 URLs, including six production-only URLs absent from this source snapshot.
+- 141 post-publication tests pass locally, zero fail. The preceding 140-test source checkpoint passed GitHub Actions; commit/run-specific evidence is recorded in the audit files. No Google indexing or ranking result is asserted.
 
-The source and two new guides are saved on branch `content/researched-guides-20261121` in draft pull request https://github.com/azirgaming2025/lakbay-ph-app/pull/1. The source commit passed GitHub Actions. A hash-verified source backup is on `F:/LakbayHostinger/github-source-20261122`.
+The source and two new guides are saved on branch `content/researched-guides-20261121` in draft pull request https://github.com/azirgaming2025/lakbay-ph-app/pull/1. The two guides were published to lakbay.online through a six-file additive release on 22 November 2026; see `audits/seo-expansion-003-20261121/publication-record.json`. The preceding source commit passed GitHub Actions. A hash-verified source backup is on `F:/LakbayHostinger/github-source-20261122`.
 
 The local build is not a complete replacement for the live website. Production has newer edits and six extra routes. Use a fresh production capture and scoped additive release; do not deploy the entire `dist` folder over production.
 

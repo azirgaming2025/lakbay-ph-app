@@ -2,13 +2,15 @@
 
 Static Philippine destination guides, accommodation listings and a trip planner for https://lakbay.online/.
 
-## Verified checkpoint — 21 November 2026
+## Verified checkpoint — 22 November 2026
 
 - 284 destination records; 87 province/area guides.
 - 78 local articles, including two newly reviewed 2,500-word guides that are not yet published.
 - Expansion commission: 2,000 new guides. Ten are published, twelve are written and 1,988 still need writing. There are 1,990 still to publish.
 - Local sitemap: 555 canonical URLs. Last verified production sitemap: 559 URLs, including six production-only URLs absent from this source snapshot.
-- 140 local automated tests pass, zero fail. No Google indexing or ranking result is asserted.
+- 140 automated tests pass locally and in GitHub Actions, zero fail. No Google indexing or ranking result is asserted.
+
+The source and two new guides are saved on branch `content/researched-guides-20261121` in draft pull request https://github.com/azirgaming2025/lakbay-ph-app/pull/1. The source commit passed GitHub Actions. A hash-verified source backup is on `F:/LakbayHostinger/github-source-20261122`.
 
 The local build is not a complete replacement for the live website. Production has newer edits and six extra routes. Use a fresh production capture and scoped additive release; do not deploy the entire `dist` folder over production.
 

@@ -44,3 +44,11 @@ Target: private `azirgaming2025/lakbay-ph-app`, review branch `content/researche
 The SHA-pinned GitHub quality workflow uses dummy account configuration, read-only token permissions and no deployment step. The source README and AGENTS.md explain the content workflow, scope and production preservation rules. Successful GitHub upload and workflow status must be recorded separately after verification; preparation is not proof of an uploaded commit.
 
 Existing locked dependencies report 14 npm audit advisories (13 moderate, one high). This source/content change does not automatically change package versions or claim the dependency audit is clean.
+
+## Verified repository checkpoint — 22 November 2026
+
+Source commit `7d85e4824100a57d911f11c2909dbcad7d50379d` is pushed in [draft PR #1](https://github.com/azirgaming2025/lakbay-ph-app/pull/1). [GitHub Actions run 45023690397](https://github.com/azirgaming2025/lakbay-ph-app/actions/runs/45023690397) succeeded: 140 tests passed, zero failed, followed by a successful expansion-ledger check. The original main commit remains unchanged. Evidence is recorded in `github-verification.json`.
+
+Both guides passed actual desktop and 390-pixel mobile browser checks: every article image loaded and neither page overflowed horizontally. The temporary viewport override was reset. Results are in `browser-validation.json`; the screenshot is explicitly a local preview.
+
+All 2,469 source files in the tested source commit were copied to `F:/LakbayHostinger/github-source-20261122` and individually SHA-256 verified. Subsequent checkpoint reports are copied separately. The two articles remain unpublished: 12 written, ten published, 1,988 still to write and 1,990 still to publish. No production upload, merge or indexing request occurred.

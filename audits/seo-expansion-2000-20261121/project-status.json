@@ -128,7 +128,7 @@
     "kaparkan-falls"
   ],
   "note": "No empty routes or placeholder articles generated for unassigned topics. Written, GitHub-saved and production-published counts are separate. Publication is not evidence of Google indexing or ranking.",
-  "lastCheckpoint": "2026-11-21T15:25:16.667Z",
+  "lastCheckpoint": "2026-11-22T12:46:56.346Z",
   "completedProseWords": 30000,
   "remainingProseWords": 4970000,
   "existingArticlesNow": 76,
@@ -150,7 +150,7 @@
     "desktopAndMobilePages": 5,
     "previousSitemapURLsRetained": 554
   },
-  "nextAction": "Continue commissioning distinct topics, researching, writing and validating further releases. No background content generation or Search Console indexing submission scheduled.",
+  "nextAction": "Continue researching, writing and validating distinct additional guides. Two reviewed guides remain unpublished. No unattended writing task, production auto-deploy or Search Console indexing submission is scheduled.",
   "currentRelease": "audits/seo-expansion-002-20261121",
   "releases": [
     {
@@ -176,6 +176,27 @@
     "localSitemapURLs": 555,
     "uniqueResourceTargets": 1139,
     "brokenLocalLinksOrAssets": 0,
-    "productionChanged": false
-  }
+    "productionChanged": false,
+    "browser": {
+      "environment": "local preview",
+      "pages": 2,
+      "desktopAnd390PixelMobile": true,
+      "imagesLoaded": true,
+      "horizontalPageOverflow": false
+    }
+  },
+  "github": {
+    "repository": "https://github.com/azirgaming2025/lakbay-ph-app",
+    "branch": "content/researched-guides-20261121",
+    "pullRequest": "https://github.com/azirgaming2025/lakbay-ph-app/pull/1",
+    "draft": true,
+    "verifiedSourceCommit": "7d85e4824100a57d911f11c2909dbcad7d50379d",
+    "workflowRun": 45023690397,
+    "workflowConclusion": "success",
+    "testsPassed": 140,
+    "testsFailed": 0,
+    "savedWrittenGuides": 12,
+    "productionDeployment": false
+  },
+  "backup": "F:/LakbayHostinger/github-source-20261122"
 }

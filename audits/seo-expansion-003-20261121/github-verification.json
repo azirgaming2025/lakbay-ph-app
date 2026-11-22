@@ -1,0 +1,41 @@
+{
+  "checkedOn": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "repository": "azirgaming2025/lakbay-ph-app",
+  "pullRequest": "https://github.com/azirgaming2025/lakbay-ph-app/pull/1",
+  "draft": true,
+  "sourceCommit": "7d85e4824100a57d911f11c2909dbcad7d50379d",
+  "mainCommitUnchanged": "811941f06e7a8c5900b5687c3a4e512f3878ce8f",
+  "sourceFilesInCommit": 2469,
+  "workflow": {
+    "runID": 45023690397,
+    "jobID": 137211936464,
+    "url": "https://github.com/azirgaming2025/lakbay-ph-app/actions/runs/45023690397",
+    "conclusion": "success",
+    "testsPassed": 140,
+    "testsFailed": 0,
+    "logEvidence": [
+      "2026-11-22T12:44:35.5340365Z # tests 140\r",
+      "2026-11-22T12:44:35.5340745Z # suites 0\r",
+      "2026-11-22T12:44:35.5341132Z # pass 140\r",
+      "2026-11-22T12:44:35.5341473Z # fail 0\r",
+      "2026-11-22T12:44:35.5341791Z # cancelled 0\r",
+      "2026-11-22T12:44:35.5342217Z # skipped 0\r",
+      "2026-11-22T12:44:35.5342554Z # todo 0\r",
+      "2026-11-22T12:44:35.5342953Z # duration_ms 10208.988\r",
+      "2026-11-22T12:44:35.9545826Z   \"written\": 12,\r",
+      "2026-11-22T12:44:35.9546222Z   \"published\": 10,\r",
+      "2026-11-22T12:44:35.9546613Z   \"remainingToWrite\": 1988,\r"
+    ]
+  },
+  "backup": {
+    "root": "F:\\LakbayHostinger\\github-source-20261122",
+    "sourceFilesHashVerified": 2469
+  },
+  "productionChanged": false,
+  "searchConsoleAction": false,
+  "writtenNewGuides": 12,
+  "publishedNewGuides": 10,
+  "remainingToWrite": 1988,
+  "remainingToPublish": 1990
+}

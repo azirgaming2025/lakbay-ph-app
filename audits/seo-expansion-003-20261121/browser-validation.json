@@ -1,0 +1,56 @@
+{
+  "checkedOn": "2026-11-22",
+  "environment": "Local preview only",
+  "checks": [
+    {
+      "canonical": "https://lakbay.online/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "h1": "Santo Niño Cebu: Basilica, Museum and Pilgrimage Guide",
+      "images": [
+        {
+          "alt": "Main façade of Basilica Minore del Santo Niño in Cebu City",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "width": 1920
+    },
+    {
+      "h1": "Santo Niño Cebu: Basilica, Museum and Pilgrimage Guide",
+      "images": [
+        {
+          "alt": "Main façade of Basilica Minore del Santo Niño in Cebu City",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "width": 390
+    },
+    {
+      "canonical": "https://lakbay.online/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "h1": "Mount Samat, Bataan: Memorial and Museum Planning Guide",
+      "images": [
+        {
+          "alt": "Colonnade and open forecourt at Mount Samat National Shrine in Bataan",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "width": 390
+    },
+    {
+      "h1": "Mount Samat, Bataan: Memorial and Museum Planning Guide",
+      "images": [
+        {
+          "alt": "Colonnade and open forecourt at Mount Samat National Shrine in Bataan",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "width": 1920
+    }
+  ]
+}

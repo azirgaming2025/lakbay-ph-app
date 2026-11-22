@@ -1,0 +1,11 @@
+const fs=require('node:fs');let text=fs.readFileSync('lib/destination-seo.cjs','utf8');
+text=text.replace('{hasVerifiedEditorial,renderEditorial}', '{hasVerifiedNotes,hasVerifiedEditorial,renderEditorial}');
+text=text.replace("(hasVerifiedEditorial(d)?'<p class=\"guide-meta\">The original", "(hasVerifiedNotes(d)?'<p class=\"guide-meta\">The original");
+text=text.replace("...(image.valid?{image:","...(image.valid&&!d.editorial?.contextualImage?{image:");
+text=text.replace('image:image.valid?photo.src:null','image:image.valid&&!d.editorial?.contextualImage?photo.src:null');
+text=text.replace("+'</a> · Cropped to fit.</figcaption>'", "+'</a> · Cropped to fit.</figcaption>'");
+text=text.replace("+'</a> · Cropped to fit.</figcaption></figure>'", "+'</a> · Cropped to fit.'+(d.editorial?.heroCaption?' '+esc(d.editorial.heroCaption):'')+'</figcaption></figure>'");
+fs.writeFileSync('lib/destination-seo.cjs',text);
+let generator=fs.readFileSync('generate-search-pages.cjs','utf8');
+generator=generator.replaceAll("esc(d.name+' — '+photo.title)","esc(d.editorial?.heroAlt||d.name+' — '+photo.title)");
+fs.writeFileSync('generate-search-pages.cjs',generator);

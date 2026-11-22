@@ -1,0 +1,111 @@
+{
+  "verifiedAt": "2026-11-22T14:17:49.837Z",
+  "checks": [
+    {
+      "mode": "desktop",
+      "canonical": "https://lakbay.online/articles/barasoain-malolos-congress-constitution-museum-guide.html",
+      "credits": [
+        "Barasoain Church in the source photograph dated 6 November 2023; present visitor arrangements should be checked separately · Tagaaplaya · CC BY-SA 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Barasoain Church, Malolos: Congress and Constitution Guide"
+      ],
+      "images": [
+        {
+          "alt": "Stone façade, curved pediment and left bell tower of Barasoain Church in Malolos",
+          "loaded": true,
+          "src": "/images/barasoain-church.jpg",
+          "width": 1000
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/barasoain-malolos-congress-constitution-museum-guide.html",
+      "width": 1920
+    },
+    {
+      "mode": "mobile",
+      "canonical": "https://lakbay.online/articles/barasoain-malolos-congress-constitution-museum-guide.html",
+      "credits": [
+        "Barasoain Church in the source photograph dated 6 November 2023; present visitor arrangements should be checked separately · Tagaaplaya · CC BY-SA 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "Barasoain Church, Malolos: Congress and Constitution Guide"
+      ],
+      "images": [
+        {
+          "alt": "Stone façade, curved pediment and left bell tower of Barasoain Church in Malolos",
+          "loaded": true,
+          "src": "/images/barasoain-church.jpg",
+          "width": 1000
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/barasoain-malolos-congress-constitution-museum-guide.html",
+      "width": 390
+    },
+    {
+      "mode": "mobile",
+      "canonical": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+      "credits": [
+        "San Agustin Church exterior photographed on 21 May 2026 according to the Commons source metadata; this exterior image does not show the painted interior · Johngaje92 · CC BY-SA 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "San Agustin, Intramuros: Painted Ceiling and Museum Guide"
+      ],
+      "images": [
+        {
+          "alt": "San Agustin Church façade and right bell tower behind a small garden in Intramuros, Manila",
+          "loaded": true,
+          "src": "/images/san-agustin-manila.jpg",
+          "width": 750
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+      "width": 390
+    },
+    {
+      "mode": "desktop",
+      "canonical": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+      "credits": [
+        "San Agustin Church exterior photographed on 21 May 2026 according to the Commons source metadata; this exterior image does not show the painted interior · Johngaje92 · CC BY-SA 4.0 · Cropped to fit."
+      ],
+      "h1": [
+        "San Agustin, Intramuros: Painted Ceiling and Museum Guide"
+      ],
+      "images": [
+        {
+          "alt": "San Agustin Church façade and right bell tower behind a small garden in Intramuros, Manila",
+          "loaded": true,
+          "src": "/images/san-agustin-manila.jpg",
+          "width": 750
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+      "width": 1920
+    }
+  ],
+  "initialImageStillLoadingObservation": {
+    "mode": "desktop",
+    "canonical": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+    "credits": [
+      "San Agustin Church exterior photographed on 21 May 2026 according to the Commons source metadata; this exterior image does not show the painted interior · Johngaje92 · CC BY-SA 4.0 · Cropped to fit."
+    ],
+    "h1": [
+      "San Agustin, Intramuros: Painted Ceiling and Museum Guide"
+    ],
+    "images": [
+      {
+        "alt": "San Agustin Church façade and right bell tower behind a small garden in Intramuros, Manila",
+        "loaded": false,
+        "src": "/images/san-agustin-manila.jpg",
+        "width": 750
+      }
+    ],
+    "scrollWidth": 1905,
+    "url": "https://lakbay.online/articles/san-agustin-intramuros-painted-ceiling-museum-guide.html",
+    "width": 1920
+  },
+  "note": "The first immediate San Agustin desktop observation preceded image completion; after loading the desktop and mobile photograph checks passed."
+}

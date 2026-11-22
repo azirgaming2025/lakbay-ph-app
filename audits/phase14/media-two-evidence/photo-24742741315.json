@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/philippinebeachholidays/24742741315/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:45.447Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/1578/24742741315_c49cb3f592_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/philippinebeachholidays/24742741315",
+    "author": {
+      "@type": "Person",
+      "name": "Phil BeachHolidays",
+      "url": "https://www.flickr.com/photos/philippinebeachholidays",
+      "image": "https://live.staticflickr.com/5569/buddyicons/107075933@N07.jpg?1411455367#107075933@N07"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Phil BeachHolidays",
+      "url": "https://www.flickr.com/photos/philippinebeachholidays",
+      "image": "https://live.staticflickr.com/5569/buddyicons/107075933@N07.jpg?1411455367#107075933@N07"
+    }
+  },
+  "title": "Tarangban Falls",
+  "description": "Majestic! One of the words that best describes this Philippines beach holiday destination.   Visit us: on.fb.me/20h4Rys  Advertise with us: bit.ly/1hasSCp",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

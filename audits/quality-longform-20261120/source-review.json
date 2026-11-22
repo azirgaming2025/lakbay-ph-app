@@ -1,0 +1,179 @@
+{
+  "reviewDate": "2026-11-20",
+  "method": "Relevant primary-source text retrieved and read through web research. Exact operational hours, service schedules and prices are not inferred. Observation exercises, comparison and pacing advice are original editorial recommendations, not claimed field experience.",
+  "articles": [
+    {
+      "slug": "bohol-geopark-landscape-guide",
+      "intent": "Explain and observe connected landscapes; distinct from existing short route itinerary",
+      "sources": [
+        {
+          "title": "UNESCO: Bohol Island UNESCO Global Geopark",
+          "url": "https://www.unesco.org/en/iggp/bohol-island-unesco-global-geopark",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "Bohol is the Philippines first UNESCO Global Geopark, in the Visayas; geology is connected with biodiversity and community context.",
+            "Hinagdanan is on Panglao Island and has a brackish pool, stalactites and stalagmites."
+          ]
+        },
+        {
+          "title": "Bohol Provincial Tourism Office: geopark site directory",
+          "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "The directory groups geological, cultural and biological sites.",
+            "Hinagdanan Cave is in Dauis; the Maribojoc marine terrace resulted from the 2013 earthquake; Punta Cruz Watchtower is a cultural site in Maribojoc on an uplifted coast."
+          ]
+        },
+        {
+          "title": "Bohol Provincial Tourism Office: Carmen and cone karst",
+          "url": "https://tourism.bohol.gov.ph/visitbohol-carmen/",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "Carmen is an interior municipality near the centre of Bohol.",
+            "The Chocolate Hills are a cone karst landscape; raised and fractured marine limestone was shaped by dissolution involving water."
+          ]
+        }
+      ],
+      "unverifiedOperationalInformation": [
+        "Current opening/closure notices and gallery availability",
+        "Current transport services and travel times",
+        "Site access, individual needs and guiding arrangements"
+      ],
+      "photos": [
+        {
+          "id": "bohol",
+          "src": "images/bohol.jpg",
+          "title": "Chocolate Hills Bohol.JPG",
+          "author": "P199",
+          "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol.JPG",
+          "license": "CC BY-SA 3.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+          "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Chocolate_Hills_Bohol.JPG/1280px-Chocolate_Hills_Bohol.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+          "permissionBasis": "Existing audited open-license photograph; retain original creator, source URL, license link and modification notices; no new private permission claimed."
+        },
+        {
+          "id": "hinagdanan-cave",
+          "src": "images/editorial-completion/hinagdanan-cave.webp",
+          "title": "Hinagdanan cave, Bohol.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Hinagdanan_cave,_Bohol.jpg",
+          "author": "Qaalvin",
+          "license": "CC BY-SA 3.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+          "permissionBasis": "Existing audited open-license photograph; retain original creator, source URL, license link and modification notices; no new private permission claimed."
+        },
+        {
+          "id": "punta-cruz-watchtower",
+          "src": "images/expansion-20261115/punta-cruz-watchtower.webp",
+          "title": "Punta Cruz Watchtower, Maribojoc, Bohol in 2025.jpg",
+          "author": "A.C.T. Alejandre",
+          "source": "https://commons.wikimedia.org/wiki/File:Punta_Cruz_Watchtower,_Maribojoc,_Bohol_in_2025.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Punta_Cruz_Watchtower,_Maribojoc,_Bohol_in_2025.jpg",
+          "changes": "Resized and converted to WebP. Display may crop to fit.",
+          "permissionBasis": "Existing audited open-license photograph; retain original creator, source URL, license link and modification notices; no new private permission claimed."
+        }
+      ]
+    },
+    {
+      "slug": "national-museum-manila-three-museums-guide",
+      "intent": "Compare collections and plan a purposeful visit; distinct from existing individual gallery articles",
+      "sources": [
+        {
+          "title": "National Museum: central complex visitor guidance and booking",
+          "url": "https://reservation.nationalmuseum.gov.ph/reservation/book/complex-museum",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "The Manila central complex includes Fine Arts, Anthropology and Natural History in Ermita.",
+            "General admission is free; walk-ins welcome; groups of 20+ require advance booking at least three working days before, confirmation and registration identification.",
+            "Security inspection and baggage counters are part of visitor guidance."
+          ]
+        },
+        {
+          "title": "National Museum: Spoliarium Hall collection",
+          "url": "https://www.nationalmuseum.gov.ph/exhibitions/fine-arts/gallery-spoliarium-hall/",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "Juan Lunas Spoliarium is displayed across from Felix Resurreccion Hidalgos El Asesinato del Gobernador Bustamante."
+          ]
+        },
+        {
+          "title": "National Museum: Baybayin Gallery",
+          "url": "https://www.nationalmuseum.gov.ph/exhibitions/anthropology/baybayin/",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "Baybayin gallery covers ancient/traditional scripts through archaeological, archival and ethnographic material."
+          ]
+        },
+        {
+          "title": "National Museum: burial jar collection",
+          "url": "https://www.nationalmuseum.gov.ph/our-collections/archaeology/burial-jars/",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "Primary and secondary burial are distinguished; Manunggul and Maitum jars illustrate secondary burial."
+          ]
+        },
+        {
+          "title": "National Museum of Natural History: building and collections",
+          "url": "https://www.nationalmuseum.gov.ph/our-museums/national-museum-of-natural-history/",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "Collections are presented from mountain to sea through biological/geological specimens and interpretation; building account includes Tree of Life."
+          ]
+        },
+        {
+          "title": "National Museum: Ayala Reception Hall",
+          "url": "https://www.nationalmuseum.gov.ph/exhibitions/natural-history/the-ayala-reception-hall/",
+          "checkedDate": "2026-11-20",
+          "verifiedClaims": [
+            "Ayala Hall account identifies Lolong skeleton, Kalinga rhinoceros fossil remains and stone tools, ammonite and cone shell."
+          ]
+        }
+      ],
+      "unverifiedOperationalInformation": [
+        "Current opening/closure notices and gallery availability",
+        "Current transport services and travel times",
+        "Site access, individual needs and guiding arrangements"
+      ],
+      "photos": [
+        {
+          "id": "national-museum-fine-arts",
+          "src": "images/national-museum-fine-arts.jpg",
+          "title": "National Museum of Fine Arts 2026.jpg",
+          "author": "Tagaaplaya",
+          "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Fine_Arts_2026.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "National Museum of Fine Arts (Manila)",
+          "permissionBasis": "Existing audited open-license photograph; retain original creator, source URL, license link and modification notices; no new private permission claimed."
+        },
+        {
+          "id": "national-museum-anthropology",
+          "src": "images/national-museum-anthropology.jpg",
+          "title": "National Museum of Anthropology (Ermita, Manila)(06-30-2024).jpg",
+          "author": "Ernest Malsin",
+          "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Anthropology_(Ermita%2C_Manila)(06-30-2024).jpg",
+          "license": "CC BY 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "National Museum of Anthropology (Manila)",
+          "permissionBasis": "Existing audited open-license photograph; retain original creator, source URL, license link and modification notices; no new private permission claimed."
+        },
+        {
+          "id": "national-museum-natural-history",
+          "src": "images/national-museum-natural-history.jpg",
+          "title": "National Museum of Natural History in February 2026.jpg",
+          "author": "Sean Ronquillo",
+          "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Natural_History_in_February_2026.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "National Museum of Natural History (Manila)",
+          "permissionBasis": "Existing audited open-license photograph; retain original creator, source URL, license link and modification notices; no new private permission claimed."
+        }
+      ]
+    }
+  ]
+}

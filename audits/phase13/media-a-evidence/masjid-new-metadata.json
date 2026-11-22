@@ -1,0 +1,203 @@
+{
+  "url": "https://www.flickr.com/photos/93788068@N02/52000362044",
+  "status": 200,
+  "retrievedAt": "2026-11-07T01:37:07.712Z",
+  "metadata": [
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "url": "http://www.flickr.com",
+          "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+        },
+        {
+          "@type": "Person",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "sameAs": [
+            "https://www.facebook.com/flickr",
+            "https://instagram.com/flickr",
+            "https://flickr.tumblr.com",
+            "https://twitter.com/flickr",
+            "https://www.youtube.com/user/smugmug",
+            "https://www.pinterest.com/flickr"
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@id": "https://www.flickr.com/photos/93788068@N02",
+                "name": "WayPH.com",
+                "image": "https://live.staticflickr.com/8404/buddyicons/93788068@N02.jpg?1364996068#93788068@N02"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@id": "https://www.flickr.com/photos/93788068@N02/52000362044",
+                "name": "Dimaukom Mosque or  Pink Mosque in Maguindanao",
+                "image": "https://live.staticflickr.com/65535/52000362044_b393fef3af_b.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "ImageObject",
+          "contentUrl": "https://live.staticflickr.com/65535/52000362044_b393fef3af_b.jpg",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "acquireLicensePage": "https://www.flickr.com/photos/93788068@N02/52000362044",
+          "author": {
+            "@type": "Person",
+            "name": "WayPH.com",
+            "url": "https://www.flickr.com/photos/93788068@N02",
+            "image": "https://live.staticflickr.com/8404/buddyicons/93788068@N02.jpg?1364996068#93788068@N02"
+          },
+          "creator": {
+            "@type": "Person",
+            "name": "WayPH.com",
+            "url": "https://www.flickr.com/photos/93788068@N02",
+            "image": "https://live.staticflickr.com/8404/buddyicons/93788068@N02.jpg?1364996068#93788068@N02"
+          }
+        }
+      ]
+    }
+  ],
+  "photoModel": {
+    "title": "Dimaukom Mosque or  Pink Mosque in Maguindanao",
+    "description": "Feel free to use our photos but please add link going to our website wayph.com/",
+    "license": 4,
+    "sizes": {
+      "sq": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_s.jpg",
+        "width": 75,
+        "height": 75,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_s.jpg",
+        "key": "sq",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_s.jpg"
+      },
+      "q": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_q.jpg",
+        "width": 150,
+        "height": 150,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_q.jpg",
+        "key": "q",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_q.jpg"
+      },
+      "t": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_t.jpg",
+        "width": 100,
+        "height": 66,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_t.jpg",
+        "key": "t",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_t.jpg"
+      },
+      "s": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_m.jpg",
+        "width": 240,
+        "height": 159,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_m.jpg",
+        "key": "s",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_m.jpg"
+      },
+      "n": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_n.jpg",
+        "width": 320,
+        "height": 212,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_n.jpg",
+        "key": "n",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_n.jpg"
+      },
+      "w": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_w.jpg",
+        "width": 400,
+        "height": 265,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_w.jpg",
+        "key": "w",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_w.jpg"
+      },
+      "m": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af.jpg",
+        "width": 500,
+        "height": 331,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af.jpg",
+        "key": "m",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af.jpg"
+      },
+      "z": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_z.jpg",
+        "width": 640,
+        "height": 424,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_z.jpg",
+        "key": "z",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_z.jpg"
+      },
+      "c": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_c.jpg",
+        "width": 800,
+        "height": 530,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_c.jpg",
+        "key": "c",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_c.jpg"
+      },
+      "l": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_b393fef3af_b.jpg",
+        "width": 1024,
+        "height": 678,
+        "url": "//live.staticflickr.com/65535/52000362044_b393fef3af_b.jpg",
+        "key": "l",
+        "src": "//live.staticflickr.com/65535/52000362044_b393fef3af_b.jpg"
+      },
+      "h": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_42462a4cbd_h.jpg",
+        "width": 1600,
+        "height": 1060,
+        "url": "//live.staticflickr.com/65535/52000362044_42462a4cbd_h.jpg",
+        "key": "h",
+        "src": "//live.staticflickr.com/65535/52000362044_42462a4cbd_h.jpg"
+      },
+      "k": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_d4c3168861_k.jpg",
+        "width": 2024,
+        "height": 1341,
+        "url": "//live.staticflickr.com/65535/52000362044_d4c3168861_k.jpg",
+        "key": "k",
+        "src": "//live.staticflickr.com/65535/52000362044_d4c3168861_k.jpg"
+      },
+      "o": {
+        "displayUrl": "//live.staticflickr.com/65535/52000362044_f802734694_o.jpg",
+        "width": 2024,
+        "height": 1341,
+        "url": "//live.staticflickr.com/65535/52000362044_f802734694_o.jpg",
+        "key": "o",
+        "src": "//live.staticflickr.com/65535/52000362044_f802734694_o.jpg"
+      }
+    },
+    "owner": {
+      "username": "WayPH.com",
+      "realname": "WayPH.com",
+      "nsid": "93788068@N02"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "sourceAndAuditTooling": [
+    "scripts/audit-phase11-production.cjs",
+    "scripts/audit-production-references.cjs",
+    "scripts/prepare-phase12-priorities.cjs",
+    "scripts/write-phase12-audit.cjs",
+    "scripts/report-phase12.cjs",
+    "tests/phase12-audit.test.mjs",
+    "README.md"
+  ],
+  "artifacts": [
+    "audits/phase12/**",
+    "audits/seo-http-tests.json",
+    "audits/seo-internal-links.json"
+  ],
+  "websiteSourceChanges": [],
+  "destinationHTMLChanges": [],
+  "sitemapChanges": [],
+  "preserved": [
+    "All224 approved pages and canonicals",
+    "All270 destination HTML outputs",
+    "Existing catalogs, photo assets, source-verified content and metadata",
+    "Current316-entry local sitemap and robots.txt",
+    "Design/CSS, maps, planner, sign-in and accommodation features",
+    "Production files, DNS, accounts and database",
+    "All prior audit baselines/research/checkpoint reports"
+  ]
+}

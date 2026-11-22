@@ -1,0 +1,621 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Napantao MPA - Browse Images | CoralNet</title>
+
+    <meta charset="utf-8" />
+    <meta name="description" content="Coral Research in the 21st century" />
+    <meta name="keywords" content="corals, research, annotation, UCSD, University of California San Diego, open source" />
+    <meta name="author" content="UCSD CVCE" />
+
+    
+    
+
+    
+    <link rel="icon" type="image/png"
+          href="/static/img/favicon-32x32.545bacf50a67.png" sizes="32x32">
+    <link rel="icon" type="image/png"
+          href="/static/img/favicon-16x16.f1db311523b2.png" sizes="16x16">
+    <link rel="shortcut icon"
+          href="/static/img/favicon.ac22e37afc20.ico">
+
+    
+    
+
+
+
+
+  
+    <link rel="stylesheet" type="text/css" href="/static/css/master.81f4e0885c44.css" />
+  
+
+
+    
+
+
+
+
+  
+    <link rel="stylesheet" type="text/css" href="/static/css/forms.637b95f85577.css" />
+  
+
+
+
+    
+    
+    
+
+
+
+
+  
+    <link rel="stylesheet" type="text/css" href="/static/css/source.a2bb01552e49.css" />
+  
+
+
+
+
+    
+    
+  
+
+
+
+
+
+
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jquery/1.7.2/jquery.min.js" type="text/javascript"></script>
+    
+    <script>
+    if (!window.jQuery)
+        document.write('<script src="/static/js/jquery.min.js"><\/script>');
+    </script>
+
+
+
+
+
+
+    
+    <script src="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.2/jquery-ui.min.js" type="text/javascript"></script>
+    <link rel="stylesheet" type="text/css" media="screen" href="//ajax.googleapis.com/ajax/libs/jqueryui/1.10.2/themes/smoothness/jquery-ui.css" />
+
+    
+    <script>
+    if (!jQuery.ui) {
+        document.write('<script src="/static/js/jquery-ui.min.3e6acb1e6426.js" type="text/javascript"><\/script>');
+        document.write('<link rel="stylesheet" type="text/css" media="screen" href="/static/css/jquery-ui.9ce29ef95d45.css" />');
+    }
+    </script>
+
+    
+    <link rel="stylesheet" type="text/css" media="screen" href="/static/css/jquery-ui-custom.a656ed8daa18.css" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+    
+    
+    
+    <script>
+    window.utilQuestionMarkImage = "/static/img/question-mark-icon.0a9fb74dd921.png";
+    </script>
+    
+
+
+
+
+  <script src="/static/js/util.7ad8b30f0af0.js" type="text/javascript"></script>
+
+
+
+
+
+
+
+    
+    <input type="hidden" name="csrfmiddlewaretoken" value="5iFYmAOQJPLYLSRWwIOZUoeio3j1uraYGPBGDbdmvDNrbBlfJp6u7tFWNGylt0Ci">
+
+    <script type="module">
+    import AsyncMedia from "/static/js/AsyncMedia.4fd1608d1af6.js";
+
+    
+    globalThis.startMediaGenerationURL = "/async_media/start_media_generation_ajax/";
+    globalThis.pollForMediaURL = "/async_media/media_poll_ajax/";
+
+    globalThis.asyncMedia = new AsyncMedia();
+    globalThis.addEventListener(
+        'load',
+        globalThis.asyncMedia.startGeneratingAsyncMedia.bind(
+            globalThis.asyncMedia),
+    );
+    </script>
+
+
+
+
+    
+    
+  
+
+
+
+
+  
+    <link rel="stylesheet" type="text/css" href="/static/css/browse.0d003c37aead.css" />
+  
+
+
+
+
+    
+    
+
+    
+    
+    
+
+    
+        <script type="text/javascript">
+            var gaJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "http://www.");
+            document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+        </script>
+        <script type="text/javascript">
+            try {
+            var pageTracker = _gat._getTracker('UA-37055716-2');
+            pageTracker._trackPageview();
+        } catch(err) {}</script>
+        
+    
+  </head>
+  <body>
+    <div id="top">
+      
+
+
+
+
+      
+    </div>
+ 
+    <div id="container">
+
+      <div id="header">
+
+        
+    
+        <div class="nav_container" id="nav_main_container">
+
+          <ul class="nav nav_left" id="nav_main">
+            <li><a href="/"><span>Home</span></a></li>
+            <li><a href="/label/list/"><span>Labels</span></a></li>
+          </ul>
+
+          <ul class="nav nav_right" id="nav_user">
+            
+
+              <li><a href="/accounts/login/"><span>Sign in</span></a></li>
+              <li><a href="/accounts/register/"><span>Register</span></a></li>
+
+            
+
+            
+          </ul>
+
+        </div>
+        
+
+    <h2 style="text-transform: none;">
+      <a href="/source/1768/">Napantao MPA</a></h2>
+
+    <div class="nav_container" id="nav_second_container">
+      <ul class="nav nav_right" id="nav_source">
+        
+
+        
+
+        
+
+        <li><a href="/source/1768/labelset/">
+          <span>Labelset</span></a></li>
+
+        <li><a href="/source/1768/browse/images/">
+          <span>Images</span></a></li>
+
+        <li><a href="/source/1768/browse/patches/">
+          <span>Patches</span></a></li>
+          
+
+        <li><a href="/source/1768/backend/">
+          <span>Backend</span></a></li>
+
+        
+      </ul>
+    </div>
+
+
+      </div><!-- /header -->
+
+      <div id="content-container">
+        
+
+  <div class="tool-heading">
+    <span>Browse Images</span>
+    <div class="tutorial-message">
+      <div class="article-body">
+
+
+<p>Use the Browse Images, Edit Metadata, and Browse Patches pages to get an overview of your source's images, and manage/process those images in various ways.</p>
+
+
+<h3>Browse Images</h3>
+
+<p>Browse through pages of images displayed as thumbnails.
+  Below the grid, click the arrow buttons to go to the next or
+  previous page.</p>
+
+<p>The search box at the top lets you choose a subset of images. Change the search fields, then click Search to apply the filters. Some tips:</p>
+
+<ul>
+  <li>The "Sort by" and "Direction" fields let you change the ordering of the search results.</li>
+  <li>The "Image name contains" field accepts punctuation, and accepts multiple search terms separated by spaces. So you can use search queries like <kbd>.jpg dsc_</kbd> or <kbd>dupe-name</kbd>.</li>
+  <li>
+    If some of your images have values filled in for the auxiliary metadata fields, those metadata fields will appear on the search form. This will typically appear as a dropdown field, but it will be a text-input field if the source has a large number of unique values for that field.
+    <ul>
+      <li>If it's a text-input field, click the <kbd>...</kbd> button next to the field for more details.</li>
+    </ul>
+  </li>
+</ul>
+
+<p>You can mouse-over an image thumbnail to see its filename and
+  annotation status. The thumbnail's border color also indicates the
+  image's annotation status.</p>
+
+<p>The "Image Actions" box below the page navigator lets you run an action on the current set of images. (You must be signed in to see the box.) Select an action with the left dropdown, then use the right dropdown to specify whether to apply the action to all images in the search, or just the images on this page. Depending on the action, additional explanations and options may appear as well. Click "Go" to run the action.</p>
+
+
+<h3>Edit Metadata</h3>
+
+<p>Requires source Edit or Admin permissions.</p>
+
+<p>Show images' metadata as a grid of text fields.
+  When there are many images in the grid, this page can get very slow to respond, so make sure to use the search form to narrow down the image results to a manageable size.</p>
+
+<p>Type in the text fields to edit the metadata, then click the Save Edits button below to save your edits. If there are any errors, the errors will display below the metadata grid and nothing will be saved yet. Note that saving might take a while if there are many images in the metadata grid.</p>
+
+<p>You can edit multiple images' metadata at the same time by using
+  the checkboxes along the left side. If you check multiple images, and
+  then edit the metadata of one of those checked images, those edits
+  will be applied to all of the images you've checked. You can also use
+  the top checkbox to check or un-check all of the images.</p>
+
+<p>The "Height (cm)" field is the number of centimeters of substrate the image covers, from the top of the image to the bottom. This was formerly required by the automatic annotation system, but now it's just an ordinary metadata field that you can optionally fill in for your information.</p>
+
+
+<h3>Browse Patches</h3>
+
+<p>Similar to Browse Images, except that each thumbnail is an image cut-out
+  or "patch" which represents a point location within that image.
+  You can use the Search form to only display patches of a particular Label.
+  Mouse-over an image patch to see which image and which point the patch is
+  from.</p>
+
+<p>If the search contains a very high number of annotations, it can be slow to count all the results, so we limit the result count if it's too high. The pagination text will show something like "Showing 1-20 out of 20000 or more" if this is the case.</p>
+
+
+</div>
+
+    </div>
+  </div>
+
+  
+  
+
+<form action="" method="get" class="no-padding" id="search-form">
+  <div class="center-box-wrapper">
+    <div class="form-box">
+      <div class="field-and-label-wrapper">
+    Photo date: <select name="photo_date_0" id="id_photo_date_0"><option value="" selected>Any</option><option value="year">Year</option><option value="date">Exact date</option><option value="date_range">Date range</option><option value="(none)">(None)</option></select><select name="photo_date_1" id="id_photo_date_1" data-visibility-control-field="photo_date_0" data-visibility-activating-values="year"><option value="" selected>---</option><option value="2019">2019</option></select><input type="date" name="photo_date_2" size="10" placeholder="Select date" id="id_photo_date_2" data-visibility-control-field="photo_date_0" data-visibility-activating-values="date"><input type="date" name="photo_date_3" size="10" placeholder="Start date" id="id_photo_date_3" data-visibility-control-field="photo_date_0" data-visibility-activating-values="date_range"><input type="date" name="photo_date_4" size="10" placeholder="End date" id="id_photo_date_4" data-visibility-control-field="photo_date_0" data-visibility-activating-values="date_range">
+    
+
+
+  </div>
+
+  
+  <div class="field-and-label-wrapper">
+    Image name contains: <input type="text" name="image_name" id="id_image_name">
+    
+
+
+  </div>
+
+
+
+        
+
+      
+
+    
+
+    
+      <hr/>
+    
+
+  
+
+    
+
+    
+
+      
+
+        
+
+        
+  
+  <div class="field-and-label-wrapper">
+    Annotation status: <select name="annotation_status" id="id_annotation_status">
+  <option value="">Any</option>
+
+  <option value="unclassified" selected>Unclassified</option>
+
+  <option value="unconfirmed">Unconfirmed</option>
+
+  <option value="confirmed">Confirmed</option>
+
+</select>
+    
+
+
+  </div>
+
+
+
+        
+          <br/>
+        
+
+      
+
+        
+
+        
+  
+  <div class="field-and-label-wrapper">
+    Last annotation date: <select name="last_annotated_0" id="id_last_annotated_0"><option value="" selected>Any</option><option value="year">Year</option><option value="date">Exact date</option><option value="date_range">Date range</option><option value="(none)">(None)</option></select><select name="last_annotated_1" id="id_last_annotated_1" data-visibility-control-field="last_annotated_0" data-visibility-activating-values="year"><option value="" selected>---</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2025">2025</option><option value="2026">2026</option></select><input type="date" name="last_annotated_2" size="10" placeholder="Select date" id="id_last_annotated_2" data-visibility-control-field="last_annotated_0" data-visibility-activating-values="date"><input type="date" name="last_annotated_3" size="10" placeholder="Start date" id="id_last_annotated_3" data-visibility-control-field="last_annotated_0" data-visibility-activating-values="date_range"><input type="date" name="last_annotated_4" size="10" placeholder="End date" id="id_last_annotated_4" data-visibility-control-field="last_annotated_0" data-visibility-activating-values="date_range">
+    
+
+
+  </div>
+
+  
+  <div class="field-and-label-wrapper">
+    By: <select name="last_annotator_0" id="id_last_annotator_0"><option value="" selected>Any</option><option value="annotation_tool">Annotation Tool</option><option value="alleviate">Alleviate</option><option value="imported">Importing</option><option value="machine">Machine</option></select><select name="last_annotator_1" id="id_last_annotator_1" data-visibility-control-field="last_annotator_0" data-visibility-activating-values="annotation_tool"><option value="" selected>Any user</option><option value="1843">agaisiner</option></select>
+    
+
+
+  </div>
+
+
+
+        
+
+      
+
+    
+
+    
+      <hr/>
+    
+
+  
+
+    
+
+    
+
+      
+
+        
+
+        
+  
+  <div class="field-and-label-wrapper">
+    Sort by: <select name="sort_method" id="id_sort_method">
+  <option value="" selected>Name</option>
+
+  <option value="upload_date">Upload date</option>
+
+  <option value="photo_date">Photo date</option>
+
+  <option value="last_annotation_date">Last annotation date</option>
+
+</select>
+    
+
+
+  </div>
+
+  
+  <div class="field-and-label-wrapper">
+    Direction: <select name="sort_direction" id="id_sort_direction">
+  <option value="" selected>Ascending</option>
+
+  <option value="desc">Descending</option>
+
+</select>
+    
+
+
+  </div>
+
+      <div class="submit_button_wrapper_center">
+        <input type="submit" value="Search" class="red">
+      </div>
+    </div>
+  </div>
+</form>
+
+<script type="module">
+  import BrowseSearchHelper from "/static/js/BrowseSearchHelper.49877b093aea.js";
+  BrowseSearchHelper.setupSearchSubmitLogic(
+      document.getElementById('search-form'));
+</script>
+
+
+  
+
+    
+
+    
+    
+      
+
+      <span class="thumb_wrapper">
+        <a href="/image/1496692/view/">
+          <img
+            class="thumb unclassified media-async"
+            src="https://coralnet-production.s3.amazonaws.com/media/images/3vcknww1xe.jpg.150x150_q85.jpg?AWSAccessKeyId=ASIAYVKEQ3B4JMPCYOAQ&amp;Signature=AMy01zRixb8z2%2FIiAQXobpM%2FRnc%3D&amp;x-amz-security-token=IQoJb3JpZ2luX2VjENn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQDVsNWLc%2FeadQOUZBDC2FLpOSG9%2BMTGA3HUigzj9QuoSAIhAN4QSt8likVr2aDcshkfgNtJ6M00rZR7szddmzOzzFXQKrwFCKL%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNTk1NTMzNTUxNzM2IgzfmrYv8kuWBGyedYkqkAWxcckbDOvKjfAvvXFuqdieSDOKjXAQJPtwEp%2BiUSTC2oAz8YuF0%2FeyufOb2Ljg0rmgnu9otMdD6FLQN9FY4dlObyi1A8SCBu7sfU%2FfKNbLymylUUNpCbbUUikEQJCo7Ay6Q8K%2FG7kFfUpt0kwtHiwhXiitlHAMKYMLayzMTjsZQoeMwSZsf5ye4QGtDRa5T%2BJi6bgyOEkAecj3UKQSBgKTYAw%2FZ2aTtu2U2y9L1KFkFx1TB8wHxKJ4CsYoYkLxQPd3zDIgcJLm2R0LCIFhuq81Hhj00jiA%2BrCsEzcEQb%2BmF3brnYhXSRUKNsrd8DLjaQdm7DNIcupkxo4M%2BOk%2FEHQ27UAl56Bx4FjIFV%2FGefzh5tZKtCDn8M9aL2I%2FU%2FJ9gdjGXrAwA1CIAwbwtOv0b9ASo1CIfGrWReuFtPitD52wUEnVy0%2Fm2MNykCU0Qs0mxea6liHPjc3IK0Ga57djYgmLhRIdLS7%2BcMSEw7E4s5GQQEqFUewwDFMmRHOGf4E6qtOTK2udnCHaryOI9rRkbU7jCV3LNiRAfzfnvBl%2FpWsZnvnD7yJdTbXWPupjSU1lkVyezNWtyZQhlE4h1Tt%2FefSKrPNTAVG5oLu6kvdfPK9mu%2FKlejN0KW%2BsKHOYj5%2FmbQairiJ9N6VkF4Z3r5TxkjjNZ4PBkSx%2FgxUWxLgMES%2BylKDXKoYKsbhS4NUCSqIe6NS4W7EbLMvzA9IHCPCZF%2BoCY5St9urhqltgCSlrz1whMuTeVApJk5Ha2BzwpB2gfou6BSOGpOqXWPR8Ojga8UgtlShewS6N7p5GGr0HgGcQQFCIp4Ut8TwMd2CH5YnB7zfjJsswmDxdNOuErk2dCrVpkudgyhv7DFxjWUJWkJ%2FtyjChpuLXBjqwAZ9MfKcPlYwICMYw3cUsczddW94rquc%2BTHVjPToz2ygAgJUHYeCKoL6lIdNSID06Klh33T2tBIKYBye4US79t3hqQPRI2Dru5DM2J3Rb9LJd7OMD25EvxsD5TAcBb1PendXsftsncv1HdJ%2F5HqWjl4hbCDKEL1YQ8%2Fb0a8FphfRZmFDVlHAKX1XZjeUmAlEAh4ZlWHlWanEd%2FLl%2BSvkLRlahzEOFOWJC6z0cQESWe%2F1U&amp;Expires=1794681169"
+            data-media-batch-key="b8d48f5c23bd4e549a3b2fb978a31816"
+            data-media-key=""
+            title="IMG_0230~photo-full.jpg - Unclassified"
+            alt="IMG_0230~photo-full.jpg"
+          />
+        </a>
+      </span>
+    
+      
+
+      <span class="thumb_wrapper">
+        <a href="/image/1496685/view/">
+          <img
+            class="thumb unclassified media-async"
+            src="https://coralnet-production.s3.amazonaws.com/media/images/9pnwwooo5g.JPG.150x150_q85.jpg?AWSAccessKeyId=ASIAYVKEQ3B4JMPCYOAQ&amp;Signature=uvU8SPjP6nSq0L%2FHLigmP1mlsM4%3D&amp;x-amz-security-token=IQoJb3JpZ2luX2VjENn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQDVsNWLc%2FeadQOUZBDC2FLpOSG9%2BMTGA3HUigzj9QuoSAIhAN4QSt8likVr2aDcshkfgNtJ6M00rZR7szddmzOzzFXQKrwFCKL%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNTk1NTMzNTUxNzM2IgzfmrYv8kuWBGyedYkqkAWxcckbDOvKjfAvvXFuqdieSDOKjXAQJPtwEp%2BiUSTC2oAz8YuF0%2FeyufOb2Ljg0rmgnu9otMdD6FLQN9FY4dlObyi1A8SCBu7sfU%2FfKNbLymylUUNpCbbUUikEQJCo7Ay6Q8K%2FG7kFfUpt0kwtHiwhXiitlHAMKYMLayzMTjsZQoeMwSZsf5ye4QGtDRa5T%2BJi6bgyOEkAecj3UKQSBgKTYAw%2FZ2aTtu2U2y9L1KFkFx1TB8wHxKJ4CsYoYkLxQPd3zDIgcJLm2R0LCIFhuq81Hhj00jiA%2BrCsEzcEQb%2BmF3brnYhXSRUKNsrd8DLjaQdm7DNIcupkxo4M%2BOk%2FEHQ27UAl56Bx4FjIFV%2FGefzh5tZKtCDn8M9aL2I%2FU%2FJ9gdjGXrAwA1CIAwbwtOv0b9ASo1CIfGrWReuFtPitD52wUEnVy0%2Fm2MNykCU0Qs0mxea6liHPjc3IK0Ga57djYgmLhRIdLS7%2BcMSEw7E4s5GQQEqFUewwDFMmRHOGf4E6qtOTK2udnCHaryOI9rRkbU7jCV3LNiRAfzfnvBl%2FpWsZnvnD7yJdTbXWPupjSU1lkVyezNWtyZQhlE4h1Tt%2FefSKrPNTAVG5oLu6kvdfPK9mu%2FKlejN0KW%2BsKHOYj5%2FmbQairiJ9N6VkF4Z3r5TxkjjNZ4PBkSx%2FgxUWxLgMES%2BylKDXKoYKsbhS4NUCSqIe6NS4W7EbLMvzA9IHCPCZF%2BoCY5St9urhqltgCSlrz1whMuTeVApJk5Ha2BzwpB2gfou6BSOGpOqXWPR8Ojga8UgtlShewS6N7p5GGr0HgGcQQFCIp4Ut8TwMd2CH5YnB7zfjJsswmDxdNOuErk2dCrVpkudgyhv7DFxjWUJWkJ%2FtyjChpuLXBjqwAZ9MfKcPlYwICMYw3cUsczddW94rquc%2BTHVjPToz2ygAgJUHYeCKoL6lIdNSID06Klh33T2tBIKYBye4US79t3hqQPRI2Dru5DM2J3Rb9LJd7OMD25EvxsD5TAcBb1PendXsftsncv1HdJ%2F5HqWjl4hbCDKEL1YQ8%2Fb0a8FphfRZmFDVlHAKX1XZjeUmAlEAh4ZlWHlWanEd%2FLl%2BSvkLRlahzEOFOWJC6z0cQESWe%2F1U&amp;Expires=1794681169"
+            data-media-batch-key="b8d48f5c23bd4e549a3b2fb978a31816"
+            data-media-key=""
+            title="IMG_0375~photo.JPG - Unclassified"
+            alt="IMG_0375~photo.JPG"
+          />
+        </a>
+      </span>
+    
+      
+
+      <span class="thumb_wrapper">
+        <a href="/image/1496693/view/">
+          <img
+            class="thumb unclassified media-async"
+            src="https://coralnet-production.s3.amazonaws.com/media/images/dnhow9p47r.JPG.150x150_q85.jpg?AWSAccessKeyId=ASIAYVKEQ3B4JMPCYOAQ&amp;Signature=pla34QDcW6d3gXFSlejMs3cTddY%3D&amp;x-amz-security-token=IQoJb3JpZ2luX2VjENn%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJIMEYCIQDVsNWLc%2FeadQOUZBDC2FLpOSG9%2BMTGA3HUigzj9QuoSAIhAN4QSt8likVr2aDcshkfgNtJ6M00rZR7szddmzOzzFXQKrwFCKL%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEQAxoMNTk1NTMzNTUxNzM2IgzfmrYv8kuWBGyedYkqkAWxcckbDOvKjfAvvXFuqdieSDOKjXAQJPtwEp%2BiUSTC2oAz8YuF0%2FeyufOb2Ljg0rmgnu9otMdD6FLQN9FY4dlObyi1A8SCBu7sfU%2FfKNbLymylUUNpCbbUUikEQJCo7Ay6Q8K%2FG7kFfUpt0kwtHiwhXiitlHAMKYMLayzMTjsZQoeMwSZsf5ye4QGtDRa5T%2BJi6bgyOEkAecj3UKQSBgKTYAw%2FZ2aTtu2U2y9L1KFkFx1TB8wHxKJ4CsYoYkLxQPd3zDIgcJLm2R0LCIFhuq81Hhj00jiA%2BrCsEzcEQb%2BmF3brnYhXSRUKNsrd8DLjaQdm7DNIcupkxo4M%2BOk%2FEHQ27UAl56Bx4FjIFV%2FGefzh5tZKtCDn8M9aL2I%2FU%2FJ9gdjGXrAwA1CIAwbwtOv0b9ASo1CIfGrWReuFtPitD52wUEnVy0%2Fm2MNykCU0Qs0mxea6liHPjc3IK0Ga57djYgmLhRIdLS7%2BcMSEw7E4s5GQQEqFUewwDFMmRHOGf4E6qtOTK2udnCHaryOI9rRkbU7jCV3LNiRAfzfnvBl%2FpWsZnvnD7yJdTbXWPupjSU1lkVyezNWtyZQhlE4h1Tt%2FefSKrPNTAVG5oLu6kvdfPK9mu%2FKlejN0KW%2BsKHOYj5%2FmbQairiJ9N6VkF4Z3r5TxkjjNZ4PBkSx%2FgxUWxLgMES%2BylKDXKoYKsbhS4NUCSqIe6NS4W7EbLMvzA9IHCPCZF%2BoCY5St9urhqltgCSlrz1whMuTeVApJk5Ha2BzwpB2gfou6BSOGpOqXWPR8Ojga8UgtlShewS6N7p5GGr0HgGcQQFCIp4Ut8TwMd2CH5YnB7zfjJsswmDxdNOuErk2dCrVpkudgyhv7DFxjWUJWkJ%2FtyjChpuLXBjqwAZ9MfKcPlYwICMYw3cUsczddW94rquc%2BTHVjPToz2ygAgJUHYeCKoL6lIdNSID06Klh33T2tBIKYBye4US79t3hqQPRI2Dru5DM2J3Rb9LJd7OMD25EvxsD5TAcBb1PendXsftsncv1HdJ%2F5HqWjl4hbCDKEL1YQ8%2Fb0a8FphfRZmFDVlHAKX1XZjeUmAlEAh4ZlWHlWanEd%2FLl%2BSvkLRlahzEOFOWJC6z0cQESWe%2F1U&amp;Expires=1794681169"
+            data-media-batch-key="b8d48f5c23bd4e549a3b2fb978a31816"
+            data-media-key=""
+            title="IMG_0539~photo.JPG - Unclassified"
+            alt="IMG_0539~photo.JPG"
+          />
+        </a>
+      </span>
+    
+
+    
+    <div class="pagination">
+
+  
+    <div class="line"><span>
+      Showing 1-3
+      of 3
+      
+    </span></div>
+  
+
+  <div class="pagination-links">
+
+    
+
+    <span>
+      Page 1
+      of 1
+    </span>
+
+    
+
+  </div>
+
+  
+</div>
+
+    
+      <div class="page-section">Exports and other actions will be available here if you&#x27;re signed in.</div>
+    
+
+  
+
+  
+
+  <script type="module">
+    import BrowseActionHelper from "/static/js/BrowseActionHelper.1fb7ed291f4e.js";
+    import CalcifyTablesHelper from "/static/js/CalcifyTablesHelper.f64cffc4cbdc.js";
+    import MultiValueFieldHelper from "/static/js/MultiValueFieldHelper.def649640664.js";
+
+    MultiValueFieldHelper.setUpFieldBasedVisibility(
+        document.getElementById('search-form'));
+
+    
+
+    window.seleniumDebugInitRan = true;
+  </script>
+
+
+      </div><!-- /content-container-->
+
+      <div id="footer">
+        <div class="nav_container" id="nav_footer_container">
+          <ul class="nav nav_left" id="nav_footer">
+            
+            <li><a href="/pages/help/"><span>Help</span></a></li>
+
+            <li><a href="https://groups.google.com/forum/#!forum/coralnet-users"><span>Forum</span></a></li>
+
+            
+
+            <li><a href="/blog/"><span>Blog</span></a></li>
+
+            <li><a href="/privacy_policy/"><span>Privacy</span></a></li>
+
+            <li><a href="/about/"><span>About</span></a></li>
+
+            <li><a href="https://github.com/coralnet/coralnet"><span>GitHub</span></a></li>
+          </ul>
+        </div>
+        
+      </div><!-- /footer -->
+    
+    </div><!-- /container -->
+
+    
+  </body>
+</html>

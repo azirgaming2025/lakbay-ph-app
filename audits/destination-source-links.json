@@ -1,0 +1,1792 @@
+{
+  "checked": "2026-11-06T05:41:33.261Z",
+  "method": "HTTP HEAD; GET only when HEAD is unsupported. This checks reachability, not factual accuracy. Restricted responses and timeouts require manual checking.",
+  "total": 192,
+  "reachable": 118,
+  "broken": 8,
+  "unavailable": 66,
+  "rows": [
+    {
+      "url": "https://whc.unesco.org/en/list/677/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/list/677/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "san-agustin-manila",
+        "paoay-church",
+        "santa-maria-church",
+        "miagao-church"
+      ]
+    },
+    {
+      "url": "https://www.tourism.gov.ph/article/enjoy-the-island-life-in-these-award-winning-beaches-3/",
+      "status": 403,
+      "finalURL": "https://www.tourism.gov.ph/article/enjoy-the-island-life-in-these-award-winning-beaches-3/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "saud-beach",
+        "kapurpurawan",
+        "bangui-wind-farm"
+      ]
+    },
+    {
+      "url": "https://www.nationalmuseum.gov.ph/",
+      "status": 200,
+      "finalURL": "https://www.nationalmuseum.gov.ph/",
+      "result": "reachable",
+      "destinations": [
+        "national-museum-fine-arts",
+        "national-museum-anthropology"
+      ]
+    },
+    {
+      "url": "https://www.nationalmuseum.gov.ph/exhibitions/natural-history/",
+      "status": 200,
+      "finalURL": "https://www.nationalmuseum.gov.ph/exhibitions/natural-history/",
+      "result": "reachable",
+      "destinations": [
+        "national-museum-natural-history"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/tentativelists/5030/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/tentativelists/5030/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "mount-pulag"
+      ]
+    },
+    {
+      "url": "https://www.pangasinan.gov.ph/city-municipalities/bolinao/",
+      "status": 200,
+      "finalURL": "https://www.pangasinan.gov.ph/city-municipalities/bolinao/",
+      "result": "reachable",
+      "destinations": [
+        "patar-beach"
+      ]
+    },
+    {
+      "url": "https://tourism.gov.ph/destination/cordillera-administrative-region/benguet/",
+      "status": 403,
+      "finalURL": "https://tourism.gov.ph/destination/cordillera-administrative-region/benguet/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "mount-ulap",
+        "northern-blossom",
+        "la-trinidad-strawberry-farm",
+        "stobosa"
+      ]
+    },
+    {
+      "url": "https://launion.gov.ph/la-union-circuits/central-circuit/central-circuit-san-gabriel-la-union/",
+      "status": 200,
+      "finalURL": "https://launion.gov.ph/la-union-circuits/central-circuit/central-circuit-san-gabriel-la-union/",
+      "result": "reachable",
+      "destinations": [
+        "tangadan-falls"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/722",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/list/722",
+      "result": "verification-unavailable",
+      "destinations": [
+        "hungduan-terraces",
+        "bangaan-terraces"
+      ]
+    },
+    {
+      "url": "https://www.tourism.gov.ph/article/a-history-lover-s-guide-to-cagayan-0/",
+      "status": 403,
+      "finalURL": "https://www.tourism.gov.ph/article/a-history-lover-s-guide-to-cagayan-0/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "cape-engano-lighthouse",
+        "ilagan-japanese-tunnel",
+        "balete-pass",
+        "bayombong-cathedral"
+      ]
+    },
+    {
+      "url": "https://beta.tourism.gov.ph/wp-content/uploads/2022/05/On-The-DOT_The-Official-Newsletter-Of-The-Department-Of-Tourism-Mar2022-1.pdf",
+      "status": null,
+      "result": "verification-unavailable",
+      "error": "fetch failed",
+      "destinations": [
+        "palaui-island",
+        "anawangin-cove",
+        "nagsasa-cove",
+        "capones-island"
+      ]
+    },
+    {
+      "url": "https://bataan.gov.ph/behold-bataan/mt-samat-national-shrine/",
+      "status": 200,
+      "finalURL": "https://bataan.gov.ph/behold-bataan/mt-samat-national-shrine/",
+      "result": "reachable",
+      "destinations": [
+        "mount-samat-shrine"
+      ]
+    },
+    {
+      "url": "https://intramuros.gov.ph/faq/",
+      "status": 200,
+      "finalURL": "https://intramuros.gov.ph/faq/",
+      "result": "reachable",
+      "destinations": [
+        "fort-santiago",
+        "casa-manila",
+        "baluarte-san-diego"
+      ]
+    },
+    {
+      "url": "https://seepangasinan.com/places/hundred-islands-national-park/",
+      "status": 200,
+      "finalURL": "https://seepangasinan.com/places/hundred-islands-national-park/",
+      "result": "reachable",
+      "destinations": [
+        "hundred-islands"
+      ]
+    },
+    {
+      "url": "https://bulacan.gov.ph/tourism/heritage-sites/",
+      "status": 200,
+      "finalURL": "https://bulacan.gov.ph/tourism/heritage-sites/",
+      "result": "reachable",
+      "destinations": [
+        "barasoain-church"
+      ]
+    },
+    {
+      "url": "https://bulacan.gov.ph/tourism/ecological-sites/",
+      "status": 200,
+      "finalURL": "https://bulacan.gov.ph/tourism/ecological-sites/",
+      "result": "reachable",
+      "destinations": [
+        "biak-na-bato"
+      ]
+    },
+    {
+      "url": "https://www.generaltinio.gov.ph/view/article/34",
+      "status": 200,
+      "finalURL": "https://www.generaltinio.gov.ph/view/article/34",
+      "result": "reachable",
+      "destinations": [
+        "minalungao"
+      ]
+    },
+    {
+      "url": "https://www.calambacity.gov.ph/Users/HeritageCulture",
+      "status": null,
+      "result": "verification-unavailable",
+      "error": "fetch failed",
+      "destinations": [
+        "mount-makiling"
+      ]
+    },
+    {
+      "url": "https://pagsanjan.gov.ph/",
+      "status": 403,
+      "finalURL": "https://pagsanjan.gov.ph/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "pagsanjan-falls"
+      ]
+    },
+    {
+      "url": "https://cagayan.gov.ph/no-hard-hat-no-caving-policy-sa-callao-cave-ipatutupad-ng-pamb-ppls/",
+      "status": 403,
+      "finalURL": "https://cagayan.gov.ph/no-hard-hat-no-caving-policy-sa-callao-cave-ipatutupad-ng-pamb-ppls/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "callao-cave"
+      ]
+    },
+    {
+      "url": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "status": 200,
+      "finalURL": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "result": "reachable",
+      "destinations": [
+        "governors-rapids"
+      ]
+    },
+    {
+      "url": "https://travelfair.cavite.gov.ph/offers/cavite-passport-tour-kdtd7e",
+      "status": 200,
+      "finalURL": "https://travelfair.cavite.gov.ph/offers/cavite-passport-tour-kdtd7e",
+      "result": "reachable",
+      "destinations": [
+        "aguinaldo-shrine",
+        "kawit-mary-magdalene",
+        "bonifacio-trial-house",
+        "maragondon-church"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/tentativelists/5033/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/tentativelists/5033/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "apo-reef"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/tentativelists/1860/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/tentativelists/1860/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "tabon-caves"
+      ]
+    },
+    {
+      "url": "https://sites.google.com/up.edu.ph/smalllakegovernance/lake-resource-utilization/historical-lake-use-lgu-data/tourism-data",
+      "status": 200,
+      "finalURL": "https://sites.google.com/up.edu.ph/smalllakegovernance/lake-resource-utilization/historical-lake-use-lgu-data/tourism-data",
+      "result": "reachable",
+      "destinations": [
+        "sampaloc-lake"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/653/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/list/653/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "tubbataha-reefs"
+      ]
+    },
+    {
+      "url": "https://www.tourism.gov.ph/destination/mimaropa/coron/",
+      "status": 403,
+      "finalURL": "https://www.tourism.gov.ph/destination/mimaropa/coron/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "kayangan-lake",
+        "barracuda-lake",
+        "maquinit-hot-spring"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-calamba/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-calamba/",
+      "result": "reachable",
+      "destinations": [
+        "rizal-shrine-calamba"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/tentativelists/5036/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/tentativelists/5036/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "iglit-baco"
+      ]
+    },
+    {
+      "url": "https://mirror.pia.gov.ph/press-releases/2021/07/22/dost-mimaropa-installs-a-solar-powered-water-pumping-station-on-maniwaya-island-in-sta-cruz-marinduque",
+      "status": 404,
+      "finalURL": "https://mirror.pia.gov.ph/press-releases/2021/07/22/dost-mimaropa-installs-a-solar-powered-water-pumping-station-on-maniwaya-island-in-sta-cruz-marinduque",
+      "result": "broken",
+      "destinations": [
+        "maniwaya-island"
+      ]
+    },
+    {
+      "url": "https://mirror.pia.gov.ph/news/2023/03/23/dot-mimaropa-target-na-pausbungin-ang-cruise-at-diving-industry-ng-romblon",
+      "status": 404,
+      "finalURL": "https://mirror.pia.gov.ph/news/2023/03/23/dot-mimaropa-target-na-pausbungin-ang-cruise-at-diving-industry-ng-romblon",
+      "result": "broken",
+      "destinations": [
+        "bonbon-beach",
+        "cresta-de-gallo"
+      ]
+    },
+    {
+      "url": "https://www.tourism.gov.ph/article/a-surfer-s-guide-to-surfing-spots-in-bicol-0/",
+      "status": 403,
+      "finalURL": "https://www.tourism.gov.ph/article/a-surfer-s-guide-to-surfing-spots-in-bicol-0/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "bagasbas-beach",
+        "puraran-beach"
+      ]
+    },
+    {
+      "url": "https://marinduque.gov.ph/wp-content/uploads/2026/04/2024-PGM-Annual-Accomplishment-Report_compressed-1.pdf",
+      "status": 403,
+      "finalURL": "https://marinduque.gov.ph/wp-content/uploads/2026/04/2024-PGM-Annual-Accomplishment-Report_compressed-1.pdf",
+      "result": "verification-unavailable",
+      "destinations": [
+        "mount-malindig"
+      ]
+    },
+    {
+      "url": "https://quezon.gov.ph/swim-for-a-cause-mauban-quezon-may-12-2024/",
+      "status": 200,
+      "finalURL": "https://quezon.gov.ph/swim-for-a-cause-mauban-quezon-may-12-2024/",
+      "result": "reachable",
+      "destinations": [
+        "cagbalete-island"
+      ]
+    },
+    {
+      "url": "https://www.camarinesnorte.gov.ph/",
+      "status": 200,
+      "finalURL": "https://www.camarinesnorte.gov.ph/",
+      "result": "reachable",
+      "destinations": [
+        "calaguas-islands",
+        "first-rizal-monument"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/news/whale-shark-sightings-signal-start-of-butanding-season-in-donsol/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/news/whale-shark-sightings-signal-start-of-butanding-season-in-donsol/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "donsol-whale-sharks"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/features/sites-and-culture-bicol-region-adapts-to-new-tourism-era/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/features/sites-and-culture-bicol-region-adapts-to-new-tourism-era/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "cagsawa-ruins",
+        "daraga-church"
+      ]
+    },
+    {
+      "url": "https://tpb.gov.ph/wp-content/uploads/2023/10/R7-Central-Visayas_map.pdf",
+      "status": 200,
+      "finalURL": "https://tpb.gov.ph/wp-content/uploads/2023/10/R7-Central-Visayas_map.pdf",
+      "result": "reachable",
+      "destinations": [
+        "osmena-peak",
+        "kawasan-falls-badian",
+        "malapascua-island"
+      ]
+    },
+    {
+      "url": "https://news.taal.gov.ph/tourism/basilica-of-st-martin-de-tours/",
+      "status": 200,
+      "finalURL": "https://news.taal.gov.ph/tourism/basilica-of-st-martin-de-tours/",
+      "result": "reachable",
+      "destinations": [
+        "taal-basilica"
+      ]
+    },
+    {
+      "url": "https://www.camarinessur.gov.ph/about/quick-facts",
+      "status": 200,
+      "finalURL": "https://www.camarinessur.gov.ph/about/quick-facts",
+      "result": "reachable",
+      "destinations": [
+        "caramoan-islands",
+        "gota-beach",
+        "mount-isarog"
+      ]
+    },
+    {
+      "url": "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
+      "status": 200,
+      "finalURL": "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
+      "result": "reachable",
+      "destinations": [
+        "baclayon-church"
+      ]
+    },
+    {
+      "url": "https://tourism.bohol.gov.ph/visitbohol-loboc/",
+      "status": 200,
+      "finalURL": "https://tourism.bohol.gov.ph/visitbohol-loboc/",
+      "result": "reachable",
+      "destinations": [
+        "loboc-river"
+      ]
+    },
+    {
+      "url": "https://sorsogon.gov.ph/tourism/interactive-map/",
+      "status": 200,
+      "finalURL": "https://sorsogon.gov.ph/tourism/interactive-map/",
+      "result": "reachable",
+      "destinations": [
+        "bulusan-lake"
+      ]
+    },
+    {
+      "url": "https://www.negros-occ.gov.ph/news/new-facilities-at-mambukal/",
+      "status": 200,
+      "finalURL": "https://www.negros-occ.gov.ph/news/new-facilities-at-mambukal/",
+      "result": "reachable",
+      "destinations": [
+        "mambukal-resort-sanctuary"
+      ]
+    },
+    {
+      "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "status": 200,
+      "finalURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "result": "reachable",
+      "destinations": [
+        "hinagdanan-cave",
+        "alicia-panoramic-park",
+        "lamanok-point"
+      ]
+    },
+    {
+      "url": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/",
+      "status": 200,
+      "finalURL": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/",
+      "result": "reachable",
+      "destinations": [
+        "balay-negrense"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/features/dole-grants-p9m-livelihood-aid-to-9-youth-groups-in-negros-oriental/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/features/dole-grants-p9m-livelihood-aid-to-9-youth-groups-in-negros-oriental/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "manjuyod-sandbar"
+      ]
+    },
+    {
+      "url": "https://old.visitcentralluzon.com/provinces/aurora/",
+      "status": 200,
+      "finalURL": "https://old.visitcentralluzon.com/provinces/aurora/",
+      "result": "reachable",
+      "destinations": [
+        "museo-de-baler",
+        "sabang-beach-baler"
+      ]
+    },
+    {
+      "url": "https://www.talisaycity.gov.ph/talisaycity-news/pagdayaw-2023-department-tourism-region-vi-appreciation-night?page=2",
+      "status": 200,
+      "finalURL": "https://www.talisaycity.gov.ph/talisaycity-news/pagdayaw-2023-department-tourism-region-vi-appreciation-night?page=2",
+      "result": "reachable",
+      "destinations": [
+        "the-ruins-talisay"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/tentativelists/3860/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/tentativelists/3860/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "lazi-church-convent"
+      ]
+    },
+    {
+      "url": "https://www.cebu.gov.ph/about/",
+      "status": 200,
+      "finalURL": "https://www.cebu.gov.ph/about/",
+      "result": "reachable",
+      "destinations": [
+        "magellans-cross",
+        "basilica-santo-nino-cebu",
+        "fort-san-pedro-cebu"
+      ]
+    },
+    {
+      "url": "https://iloilocity.gov.ph/discover-iloilo-city/",
+      "status": 200,
+      "finalURL": "https://iloilocity.gov.ph/discover-iloilo-city/",
+      "result": "reachable",
+      "destinations": [
+        "molo-church"
+      ]
+    },
+    {
+      "url": "https://prrcf.org/about-us/",
+      "status": 200,
+      "finalURL": "https://prrcf.org/about-us/",
+      "result": "reachable",
+      "destinations": [
+        "danjugan-island"
+      ]
+    },
+    {
+      "url": "https://siquijorprovince.com/siquijor-coastal-tour/",
+      "status": 200,
+      "finalURL": "https://siquijorprovince.com/siquijor-coastal-tour/",
+      "result": "reachable",
+      "destinations": [
+        "cambugahay-falls"
+      ]
+    },
+    {
+      "url": "https://guimaras.gov.ph/wp-content/uploads/2019/01/2016-Butlak-2nd-Qrarter.pdf",
+      "status": 200,
+      "finalURL": "https://guimaras.gov.ph/wp-content/uploads/2019/01/2016-Butlak-2nd-Qrarter.pdf",
+      "result": "reachable",
+      "destinations": [
+        "alubihod-beach",
+        "guisi-lighthouse"
+      ]
+    },
+    {
+      "url": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "status": 200,
+      "finalURL": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "result": "reachable",
+      "destinations": [
+        "cantabon-cave"
+      ]
+    },
+    {
+      "url": "https://guimaras.gov.ph/news-and-updates/dot-6-guimras-lgus-successfully-conclude-advocacy-swim-race/",
+      "status": 200,
+      "finalURL": "https://guimaras.gov.ph/news-and-updates/dot-6-guimras-lgus-successfully-conclude-advocacy-swim-race/",
+      "result": "reachable",
+      "destinations": [
+        "taklong-marine-reserve"
+      ]
+    },
+    {
+      "url": "https://www.iloilo.gov.ph/en/announcements-news/food-hub-carles-boost-local-agriculture-tourism",
+      "status": 200,
+      "finalURL": "https://www.iloilo.gov.ph/en/announcements-news/food-hub-carles-boost-local-agriculture-tourism",
+      "result": "reachable",
+      "destinations": [
+        "islas-de-gigantes"
+      ]
+    },
+    {
+      "url": "https://iloilo.gov.ph/en/2nd-district",
+      "status": 200,
+      "finalURL": "https://iloilo.gov.ph/en/2nd-district",
+      "result": "reachable",
+      "destinations": [
+        "bucari-leon"
+      ]
+    },
+    {
+      "url": "https://www.pna.gov.ph/articles/1176554",
+      "status": 404,
+      "finalURL": "https://www.pna.gov.ph/articles/1176554",
+      "result": "broken",
+      "destinations": [
+        "seco-island"
+      ]
+    },
+    {
+      "url": "https://pandan-antique.gov.ph/bugang-river/",
+      "status": 403,
+      "finalURL": "https://pandan-antique.gov.ph/bugang-river/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "bugang-river"
+      ]
+    },
+    {
+      "url": "https://aklan.gov.ph/tourism/tangalan/",
+      "status": 403,
+      "finalURL": "https://aklan.gov.ph/tourism/tangalan/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "jawili-falls"
+      ]
+    },
+    {
+      "url": "https://www.tpb.gov.ph/wp-content/uploads/2023/10/REGION-6.pdf",
+      "status": 403,
+      "finalURL": "https://www.tpb.gov.ph/wp-content/uploads/2023/10/REGION-6.pdf",
+      "result": "verification-unavailable",
+      "destinations": [
+        "bakhawan-ecopark"
+      ]
+    },
+    {
+      "url": "https://leyteprovince.gov.ph/2024/07/02/today-in-filipino-history-july-2-1973-san-juanico-bridge-was-inaugurated/",
+      "status": 403,
+      "finalURL": "https://leyteprovince.gov.ph/2024/07/02/today-in-filipino-history-july-2-1973-san-juanico-bridge-was-inaugurated/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "san-juanico-bridge"
+      ]
+    },
+    {
+      "url": "https://leyteprovince.gov.ph/tourism/leyte-tours/",
+      "status": 403,
+      "finalURL": "https://leyteprovince.gov.ph/tourism/leyte-tours/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "kalanggaman-island",
+        "cuatro-islas"
+      ]
+    },
+    {
+      "url": "https://r8.emb.gov.ph/wp-content/uploads/2026/04/NOTICE_PDS-Lake-Danao-Natural-Park.pdf",
+      "status": 403,
+      "finalURL": "https://r8.emb.gov.ph/wp-content/uploads/2026/04/NOTICE_PDS-Lake-Danao-Natural-Park.pdf",
+      "result": "verification-unavailable",
+      "destinations": [
+        "lake-danao-ormoc"
+      ]
+    },
+    {
+      "url": "https://southernleyte.gov.ph/limasawa/limasawa-tourism-sites/",
+      "status": 403,
+      "finalURL": "https://southernleyte.gov.ph/limasawa/limasawa-tourism-sites/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "limasawa-island"
+      ]
+    },
+    {
+      "url": "https://southernleyte.gov.ph/san-francisco/san-francisco-tourism/napantao-dive-site-2/",
+      "status": 403,
+      "finalURL": "https://southernleyte.gov.ph/san-francisco/san-francisco-tourism/napantao-dive-site-2/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "napantao-dive-site"
+      ]
+    },
+    {
+      "url": "https://southernleyte.gov.ph/sogod/sogod-tourism/agas-agas-bridge-2/",
+      "status": 403,
+      "finalURL": "https://southernleyte.gov.ph/sogod/sogod-tourism/agas-agas-bridge-2/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "agas-agas-bridge"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-pan-ay/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-pan-ay/",
+      "result": "reachable",
+      "destinations": [
+        "panay-church"
+      ]
+    },
+    {
+      "url": "https://roxascity.gov.ph/roxas-city/",
+      "status": 200,
+      "finalURL": "https://roxascity.gov.ph/roxas-city/",
+      "result": "reachable",
+      "destinations": [
+        "baybay-beach-roxas",
+        "panublion-museum"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/leyte-landing/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/leyte-landing/",
+      "result": "reachable",
+      "destinations": [
+        "macarthur-landing-park"
+      ]
+    },
+    {
+      "url": "https://www.pna.gov.ph/articles/1120718",
+      "status": 404,
+      "finalURL": "https://www.pna.gov.ph/articles/1120718",
+      "result": "broken",
+      "destinations": [
+        "sohoton-caves-basey"
+      ]
+    },
+    {
+      "url": "https://bmb.gov.ph/downloads/BPKMD/proposed_p/cmpcsap_2019-2028.pdf",
+      "status": 403,
+      "finalURL": "https://bmb.gov.ph/downloads/BPKMD/proposed_p/cmpcsap_2019-2028.pdf",
+      "result": "verification-unavailable",
+      "destinations": [
+        "langun-gobingob-caves"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/news/calbiga-eyes-more-tourists-through-pamatron-program/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/news/calbiga-eyes-more-tourists-through-pamatron-program/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "lulugayan-falls"
+      ]
+    },
+    {
+      "url": "https://culasiantique.gov.ph/malalison-island-2/",
+      "status": 200,
+      "finalURL": "https://culasiantique.gov.ph/malalison-island-2/",
+      "result": "reachable",
+      "destinations": [
+        "malalison-island"
+      ]
+    },
+    {
+      "url": "https://calbayog.gov.ph/wp-content/uploads/2025/07/LGU-Calbayog-City-Profile-2024.pdf",
+      "status": 403,
+      "finalURL": "https://calbayog.gov.ph/wp-content/uploads/2025/07/LGU-Calbayog-City-Profile-2024.pdf",
+      "result": "verification-unavailable",
+      "destinations": [
+        "tarangban-falls"
+      ]
+    },
+    {
+      "url": "https://biliran.gov.ph/2024/10/08/sambawan-island/",
+      "status": 200,
+      "finalURL": "https://biliran.gov.ph/2024/10/08/sambawan-island/",
+      "result": "reachable",
+      "destinations": [
+        "sambawan-island"
+      ]
+    },
+    {
+      "url": "https://biliran.gov.ph/2024/11/05/tinago-eco-tourism-park/",
+      "status": 200,
+      "finalURL": "https://biliran.gov.ph/2024/11/05/tinago-eco-tourism-park/",
+      "result": "reachable",
+      "destinations": [
+        "tinago-falls-biliran"
+      ]
+    },
+    {
+      "url": "https://biliran.gov.ph/2024/10/08/higatangan-island/",
+      "status": 200,
+      "finalURL": "https://biliran.gov.ph/2024/10/08/higatangan-island/",
+      "result": "reachable",
+      "destinations": [
+        "higatangan-island"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "biri-rock-formations",
+        "capul-lighthouse",
+        "capul-church-fortress"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/news/sinp-nomination-to-unesco-enters-final-submission-stage/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/news/sinp-nomination-to-unesco-enters-final-submission-stage/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "pinipisakan-falls-las-navas"
+      ]
+    },
+    {
+      "url": "https://www.tourism.gov.ph/promo/discover-and-fall-in-love-with-sta-cruz/",
+      "status": 403,
+      "finalURL": "https://www.tourism.gov.ph/promo/discover-and-fall-in-love-with-sta-cruz/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "great-santa-cruz-island"
+      ]
+    },
+    {
+      "url": "https://www.nationalmuseum.gov.ph/our-museums/regional-area-and-site-museums/western-southern-mindanao/",
+      "status": 200,
+      "finalURL": "https://www.nationalmuseum.gov.ph/our-museums/regional-area-and-site-museums/western-southern-mindanao/",
+      "result": "reachable",
+      "destinations": [
+        "fort-pilar"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/homonhon/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/homonhon/",
+      "result": "reachable",
+      "destinations": [
+        "homonhon-island"
+      ]
+    },
+    {
+      "url": "https://easternsamar.gov.ph/divinubo-island/",
+      "status": 200,
+      "finalURL": "https://easternsamar.gov.ph/divinubo-island/",
+      "result": "reachable",
+      "destinations": [
+        "divinubo-island"
+      ]
+    },
+    {
+      "url": "https://easternsamar.gov.ph/guiuan/",
+      "status": 200,
+      "finalURL": "https://easternsamar.gov.ph/guiuan/",
+      "result": "reachable",
+      "destinations": [
+        "calicoan-island",
+        "guiuan-church"
+      ]
+    },
+    {
+      "url": "https://dapitancity.gov.ph/tourismactivities/",
+      "status": 403,
+      "finalURL": "https://dapitancity.gov.ph/tourismactivities/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "aliguay-island"
+      ]
+    },
+    {
+      "url": "https://zamboangacity.gov.ph/wp-content/uploads/2026/04/Volume-I.-2016-2025-CLUP-Zamboanga-City.pdf",
+      "status": 200,
+      "finalURL": "https://zamboangacity.gov.ph/wp-content/uploads/2026/04/Volume-I.-2016-2025-CLUP-Zamboanga-City.pdf",
+      "result": "reachable",
+      "destinations": [
+        "merloquet-falls"
+      ]
+    },
+    {
+      "url": "https://dipologcity.gov.ph/events/",
+      "status": 403,
+      "finalURL": "https://dipologcity.gov.ph/events/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "linabo-peak"
+      ]
+    },
+    {
+      "url": "https://philippines.travel/spots/maria-cristina-iligan/index",
+      "status": 200,
+      "finalURL": "https://philippines.travel/spots/maria-cristina-iligan/index",
+      "result": "reachable",
+      "destinations": [
+        "maria-cristina-falls"
+      ]
+    },
+    {
+      "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/pasonanca-natural-park/",
+      "status": 403,
+      "finalURL": "https://www.aseanbiodiversity.org/asean-heritage-parks/pasonanca-natural-park/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "pasonanca-natural-park"
+      ]
+    },
+    {
+      "url": "https://philippines.travel/destinations/iligan-city/index",
+      "status": 200,
+      "finalURL": "https://philippines.travel/destinations/iligan-city/index",
+      "result": "reachable",
+      "destinations": [
+        "tinago-falls",
+        "mimbalot-falls",
+        "timoga-cold-springs"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/news/camiguin-town-raises-tourism-standards-as-visitor-arrivals-surge/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/news/camiguin-town-raises-tourism-standards-as-visitor-arrivals-surge/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "white-island-camiguin"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-dapitan/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-dapitan/",
+      "result": "reachable",
+      "destinations": [
+        "rizal-shrine-dapitan"
+      ]
+    },
+    {
+      "url": "https://catarmancamiguin.gov.ph/tourism/sights-to-see/",
+      "status": 403,
+      "finalURL": "https://catarmancamiguin.gov.ph/tourism/sights-to-see/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "sunken-cemetery"
+      ]
+    },
+    {
+      "url": "https://www.negor.gov.ph/tourist-destination/",
+      "status": null,
+      "result": "verification-unavailable",
+      "error": "fetch failed",
+      "destinations": [
+        "balinsasayao-twin-lakes",
+        "rizal-boulevard-dumaguete",
+        "casaroro-falls",
+        "mabinay-caves",
+        "lake-balanan"
+      ]
+    },
+    {
+      "url": "https://www.philippineeaglefoundation.org/book-online",
+      "status": 200,
+      "finalURL": "https://www.philippineeaglefoundation.org/book-online",
+      "result": "reachable",
+      "destinations": [
+        "philippine-eagle-center"
+      ]
+    },
+    {
+      "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/mt-kitanglad-range-naturai-park/",
+      "status": 403,
+      "finalURL": "https://www.aseanbiodiversity.org/asean-heritage-parks/mt-kitanglad-range-naturai-park/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "mount-kitanglad-range-natural-park"
+      ]
+    },
+    {
+      "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/mt-apo-natural-park/",
+      "status": 403,
+      "finalURL": "https://www.aseanbiodiversity.org/asean-heritage-parks/mt-apo-natural-park/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "mount-apo-natural-park"
+      ]
+    },
+    {
+      "url": "https://www.malagos.com/",
+      "status": 200,
+      "finalURL": "https://www.malagos.com/",
+      "result": "reachable",
+      "destinations": [
+        "malagos-garden-resort"
+      ]
+    },
+    {
+      "url": "https://malagoschocolate.com/pages/offices",
+      "status": 200,
+      "finalURL": "https://malagoschocolate.com/pages/offices",
+      "result": "reachable",
+      "destinations": [
+        "malagos-chocolate-museum"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/1403",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/list/1403",
+      "result": "verification-unavailable",
+      "destinations": [
+        "mount-hamiguitan-range-wildlife-sanctuary"
+      ]
+    },
+    {
+      "url": "https://www.nationalmuseum.gov.ph/nmp-davao/",
+      "status": 200,
+      "finalURL": "https://www.nationalmuseum.gov.ph/nmp-davao/",
+      "result": "reachable",
+      "destinations": [
+        "national-museum-davao"
+      ]
+    },
+    {
+      "url": "https://ppp.gov.ph/in_the_news/boosting-world-class-hospitality-in-davors-tourism-sites/",
+      "status": 403,
+      "finalURL": "https://ppp.gov.ph/in_the_news/boosting-world-class-hospitality-in-davors-tourism-sites/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "aliwagwag-falls"
+      ]
+    },
+    {
+      "url": "https://dotregion10.com/dahilayan-adventure-park/",
+      "status": 200,
+      "finalURL": "https://jmarchivescom.wordpress.com/dahilayan-adventure-park/",
+      "result": "reachable",
+      "destinations": [
+        "dahilayan-adventure-park"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/tentativelists/6722/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/tentativelists/6722/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "pujada-bay"
+      ]
+    },
+    {
+      "url": "https://dro11.depdev.gov.ph/davao-region/davao-oriental/",
+      "status": 403,
+      "finalURL": "https://dro11.depdev.gov.ph/davao-region/davao-oriental/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "cape-san-agustin"
+      ]
+    },
+    {
+      "url": "https://www.samalcity.gov.ph/our-city/samal-news/igacos-welcomes-dot-officials-for-regional-tourism-strategic-planning",
+      "status": 202,
+      "finalURL": "https://www.samalcity.gov.ph/our-city/samal-news/igacos-welcomes-dot-officials-for-regional-tourism-strategic-planning",
+      "result": "reachable",
+      "destinations": [
+        "monfort-bat-sanctuary"
+      ]
+    },
+    {
+      "url": "https://southcotabato.gov.ph/south-cotabato-moves-to-protect-seven-falls-with-carrying-capacity-study/",
+      "status": 200,
+      "finalURL": "https://southcotabato.gov.ph/south-cotabato-moves-to-protect-seven-falls-with-carrying-capacity-study/",
+      "result": "reachable",
+      "destinations": [
+        "seven-falls-lake-sebu"
+      ]
+    },
+    {
+      "url": "https://southcotabato.gov.ph/tboli-suspends-tourism-activities-amid-security-concerns/",
+      "status": 200,
+      "finalURL": "https://southcotabato.gov.ph/tboli-suspends-tourism-activities-amid-security-concerns/",
+      "result": "reachable",
+      "destinations": [
+        "lake-holon"
+      ]
+    },
+    {
+      "url": "https://tacurong.gov.ph/destinations/",
+      "status": 403,
+      "finalURL": "https://tacurong.gov.ph/destinations/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "baras-bird-sanctuary"
+      ]
+    },
+    {
+      "url": "https://camiguin.gov.ph/where-to-go/",
+      "status": 200,
+      "finalURL": "https://camiguin.gov.ph/where-to-go/",
+      "result": "reachable",
+      "destinations": [
+        "mantigue-island",
+        "katibawasan-falls"
+      ]
+    },
+    {
+      "url": "https://faspselib.denr.gov.ph/uploads/materials/f5e9bb28-0ffc-435a-a148-94e23e316168/c9278492-690b-4902-9fc3-3cf5a2c992c7.pdf",
+      "status": 200,
+      "finalURL": "https://faspselib.denr.gov.ph/uploads/materials/f5e9bb28-0ffc-435a-a148-94e23e316168/c9278492-690b-4902-9fc3-3cf5a2c992c7.pdf",
+      "result": "reachable",
+      "destinations": [
+        "mount-matutum-protected-landscape"
+      ]
+    },
+    {
+      "url": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "status": 200,
+      "finalURL": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "result": "reachable",
+      "destinations": [
+        "lang-dulay-weaving-center"
+      ]
+    },
+    {
+      "url": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "status": 200,
+      "finalURL": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "result": "reachable",
+      "destinations": [
+        "tinuy-an-falls",
+        "britania-islands"
+      ]
+    },
+    {
+      "url": "https://surigaodelnorte.gov.ph/socorro/",
+      "status": 403,
+      "finalURL": "https://surigaodelnorte.gov.ph/socorro/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "sohoton-cove"
+      ]
+    },
+    {
+      "url": "https://cotabatoprov.gov.ph/2018/11/26/260/",
+      "status": 200,
+      "finalURL": "https://cotabatoprov.gov.ph/2018/11/26/260/",
+      "result": "reachable",
+      "destinations": [
+        "asik-asik-falls"
+      ]
+    },
+    {
+      "url": "https://surigaodelsur.gov.ph/tourism/cagwait",
+      "status": 200,
+      "finalURL": "https://surigaodelsur.gov.ph/tourism/cagwait",
+      "result": "reachable",
+      "destinations": [
+        "cagwait-white-beach"
+      ]
+    },
+    {
+      "url": "https://philippines.travel/destinations/siargao-island/index",
+      "status": 200,
+      "finalURL": "https://philippines.travel/destinations/siargao-island/index",
+      "result": "reachable",
+      "destinations": [
+        "magpupungko-rock-pools"
+      ]
+    },
+    {
+      "url": "https://surigaodelnorte.gov.ph/island-destination/",
+      "status": 403,
+      "finalURL": "https://surigaodelnorte.gov.ph/island-destination/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "sugba-lagoon"
+      ]
+    },
+    {
+      "url": "https://www.butuan.gov.ph/balangay-dig-site/",
+      "status": 403,
+      "finalURL": "https://www.butuan.gov.ph/balangay-dig-site/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "balangay-dig-site"
+      ]
+    },
+    {
+      "url": "https://surigaodelnorte.gov.ph/general-luna/",
+      "status": 403,
+      "finalURL": "https://surigaodelnorte.gov.ph/general-luna/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "cloud-nine-siargao"
+      ]
+    },
+    {
+      "url": "https://surigaodelsur.gov.ph/tourism/cortes",
+      "status": 200,
+      "finalURL": "https://surigaodelsur.gov.ph/tourism/cortes",
+      "result": "reachable",
+      "destinations": [
+        "laswitan-lagoon"
+      ]
+    },
+    {
+      "url": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-newly-rehabilitated-sultan-haji-hassanal-bolkiah-mosque/",
+      "status": 200,
+      "finalURL": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-newly-rehabilitated-sultan-haji-hassanal-bolkiah-mosque/",
+      "result": "reachable",
+      "destinations": [
+        "sultan-haji-hassanal-bolkiah-mosque"
+      ]
+    },
+    {
+      "url": "https://bangsamoro.gov.ph/news/latest-news/mtit-explores-tawi-tawis-tourism-spots/",
+      "status": 200,
+      "finalURL": "https://bangsamoro.gov.ph/news/latest-news/mtit-explores-tawi-tawis-tourism-spots/",
+      "result": "reachable",
+      "destinations": [
+        "bud-bongao"
+      ]
+    },
+    {
+      "url": "https://bboi.bangsamoro.gov.ph/wp-content/uploads/2024/03/BBOI-Coffee-Table.pdf",
+      "status": 200,
+      "finalURL": "https://bboi.bangsamoro.gov.ph/wp-content/uploads/2024/03/BBOI-Coffee-Table.pdf",
+      "result": "reachable",
+      "destinations": [
+        "panampangan-island"
+      ]
+    },
+    {
+      "url": "https://www.maguindanaodelsur.gov.ph/gov/images/tourism/mdsattraction.pdf",
+      "status": 200,
+      "finalURL": "https://www.maguindanaodelsur.gov.ph/gov/images/tourism/mdsattraction.pdf",
+      "result": "reachable",
+      "destinations": [
+        "masjid-dimaukom"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/sheik-makhdum-mosque/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/sheik-makhdum-mosque/",
+      "result": "reachable",
+      "destinations": [
+        "sheikh-karimul-makhdum-mosque"
+      ]
+    },
+    {
+      "url": "https://mirror.pia.gov.ph/news/2023/03/17/tineg-lgu-prioritizes-tourism-for-economic-recovery",
+      "status": 404,
+      "finalURL": "https://mirror.pia.gov.ph/news/2023/03/17/tineg-lgu-prioritizes-tourism-for-economic-recovery",
+      "result": "broken",
+      "destinations": [
+        "kaparkan-falls"
+      ]
+    },
+    {
+      "url": "https://mtit.bangsamoro.gov.ph/kb/what-are-the-main-tourist-attractions-in-barmm/",
+      "status": 200,
+      "finalURL": "https://mtit.bangsamoro.gov.ph/kb/what-are-the-main-tourist-attractions-in-barmm/",
+      "result": "reachable",
+      "destinations": [
+        "lake-lanao"
+      ]
+    },
+    {
+      "url": "https://pia.gov.ph/news/dot-promotes-community-based-tourism-with-best-tourism-village/",
+      "status": 403,
+      "finalURL": "https://pia.gov.ph/news/dot-promotes-community-based-tourism-with-best-tourism-village/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "balbalasang"
+      ]
+    },
+    {
+      "url": "https://rtf.tpb.gov.ph/cordillera/kalinga/",
+      "status": 403,
+      "finalURL": "https://rtf.tpb.gov.ph/cordillera/kalinga/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "chico-river-rafting"
+      ]
+    },
+    {
+      "url": "https://www.tpb.gov.ph/wp-content/uploads/2021/08/Spotlight-e-bulletin-July-2021-issue.pdf",
+      "status": 403,
+      "finalURL": "https://www.tpb.gov.ph/wp-content/uploads/2021/08/Spotlight-e-bulletin-July-2021-issue.pdf",
+      "result": "verification-unavailable",
+      "destinations": [
+        "betis-church"
+      ]
+    },
+    {
+      "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00289.pdf",
+      "status": 200,
+      "finalURL": "https://docs.congress.hrep.online/legisdocs/basic_20/HB00289.pdf",
+      "result": "reachable",
+      "destinations": [
+        "san-guillermo-bacolor"
+      ]
+    },
+    {
+      "url": "https://santaritapampanga.gov.ph/santa-rita-de-casia-parish-church/",
+      "status": 202,
+      "finalURL": "https://santaritapampanga.gov.ph/santa-rita-de-casia-parish-church/",
+      "result": "reachable",
+      "destinations": [
+        "santa-rita-church"
+      ]
+    },
+    {
+      "url": "https://capas.gov.ph/",
+      "status": 200,
+      "finalURL": "https://capas.gov.ph/",
+      "result": "reachable",
+      "destinations": [
+        "capas-national-shrine"
+      ]
+    },
+    {
+      "url": "https://www.visitmyphilippines.com/index_title_BEHEALEDBYTHERELICOFTHETRUECROSS_func_single_pid_48_Page_1_tbl_2.html",
+      "status": 200,
+      "finalURL": "https://www.visitmyphilippines.com/index_title_BEHEALEDBYTHERELICOFTHETRUECROSS_func_single_pid_48_Page_1_tbl_2.html",
+      "result": "reachable",
+      "destinations": [
+        "monasterio-de-tarlac"
+      ]
+    },
+    {
+      "url": "https://www.talapamana.ncca.gov.ph/index.php/talapamana/cultural-property-database/talapamana",
+      "status": 200,
+      "finalURL": "https://www.talapamana.ncca.gov.ph/index.php/talapamana/cultural-property-database/talapamana",
+      "result": "reachable",
+      "destinations": [
+        "tayum-church"
+      ]
+    },
+    {
+      "url": "https://rizalprovince.ph/pages/tourism-nature.html",
+      "status": 200,
+      "finalURL": "https://rizalprovince.ph/pages/tourism-nature.html",
+      "result": "reachable",
+      "destinations": [
+        "daranak-falls"
+      ]
+    },
+    {
+      "url": "https://zamboangacity.gov.ph/city-assesses-conditions-of-once-islas/",
+      "status": 200,
+      "finalURL": "https://zamboangacity.gov.ph/city-assesses-conditions-of-once-islas/",
+      "result": "reachable",
+      "destinations": [
+        "once-islas"
+      ]
+    },
+    {
+      "url": "https://www.tpb.gov.ph/wp-content/uploads/2023/09/Annex-E_-Itinerary-of-Travel.pdf",
+      "status": 403,
+      "finalURL": "https://www.tpb.gov.ph/wp-content/uploads/2023/09/Annex-E_-Itinerary-of-Travel.pdf",
+      "result": "verification-unavailable",
+      "destinations": [
+        "catandayagan-falls",
+        "halea-nature-park",
+        "borobangcaso"
+      ]
+    },
+    {
+      "url": "https://rizalprovince.ph/pages/tourism.html",
+      "status": 200,
+      "finalURL": "https://rizalprovince.ph/pages/tourism.html",
+      "result": "reachable",
+      "destinations": [
+        "calinawan-cave"
+      ]
+    },
+    {
+      "url": "https://www.alternergy.com/pililia-wind-farm",
+      "status": 200,
+      "finalURL": "https://www.alternergy.com/pililia-wind-farm",
+      "result": "reachable",
+      "destinations": [
+        "pililla-wind-farm"
+      ]
+    },
+    {
+      "url": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+      "status": 200,
+      "finalURL": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+      "result": "reachable",
+      "destinations": [
+        "tukuran-falls"
+      ]
+    },
+    {
+      "url": "https://www.travelorientalmindoro.ph/place/aslom-island",
+      "status": 200,
+      "finalURL": "https://www.travelorientalmindoro.ph/place/aslom-island",
+      "result": "reachable",
+      "destinations": [
+        "aslom-island"
+      ]
+    },
+    {
+      "url": "https://aklan.gov.ph/tourism/nabas/",
+      "status": 403,
+      "finalURL": "https://aklan.gov.ph/tourism/nabas/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "hurom-hurom-spring"
+      ]
+    },
+    {
+      "url": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+      "status": 200,
+      "finalURL": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+      "result": "reachable",
+      "destinations": [
+        "suguicay-island"
+      ]
+    },
+    {
+      "url": "https://www.pna.gov.ph/articles/1204795",
+      "status": 404,
+      "finalURL": "https://www.pna.gov.ph/articles/1204795",
+      "result": "broken",
+      "destinations": [
+        "garin-farm-san-joaquin"
+      ]
+    },
+    {
+      "url": "https://municipalityofdumalag.weebly.com/tourism.html",
+      "status": 200,
+      "finalURL": "https://municipalityofdumalag.weebly.com/tourism.html",
+      "result": "reachable",
+      "destinations": [
+        "suhot-cave-spring"
+      ]
+    },
+    {
+      "url": "https://visitcentralvisayas.ph/destinations/bojo-river/",
+      "status": 200,
+      "finalURL": "https://visitcentralvisayas.ph/destinations/bojo-river/",
+      "result": "reachable",
+      "destinations": [
+        "bojo-river-aloguinsan"
+      ]
+    },
+    {
+      "url": "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+      "status": 200,
+      "finalURL": "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+      "result": "reachable",
+      "destinations": [
+        "lussok-crystal-cave"
+      ]
+    },
+    {
+      "url": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+      "status": 200,
+      "finalURL": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+      "result": "reachable",
+      "destinations": [
+        "dupag-rock-formation"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/labels/guimaras/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/labels/guimaras/",
+      "result": "reachable",
+      "destinations": [
+        "roca-encantada"
+      ]
+    },
+    {
+      "url": "https://issuances-library.senate.gov.ph/bills/house-bill-no-16090-8th-congress-republic",
+      "status": 403,
+      "finalURL": "https://issuances-library.senate.gov.ph/bills/house-bill-no-16090-8th-congress-republic",
+      "result": "verification-unavailable",
+      "destinations": [
+        "canigao-island"
+      ]
+    },
+    {
+      "url": "https://southernleyte.gov.ph/hinunangan/hinunangan-tourism-sites/san-pedro-and-san-pablo-islands/",
+      "status": 403,
+      "finalURL": "https://southernleyte.gov.ph/hinunangan/hinunangan-tourism-sites/san-pedro-and-san-pablo-islands/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "hinunangan-twin-islands"
+      ]
+    },
+    {
+      "url": "https://municipalityofcauayan.wordpress.com/tourism/",
+      "status": 200,
+      "finalURL": "https://municipalityofcauayan.wordpress.com/tourism/",
+      "result": "reachable",
+      "destinations": [
+        "punta-bulata-beach"
+      ]
+    },
+    {
+      "url": "https://ldr.senate.gov.ph/subject/eco-tourism-zones-northern",
+      "status": 403,
+      "finalURL": "https://ldr.senate.gov.ph/subject/eco-tourism-zones-northern",
+      "result": "verification-unavailable",
+      "destinations": [
+        "dalupiri-san-antonio"
+      ]
+    },
+    {
+      "url": "https://tourism.bohol.gov.ph/visitbohol-anda/",
+      "status": 200,
+      "finalURL": "https://tourism.bohol.gov.ph/visitbohol-anda/",
+      "result": "reachable",
+      "destinations": [
+        "cabagnow-cave-pool"
+      ]
+    },
+    {
+      "url": "https://ati2.da.gov.ph/ati-8/content/features/escape-marabut-landscapes-cuatro-marias-rock-garden",
+      "status": 200,
+      "finalURL": "https://ati2.da.gov.ph/ati-8/content/features/escape-marabut-landscapes-cuatro-marias-rock-garden",
+      "result": "reachable",
+      "destinations": [
+        "marabut-rock-formations"
+      ]
+    },
+    {
+      "url": "https://mirror.pia.gov.ph/features/2023/10/15/salagdoong-beach-resort-re-opens-for-local-foreign-tourists",
+      "status": 404,
+      "finalURL": "https://mirror.pia.gov.ph/features/2023/10/15/salagdoong-beach-resort-re-opens-for-local-foreign-tourists",
+      "result": "broken",
+      "destinations": [
+        "salagdoong-beach"
+      ]
+    },
+    {
+      "url": "https://www.facebook.com/SulanganShrine/",
+      "status": 200,
+      "finalURL": "https://www.facebook.com/SulanganShrine/",
+      "result": "reachable",
+      "destinations": [
+        "sulangan-church"
+      ]
+    },
+    {
+      "url": "https://biliran.gov.ph/municipality/",
+      "status": 200,
+      "finalURL": "https://biliran.gov.ph/municipality/",
+      "result": "reachable",
+      "destinations": [
+        "ulan-ulan-falls"
+      ]
+    },
+    {
+      "url": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+      "status": 200,
+      "finalURL": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+      "result": "reachable",
+      "destinations": [
+        "kopiat-island"
+      ]
+    },
+    {
+      "url": "https://bangsamoro.gov.ph/news/latest-news/bcpch-basilan-puts-yakan-heritage-in-cinemalaya-spotlight/",
+      "status": 200,
+      "finalURL": "https://bangsamoro.gov.ph/news/latest-news/bcpch-basilan-puts-yakan-heritage-in-cinemalaya-spotlight/",
+      "result": "reachable",
+      "destinations": [
+        "bulingan-falls"
+      ]
+    },
+    {
+      "url": "https://dro11.depdev.gov.ph/davao-region/davao-occidental/",
+      "status": 403,
+      "finalURL": "https://dro11.depdev.gov.ph/davao-region/davao-occidental/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "balut-island"
+      ]
+    },
+    {
+      "url": "https://www.malumpati.com/about/",
+      "status": 200,
+      "finalURL": "https://www.malumpati.com/about/",
+      "result": "reachable",
+      "destinations": [
+        "malumpati-cold-spring"
+      ]
+    },
+    {
+      "url": "https://dinagatislands.gov.ph/attractions/pangabangan-island-tidal-pool/",
+      "status": 200,
+      "finalURL": "https://dinagatislands.gov.ph/attractions/pangabangan-island-tidal-pool/",
+      "result": "reachable",
+      "destinations": [
+        "pangabangan-tidal-pool"
+      ]
+    },
+    {
+      "url": "https://dinagatislands.gov.ph/attractions/bitaog-beach/",
+      "status": 200,
+      "finalURL": "https://dinagatislands.gov.ph/attractions/bitaog-beach/",
+      "result": "reachable",
+      "destinations": [
+        "bitaog-beach"
+      ]
+    },
+    {
+      "url": "https://mirror.pia.gov.ph/news/2023/08/15/misocc-gears-to-be-top-tourism-destination-in-mindanao",
+      "status": 404,
+      "finalURL": "https://mirror.pia.gov.ph/news/2023/08/15/misocc-gears-to-be-top-tourism-destination-in-mindanao",
+      "result": "broken",
+      "destinations": [
+        "sapang-dalaga-falls"
+      ]
+    },
+    {
+      "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+      "status": 200,
+      "finalURL": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+      "result": "reachable",
+      "destinations": [
+        "bega-falls"
+      ]
+    },
+    {
+      "url": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+      "status": 200,
+      "finalURL": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+      "result": "reachable",
+      "destinations": [
+        "tugonan-falls"
+      ]
+    },
+    {
+      "url": "https://datuodinsinsuat.gov.ph/",
+      "status": 200,
+      "finalURL": "https://datuodinsinsuat.gov.ph/",
+      "result": "reachable",
+      "destinations": [
+        "mount-minandar",
+        "blue-lagoon-dos"
+      ]
+    },
+    {
+      "url": "https://elgu-initao-misamis-oriental-news.e.gov.ph/about",
+      "status": 200,
+      "finalURL": "https://elgu-initao-misamis-oriental-news.e.gov.ph/about",
+      "result": "reachable",
+      "destinations": [
+        "initao-lasang"
+      ]
+    },
+    {
+      "url": "https://region9.dilg.gov.ph/lakewood/",
+      "status": 307,
+      "finalURL": "https://region9.dilg.gov.ph/lakewood/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "lake-wood"
+      ]
+    },
+    {
+      "url": "https://seepangasinan.com/places/cape-bolinao-lighthouse/",
+      "status": 200,
+      "finalURL": "https://seepangasinan.com/places/cape-bolinao-lighthouse/",
+      "result": "reachable",
+      "destinations": [
+        "cape-bolinao-lighthouse"
+      ]
+    },
+    {
+      "url": "https://seepangasinan.com/places/bolinao-falls/",
+      "status": 200,
+      "finalURL": "https://seepangasinan.com/places/bolinao-falls/",
+      "result": "reachable",
+      "destinations": [
+        "bolinao-falls"
+      ]
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/722/",
+      "status": 403,
+      "finalURL": "https://whc.unesco.org/en/list/722/",
+      "result": "verification-unavailable",
+      "destinations": [
+        "nagacadan-terraces",
+        "mayoyao-terraces"
+      ]
+    },
+    {
+      "url": "https://www.zamboangarentacar.com/dive-into-the-blue-waters-of-buluan/",
+      "status": 200,
+      "finalURL": "https://www.zamboangarentacar.com/dive-into-the-blue-waters-of-buluan/",
+      "result": "reachable",
+      "destinations": [
+        "buluan-island"
+      ]
+    },
+    {
+      "url": "https://glan.gov.ph/",
+      "status": null,
+      "result": "verification-unavailable",
+      "error": "fetch failed",
+      "destinations": [
+        "gumasa-beach"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-bacarra/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-bacarra/",
+      "result": "reachable",
+      "destinations": [
+        "bacarra-church"
+      ]
+    },
+    {
+      "url": "https://www.cesboard.gov.ph/2018/Public%20Documents/Public%20Manager/2016/q2.pdf",
+      "status": 200,
+      "finalURL": "https://www.cesboard.gov.ph/2018/Public%20Documents/Public%20Manager/2016/q2.pdf",
+      "result": "reachable",
+      "destinations": [
+        "ditumabo-falls"
+      ]
+    },
+    {
+      "url": "https://tourism.cebu.gov.ph/explore/ginatilan/",
+      "status": 200,
+      "finalURL": "https://tourism.cebu.gov.ph/explore/ginatilan/",
+      "result": "reachable",
+      "destinations": [
+        "inambakan-falls"
+      ]
+    },
+    {
+      "url": "https://amia.da.gov.ph/wp-content/uploads/2024/02/PCVRA-Antique-Anini-y-FINAL-Nov-22-2023-E-copy.pdf",
+      "status": 200,
+      "finalURL": "https://amia.da.gov.ph/wp-content/uploads/2024/02/PCVRA-Antique-Anini-y-FINAL-Nov-22-2023-E-copy.pdf",
+      "result": "reachable",
+      "destinations": [
+        "bugtong-bato-falls"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-tumauini/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-tumauini/",
+      "result": "reachable",
+      "destinations": [
+        "tumauini-church"
+      ]
+    },
+    {
+      "url": "https://events.development.asia/materials/philippines-lake-mainit",
+      "status": 200,
+      "finalURL": "https://events.development.asia/materials/philippines-lake-mainit",
+      "result": "reachable",
+      "destinations": [
+        "lake-mainit"
+      ]
+    },
+    {
+      "url": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+      "status": 200,
+      "finalURL": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+      "result": "reachable",
+      "destinations": [
+        "mauboh-beach"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-boljoon/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-boljoon/",
+      "result": "reachable",
+      "destinations": [
+        "boljoon-church"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-argao/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-argao/",
+      "result": "reachable",
+      "destinations": [
+        "argao-church"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-san-joaquin/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-san-joaquin/",
+      "result": "reachable",
+      "destinations": [
+        "san-joaquin-church"
+      ]
+    },
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/dauis-church-complex/",
+      "status": 200,
+      "finalURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/dauis-church-complex/",
+      "result": "reachable",
+      "destinations": [
+        "dauis-church"
+      ]
+    },
+    {
+      "url": "https://umali-kayo.sagada.gov.ph/",
+      "status": null,
+      "result": "verification-unavailable",
+      "error": "The operation was aborted due to timeout",
+      "destinations": [
+        "sumaguing-cave"
+      ]
+    }
+  ]
+}

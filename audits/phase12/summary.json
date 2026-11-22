@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-06",
+  "timezone": "America/Los_Angeles",
+  "timestampNote": "Evidence uses UTC timestamps; production reads on 2026-11-07 UTC occurred on 2026-11-06 Pacific time.",
+  "scope": "Detailed blocker audit, automated validations, read-only production checks; no website deployment",
+  "totalDestinations": 270,
+  "blockedDestinationsAudited": 46,
+  "ready": 224,
+  "blocked": 46,
+  "newlyReady": 0,
+  "newDestinationContentChanges": 0,
+  "verifiedAutomaticClearances": 0,
+  "manualEvidenceRequired": 46,
+  "approvedPagesPreserved": 224,
+  "allDestinationHTMLUnchanged": 270,
+  "primaryCategoryCounts": {
+    "current-access-decision": 3,
+    "photo-rights-only": 39,
+    "photo-depiction": 2,
+    "unusable-photo-and-rights": 1,
+    "core-description-and-photo-rights": 1
+  },
+  "overlappingBlockerCounts": {
+    "photoReusePermission": 41,
+    "unusablePhoto": 1,
+    "photoDepiction": 2,
+    "currentAccessDecision": 3,
+    "insufficientCoreDescription": 1
+  },
+  "priority": {
+    "method": "Counts distinct public source pages with actual crawlable <a href> destination links; excludes self-links, scripts, canonical metadata links, query-only planner links and private pages. Priority = distinct inbound pages + declared ease weight + declared traveler-decision weight. Heuristic workflow ranking only; no Search Console metrics or invented search volume.",
+    "measuredSearchPerformance": "Unknown",
+    "topTen": [
+      {
+        "rank": 1,
+        "id": "lake-holon",
+        "name": "Lake Holon",
+        "province": "South Cotabato",
+        "inboundPages": 8,
+        "workflowPriorityScore": 33,
+        "action": "Obtain and editorially verify a current official access decision. Retain the indexing hold and exclusion until the conflicting/superseding chronology is resolved."
+      },
+      {
+        "rank": 2,
+        "id": "maria-cristina-falls",
+        "name": "Maria Cristina Falls",
+        "province": "Iligan City",
+        "inboundPages": 8,
+        "workflowPriorityScore": 33,
+        "action": "Obtain the specified dated operator/custodian decision; do not infer current operating status from an old article or search result."
+      },
+      {
+        "rank": 3,
+        "id": "alubihod-beach",
+        "name": "Alubihod Beach",
+        "province": "Guimaras",
+        "inboundPages": 11,
+        "workflowPriorityScore": 31,
+        "action": "Obtain permission from the actual rights holder, commission/supply an owner-authorized photograph, or supply a correctly identified admissibly licensed alternative. The agent must verify identity and grant before integrating."
+      },
+      {
+        "rank": 4,
+        "id": "balay-negrense",
+        "name": "Balay Negrense",
+        "province": "Negros Occidental",
+        "inboundPages": 5,
+        "workflowPriorityScore": 30,
+        "action": "Obtain the specified dated operator/custodian decision; do not infer current operating status from an old article or search result."
+      },
+      {
+        "rank": 5,
+        "id": "bugang-river",
+        "name": "Bugang River",
+        "province": "Antique",
+        "inboundPages": 9,
+        "workflowPriorityScore": 29,
+        "action": "Obtain written consent from Pandan.ph/Sofie Hofmann or replace/withhold the inherited photograph; the source explicitly rejects attribution-only republication."
+      },
+      {
+        "rank": 6,
+        "id": "lang-dulay-weaving-center",
+        "name": "Lang Dulay Weaving Center",
+        "province": "South Cotabato",
+        "inboundPages": 8,
+        "workflowPriorityScore": 28,
+        "action": "Obtain permission from the actual rightsholder or supply a verified admissibly licensed exact-destination photograph. Current attribution, government hosting or public page visibility alone cannot clear this gate."
+      },
+      {
+        "rank": 7,
+        "id": "laswitan-lagoon",
+        "name": "Laswitan Lagoon",
+        "province": "Surigao del Sur",
+        "inboundPages": 8,
+        "workflowPriorityScore": 28,
+        "action": "Obtain permission from the actual rightsholder or supply a verified admissibly licensed exact-destination photograph. Current attribution, government hosting or public page visibility alone cannot clear this gate."
+      },
+      {
+        "rank": 8,
+        "id": "lulugayan-falls",
+        "name": "Lulugayan Falls",
+        "province": "Samar",
+        "inboundPages": 8,
+        "workflowPriorityScore": 28,
+        "action": "Obtain permission from the actual rights holder, commission/supply an owner-authorized photograph, or supply a correctly identified admissibly licensed alternative. The agent must verify identity and grant before integrating."
+      },
+      {
+        "rank": 9,
+        "id": "sohoton-cove",
+        "name": "Sohoton Cove",
+        "province": "Surigao del Norte",
+        "inboundPages": 8,
+        "workflowPriorityScore": 28,
+        "action": "Confirm both exact depiction and actual reuse permission. Obtain owner permission or a correctly identified admissibly licensed replacement; do not relabel a nearby view or infer rights from an archival/public page."
+      },
+      {
+        "rank": 10,
+        "id": "cantabon-cave",
+        "name": "Cantabon Cave",
+        "province": "Siquijor",
+        "inboundPages": 7,
+        "workflowPriorityScore": 27,
+        "action": "Obtain permission from the actual rights holder, commission/supply an owner-authorized photograph, or supply a correctly identified admissibly licensed alternative. The agent must verify identity and grant before integrating."
+      }
+    ]
+  },
+  "local": {
+    "sitemapURLs": 316,
+    "categories": {
+      "homepage": 1,
+      "directory": 2,
+      "utility": 2,
+      "destination": 224,
+      "province-or-area-guide": 87
+    },
+    "sitemapFailures": 0,
+    "brokenInternalLinksOrAssets": 0,
+    "privateAndBlockedExcluded": true
+  },
+  "tests": {
+    "passed": 68,
+    "failed": 0,
+    "previous": 63,
+    "newAuditChecks": 5
+  },
+  "production": {
+    "robotsHTTP": 200,
+    "sitemapHTTP": 200,
+    "sitemapURLs": 275,
+    "categories": {
+      "homepage": 1,
+      "directory": 2,
+      "other": 2,
+      "destination": 270
+    },
+    "sitemapFailures": [
+      {
+        "url": "https://lakbay.online/accommodation-directory",
+        "status": 404,
+        "issues": [
+          "HTTP 404",
+          "Canonical mismatch or absent"
+        ]
+      }
+    ],
+    "approvedURLTechnicalEligibility": {
+      "total": 224,
+      "eligible": 224,
+      "failed": [],
+      "scope": "Production technical crawl/index eligibility, not editorial release parity or actual Google indexing"
+    },
+    "allDestinationPages200": 270,
+    "duplicateTitles": 0,
+    "duplicateDescriptions": 0,
+    "duplicateCanonicals": 0,
+    "liveBlockedDestinationsStillListed": 46,
+    "firstPartyReferencesChecked": 843,
+    "failedFirstPartyReferences": 0,
+    "referenceScope": "Unique first-party href/src targets in public production HTML only; private/auth/API paths excluded, external sites not crawled. Page GET results reused; asset/remaining target existence via HEAD with same-origin redirects. Not full CSS/srcset or external-map availability testing.",
+    "renderedHTMLSamples": [
+      {
+        "url": "https://lakbay.online/destinations/garin-farm-san-joaquin/",
+        "title": "Garin Farm, Iloilo Travel Guide | Lakbay",
+        "h1": [
+          "Garin Farm"
+        ],
+        "canonical": "https://lakbay.online/destinations/garin-farm-san-joaquin/",
+        "robots": "index,follow,max-image-preview:large",
+        "bodyTextLength": 3362,
+        "imagesLoaded": true
+      },
+      {
+        "url": "https://lakbay.online/destinations/paoay-church/",
+        "title": "Paoay Church, Ilocos Norte Travel Guide | Lakbay",
+        "h1": [
+          "Paoay Church"
+        ],
+        "canonical": "https://lakbay.online/destinations/paoay-church/",
+        "robots": "index,follow,max-image-preview:large",
+        "bodyTextLength": 3556,
+        "imagesLoaded": true
+      }
+    ],
+    "editorialReleaseParity": "Older live content: the reviewed local source notes and replacement images are not deployed."
+  },
+  "automaticallyResolvableWork": "Validation, reference checks, metadata/robots/sitemap reconciliation and evidence-based prioritization were automated. No remaining destination blocker has a verified new resolution. The production sitemap404 already has a tested canonical/redirect correction in the prepared local release; publication still requires authorization.",
+  "deployment": "No upload, publishing, remote configuration, database, DNS or Search Console changes made.",
+  "googleIndexingAndRanking": "Unverified; no actual Search Console metrics or URL Inspection evidence is available.",
+  "nextActions": [
+    "Review the prepared release and explicitly authorize deployment before production publishing. The live sitemap404 and editorial-release mismatch remain outstanding.",
+    "Resolve current official visitor-access decisions for Lake Holon, Maria Cristina Falls and Balay Negrense; retain their core indexing holds until evidence is verified.",
+    "For40 media-only cases (39 rights-only plus Tarangban), obtain admissible rights/usable photographs, starting with high internal-link reach. Validate the image and rights before approval.",
+    "Obtain exact site-specific depiction evidence or a correctly identified licensed image for Sohoton Cove and Balbalasang; do not substitute wider regional scenes.",
+    "For Cresta de Gallo, obtain both substantive verified visitor information and an admissible authentic photo.",
+    "After an authorized release, rerun live checks, confirm noindex holds and sitemap exclusions, then inspect actual Search Console data and submit the corrected sitemap when ready."
+  ]
+}

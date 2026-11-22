@@ -1,0 +1,82 @@
+[
+  {
+    "@context": "http://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Flickr",
+        "url": "https://www.flickr.com",
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
+        "@type": "Organization",
+        "url": "http://www.flickr.com",
+        "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+      },
+      {
+        "@type": "Person",
+        "name": "Flickr",
+        "url": "https://www.flickr.com",
+        "sameAs": [
+          "https://www.facebook.com/flickr",
+          "https://instagram.com/flickr",
+          "https://flickr.tumblr.com",
+          "https://twitter.com/flickr",
+          "https://www.youtube.com/user/smugmug",
+          "https://www.pinterest.com/flickr"
+        ]
+      }
+    ]
+  },
+  {
+    "@context": "http://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://www.flickr.com/photos/112270466@N07",
+              "name": "alex gallo",
+              "image": "https://live.staticflickr.com/5580/buddyicons/112270466@N07.jpg?1406810976#112270466@N07"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://www.flickr.com/photos/112270466@N07/12692292824",
+              "name": "DSC_8256",
+              "image": "https://live.staticflickr.com/2806/12692292824_d892a54f22_b.jpg"
+            }
+          }
+        ]
+      },
+      {
+        "@context": "https://schema.org/",
+        "@type": "ImageObject",
+        "contentUrl": "https://live.staticflickr.com/2806/12692292824_d892a54f22_b.jpg",
+        "license": "https://creativecommons.org/licenses/by/2.0/",
+        "acquireLicensePage": "https://www.flickr.com/photos/112270466@N07/12692292824",
+        "author": {
+          "@type": "Person",
+          "name": "alex gallo",
+          "url": "https://www.flickr.com/photos/112270466@N07",
+          "image": "https://live.staticflickr.com/5580/buddyicons/112270466@N07.jpg?1406810976#112270466@N07"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "alex gallo",
+          "url": "https://www.flickr.com/photos/112270466@N07",
+          "image": "https://live.staticflickr.com/5580/buddyicons/112270466@N07.jpg?1406810976#112270466@N07"
+        }
+      }
+    ]
+  }
+]

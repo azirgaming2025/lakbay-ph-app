@@ -1,0 +1,227 @@
+{
+  "checkedDate": "2026-11-22",
+  "scope": "Three individually researched 2500-word guides; not completion of the 2000-page commission.",
+  "articles": [
+    {
+      "id": "sampaloc-lake",
+      "slug": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "intent": "Connect a shoreline visit with lake ecology and dated monitoring evidence; distinguish observation from water-safety claims.",
+      "keyword": "Sampaloc Lake San Pablo guide",
+      "volume": null,
+      "verifiedClaims": [
+        "DOST-PCAARRD identifies Sampaloc as San Pablo’s largest lake, with fishing and ecotourism uses, and describes index/model development for monitoring.",
+        "The repository abstract identifies Sampaloc as a maar lake and summarises June 2008–June 2010 fieldwork comparing it with Lake Crocodile; variation is not presented as a current water-safety assessment.",
+        "The indexed primary paper describes phytoplankton as primary producers/bioindicators and reports monthly July–December 2015 sampling. Publication and sampling dates are distinguished."
+      ],
+      "sources": [
+        {
+          "title": "DOST-PCAARRD: seven-lake monitoring, 16 October 2024",
+          "url": "https://www.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/saribuhay-delves-into-the-water-quality-of-san-pablos-seven-lakes",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant DOST-PCAARRD article body read; unrelated injected-looking footer links excluded.",
+          "verifiedClaims": [
+            "DOST-PCAARRD identifies Sampaloc as San Pablo’s largest lake, with fishing and ecotourism uses, and describes index/model development for monitoring."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "SEAFDEC repository: 2013 Sampaloc research abstract",
+          "url": "https://repository.seafdec.org.ph/handle/10862/5865",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Full relevant primary repository abstract and its dates read.",
+          "verifiedClaims": [
+            "The repository abstract identifies Sampaloc as a maar lake and summarises June 2008–June 2010 fieldwork comparing it with Lake Crocodile; variation is not presented as a current water-safety assessment."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Philippine Journal of Fisheries: seven-lake phytoplankton study, 2025",
+          "url": "https://www.nfrdi.da.gov.ph/tpjf/vol32_2/research_article_ortiz_et_al_32220240111.pdf",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Current indexed primary paper abstract and introduction passage read; direct full PDF retrieval timed out.",
+          "verifiedClaims": [
+            "The indexed primary paper describes phytoplankton as primary producers/bioindicators and reports monthly July–December 2015 sampling. Publication and sampling dates are distinguished."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/sampaloc-lake.jpg",
+          "title": "Sampaloc Lake, Mount Banahaw with balls (San Pablo, Laguna; 10-08-2022).jpg",
+          "author": "Patrickroque01",
+          "source": "https://commons.wikimedia.org/wiki/File:Sampaloc_Lake%2C_Mount_Banahaw_with_balls_(San_Pablo%2C_Laguna%3B_10-08-2022).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "Lake Sampaloc",
+          "alt": "Sampaloc Lake in San Pablo with floating white spheres and a mountain behind the shore",
+          "caption": "Sampaloc Lake in a 2022 source photograph; visible water colour and floating objects are not a water-quality or swimming-safety assessment",
+          "depictionEvidence": "Sampaloc Lake with Mount Banahaw view in San Pablo City, Laguna",
+          "sourceDate": "Taken on 8 October 2022 (according to Exif data)",
+          "localSHA256": "48a693ff567205cb78a7127d20a1015240c85a15a1b29da820b4a86fb269b70b",
+          "visualReview": "Displayed local photograph inspected against current Commons description. Historic photographs are explicitly labelled; no current-condition or new-museum depiction claim."
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Live transport services and fares",
+        "Current exceptional access arrangements",
+        "Unspecified present-day exhibits",
+        "Water-contact safety and activity authorization"
+      ],
+      "reviewDecision": "Published after source, licence, depiction, exact word-count, regression, production HTTP and desktop/mobile checks. Verification limits retained."
+    },
+    {
+      "id": "baclayon-church",
+      "slug": "baclayon-church-bohol-conservation-museum-guide",
+      "intent": "Distinguish mission, parish and stone-building dates and explain conservation of church fabric versus movable collections; separate from the existing Bohol geology and river guides.",
+      "keyword": "Baclayon Church and Museum guide",
+      "volume": null,
+      "verifiedClaims": [
+        "Municipal history distinguishes the 1596 Jesuit arrival, 1717 parish elevation and 1727 stone-church completion, and records severe damage on 15 October 2013.",
+        "Provincial tourism identifies the parish, adjacent museum of religious/historical objects, earthquake damage and later restoration. Its oldest-church superlatives are not repeated.",
+        "The indexed 24 March 2023 PIA narrative describes conservation concerns for museum objects after Odette and mentions historic mass songbooks. No current display list or completed-treatment claim is inferred."
+      ],
+      "sources": [
+        {
+          "title": "Municipality of Baclayon: church history",
+          "url": "https://baclayon.bohol.gov.ph/baclayon-church/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Municipal history body read, including distinct dates.",
+          "verifiedClaims": [
+            "Municipal history distinguishes the 1596 Jesuit arrival, 1717 parish elevation and 1727 stone-church completion, and records severe damage on 15 October 2013."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Bohol Provincial Tourism Office: Baclayon",
+          "url": "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant provincial tourism body read.",
+          "verifiedClaims": [
+            "Provincial tourism identifies the parish, adjacent museum of religious/historical objects, earthquake damage and later restoration. Its oldest-church superlatives are not repeated."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Philippine Information Agency: collection conservation report, 24 March 2023",
+          "url": "https://mirror.pia.gov.ph/news/2023/03/24/baclayon-museum-artifacts-need-immediate-restoration",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Current indexed PIA primary narrative reviewed; direct mirror retrieval timed out.",
+          "verifiedClaims": [
+            "The indexed 24 March 2023 PIA narrative describes conservation concerns for museum objects after Odette and mentions historic mass songbooks. No current display list or completed-treatment claim is inferred."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/editorial-completion/baclayon-church.webp",
+          "title": "Baclayon Church Bohol 5.jpg",
+          "source": "https://commons.wikimedia.org/wiki/File:Baclayon_Church_Bohol_5.jpg",
+          "author": "Philip Nalangan",
+          "license": "CC BY 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+          "alt": "Stone façade, three arched entrances and bell tower of Baclayon Church in Bohol",
+          "caption": "Baclayon Church photographed on 14 February 2013, before the October earthquake; a historical view, not a current condition or access report",
+          "depictionEvidence": "Baclayon Church in Bohol, Philippines",
+          "sourceDate": "2013-02-14",
+          "localSHA256": "31109d0da6b0070cafd7d33ea472e644dc7ad90602c8e42cef26f4dc8c8b9a0e",
+          "visualReview": "Displayed local photograph inspected against current Commons description. Historic photographs are explicitly labelled; no current-condition or new-museum depiction claim."
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Live transport services and fares",
+        "Current exceptional access arrangements",
+        "Unspecified present-day exhibits",
+        "Current services/room access"
+      ],
+      "reviewDecision": "Published after source, licence, depiction, exact word-count, regression, production HTTP and desktop/mobile checks. Verification limits retained."
+    },
+    {
+      "id": "museo-de-baler",
+      "slug": "baler-museums-town-history-siege-guide",
+      "intent": "Resolve museum-name and photograph confusion after the 2026 National Museum opening, then connect museum interpretation with the town’s historical sites.",
+      "keyword": "Baler museums and history guide",
+      "volume": null,
+      "verifiedClaims": [
+        "The municipality lists Museo de Baler, Quezon Memorial Park, Doña Aurora Memorial Shrine and San Luis Obispo Parish as distinct named tourist sites.",
+        "The institutional June 2026 announcement records the opening of the National Museum component in Baler. It is distinguished from the Museo de Baler pictured in 2011.",
+        "PIA locates the National Museum in Purok 4, Sitio Cabituculan, Barangay Reserva and describes three gallery themes. Its July 2026 opening hours/admission announcement is dated and not transferred to other institutions.",
+        "The indexed NCCA institutional account discusses the Baler church siege involving Spanish and Filipino forces in 1898–1899 and later friendship commemoration. No disputed troop count or precise daily chronology is used."
+      ],
+      "sources": [
+        {
+          "title": "Municipality of Baler: town profile and tourist sites",
+          "url": "https://baler.gov.ph/about-baler/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Municipal primary tourist-site list read.",
+          "verifiedClaims": [
+            "The municipality lists Museo de Baler, Quezon Memorial Park, Doña Aurora Memorial Shrine and San Luis Obispo Parish as distinct named tourist sites."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "National Museum: Baler inauguration, 30 June 2026",
+          "url": "https://www.nationalmuseum.gov.ph/2026/06/30/nmp-opens-22nd-component-museum-in-baler-aurora/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant full Baler announcement body read on the National Museum archive/home page; canonical individual article retrieval timed out.",
+          "verifiedClaims": [
+            "The institutional June 2026 announcement records the opening of the National Museum component in Baler. It is distinguished from the Museo de Baler pictured in 2011."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "PIA: National Museum Baler location and galleries, 1 July 2026",
+          "url": "https://pia.gov.ph/news/national-museum-opens-new-component-in-baler-expands-access-to-aurora-culture-heritage/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant PIA primary body read, including location, gallery subjects and dated announcement.",
+          "verifiedClaims": [
+            "PIA locates the National Museum in Purok 4, Sitio Cabituculan, Barangay Reserva and describes three gallery themes. Its July 2026 opening hours/admission announcement is dated and not transferred to other institutions."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "NCCA: Baler and Philippine-Spanish friendship",
+          "url": "https://ncca.gov.ph/about-culture-and-arts/in-focus/amistad-duradera-a-hoped-for-friendship-between-the-philippines-and-spain/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Current indexed NCCA primary narrative reviewed; direct body request returned 502.",
+          "verifiedClaims": [
+            "The indexed NCCA institutional account discusses the Baler church siege involving Spanish and Filipino forces in 1898–1899 and later friendship commemoration. No disputed troop count or precise daily chronology is used."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/museo-de-baler.jpg",
+          "title": "Museo De Baler.JPG",
+          "author": "Devinceoy",
+          "source": "https://commons.wikimedia.org/wiki/File:Museo_De_Baler.JPG",
+          "license": "CC BY-SA 3.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "Museo de Baler",
+          "alt": "Brick-fronted building with the Museo de Baler name above its entrance",
+          "caption": "Museo de Baler photographed in 2011; this is not the National Museum of the Philippines–Baler inaugurated in Barangay Reserva in 2026",
+          "depictionEvidence": "Located in the small town of Baler, Museo de Baler houses several historical artifacts that commemorates the Philippines’ first and longest colonizer, Spain.",
+          "sourceDate": "2011-05-22 15:25:42",
+          "localSHA256": "fed32ef3a743e8dd7b8648bd85222dfd34f3e9dfc124735e79d8352093edb9c5",
+          "visualReview": "Displayed local photograph inspected against current Commons description. Historic photographs are explicitly labelled; no current-condition or new-museum depiction claim."
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Live transport services and fares",
+        "Current exceptional access arrangements",
+        "Unspecified present-day exhibits",
+        "Current services/room access"
+      ],
+      "reviewDecision": "Published after source, licence, depiction, exact word-count, regression, production HTTP and desktop/mobile checks. Verification limits retained."
+    }
+  ],
+  "limits": [
+    "No keyword volumes, search traffic, firsthand visit or Google indexing/ranking claims.",
+    "A dated scientific study is not a current lake-safety bulletin.",
+    "Indexed primary passages and archive-body retrieval are distinguished from successful direct full-document review."
+  ]
+}

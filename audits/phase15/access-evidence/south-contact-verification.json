@@ -1,0 +1,11 @@
+{
+  "retrievedAt": "2026-11-07T08:07:31.545Z",
+  "checkedDate": "2026-11-07",
+  "url": "https://southcotabato.gov.ph/contact/",
+  "method": "Actual HTTP200 and readable official contact page, lines103–117",
+  "verifiedFacts": [
+    "Arts,Culture,Tourism and Sports Promotions Unit: (083)8782140; Telefax(083)2283447",
+    "Provincial Information Office: info@southcotabato.gov.ph"
+  ],
+  "limits": "PIO email is routing only, not proof of access authorization."
+}

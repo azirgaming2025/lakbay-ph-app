@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/36929756@N04/30049060194/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:51.755Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/5564/30049060194_c6f4b7b506_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/36929756@N04/30049060194",
+    "author": {
+      "@type": "Person",
+      "name": "dryll_mendoza",
+      "url": "https://www.flickr.com/photos/36929756@N04",
+      "image": "https://live.staticflickr.com/7768/buddyicons/36929756@N04.jpg?1465986795#36929756@N04"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "dryll_mendoza",
+      "url": "https://www.flickr.com/photos/36929756@N04",
+      "image": "https://live.staticflickr.com/7768/buddyicons/36929756@N04.jpg?1465986795#36929756@N04"
+    }
+  },
+  "title": "Getting a little closer to you, Tarangban :)",
+  "description": "",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

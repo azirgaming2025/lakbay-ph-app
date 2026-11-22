@@ -1,0 +1,25 @@
+{
+  "url": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:16.778Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/65535/53808388359_b2ee2a9388_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/jpleo/53808388359",
+    "author": {
+      "@type": "Person",
+      "name": "J. P. Leo Castillo",
+      "url": "https://www.flickr.com/photos/jpleo",
+      "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "J. P. Leo Castillo",
+      "url": "https://www.flickr.com/photos/jpleo",
+      "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+    }
+  },
+  "links": []
+}

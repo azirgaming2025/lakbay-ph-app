@@ -1,0 +1,90 @@
+{
+  "checkedAt": "2026-11-19T14:22:19.448Z",
+  "publishedPages": [
+    {
+      "url": "https://lakbay.online/articles/loboc-river-cruise-planning.html",
+      "status": 200,
+      "canonical": "https://lakbay.online/articles/loboc-river-cruise-planning.html",
+      "stagedContentMatches": true,
+      "mainWords": 1520
+    },
+    {
+      "url": "https://lakbay.online/destinations/bohol/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bohol/",
+      "stagedContentMatches": true,
+      "mainWords": 2027
+    },
+    {
+      "url": "https://lakbay.online/destinations/boracay/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/boracay/",
+      "stagedContentMatches": true,
+      "mainWords": 1987
+    },
+    {
+      "url": "https://lakbay.online/destinations/cantabon-cave/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cantabon-cave/",
+      "stagedContentMatches": true,
+      "mainWords": 2010
+    },
+    {
+      "url": "https://lakbay.online/destinations/el-nido/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/el-nido/",
+      "stagedContentMatches": true,
+      "mainWords": 1969
+    },
+    {
+      "url": "https://lakbay.online/destinations/intramuros/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/intramuros/",
+      "stagedContentMatches": true,
+      "mainWords": 1980
+    },
+    {
+      "url": "https://lakbay.online/destinations/jawili-falls/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/jawili-falls/",
+      "stagedContentMatches": true,
+      "mainWords": 2029
+    },
+    {
+      "url": "https://lakbay.online/destinations/kapurpurawan/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/kapurpurawan/",
+      "stagedContentMatches": true,
+      "mainWords": 1988
+    },
+    {
+      "url": "https://lakbay.online/destinations/pasonanca-natural-park/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/pasonanca-natural-park/",
+      "stagedContentMatches": true,
+      "mainWords": 2027
+    },
+    {
+      "url": "https://lakbay.online/destinations/tukuran-falls/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tukuran-falls/",
+      "stagedContentMatches": true,
+      "mainWords": 1969
+    },
+    {
+      "url": "https://lakbay.online/destinations/vigan/",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/vigan/",
+      "stagedContentMatches": true,
+      "mainWords": 1839
+    }
+  ],
+  "unrelatedControlsUnchanged": 10,
+  "sitemapURLs": 898,
+  "internalResourcesChecked": 142,
+  "errors": [],
+  "tests": {
+    "passed": 106,
+    "failed": 0
+  }
+}

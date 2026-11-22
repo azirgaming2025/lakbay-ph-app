@@ -1,0 +1,39 @@
+{
+  "checkedDate": "2026-11-21",
+  "images": [
+    {
+      "id": "basilica-santo-nino-cebu",
+      "checkedDate": "2026-11-21",
+      "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata%7Curl%7Csize&titles=File%3ABasilica+del+Santo+Ni%C3%B1o+2024-07-05.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg",
+      "creator": "LMP 2001",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Basilica del Santo Niño main façade",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/08/Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalWidth": 4000,
+      "originalHeight": 3000,
+      "localFile": "images/basilica-santo-nino-cebu.jpg",
+      "sha256": "99a392449df8f8d37ecd5f0080d05eaa3f43f227e746a7702ef6b8acd82ec54a",
+      "depictionReview": "Local file visually inspected against the current Commons description: Main façade of Basilica Minore del Santo Niño in Cebu City",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    },
+    {
+      "id": "mount-samat-shrine",
+      "checkedDate": "2026-11-21",
+      "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=extmetadata%7Curl%7Csize&titles=File%3AColonnade+Mount+Samat+National+Shrine.jpg",
+      "filePage": "https://commons.wikimedia.org/wiki/File:Colonnade_Mount_Samat_National_Shrine.jpg",
+      "creator": "Maningsambale",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "description": "Colonnade Mount Samat National Shrine",
+      "originalURL": "https://upload.wikimedia.org/wikipedia/commons/5/52/Colonnade_Mount_Samat_National_Shrine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "originalWidth": 4032,
+      "originalHeight": 3024,
+      "localFile": "images/mount-samat-shrine.jpg",
+      "sha256": "4b0b484a48decfcfa65c09894b00e8897845458136ed5efcd3dd2a9eecc8d33b",
+      "depictionReview": "Local file visually inspected against the current Commons description: Colonnade and open forecourt at Mount Samat National Shrine in Bataan",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  ]
+}

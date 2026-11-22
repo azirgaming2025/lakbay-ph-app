@@ -1,0 +1,61 @@
+{
+  "scope": "Actual public browser rendering, two representative approved canonical URLs; not Google indexing evidence",
+  "initialChallenge": "Automatic browser check cleared normally without intervention",
+  "pages": [
+    {
+      "bodyTextLength": 3362,
+      "canonical": "https://lakbay.online/destinations/garin-farm-san-joaquin/",
+      "h1": [
+        "Garin Farm"
+      ],
+      "images": [
+        {
+          "alt": "Garin Farm — Garin Farm",
+          "complete": true,
+          "width": 959
+        },
+        {
+          "alt": "Richmonde Hotel Iloilo accommodation",
+          "complete": true,
+          "width": 1000
+        }
+      ],
+      "robots": "index,follow,max-image-preview:large",
+      "scrollWidth": 1265,
+      "sourceCheckedSection": false,
+      "title": "Garin Farm, Iloilo Travel Guide | Lakbay",
+      "url": "https://lakbay.online/destinations/garin-farm-san-joaquin/",
+      "viewport": 1280
+    },
+    {
+      "bodyTextLength": 3556,
+      "canonical": "https://lakbay.online/destinations/paoay-church/",
+      "h1": [
+        "Paoay Church"
+      ],
+      "images": [
+        {
+          "alt": "Paoay Church — Paoay Church and Bell Tower.jpg",
+          "complete": true,
+          "width": 1000
+        },
+        {
+          "alt": "Fort Ilocandia Resort Hotel accommodation",
+          "complete": true,
+          "width": 900
+        },
+        {
+          "alt": "Aloha 808 Resort Hotel accommodation",
+          "complete": true,
+          "width": 960
+        }
+      ],
+      "robots": "index,follow,max-image-preview:large",
+      "scrollWidth": 1265,
+      "sourceCheckedSection": false,
+      "title": "Paoay Church, Ilocos Norte Travel Guide | Lakbay",
+      "url": "https://lakbay.online/destinations/paoay-church/",
+      "viewport": 1280
+    }
+  ]
+}

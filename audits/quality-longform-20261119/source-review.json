@@ -1,0 +1,155 @@
+{
+  "reviewDate": "2026-11-19",
+  "method": "Read the relevant primary-source page bodies and destination-specific passages through web retrieval. Existing licensed image records were reused with attribution. No new permission, firsthand visit, price verification or operator contact is claimed.",
+  "articles": [
+    {
+      "slug": "palawan-el-nido-coron-puerto-princesa-comparison",
+      "intent": "Compare three bases to help a traveler choose; not a duplicate local attraction guide",
+      "sources": [
+        {
+          "title": "Department of Tourism: Palawan destinations and gateways",
+          "url": "https://www.tourismphilippines.com.au/where/palawan",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "Lio is the El Nido air gateway; Francisco B. Reyes/Busuanga is the Coron gateway; Coron is a separate island group.",
+            "Big Lagoon is on Miniloc Island; the well-known Kayangan approach viewpoint looks toward the sea.",
+            "The page describes November–May as a broad dry-season period; no forecast or current service is inferred."
+          ]
+        },
+        {
+          "title": "DOT through PIA: El Nido mainland beaches and Bacuit Bay",
+          "url": "https://pia.gov.ph/press-release/el-nido-among-bbcs-top-recommended-beach-escapes-in-the-world/",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "DOT names Bacuit Bay and mainland beach choices Lio, Corong Corong and Las Cabanas."
+          ]
+        },
+        {
+          "title": "Puerto Princesa City Tourism Office",
+          "url": "https://citytourism.puertoprincesa.ph/",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "The city office distinguishes community-based and city experiences and lists Puerto Princesa Baywalk."
+          ]
+        },
+        {
+          "title": "UNESCO: Puerto-Princesa Subterranean River National Park",
+          "url": "https://whc.unesco.org/en/list/652/",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "The inscribed property is the national park; it includes limestone karst, forests and an underground river reaching the sea."
+          ]
+        },
+        {
+          "title": "Underground River management: notice to visitors",
+          "url": "https://undergroundriver.puertoprincesa.ph/notice-to-the-public/notice-to-the-public/",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "Direct park arrival or a Sabang overnight stay does not guarantee a Visitor Entry Permit.",
+            "The notice prohibits feeding or teasing wild macaques."
+          ]
+        }
+      ],
+      "unverifiedOperationalInformation": [
+        "Current transport operation and timetables",
+        "Current entrance/permit prices and availability",
+        "Current site access and route conditions"
+      ],
+      "photos": [
+        {
+          "id": "el-nido",
+          "src": "images/el-nido.jpg",
+          "creator": "Kalithecat00",
+          "source": "https://commons.wikimedia.org/wiki/File:El_Nido_Bay_December_2018.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "permissionBasis": "Previously audited open-license asset; retain creator, source, license and modification notices."
+        },
+        {
+          "id": "coron",
+          "src": "images/coron.jpg",
+          "creator": "Nicko Melendres",
+          "source": "https://commons.wikimedia.org/wiki/File:Coron_island_-_Straight_out_of_a_dream.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "permissionBasis": "Previously audited open-license asset; retain creator, source, license and modification notices."
+        },
+        {
+          "id": "puerto-princesa",
+          "src": "images/puerto-princesa.jpg",
+          "creator": "Ron Van Oers",
+          "source": "https://commons.wikimedia.org/wiki/File:Puerto-Princesa_Subterranean_River_National_Park-112012.jpg",
+          "license": "CC BY-SA 3.0 igo",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+          "permissionBasis": "Previously audited open-license asset; retain creator, source, license and modification notices."
+        }
+      ]
+    },
+    {
+      "slug": "philippines-world-heritage-cultural-trip-planning",
+      "intent": "Compare the scope and visitor approach of three cultural World Heritage properties; not a local walking itinerary",
+      "sources": [
+        {
+          "title": "UNESCO: Historic City of Vigan",
+          "url": "https://whc.unesco.org/en/list/502/",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "The Vigan property concerns the historic townscape, street grid and plazas with mixed cultural influences."
+          ]
+        },
+        {
+          "title": "UNESCO: Baroque Churches of the Philippines",
+          "url": "https://whc.unesco.org/en/list/677/",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "The four church components are in Manila, Santa Maria, Paoay and Miagao.",
+            "Specific architectural features and settings differ; San Agustin is the component inside Intramuros, not the whole district."
+          ]
+        },
+        {
+          "title": "UNESCO: Rice Terraces of the Philippine Cordilleras",
+          "url": "https://whc.unesco.org/en/list/722/",
+          "checkedDate": "2026-11-19",
+          "verifiedClaims": [
+            "Five inscribed Ifugao clusters are Nagacadan, Hungduan, Mayoyao, Bangaan and Batad.",
+            "The terraces are a living cultural landscape involving agriculture, communities and water management."
+          ]
+        }
+      ],
+      "unverifiedOperationalInformation": [
+        "Current transport operation and timetables",
+        "Current entrance/permit prices and availability",
+        "Current site access and route conditions"
+      ],
+      "photos": [
+        {
+          "id": "vigan",
+          "src": "images/vigan.jpg",
+          "creator": "Ralff Nestor Nacor",
+          "source": "https://commons.wikimedia.org/wiki/File:Calle_Crisologo%2C_Vigan%2C_Ilocos_Sur%2C_Apr_2026_(2).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "permissionBasis": "Previously audited open-license asset; retain creator, source, license and modification notices."
+        },
+        {
+          "id": "paoay-church",
+          "src": "images/paoay-church.jpg",
+          "creator": "Luzviminda7641",
+          "source": "https://commons.wikimedia.org/wiki/File:Paoay_Church_and_Bell_Tower.jpg",
+          "license": "CC0",
+          "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "permissionBasis": "Previously audited open-license asset; retain creator, source, license and modification notices."
+        },
+        {
+          "id": "batad",
+          "src": "images/batad.jpg",
+          "creator": "Bernard Gagnon",
+          "source": "https://commons.wikimedia.org/wiki/File:Batad_rice_terraces.jpg",
+          "license": "CC BY-SA 3.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+          "permissionBasis": "Previously audited open-license asset; retain creator, source, license and modification notices."
+        }
+      ]
+    }
+  ]
+}

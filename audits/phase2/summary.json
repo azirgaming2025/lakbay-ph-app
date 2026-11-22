@@ -1,0 +1,59 @@
+{
+  "generated": "2026-11-06T06:17:03.367Z",
+  "scope": "First 20 highest-priority destinations; no production deployment",
+  "destinationPagesAudited": 161,
+  "provinceAreaGuidesAudited": 87,
+  "totalPagesAudited": 248,
+  "destinationPagesImproved": 20,
+  "provinceGuidesWithAddedPlanningLinks": 17,
+  "readyBefore": 109,
+  "readyAfter": 129,
+  "humanReviewBefore": 161,
+  "humanReviewAfter": 141,
+  "sitemapBefore": 201,
+  "sitemapAfter": 221,
+  "sitemapCategories": {
+    "homepage": 1,
+    "directory": 2,
+    "utility": 2,
+    "destination": 129,
+    "province-or-area-guide": 87
+  },
+  "allOriginalSitemapURLsRetained": true,
+  "sitemapFailures": 0,
+  "testsPassed": 29,
+  "testsFailed": 0,
+  "duplicateDestinationMetadata": 0,
+  "exactRepeatedSectionGroups": 17,
+  "nearDuplicateOriginalDescriptions": 0,
+  "duplicateNewOverviews": 0,
+  "readPrimarySourceURLs": 40,
+  "searchConsole": "unknown; no connected Search Console data or local export",
+  "remainingReasons": {
+    "Destination-specific information source not recorded": 4,
+    "Brief introduction: human editorial expansion recommended": 97,
+    "Existing photograph reuse permission needs editorial review": 67,
+    "Recorded destination source returned HTTP 404/410; replacement needs verification": 9,
+    "No usable destination photograph": 3
+  },
+  "transportUnverified": [
+    "batad",
+    "puerto-princesa",
+    "vigan",
+    "intramuros",
+    "mayon",
+    "baguio",
+    "iloilo"
+  ],
+  "photoReplacements": 0,
+  "browserChecks": {
+    "responsive390px": true,
+    "horizontalOverflow": false,
+    "batadNotes": true,
+    "provinceScopeNotes": true,
+    "plannerHandoff": true,
+    "mapLoads": true,
+    "consoleErrorsObserved": 0
+  },
+  "productionDeployed": false
+}

@@ -1,0 +1,316 @@
+[
+  {
+    "id": "cagsawa-ruins",
+    "sources": [
+      {
+        "url": "https://www.nationalmuseum.gov.ph/our-collections/geology-and-paleontology/mayonboulder/",
+        "title": "Mayon Boulder",
+        "publisher": "National Museum of the Philippines",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary page read",
+        "verifiedClaims": [
+          "Cagsawa was destroyed during Mayon's 1814 eruption.",
+          "The church remains and other stone structures form a historical and archaeological park.",
+          "The National Museum declared Cagsawa Ruins a National Cultural Treasure in 2015."
+        ]
+      },
+      {
+        "url": "https://daraga.gov.ph/tourism-daraga/",
+        "title": "Daraga Tourism — Discover the Beauty of Albay",
+        "publisher": "Municipality of Daraga",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary page read",
+        "verifiedClaims": [
+          "Cagsawa Ruins is in Daraga, Albay.",
+          "The surviving bell tower and the separate Daraga Church are listed as different local attractions."
+        ]
+      }
+    ],
+    "overview": "Cagsawa is a heritage and archaeological stop, not an entrance to Mayon Volcano. The National Museum identifies the ruined church and other stone remains as a National Cultural Treasure, linking the landscape to the destructive 1814 eruption. Daraga's tourism office lists the surviving bell tower separately from Daraga Church, so these should be planned as different visits.",
+    "location": "Cagsawa Ruins, Daraga, Albay. The ruins and Daraga Church are distinct heritage sites within the municipality.",
+    "municipality": "Daraga",
+    "transport": null,
+    "activities": [
+      "Look at the surviving bell tower and the other preserved stone remains from permitted visitor areas.",
+      "Use the site's historical context to distinguish the Cagsawa visit from a separate Daraga Church stop."
+    ],
+    "tips": [
+      "Editorial planning advice: a heritage-site listing does not authorize volcano access. Check the current PHIVOLCS bulletin and local park instructions before adding any volcano-related excursion.",
+      "Ask the park which areas are available to visitors rather than climbing or touching the historic fabric."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Current local-transfer routes, fares and the exact visitor entrance were not verified.",
+      "Current park fees, hours, temporary closures and accessible routes require confirmation from the park or Daraga tourism office.",
+      "No current Mayon alert level, danger-zone interpretation, summit route or ATV access permission is asserted."
+    ],
+    "blockingIssues": []
+  },
+  {
+    "id": "calaguas-islands",
+    "sources": [
+      {
+        "url": "https://www2.naga.gov.ph/visitor/gateway-to-bicol-region/",
+        "title": "Gateway to Bicol Region",
+        "publisher": "City Government of Naga",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary page read; stale airline and railway assertions excluded",
+        "verifiedClaims": [
+          "The city tourism guide identifies Calaguas as a Bicol beach destination with white sand and rock formations.",
+          "The guide distinguishes Calaguas from its separate Caramoan peninsula destination."
+        ]
+      },
+      {
+        "url": "https://www.calaguaswhitesandresort.com/about",
+        "title": "Our Story and About Us",
+        "publisher": "Calaguas White Sand Resort",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary operator page read",
+        "verifiedClaims": [
+          "The resort identifies its island setting as Tinaga Island within Calaguas.",
+          "The operator describes both cottage and tent accommodation options at its own property."
+        ]
+      },
+      {
+        "url": "https://www.calaguaswhitesandresort.com/travel-logistics",
+        "title": "Travel & Logistics",
+        "publisher": "Calaguas White Sand Resort",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary operator page read; named route stages only, no fares or durations reused",
+        "verifiedClaims": [
+          "The operator describes travelling from Daet to Minaogan/Pajares Port and Tourist Hub in Vinzons, then by boat to Mahabang Buhangin.",
+          "This is the operator's described approach, not proof of a universal public boat schedule."
+        ]
+      }
+    ],
+    "overview": "A Calaguas itinerary needs a named island stop and landing arrangement, rather than just an island-group label. These notes focus on the Mahabang Buhangin beach approach described by a Tinaga Island operator. Its cottage and tent options also show why travelers should confirm the type of overnight stay instead of assuming every booking is a campsite.",
+    "location": "Calaguas Islands, Camarines Norte; the researched visitor approach is to Mahabang Buhangin on Tinaga Island. No single municipality is assigned to the whole island group.",
+    "transport": "Calaguas White Sand Resort describes a land transfer from Daet to Minaogan's Pajares Port and Tourist Hub in Vinzons, followed by a boat to Mahabang Buhangin. Confirm that this is the departure and landing arrangement for your own booking; it is not presented as a universal public ferry route or timetable.",
+    "activities": [
+      "Plan beach time at the named Mahabang Buhangin stop rather than assuming a package visits every Calaguas island.",
+      "Compare a confirmed tent stay with a cottage booking if arranging an overnight visit."
+    ],
+    "tips": [
+      "Editorial planning advice: have the operator name the mainland departure point, island landing and return arrangement before committing to onward transport.",
+      "Ask which bedding, drinking water and baggage arrangements your particular accommodation includes; do not infer them from another property's package."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Group-wide administrative boundaries and a precise public entrance coordinate were not established; do not assign the whole group to the operator's gateway town.",
+      "Current boat availability, fares, weather restrictions, landing charges and camping permissions require operator or local tourism confirmation.",
+      "The PNA Calaguas article returned 404, the national DOT beach article returned 403, and the provincial homepage had no readable body. Those were not counted as fully verified source pages.",
+      "No best-month, calm-sea, mobile-connectivity or electricity guarantee is supplied."
+    ],
+    "blockingIssues": [],
+    "sourceReplacement": {
+      "previousURL": "https://www.camarinesnorte.gov.ph/",
+      "reason": "The generic provincial homepage yielded no readable destination body; use the actually read Calaguas/Tinaga planning sources instead."
+    }
+  },
+  {
+    "id": "capul-church-fortress",
+    "sources": [
+      {
+        "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-capul/",
+        "title": "Simbahan ng Capul",
+        "publisher": "National Historical Commission of the Philippines",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary HTML retrieved by public HTTP GET and marker text read after the web parser timed out",
+        "verifiedClaims": [
+          "The church is in Capul, Northern Samar, Region VIII.",
+          "The NHCP marker describes a church and stone fortification associated with a mission founded in 1596.",
+          "The marker records the church repair and bell-tower construction in 1781 and identifies it as an example of a Spanish-period fortress church."
+        ]
+      }
+    ],
+    "overview": "Capul's church-and-fort complex tells a different story from the island's lighthouse: it combines a place of worship with defensive architecture. The NHCP marker traces the mission to 1596 and records later work on the church and bell tower. Reading that sequence helps visitors see the precinct as a structure developed over time, rather than assigning every part one construction date.",
+    "location": "Capul, Northern Samar. This page concerns the church-and-fort precinct, not the separate Capul Lighthouse.",
+    "municipality": "Capul",
+    "transport": null,
+    "activities": [
+      "Read the NHCP historical marker and observe the church's defensive setting from permitted public areas.",
+      "Plan a church visit separately from the island's maritime lighthouse stop."
+    ],
+    "tips": [
+      "Editorial planning advice: ask locally about worship and visitor access before entering the church, and avoid treating historic walls as climbing structures."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "A current public boat route, sailing timetable and onward transfer to the church were not verified from a government or operator source.",
+      "Current worship times, visitor hours, fees, restoration restrictions and interior photography rules need local confirmation.",
+      "No precise entrance coordinate is provided."
+    ],
+    "blockingIssues": [],
+    "sourceReplacement": {
+      "previousURL": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+      "reason": "Direct PIA request timed out; the NHCP registry entry was fully read and identifies this specific heritage structure."
+    }
+  },
+  {
+    "id": "capul-lighthouse",
+    "sources": [
+      {
+        "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/parola-ng-capul/",
+        "title": "Parola ng Capul",
+        "publisher": "National Historical Commission of the Philippines",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary page and historical marker text read",
+        "verifiedClaims": [
+          "The lighthouse is in Capul, Northern Samar and is listed as a National Historical Landmark.",
+          "Its marker records design in 1892, construction beginning in 1893 and completion of the lighthouse in 1896, with the pavilion completed during the American period.",
+          "The lighthouse guided vessels through the San Bernardino Strait."
+        ]
+      }
+    ],
+    "overview": "Capul Lighthouse adds maritime history to an island visit. The NHCP marker describes a navigational light for the San Bernardino Strait and separates the tower's nineteenth-century construction from the pavilion's later completion. Its landmark status explains its heritage value; it does not establish that visitors may enter the machinery rooms or climb the tower.",
+    "location": "Capul, Northern Samar. The maritime lighthouse is a separate attraction from the church-and-fort complex.",
+    "municipality": "Capul",
+    "transport": null,
+    "activities": [
+      "Interpret the lighthouse's role in navigation through the San Bernardino Strait using its historical marker.",
+      "View the tower and pavilion from areas currently permitted by the site custodian."
+    ],
+    "tips": [
+      "Editorial planning advice: confirm access to the grounds and any structures before arranging the island's onward transfer; a historical listing is not permission to enter an operational or restricted area."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Current mainland crossings, local onward transport and entrance arrangements were not verified.",
+      "Tower climbing, interior access, current fees and opening hours need confirmation from the custodian or local tourism office.",
+      "No present navigational operating status, exact entrance coordinate or safe-weather guarantee is asserted."
+    ],
+    "blockingIssues": [],
+    "sourceReplacement": {
+      "previousURL": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+      "reason": "Direct PIA request timed out; the NHCP registry entry was fully read and identifies this specific heritage structure."
+    }
+  },
+  {
+    "id": "caramoan-islands",
+    "sources": [
+      {
+        "url": "https://www2.naga.gov.ph/visitor/gateway-to-bicol-region/",
+        "title": "Gateway to Bicol Region — Caramoan",
+        "publisher": "City Government of Naga",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary page read; old airline frequencies and railway assertions excluded",
+        "verifiedClaims": [
+          "The city tourism guide describes Caramoan as a peninsula destination with beach resorts and separate island-hopping activities."
+        ]
+      },
+      {
+        "url": "https://www.tugawecoveresort.com/en/aboutus",
+        "title": "About Tugawe Cove Resort",
+        "publisher": "Tugawe Cove Resort",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary operator page read; superlatives, flight availability and journey times excluded",
+        "verifiedClaims": [
+          "The resort identifies its setting on the Caramoan Peninsula in Camarines Sur.",
+          "Its attraction list includes Sabitang Laya, Manlawi Sandbar and Our Lady of Peace Grotto as distinct excursion choices."
+        ]
+      },
+      {
+        "url": "https://www.tugawecoveresort.com/en/location",
+        "title": "How To Get There",
+        "publisher": "Tugawe Cove Resort",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary operator page read; route stages only, no timetable or fares reused",
+        "verifiedClaims": [
+          "The resort describes a Naga City-to-Guijalo land/boat approach and separate transfers involving Codon Port.",
+          "The operator distinguishes resort-specific boat pickup points rather than one universal Caramoan arrival arrangement."
+        ]
+      }
+    ],
+    "overview": "Caramoan combines a mainland peninsula base with offshore excursions, so the place where you sleep and the islands you visit are separate planning choices. The local resort source lists Sabitang Laya, Manlawi Sandbar and Our Lady of Peace Grotto as distinct outings. Choose the actual stops and pickup arrangement before assuming that any Caramoan booking follows the same route.",
+    "location": "Caramoan Peninsula and its island excursions, Camarines Sur, Bicol. A resort on the peninsula is not a map pin for all offshore stops.",
+    "transport": "Tugawe Cove Resort describes an approach from Naga City through Guijalo Port and separate boat transfers involving Codon Port. These are that resort's published arrangements, not universal public services. Confirm the access route for your chosen mainland base or coastal property before booking onward island excursions.",
+    "activities": [
+      "Ask an operator to specify which offshore stops, such as Sabitang Laya or Manlawi Sandbar, are included.",
+      "Consider the separately listed Our Lady of Peace Grotto only after confirming its current visitor access."
+    ],
+    "tips": [
+      "Editorial planning advice: match your arrival transfer to the accommodation address first, then arrange the island itinerary; a resort pickup is not automatically an island-hopping tour."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Current intercity public transport, public boat departures, fares and journey durations were not verified.",
+      "Island-specific landing permissions, environmental charges, tide windows, grotto access and seasonal restrictions require local confirmation.",
+      "The refreshed philippines.travel guide was read but excluded as primary evidence because its footer describes a compilation including forums/communities; its broad price and schedule assertions were not reused.",
+      "No single precise coordinate is assigned to the whole destination group."
+    ],
+    "blockingIssues": [],
+    "sourceReplacement": {
+      "previousURL": "https://www.camarinessur.gov.ph/about/quick-facts",
+      "reason": "A general provincial quick-facts URL is less specific than the read Naga tourism Caramoan entry and resort access evidence."
+    }
+  },
+  {
+    "id": "casa-manila",
+    "sources": [
+      {
+        "url": "https://intramuros.gov.ph/cmm/",
+        "title": "Welcome to Casa Manila",
+        "publisher": "Intramuros Administration",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary museum page read",
+        "verifiedClaims": [
+          "Casa Manila is a lifestyle museum depicting an affluent family's late Spanish-colonial domestic setting.",
+          "Its facade was patterned after a Binondo house from the 1850s; it is not presented as that original house.",
+          "The museum is at Plaza San Luis, General Luna corner Real Street, Intramuros, Manila.",
+          "The page publishes PHP75 regular and PHP50 discounted admission, with valid-ID eligibility requirements."
+        ]
+      },
+      {
+        "url": "https://intramuros.gov.ph/hours/",
+        "title": "Intramuros Sites Operating Hours and Fees",
+        "publisher": "Intramuros Administration",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary operating-hours page read",
+        "verifiedClaims": [
+          "Casa Manila is listed closed Monday, open 9am-6pm Tuesday-Sunday, with last entry 5pm.",
+          "Different Intramuros sites have different operating and last-entry times."
+        ]
+      }
+    ],
+    "overview": "Casa Manila interprets domestic life rather than a military or religious monument. Its rooms present a late Spanish-colonial affluent household, and the administration explains that the facade was modelled on a Binondo house. Treat it as a designed lifestyle-museum experience, not as the untouched original residence of a named historical family.",
+    "location": "Plaza San Luis Complex, General Luna corner Real Street, Intramuros, City of Manila. Museum admission is separate from simply walking around the district.",
+    "municipality": "City of Manila",
+    "transport": null,
+    "activities": [
+      "Observe how the courtyard, receiving areas and domestic displays explain the museum's household theme.",
+      "Compare this interior-focused visit with Intramuros' separate fortification or church stops."
+    ],
+    "tips": [
+      "Editorial planning advice: arrange the museum stop before its last-entry time and check photography and handling rules before entering the furnished rooms."
+    ],
+    "season": null,
+    "fees": {
+      "text": "The museum's own page publishes PHP75 regular admission and PHP50 discounted admission, with a valid ID required for eligible categories.",
+      "sourceURL": "https://intramuros.gov.ph/cmm/",
+      "checkedDate": "2026-11-05",
+      "caveat": "Published rate, not a live ticket quotation. Confirm current eligibility, payment arrangements and any revised rate directly; this is not an all-Intramuros pass."
+    },
+    "hours": {
+      "text": "The administration lists Casa Manila as closed Monday and open Tuesday-Sunday, 9am-6pm, with last entry at 5pm.",
+      "sourceURL": "https://intramuros.gov.ph/hours/",
+      "checkedDate": "2026-11-05",
+      "caveat": "Recheck holidays, special closures and last-entry arrangements before visiting. The timetable applies to Casa Manila, not every Intramuros site."
+    },
+    "verificationGaps": [
+      "A current public-transport route and fare to the museum were not verified.",
+      "Current accessibility arrangements, holiday exceptions, group bookings and interior photography rules require museum confirmation.",
+      "No district-wide admission ticket or operating schedule is inferred."
+    ],
+    "blockingIssues": []
+  }
+]

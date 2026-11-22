@@ -1,0 +1,352 @@
+[
+  {
+    "id": "batad",
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/722/",
+        "title": "Rice Terraces of the Philippine Cordilleras",
+        "publisher": "UNESCO World Heritage Centre",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary-source page read",
+        "verifiedClaims": [
+          "Batad is an inscribed terrace cluster in the municipality of Banaue.",
+          "Its terraces form a semicircular amphitheatre around a village.",
+          "The terraces are a living Ifugao agricultural landscape; individual terraces are privately owned."
+        ]
+      }
+    ],
+    "overview": "Batad is one of the five terrace clusters included in the Rice Terraces of the Philippine Cordilleras World Heritage property. Its curved terraces surround a village in an amphitheatre-like setting. This is a working Ifugao agricultural landscape, rather than an ornamental park: the fields, community and watershed are connected.",
+    "location": "Batad terrace cluster, municipality of Banaue, Ifugao. Batad is a specific cluster; a general Banaue viewpoint or town-centre map pin is not an accurate substitute.",
+    "municipality": "Banaue",
+    "transport": null,
+    "activities": [
+      "View the semicircular terrace landscape.",
+      "Learn about the relationship between Ifugao farming, community cooperation and watershed management with locally arranged interpretation."
+    ],
+    "tips": [
+      "Editorial planning advice: ask permission before entering working terraces or photographing private domestic spaces; a World Heritage listing does not make privately owned fields unrestricted public paths."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "No current road-transfer service, walking-route condition or public-transport timetable was verified.",
+      "Entrance/environmental charges, guide requirements and visiting hours need local confirmation.",
+      "No replacement entrance coordinates have been verified; keep the mismatched Banaue reference pin withheld.",
+      "No planting/harvest calendar or site-specific best month was verified."
+    ]
+  },
+  {
+    "id": "puerto-princesa",
+    "sources": [
+      {
+        "url": "https://citytourism.puertoprincesa.ph/",
+        "title": "City Tourism of Puerto Princesa",
+        "publisher": "Puerto Princesa City Tourism",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary-source page read",
+        "verifiedClaims": [
+          "City tourism distinguishes inner-city attractions from community-based excursions.",
+          "The city tourism page lists Puerto Princesa Baywalk, Iwahig Firefly Watching and Buenavista Viewdeck."
+        ]
+      },
+      {
+        "url": "https://whc.unesco.org/en/list/652/",
+        "title": "Puerto-Princesa Subterranean River National Park",
+        "publisher": "UNESCO World Heritage Centre",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary-source page read",
+        "verifiedClaims": [
+          "The World Heritage property is the national park, not all of Puerto Princesa City.",
+          "The park has limestone karst, an underground river emerging into the sea, forests and a mountain-to-sea ecosystem."
+        ]
+      },
+      {
+        "url": "https://undergroundriver.puertoprincesa.ph/notice-to-the-public/notice-to-the-public/",
+        "title": "Notice to the Public",
+        "publisher": "Puerto Princesa Underground River / City Government",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Primary park notice read; dated 2026-01-09. User comments were excluded.",
+        "verifiedClaims": [
+          "A Visitor Entry Permit must be secured before proceeding to the park.",
+          "Arriving at the park or staying overnight in Sabang does not guarantee a permit.",
+          "The published park notice lists tours from 08:00 to 16:00.",
+          "Visitors must not feed or tease wild macaques."
+        ]
+      }
+    ],
+    "overview": "Puerto Princesa offers a city base as well as separate nature excursions. The city tourism office lists the Baywalk alongside community-based experiences such as Iwahig Firefly Watching and the Buenavista Viewdeck. The UNESCO listing belongs specifically to Puerto-Princesa Subterranean River National Park, whose protected landscape combines forest, limestone karst and an underground river flowing to the sea.",
+    "location": "Puerto Princesa City, Palawan travel area. The city guide covers more than the subterranean-river park; the park's reference location must not be presented as the city-centre pin.",
+    "transport": null,
+    "activities": [
+      "Include the Puerto Princesa Baywalk as an inner-city stop.",
+      "Consider the community-based Iwahig firefly experience or Buenavista Viewdeck separately from the underground-river excursion.",
+      "Plan a permitted underground-river visit if that park is part of the itinerary."
+    ],
+    "tips": [
+      "Editorial planning advice: secure the park's Visitor Entry Permit before travelling there; do not treat a Sabang hotel booking as an admission guarantee.",
+      "For the park excursion, follow the published instruction not to feed or tease macaques."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": {
+      "text": "The park's public notice lists underground-river tours from 08:00 to 16:00. This applies to that excursion, not to every Puerto Princesa attraction.",
+      "sourceURL": "https://undergroundriver.puertoprincesa.ph/notice-to-the-public/notice-to-the-public/",
+      "checkedDate": "2026-11-05",
+      "caveat": "Published notice checked; reconfirm the booked tour slot, operating conditions and any closure directly with the park."
+    },
+    "verificationGaps": [
+      "Current airport-to-city and city-to-Sabang transport services, fares and timetables were not independently verified.",
+      "Current permit/admission amounts and individual city-attraction hours need confirmation.",
+      "No precise city-centre or park-entrance replacement coordinates were verified."
+    ]
+  },
+  {
+    "id": "el-nido",
+    "sources": [
+      {
+        "url": "https://pia.gov.ph/press-release/el-nido-among-bbcs-top-recommended-beach-escapes-in-the-world/",
+        "title": "El Nido among BBC’s top-recommended beach escapes in the world",
+        "publisher": "Department of Tourism via Philippine Information Agency",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary DOT press release read; published 2026-04-01",
+        "verifiedClaims": [
+          "El Nido's attractions include beaches, lagoons and limestone island scenery in Bacuit Bay.",
+          "The release identifies Las Cabanas, Lio and Corong Corong as mainland beach alternatives."
+        ]
+      },
+      {
+        "url": "https://www.tourismphilippines.com.au/where/palawan",
+        "title": "Palawan",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; airline/frequency assertions omitted because they can become stale",
+        "verifiedClaims": [
+          "The guide names Lio Airport as El Nido's direct air gateway.",
+          "Big Lagoon is on Miniloc Island and the guide describes kayak exploration."
+        ]
+      }
+    ],
+    "overview": "El Nido brings together Bacuit Bay's limestone islands and lagoons with beaches on mainland Palawan. The Department of Tourism's 2026 destination coverage names Las Cabanas, Lio and Corong Corong as mainland beach choices. These are useful alternatives to treating every day as a boat excursion.",
+    "location": "El Nido, Palawan; distinguish mainland beach stops from the offshore Bacuit Bay excursions.",
+    "transport": "The official DOT Palawan guide identifies Lio Airport as the direct air gateway for El Nido. Check current flight availability and the onward transfer with your carrier or accommodation.",
+    "activities": [
+      "Explore Bacuit Bay's island-and-lagoon scenery with a locally arranged excursion.",
+      "Consider Big Lagoon on Miniloc Island for kayaking where currently permitted.",
+      "Compare mainland stops at Lio, Corong Corong or Las Cabanas with an offshore excursion."
+    ],
+    "tips": [
+      "Editorial planning advice: ask which named lagoon and mainland beach are included in your itinerary; do not assume every El Nido tour visits the same places."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Current environmental fees, lagoon permits/quotas, tour bundles and opening hours were not verified.",
+      "No current public-transfer timetable, carrier frequency or journey-duration promise is supplied.",
+      "The municipal tourism PDF returned 403 and was not treated as a fully verified source."
+    ]
+  },
+  {
+    "id": "coron",
+    "sources": [
+      {
+        "url": "https://www.tourismphilippines.com.au/where/palawan",
+        "title": "Palawan — Coron gateway and Kayangan Lake",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; flight frequency and superlatives omitted",
+        "verifiedClaims": [
+          "Coron is a separate island group from mainland Palawan.",
+          "The air gateway is Francisco B. Reyes / Busuanga Airport.",
+          "The guide distinguishes the well-known viewpoint toward the sea from Kayangan Lake itself."
+        ]
+      },
+      {
+        "url": "https://www.tourism.gov.ph/destination/mimaropa/coron/",
+        "title": "Coron — Adventures Above and Below the Surface",
+        "publisher": "Philippine Department of Tourism",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Official search-index text read; direct fetch returned 403. Corroborating source, not evidence of present operating conditions.",
+        "verifiedClaims": [
+          "DOT lists Kayangan Lake, Barracuda Lake, shipwreck diving and Maquinit Hot Spring among Coron attractions."
+        ]
+      }
+    ],
+    "overview": "Coron is an island destination separate from mainland Palawan. Kayangan Lake is one of its landmark excursions; the often-photographed elevated view on the way to it looks toward the sea rather than across the lake itself. Lake excursions and specialist dive trips are different experiences, so choose an itinerary that fits your interests and ability.",
+    "location": "Coron travel area, Palawan. The Busuanga airport gateway is not a lake or attraction-entrance pin.",
+    "transport": "The DOT guide identifies Francisco B. Reyes Airport, also called Busuanga Airport, as the air gateway. Confirm your ground transfer and any subsequent boat excursion separately.",
+    "activities": [
+      "Plan a Kayangan Lake excursion.",
+      "Discuss suitable lake, island or dive excursions with the relevant operator rather than treating them as one interchangeable tour."
+    ],
+    "tips": [
+      "Editorial planning advice: ask whether your booking covers a lake visit or a dive itinerary, and describe your swimming/diving experience before choosing activities."
+    ],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Lake admission, opening hours, boat rates and current schedules need operator confirmation.",
+      "Direct access to the national DOT Coron page was restricted; no live operating-status claims are based on it.",
+      "No precise replacement coordinates or current road/boat travel-time promise is supplied."
+    ]
+  },
+  {
+    "id": "boracay",
+    "sources": [
+      {
+        "url": "https://www.tourismphilippines.com.au/where/boracay",
+        "title": "Boracay",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; historical fares and transfer durations deliberately omitted",
+        "verifiedClaims": [
+          "The guide distinguishes Caticlan Airport from Kalibo Airport.",
+          "Both access descriptions continue to Caticlan Jetty Port, then a boat crossing and onward island transfer.",
+          "The guide describes December–May as the dry-season travel period.",
+          "White-sand beach visits and activities such as kayaking and snorkelling are featured."
+        ]
+      },
+      {
+        "url": "https://aklan.gov.ph/tourism/malay/",
+        "title": "Malay, Our Home… Your Destination",
+        "publisher": "Provincial Government of Aklan",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Official search-index text read; direct fetch returned 403. Stable locality facts only.",
+        "verifiedClaims": [
+          "Boracay is listed under Malay and comprises Balabag, Manoc-Manoc and Yapak."
+        ]
+      }
+    ],
+    "overview": "Boracay's beach visit begins with a mainland-to-island transfer, rather than ending when the plane lands. The official tourism guide distinguishes the Caticlan and Kalibo airport approaches and describes the island's beach activities, including kayaking and snorkelling. Its white-sand shoreline can be the focus of a simple beach stay without requiring a different paid activity every day.",
+    "location": "Boracay Island, Malay, Aklan. Keep the island separate from the mainland airport and jetty transfer points.",
+    "municipality": "Malay",
+    "transport": "From either Caticlan Airport or Kalibo Airport, the DOT guide describes continuing by land to Caticlan Jetty Port, crossing by boat to Boracay and then transferring onward on the island. The airport choice therefore changes the mainland leg; confirm the operating arrival jetty and your booked transfers.",
+    "activities": [
+      "Spend time on the island's white-sand beach.",
+      "Consider a locally operated kayaking or snorkelling activity where conditions and rules allow."
+    ],
+    "tips": [
+      "Editorial planning advice: compare airport-to-jetty, boat and island-to-accommodation legs when checking a transfer package, rather than comparing only the airfare."
+    ],
+    "season": {
+      "text": "The official DOT regional guide describes December–May as Boracay's dry-season travel period. This is seasonal guidance, not a guarantee of calm seas or safe swimming on a particular date.",
+      "sourceURL": "https://www.tourismphilippines.com.au/where/boracay",
+      "checkedDate": "2026-11-05"
+    },
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Current terminal/environmental fees, boat fares, transfer timetables and beach-activity prices were not verified.",
+      "Arrival-port arrangements and sea conditions must be checked for the travel date.",
+      "The Aklan locality page was readable through official indexed text but its direct request was restricted."
+    ]
+  },
+  {
+    "id": "siargao",
+    "sources": [
+      {
+        "url": "https://www.tourismphilippines.com.au/where/siargao",
+        "title": "Siargao",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; airline lists and flight frequencies deliberately omitted",
+        "verifiedClaims": [
+          "Sayak Airport is in Del Carmen.",
+          "Cloud 9 is associated with General Luna; Sugba Lagoon is in Del Carmen.",
+          "Magpupungko's pools in Pilar are revealed at low tide.",
+          "The guide separates non-surfing dry-season guidance from its surfing-season guidance."
+        ]
+      }
+    ],
+    "overview": "Siargao visitors can plan around three distinct areas: General Luna for Cloud 9, Del Carmen for Sugba Lagoon, and Pilar for Magpupungko’s tidal pools. Choose a base before arranging excursions across the island.",
+    "location": "Siargao Island, Surigao del Norte. General Luna, Del Carmen and Pilar are separate localities; General Luna should not be assigned as the municipality for the whole island.",
+    "transport": "Sayak Airport is located in Del Carmen, according to the official DOT guide. Confirm an onward transfer to the municipality where you are staying; current carriers, fares and airport-transfer timetables have not been verified.",
+    "activities": [
+      "Arrange a surf activity appropriate to your ability around General Luna.",
+      "Consider a Sugba Lagoon excursion in Del Carmen.",
+      "Check local tide and access guidance before planning Magpupungko's tidal pools in Pilar."
+    ],
+    "tips": [
+      "Editorial planning advice: check the low-tide access window for Magpupungko locally and avoid treating a tide-dependent attraction as an anytime swimming stop."
+    ],
+    "season": {
+      "text": "The DOT guide gives March–September for its non-surfing dry-season guidance and July–November for surfing. These are broad planning periods, not a weather forecast or a promise that a surf break is suitable for beginners.",
+      "sourceURL": "https://www.tourismphilippines.com.au/where/siargao",
+      "checkedDate": "2026-11-05"
+    },
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Current lagoon/pool admission charges, opening hours, surf lessons and boat schedules were not verified.",
+      "The precise safe pool-access window and surf conditions require local advice for the date.",
+      "An island-wide destination should not receive one municipality value based on a single attraction."
+    ]
+  },
+  {
+    "id": "bohol",
+    "sources": [
+      {
+        "url": "https://tourism.bohol.gov.ph/visitbohol-carmen/",
+        "title": "Carmen — Behold Bohol",
+        "publisher": "Bohol Provincial Tourism Office",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full provincial tourism page read",
+        "verifiedClaims": [
+          "Carmen is an interior town near the centre of Bohol.",
+          "The Chocolate Hills are described as a limestone/cone-karst landscape.",
+          "The provincial guide lists visiting the Chocolate Hills among Carmen's activities."
+        ]
+      },
+      {
+        "url": "https://whc.unesco.org/en/tentativelists/5024/",
+        "title": "Chocolate Hills Natural Monument — Tentative List",
+        "publisher": "UNESCO World Heritage Centre; submitted by Philippine DENR",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary Tentative List entry read; not mistaken for World Heritage inscription",
+        "verifiedClaims": [
+          "The entry locates the hills across Carmen, Batuan and Sagbayan.",
+          "Grass-covered hills become brown in dry conditions.",
+          "The entry is on UNESCO's Tentative List, not proof of World Heritage inscription."
+        ]
+      },
+      {
+        "url": "https://www.tourismphilippines.com.au/where/bohol",
+        "title": "Bohol",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; flight/ferry frequencies and fares omitted",
+        "verifiedClaims": [
+          "Bohol-Panglao International Airport replaced the old Tagbilaran airport.",
+          "The guide includes a sea approach through Tagbilaran Port.",
+          "The Chocolate Hills Complex has a viewing deck.",
+          "The guide describes December–May as a dry-season planning period."
+        ]
+      }
+    ],
+    "overview": "The Chocolate Hills are a limestone landscape spread across Carmen, Batuan and Sagbayan, rather than one isolated hill or a single entrance point. The provincial tourism guide identifies Carmen as an interior-town base for seeing them. Their familiar brown appearance depends on dry grass; greener hills are part of the same landscape during wetter conditions.",
+    "location": "Bohol island province; the Chocolate Hills component spans Carmen, Batuan and Sagbayan. This combined Bohol destination should not be assigned one municipality for the entire province.",
+    "transport": "Use Bohol-Panglao International Airport for the air gateway, or confirm a sea arrival through Tagbilaran Port. The hills are an inland excursion, so arrange the onward land leg separately rather than treating the airport as the attraction entrance.",
+    "activities": [
+      "View the cone-karst landscape from the Chocolate Hills Complex's viewing deck.",
+      "Explore the Carmen component while distinguishing it from the wider Bohol island itinerary."
+    ],
+    "tips": [
+      "Editorial planning advice: choose the actual viewing site before arranging a transfer; the name Chocolate Hills covers a landscape across multiple towns.",
+      "Do not describe the Chocolate Hills Tentative List entry as a World Heritage inscription."
+    ],
+    "season": {
+      "text": "The official DOT regional guide describes December–May as Bohol's dry-season travel period; the hills' grass tends to brown in dry conditions. Colour and weather on a particular date are not guaranteed.",
+      "sourceURL": "https://www.tourismphilippines.com.au/where/bohol",
+      "checkedDate": "2026-11-05"
+    },
+    "fees": null,
+    "hours": null,
+    "verificationGaps": [
+      "Current viewing-site fees, hours and inland public-transport schedules were not verified.",
+      "No exact viewing-deck entrance coordinates are supplied.",
+      "Seasonal colour is not an assurance that the hills will look brown on a booked date."
+    ]
+  }
+]

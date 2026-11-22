@@ -1,0 +1,114 @@
+[
+  {
+    "id": "casaroro-falls",
+    "sources": [
+      {"url":"https://atmosphereresorts.com/experiences/local-excursions/","title":"Local excursions — The thunderous Casaroro waterfall","publisher":"Atmosphere Resorts & Spa","checkedDate":"2026-11-06","verificationMethod":"Read the operator's live excursion page, including its Casaroro section; primary evidence for the excursion it offers, not an official admission tariff.","verifiedClaims":["The operator describes Casaroro as a waterfall enclosed by steep rock walls.","Its approach involves a rainforest and river walk plus a substantial stair descent and return climb."]},
+      {"url":"https://tejerohighlandresort.com/adventures/","title":"Adventures","publisher":"Tejero Highland Resort and Adventure Park","checkedDate":"2026-11-06","verificationMethod":"Read the resort's live page describing its own Valencia outings.","verifiedClaims":["The operator lists Casaroro Falls among Valencia destinations reachable through its arranged outings."]}
+    ],
+    "overview":"Casaroro Falls is a waterfall excursion in Valencia, Negros Oriental, where the approach is part of the experience. Forest, a river passage and enclosing rock walls distinguish the visit from a roadside viewpoint. Plan for a stair descent and the climb back, and assess the route with a local operator before setting out.",
+    "location":"Valencia, Negros Oriental; do not present Dumaguete as the waterfall's municipality.",
+    "municipality":"Valencia",
+    "transport":"Arrange the Casaroro outing with a Valencia operator and confirm its meeting point and vehicle arrangements. Road access does not remove the final stair and river approach described by the excursion operator.",
+    "activities":["A locally arranged waterfall walk through forest and the river corridor","Viewing the cascade and its surrounding rock walls"],
+    "tips":["Ask about rainfall, river conditions and the return climb before committing to the walk.","Wear footwear with grip and keep electronics protected from water.","Do not assume that an operator's swimming description establishes safe conditions on your visit."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current entrance fee, guide requirement and opening hours need confirmation from the site or municipality.","No current municipal trail-condition bulletin was obtained.","The former provincial source could not be retrieved; current detail is supported by operators rather than a fresh LGU inspection.","Exact stair counts and waterfall-height estimates are deliberately omitted because they are unnecessary and vary between sources."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.negor.gov.ph/tourist-destination/","reason":"Provincial endpoint failed retrieval; replace the unread source as evidence for this batch with the directly read excursion operator pages, without implying LGU verification."}
+  },
+  {
+    "id":"cloud-nine-siargao",
+    "sources":[{"url":"https://www.tourismphilippines.com.au/where/siargao","title":"Siargao","publisher":"Philippine Department of Tourism Australia and New Zealand","checkedDate":"2026-11-06","verificationMethod":"Read the DOT destination page and its General Luna, airport and seasonal guidance sections.","verifiedClaims":["Cloud 9 is a surfing spot in General Luna, Siargao.","Sayak Airport is in Del Carmen, a different municipality.","DOT identifies July to November as a broad surfing season and March to September for non-surfing visits."]}],
+    "overview":"Cloud 9 is the named surf destination in General Luna on Siargao. It suits an itinerary focused on the island's surfing landscape, but choosing a place to learn and choosing a surf break are separate decisions. Keep time for watching conditions and ask a qualified local instructor which location matches your ability.",
+    "location":"General Luna, Siargao Island, Surigao del Norte",
+    "municipality":"General Luna",
+    "transport":"Siargao's Sayak Airport is in Del Carmen; arrange onward transport to General Luna and confirm the final Cloud 9 meeting point with your accommodation or activity operator. The source does not establish a current public-transfer timetable.",
+    "activities":["Watching the local surfing scene from areas currently open to visitors","Arranging an instructor-assessed surfing session at a suitable break"],
+    "tips":["Do not assume the Cloud 9 main break is appropriate for a beginner.","Check tide, swell, instructor advice and local access before entering the water.","Confirm boardwalk access separately; this source does not establish its current operating status."],
+    "season":{"text":"DOT gives July to November as a broad surfing-season guide. This is not a promise of safe conditions or suitable waves on a particular day.","sourceURL":"https://www.tourismphilippines.com.au/where/siargao","checkedDate":"2026-11-06"},
+    "fees":null,"hours":null,
+    "verificationGaps":["Current boardwalk admission, opening hours and access status were not verified.","Current transport schedules and activity prices were not verified.","No source-backed beginner-suitability claim is made for the main break."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://surigaodelnorte.gov.ph/general-luna/","reason":"Provincial page returned an access error; the read DOT Siargao guide provides directly attributable identity and seasonal information."}
+  },
+  {
+    "id":"cuatro-islas",
+    "sources":[
+      {"url":"https://lawphil.net/executive/proc/proc2000/proc_270_2000.html","title":"Proclamation No. 270, s. 2000","publisher":"Office of the President of the Philippines; text reproduced by the Arellano Law Foundation Lawphil Project","checkedDate":"2026-11-06","verificationMethod":"Read the proclamation's protected-area designation, location and named islands.","verifiedClaims":["The protected landscape and seascape encompasses Digyo, Apid, Mahaba and Himukilan, with surrounding reefs.","Its coastal municipal scope includes both Inopacan and Hindang in Leyte."]},
+      {"url":"https://commons.wikimedia.org/wiki/File:Sonnenuntergang_Panorama.jpg","title":"File:Sonnenuntergang Panorama.jpg","publisher":"Maximilian Felkel via Wikimedia Commons","checkedDate":"2026-11-06","verificationMethod":"Read the original photographer's own-work description and licensing statement for the existing catalog image.","verifiedClaims":["The uploader identifies the photograph as a sunset from one of the Cuatro Islas islands; it is not an unrelated generic sunset.","The image is credited to Maximilian Felkel under CC BY-SA 3.0.","The description does not identify which individual island supplied the viewpoint."]}
+    ],
+    "overview":"Cuatro Islas is a protected island-and-reef landscape off Leyte, encompassing Digyo, Apid, Mahaba and Himukilan. Its setting spans the coastal municipalities of Inopacan and Hindang. Treat a visit as a choice of island stops and permitted landings, rather than assuming one village or one beach represents the whole group.",
+    "location":"Coastal municipalities of Inopacan and Hindang, Leyte; the group should not be assigned entirely to Inopacan.",
+    "transport":null,
+    "activities":["Planning locally permitted island stops among the four named islands","Photographing the island and coastal landscape"],
+    "tips":["Confirm the departure point, named island stops and return arrangements with the local tourism office or boat operator.","Ask about current protected-area permissions before booking.","Keep away from coral and take all litter back to shore."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["No current official boat schedule, landing tariff, island permit or operating-hours notice was verified.","The existing photograph can be captioned as a sunset from the Cuatro Islas group, but not as a specific named island.","Do not infer snorkeling access or unrestricted camping from protected-area status alone."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://leyteprovince.gov.ph/tourism/leyte-tours/","reason":"Provincial tourism endpoint denied access; the read presidential proclamation verifies island identity and both municipal jurisdictions."}
+  },
+  {
+    "id":"daranak-falls",
+    "sources":[{"url":"https://rizalprovince.ph/pages/tourism-nature.html","title":"Tourism — Nature: Daranak Falls","publisher":"Rizal Provincial Government","checkedDate":"2026-11-06","verificationMethod":"Read the Daranak Falls entry on the provincial nature-tourism page, including its address and landscape description.","verifiedClaims":["The listed address is Daranak Falls Road, Tanay, Rizal.","The waterfall is at the foot of the Tanay mountain range, with vegetation, streams and cascading water."]}],
+    "overview":"Daranak Falls is a nature stop on Daranak Falls Road in Tanay, Rizal. The provincial tourism guide places its cascade at the foot of Tanay's mountain range, among vegetation and smaller waterways. A visit can focus on the waterfall landscape; check current site conditions before planning water activities.",
+    "location":"Daranak Falls Road, Tanay, Rizal",
+    "municipality":"Tanay",
+    "transport":null,
+    "activities":["Viewing and photographing the waterfall landscape","Enjoying the surrounding vegetation and stream scenery from permitted visitor areas"],
+    "tips":["Check rainfall and any local closure advice before leaving for the falls.","Ask staff which areas are open and which water activities are currently permitted.","Use footwear with grip around wet surfaces; do not infer water depth or swimming safety from photographs."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["The provincial entry does not establish a current entrance tariff, opening-hours schedule, public-transit route or swimming conditions.","Its summer popularity statement is not a verified month-by-month weather recommendation."],
+    "blockingIssues":[]
+  },
+  {
+    "id":"fort-san-pedro-cebu",
+    "sources":[{"url":"https://philhistoricsites.nhcp.gov.ph/registry_database/fort-san-pedro/","title":"Fort San Pedro","publisher":"National Historical Commission of the Philippines","checkedDate":"2026-11-06","verificationMethod":"Read the NHCP registry entry and transcribed historical marker.","verifiedClaims":["The fort is in Cebu City, Cebu, Region VII.","A report from 1739 described a triangular stone-and-mortar fort; this is a report date, not a construction date.","Its three bastions are La Concepcion, San Ignacio de Loyola and San Miguel.","The historical marker was installed in 1939."]}],
+    "overview":"Fort San Pedro is a historic fortification in Cebu City whose triangular form provides a useful way to understand the site. The NHCP marker names three bastions and describes a stone-and-mortar fort recorded in 1739. Read the marker alongside the surviving structure to distinguish documented history from assumptions about when every visible section was built.",
+    "location":"Cebu City, Cebu, Region VII",
+    "municipality":"Cebu City",
+    "adminRegion":"Central Visayas",
+    "transport":null,
+    "activities":["Reading the historical marker","Examining the triangular layout and named bastions from permitted visitor areas"],
+    "tips":["Check current visitor access before planning an interior visit.","Respect barriers and historic masonry; access to a fort does not imply every wall or stair is open.","Allow time to read interpretation rather than treating the visit only as a photograph stop."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current entrance fees, operating hours and access restrictions were not verified from an operator.","The NHCP entry supports heritage interpretation, not a current public-transport timetable."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.cebu.gov.ph/about/","reason":"Replace the broad provincial reference with the directly read NHCP attraction record and historical-marker transcription."}
+  },
+  {
+    "id":"fort-santiago",
+    "sources":[
+      {"url":"https://intramuros.gov.ph/fs/","title":"Fort Santiago","publisher":"Intramuros Administration","checkedDate":"2026-11-06","verificationMethod":"Read the operator's fort history and visitor-feature descriptions.","verifiedClaims":["The Spanish fort begun in 1571 occupied an earlier palisade site associated with Rajah Soliman.","Its position was strategic at the Pasig River and Manila Bay.","It became a memorial to wartime victims after destruction in 1945.","The operator describes a visitor center in the Baluartillo de San Francisco Javier chambers."]},
+      {"url":"https://intramuros.gov.ph/hours/","title":"Operating Hours and Entrance Fees","publisher":"Intramuros Administration","checkedDate":"2026-11-06","verificationMethod":"Read the Fort Santiago-specific section; rates and hours are not applied to other Intramuros attractions.","verifiedClaims":["Published Fort Santiago admission is PHP75 regular and PHP50 for students, senior citizens and persons with disabilities.","Published Monday-Friday hours are 8am-10pm, with regular last entry at 8pm.","Published Saturday-Sunday hours are 6am-10pm, with regular last entry at 8:30pm.","The page identifies additional late-entry conditions for Klook ticket holders."]}
+    ],
+    "overview":"Fort Santiago occupies a strategic position beside the Pasig River within Intramuros, Manila. Its history connects the earlier palisade, Spanish fortification and destruction during the Second World War. Today the site combines heritage interpretation with remembrance; the visitor center offers a starting point for understanding the grounds rather than viewing the fort solely as a defensive monument.",
+    "location":"Intramuros, City of Manila",
+    "municipality":"City of Manila",
+    "transport":null,
+    "activities":["Exploring the fort's currently open heritage grounds","Reading the visitor-center interpretation","Reflecting on the site's wartime memorial role"],
+    "tips":["Check last-entry rules as well as closing time before an evening visit.","Bring evidence of eligibility when claiming a discounted ticket.","Observe memorial-site etiquette and ask staff about temporary closures."],
+    "season":null,
+    "fees":{"text":"The operator lists PHP75 regular admission and PHP50 for students, senior citizens and persons with disabilities.","sourceURL":"https://intramuros.gov.ph/hours/","checkedDate":"2026-11-06","caveat":"Fort Santiago only; confirm current rates, eligibility and special-event conditions with the operator."},
+    "hours":{"text":"Monday-Friday: 8am-10pm, regular last entry 8pm. Saturday-Sunday: 6am-10pm, regular last entry 8:30pm.","sourceURL":"https://intramuros.gov.ph/hours/","checkedDate":"2026-11-06","caveat":"The operator lists separate late-entry provisions for Klook ticket holders. Recheck closures and ticket conditions before travel."},
+    "verificationGaps":["No current public-transit timetable was verified.","Temporary closures and special-event arrangements require an operator recheck."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://intramuros.gov.ph/faq/","reason":"Use the directly read attraction page and attraction-specific hours/rates page instead of a general FAQ."}
+  },
+  {
+    "id":"gota-beach",
+    "sources":[
+      {"url":"https://camarinessur.gov.ph/latest-pr/242","title":"Swimjunkie Challenge Caramoan celebrates 10th year","publisher":"Provincial Government of Camarines Sur","checkedDate":"2026-11-06","verificationMethod":"Read the provincial account of the October 4, 2026 event; used for location and named coastal sites, not ongoing access or race availability.","verifiedClaims":["Gota Beach is part of the Caramoan, Camarines Sur coastal setting.","The reported swim route linked Gota Beach with Hunongan Cove, Lahos Island and Matukad Island."]},
+      {"url":"https://sites.google.com/view/swimjunkie-swimming/swimjunkie-challenge/caramoan-swimjunkie-challenge","title":"Swimjunkie Challenge CARAMOAN","publisher":"Swimjunkie Challenge","checkedDate":"2026-11-06","verificationMethod":"Read the event organizer's page, explicitly dated for the 2025 race; retained only for geographic/access-planning context, not current tariffs or transport services.","verifiedClaims":["The organizer identifies Gota Village Resort as its event base at Gota Beach.","Its event plan reaches Gota by pre-arranged land transfer from the Naga/CWC area.","The organizer distinguishes Hunongan Cove from Gota, with a mountain between them rather than a direct beachfront walk."]}
+    ],
+    "overview":"Gota Beach is a coastal destination in Caramoan, Camarines Sur, associated with Gota Village Resort and the area's island excursions. Provincial reporting distinguishes it from Hunongan Cove, Lahos and Matukad rather than treating these as one beach. Before building an itinerary around a day visit, confirm the property's access arrangements separately from any island-hopping booking.",
+    "location":"Caramoan, Camarines Sur",
+    "municipality":"Caramoan",
+    "transport":"A race organizer documents pre-arranged land transfers from the Naga/CWC area to Gota Village Resort. This establishes a planning approach, not a current public shuttle: confirm a present-day driver, meeting point and property access directly before travel.",
+    "activities":["Viewing the Caramoan coastal landscape where access is authorized","Planning a separately booked island excursion with named stops and confirmed landing permissions"],
+    "tips":["Ask whether day visitors may enter and whether a reservation is required.","Confirm that a boat tour includes the landing you want; passing offshore is different from property access.","Treat Hunongan as a separate destination rather than assuming a direct walk along the sand.","A supervised sporting event does not establish safe independent swimming conditions."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current public day access, resort booking availability, day-use charges and operating hours were not verified.","The organizer's 2025 prices, flight advice and race shuttles must not be published as current 2026 visitor information.","No current independent swimming or island-landing permission was verified."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.camarinessur.gov.ph/about/quick-facts/","reason":"Replace the generic reference with the directly read 2026 provincial Gota/Caramoan report; use the dated organizer page only with its event-specific limitations."}
+  }
+]

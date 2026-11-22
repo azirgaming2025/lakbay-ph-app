@@ -1,0 +1,712 @@
+{
+  "generated": "2026-11-06T10:48:32.816Z",
+  "rows": [
+    {
+      "batchRank": 1,
+      "previousRank": 21,
+      "id": "lake-sebu",
+      "name": "Lake Sebu",
+      "url": "https://lakbay.online/destinations/lake-sebu/",
+      "province": "South Cotabato",
+      "municipality": "Lake Sebu",
+      "administrativeRegion": "Region XII",
+      "priorityScore": 129,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://southcotabato.gov.ph/south-cotabato-presents-dream-escape-tour-circuits-to-boost-local-tourism/",
+        "https://southcotabato.gov.ph/south-cotabato-promotes-diverse-summer-destinations-for-tourists/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current General Santos/Koronadal/Surallah transfer stages, services, fares and timetables were not independently verified.",
+        "Specific activity availability, community arrangements, fees and visiting hours require confirmation.",
+        "The provincial sources identify attractions; they do not guarantee that a zipline, waterfall route or resort is operating on the travel date."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": null,
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 2,
+      "previousRank": 22,
+      "id": "enchanted-river",
+      "name": "Hinatuan Enchanted River",
+      "url": "https://lakbay.online/destinations/enchanted-river/",
+      "province": "Surigao del Sur",
+      "municipality": "Hinatuan",
+      "administrativeRegion": "Region XIII",
+      "priorityScore": 128,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://surigaodelsur.gov.ph/tourism/hinatuan",
+        "https://www.philchm.ph/wp-content/uploads/2022/04/Success-Stories-LowRes.pdf"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current road-transfer providers, admission charges, visitor cap, opening hours and fish-feeding times were not verified.",
+        "No current permission to swim in the lagoon or dive recreationally is asserted."
+      ],
+      "sourceResearchLimits": [
+        "The EMB restoration article returned HTTP 403; its search excerpt was not counted as a read source. The readable primary project report provides historical restriction evidence instead."
+      ],
+      "sourceReplacement": null,
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 3,
+      "previousRank": 23,
+      "id": "zamboanga",
+      "name": "Zamboanga City",
+      "url": "https://lakbay.online/destinations/zamboanga/",
+      "province": "Zamboanga City",
+      "municipality": "Zamboanga City",
+      "administrativeRegion": "Zamboanga Peninsula (Region IX)",
+      "priorityScore": 126,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 3,
+      "sourceURLs": [
+        "https://destinozamboanga.com/wp-content/uploads/2024/05/Mucho-Vistas.pdf",
+        "https://destinozamboanga.com/",
+        "https://region9.dilg.gov.ph/zamboanga-peninsula/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current flights, airport transfers, local fares, island departure schedules and admission amounts were not verified.",
+        "Individual site operating hours and present local travel/access instructions need confirmation."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": null,
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Limited source-backed access/planning notes; confirm current services",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 4,
+      "previousRank": 24,
+      "id": "dahican",
+      "name": "Dahican Beach",
+      "url": "https://lakbay.online/destinations/dahican/",
+      "province": "Davao Oriental",
+      "municipality": "Mati City",
+      "administrativeRegion": "Davao Region (Region XI)",
+      "priorityScore": 122,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 5,
+      "sourceURLs": [
+        "https://www.davaoresearchjournal.ph/index.php/main/article/download/18/39/283",
+        "https://kubosadahican.shopfactory.com/contents/en-us/d5_kubosadahicanbeach_Activities.html",
+        "https://www.dahicanbeachresortandspa.com/",
+        "https://psa.gov.ph/classification/psgc/provinces/1100000000",
+        "https://rsso11.psa.gov.ph/content/highlights-davao-oriental-population-based-2024-census-population"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current conservation-zone boundaries, lifeguard arrangements, lesson availability, prices and operating hours were not verified.",
+        "No current turtle nesting calendar, hatchling release schedule or wildlife-sighting guarantee is supplied."
+      ],
+      "sourceResearchLimits": [
+        "The TPB Expo page and an official administrative-region profile returned 403 and were not counted as fully read sources; the administrative-region label was not newly assigned from those blocked pages."
+      ],
+      "sourceReplacement": null,
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Limited source-backed access/planning notes; confirm current services",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 5,
+      "previousRank": 25,
+      "id": "aguinaldo-shrine",
+      "name": "Aguinaldo Shrine",
+      "url": "https://lakbay.online/destinations/aguinaldo-shrine/",
+      "province": "Cavite",
+      "municipality": "Kawit",
+      "administrativeRegion": "Region IV-A",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 1,
+      "sourceURLs": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/emilio-aguinaldo-shrine/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current museum admission policy, opening hours, tour arrangements and access restrictions were not verified.",
+        "No public-transport service, fare or departure timetable was verified."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://travelfair.cavite.gov.ph/offers/cavite-passport-tour-kdtd7e",
+        "reason": "Replace broad provincial tour-list reference with the fully read destination-specific NHCP registry."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 6,
+      "previousRank": 26,
+      "id": "anawangin-cove",
+      "name": "Anawangin Cove",
+      "url": "https://lakbay.online/destinations/anawangin-cove/",
+      "province": "Zambales",
+      "municipality": null,
+      "administrativeRegion": "Central Luzon",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 1,
+      "sourceURLs": [
+        "https://www.visitcentralluzon.com/place/anawangin-cove/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current access charges, camping rules, visitor hours, boat departures and sea/trail conditions remain unverified.",
+        "No new precise entrance coordinates or municipality field is assigned from a page that states only the coastal location and Pundaquit gateway."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://beta.tourism.gov.ph/wp-content/uploads/2022/05/On-The-DOT_The-Official-Newsletter-Of-The-Department-Of-Tourism-Mar2022-1.pdf",
+        "reason": "A fully read DOT Region III destination page provides a more specific reference than the older newsletter."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Limited source-backed access/planning notes; confirm current services",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 7,
+      "previousRank": 27,
+      "id": "bagasbas-beach",
+      "name": "Bagasbas Beach",
+      "url": "https://lakbay.online/destinations/bagasbas-beach/",
+      "province": "Camarines Norte",
+      "municipality": "Daet",
+      "administrativeRegion": "Bicol Region",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://upsa.ph/event/2024-bagasbas/",
+        "https://region5.dilg.gov.ph/attachments/article/85/Status_Report_MDG_CamNorte.pdf"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current transport routes, lesson charges, public-beach access policy and facility hours were not independently verified.",
+        "The historical provincial report is used for location only, not its outdated journey estimates or airport-service information."
+      ],
+      "sourceResearchLimits": [
+        "The national DOT surfer guide returned 403; its search-indexed fares, season and fee statements were not adopted as verified facts."
+      ],
+      "sourceReplacement": {
+        "previousURL": "https://www.tourism.gov.ph/article/a-surfer-s-guide-to-surfing-spots-in-bicol-0/",
+        "reason": "Direct DOT article access was restricted; use fully read primary venue and provincial location references, without importing blocked fare/season claims."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 8,
+      "previousRank": 28,
+      "id": "bakhawan-ecopark",
+      "name": "Bakhawan Ecopark",
+      "url": "https://lakbay.online/destinations/bakhawan-ecopark/",
+      "province": "Aklan",
+      "municipality": "Kalibo",
+      "administrativeRegion": "Western Visayas",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 1,
+      "sourceURLs": [
+        "https://kaliboaklan.gov.ph/vibrant-kalibo/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "No current closure notice or same-day access confirmation was obtained; this page does not promise the boardwalk is open.",
+        "Current entrance fees, hours, accessible paths and guided-study arrangements remain unverified.",
+        "The specific town-to-entrance public-transport route and fares were not verified.",
+        "No destination-specific best month or tide-based visiting window was verified."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.tpb.gov.ph/wp-content/uploads/2023/10/REGION-6.pdf",
+        "reason": "Use the fully read municipal destination description as the primary source; retain the older regional brochure as historical background, not current access verification."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 9,
+      "previousRank": 29,
+      "id": "balbalasang",
+      "name": "Balbalasang Eco-Village",
+      "url": "https://lakbay.online/destinations/balbalasang/",
+      "province": "Kalinga",
+      "municipality": "Balbalan",
+      "administrativeRegion": "Cordillera Administrative Region",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 1,
+      "sourceURLs": [
+        "https://pia.gov.ph/news/balbalan-eco-village-named-best-tourism-community-in-cordillera/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "editorial-review",
+      "indexingApproval": false,
+      "blockingIssues": [
+        "The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed."
+      ],
+      "remainingFacts": [
+        "Current road access, public-transfer services, community-guide availability and booking procedure were not verified.",
+        "Park permits, excursion charges, opening arrangements and trail conditions require local confirmation.",
+        "No flower-blooming calendar, wildlife-sighting promise or best visiting month is asserted.",
+        "Existing image is regional park context only, not a verified depiction of Balbalasang Eco-Village."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://pia.gov.ph/news/dot-promotes-community-based-tourism-with-best-tourism-village/",
+        "reason": "Use the newer 2025 government report, which specifically distinguishes the eco-village and national-park setting."
+      },
+      "photoStatus": "Regional context only; village depiction unverified",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 10,
+      "previousRank": 30,
+      "id": "baluarte-san-diego",
+      "name": "Baluarte de San Diego",
+      "url": "https://lakbay.online/destinations/baluarte-san-diego/",
+      "province": "Metro Manila",
+      "municipality": "City of Manila",
+      "administrativeRegion": "National Capital Region",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://intramuros.gov.ph/bsd/",
+        "https://intramuros.gov.ph/hours/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "A current Baluarte-specific admission price was not verified; Fort Santiago's price must not be copied here.",
+        "Specific public-transport stops, fares, event closures and step-free access remain unverified.",
+        "No preferred visiting season is asserted."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://intramuros.gov.ph/faq/",
+        "reason": "Prefer the attraction-specific operator history page, with the separate official operating-information page for hours."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 11,
+      "previousRank": 31,
+      "id": "basilica-santo-nino-cebu",
+      "name": "Basilica Minore del Santo Niño",
+      "url": "https://lakbay.online/destinations/basilica-santo-nino-cebu/",
+      "province": "Cebu",
+      "municipality": "Cebu City",
+      "administrativeRegion": "Central Visayas",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://santoninodecebubasilica.org/8-ways-to-have-a-meaningful-pilgrimage-at-the-home-of-the-sto-nino/",
+        "https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/museum/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current museum admission charges and church/chapel access or worship schedules were not independently verified.",
+        "No airport-to-site route, public-transport timetable or fare is supplied.",
+        "Fiesta crowd arrangements and weather conditions require checks for the planned date."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.cebu.gov.ph/about/",
+        "reason": "The basilica's own pilgrim and museum pages directly support attraction-specific facts, unlike the general provincial overview."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 12,
+      "previousRank": 32,
+      "id": "bayombong-cathedral",
+      "name": "Bayombong Cathedral",
+      "url": "https://lakbay.online/destinations/bayombong-cathedral/",
+      "province": "Nueva Vizcaya",
+      "municipality": "Bayombong",
+      "administrativeRegion": "Cagayan Valley",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://r2invest.rdc2.gov.ph/?page_id=1926",
+        "https://www.nationalmuseum.gov.ph/2022/01/20/built-heritage-tradition-of-the-peoples-museum-and-library-of-bayombong-in-the-municipality-of-bayombong-nueva-vizcaya/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current cathedral interior access, service times, museum hours and admission policies remain unverified.",
+        "A specific terminal-to-cathedral route, fare and entrance pin were not verified.",
+        "No architectural date or current restoration status is asserted without a cathedral-specific primary source."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.tourism.gov.ph/article/a-history-lover-s-guide-to-cagayan-0/",
+        "reason": "The previous Cagayan article is not an adequate destination-specific source for Bayombong in Nueva Vizcaya; replace it with the read regional-government and National Museum references."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 13,
+      "previousRank": 33,
+      "id": "bonifacio-trial-house",
+      "name": "Bonifacio Trial House",
+      "url": "https://lakbay.online/destinations/bonifacio-trial-house/",
+      "province": "Cavite",
+      "municipality": "Maragondon",
+      "administrativeRegion": "CALABARZON",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 1,
+      "sourceURLs": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/where-bonifacio-was-court-martialled/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Present exhibition content, opening hours, admission, photography and accessibility rules were not verified.",
+        "No current public-transport service, timetable or fare was verified."
+      ],
+      "sourceResearchLimits": [
+        "An older 2018 PNA account was not used as evidence of current museum hours; its direct request timed out."
+      ],
+      "sourceReplacement": {
+        "previousURL": "https://travelfair.cavite.gov.ph/offers/cavite-passport-tour-kdtd7e",
+        "reason": "Use the attraction-specific NHCP registry and marker instead of relying on a general provincial tour-offer listing."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 14,
+      "previousRank": 34,
+      "id": "bucari-leon",
+      "name": "Bucari",
+      "url": "https://lakbay.online/destinations/bucari-leon/",
+      "province": "Iloilo",
+      "municipality": "Leon",
+      "administrativeRegion": "Western Visayas",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://iloilo.gov.ph/en/2nd-district",
+        "https://iloilo.gov.ph/en/node/162"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current Bucari entrance/camping charges, visiting hours, trail conditions and guide arrangements remain unverified.",
+        "Current terminal operation, road conditions, fares and the specific Leon-to-site transfer require confirmation.",
+        "The description of a cooler setting is not a weather forecast or a verified best-month recommendation."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": null,
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Limited source-backed access/planning notes; confirm current services",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 15,
+      "previousRank": 35,
+      "id": "cagsawa-ruins",
+      "name": "Cagsawa Ruins",
+      "url": "https://lakbay.online/destinations/cagsawa-ruins/",
+      "province": "Albay",
+      "municipality": "Daraga",
+      "administrativeRegion": "Bicol Region",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://www.nationalmuseum.gov.ph/our-collections/geology-and-paleontology/mayonboulder/",
+        "https://daraga.gov.ph/tourism-daraga/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current local-transfer routes, fares and the exact visitor entrance were not verified.",
+        "Current park fees, hours, temporary closures and accessible routes require confirmation from the park or Daraga tourism office.",
+        "No current Mayon alert level, danger-zone interpretation, summit route or ATV access permission is asserted."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": null,
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 16,
+      "previousRank": 36,
+      "id": "calaguas-islands",
+      "name": "Calaguas Islands",
+      "url": "https://lakbay.online/destinations/calaguas-islands/",
+      "province": "Camarines Norte",
+      "municipality": null,
+      "administrativeRegion": "Bicol Region",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 3,
+      "sourceURLs": [
+        "https://www2.naga.gov.ph/visitor/gateway-to-bicol-region/",
+        "https://www.calaguaswhitesandresort.com/about",
+        "https://www.calaguaswhitesandresort.com/travel-logistics"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Group-wide administrative boundaries and a precise public entrance coordinate were not established; do not assign the whole group to the operator's gateway town.",
+        "Current boat availability, fares, weather restrictions, landing charges and camping permissions require operator or local tourism confirmation.",
+        "No best-month, calm-sea, mobile-connectivity or electricity guarantee is supplied."
+      ],
+      "sourceResearchLimits": [
+        "The PNA Calaguas article returned 404, the national DOT beach article returned 403, and the provincial homepage had no readable body. Those were not counted as fully verified source pages."
+      ],
+      "sourceReplacement": {
+        "previousURL": "https://www.camarinesnorte.gov.ph/",
+        "reason": "The generic provincial homepage yielded no readable destination body; use the actually read Calaguas/Tinaga planning sources instead."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Limited source-backed access/planning notes; confirm current services",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 17,
+      "previousRank": 37,
+      "id": "capul-church-fortress",
+      "name": "Capul Church and Fortress",
+      "url": "https://lakbay.online/destinations/capul-church-fortress/",
+      "province": "Northern Samar",
+      "municipality": "Capul",
+      "administrativeRegion": "Eastern Visayas",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 1,
+      "sourceURLs": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-capul/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "A current public boat route, sailing timetable and onward transfer to the church were not verified from a government or operator source.",
+        "Current worship times, visitor hours, fees, restoration restrictions and interior photography rules need local confirmation.",
+        "No precise entrance coordinate is provided."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+        "reason": "Direct PIA request timed out; the NHCP registry entry was fully read and identifies this specific heritage structure."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 18,
+      "previousRank": 38,
+      "id": "capul-lighthouse",
+      "name": "Capul Lighthouse",
+      "url": "https://lakbay.online/destinations/capul-lighthouse/",
+      "province": "Northern Samar",
+      "municipality": "Capul",
+      "administrativeRegion": "Eastern Visayas",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 1,
+      "sourceURLs": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/parola-ng-capul/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current mainland crossings, local onward transport and entrance arrangements were not verified.",
+        "Tower climbing, interior access, current fees and opening hours need confirmation from the custodian or local tourism office.",
+        "No present navigational operating status, exact entrance coordinate or safe-weather guarantee is asserted."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": {
+        "previousURL": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+        "reason": "Direct PIA request timed out; the NHCP registry entry was fully read and identifies this specific heritage structure."
+      },
+      "photoStatus": "Public-domain archival image, explicitly labelled",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 19,
+      "previousRank": 39,
+      "id": "caramoan-islands",
+      "name": "Caramoan Islands",
+      "url": "https://lakbay.online/destinations/caramoan-islands/",
+      "province": "Camarines Sur",
+      "municipality": null,
+      "administrativeRegion": "Bicol Region",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 3,
+      "sourceURLs": [
+        "https://www2.naga.gov.ph/visitor/gateway-to-bicol-region/",
+        "https://www.tugawecoveresort.com/en/aboutus",
+        "https://www.tugawecoveresort.com/en/location"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "Current intercity public transport, public boat departures, fares and journey durations were not verified.",
+        "Island-specific landing permissions, environmental charges, tide windows, grotto access and seasonal restrictions require local confirmation.",
+        "No single precise coordinate is assigned to the whole destination group."
+      ],
+      "sourceResearchLimits": [
+        "The refreshed philippines.travel guide was read but excluded as primary evidence because its footer describes a compilation including forums/communities; its broad price and schedule assertions were not reused."
+      ],
+      "sourceReplacement": {
+        "previousURL": "https://www.camarinessur.gov.ph/about/quick-facts",
+        "reason": "A general provincial quick-facts URL is less specific than the read Naga tourism Caramoan entry and resort access evidence."
+      },
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Limited source-backed access/planning notes; confirm current services",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    },
+    {
+      "batchRank": 20,
+      "previousRank": 40,
+      "id": "casa-manila",
+      "name": "Casa Manila Museum",
+      "url": "https://lakbay.online/destinations/casa-manila/",
+      "province": "Metro Manila",
+      "municipality": "City of Manila",
+      "administrativeRegion": "National Capital Region",
+      "priorityScore": 25,
+      "sourceStatus": "Primary sources read; live operating availability is not guaranteed",
+      "sourceCount": 2,
+      "sourceURLs": [
+        "https://intramuros.gov.ph/cmm/",
+        "https://intramuros.gov.ph/hours/"
+      ],
+      "verificationDates": [
+        "2026-11-05"
+      ],
+      "status": "ready",
+      "indexingApproval": true,
+      "blockingIssues": [],
+      "remainingFacts": [
+        "A current public-transport route and fare to the museum were not verified.",
+        "Current accessibility arrangements, holiday exceptions, group bookings and interior photography rules require museum confirmation.",
+        "No district-wide admission ticket or operating schedule is inferred."
+      ],
+      "sourceResearchLimits": [],
+      "sourceReplacement": null,
+      "photoStatus": "Existing licensed destination photograph; descriptive alt text added",
+      "transportStatus": "Not newly verified; existing editorial guidance retained",
+      "metadataAction": "Existing unique title, description and canonical retained"
+    }
+  ]
+}

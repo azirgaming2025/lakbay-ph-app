@@ -1,0 +1,37 @@
+{
+  "checkedAt": "2026-11-21T14:21:04.159Z",
+  "url": "https://lakbay.online/editorial-enrichment.js",
+  "responses": [
+    {
+      "encoding": "identity",
+      "status": 200,
+      "bytes": 496000,
+      "hash": "88e92c456bf533a8dc761c815ac74d0cf466dc89c4df5d0b149eec7e350911d5",
+      "modified": "Thu, 19 Nov 2026 08:43:21 GMT",
+      "encodingReceived": null,
+      "age": null,
+      "cache": "MISS"
+    },
+    {
+      "encoding": "gzip",
+      "status": 200,
+      "bytes": 496000,
+      "hash": "88e92c456bf533a8dc761c815ac74d0cf466dc89c4df5d0b149eec7e350911d5",
+      "modified": "Thu, 19 Nov 2026 08:43:21 GMT",
+      "encodingReceived": "gzip",
+      "age": null,
+      "cache": "MISS"
+    },
+    {
+      "encoding": "br",
+      "status": 200,
+      "bytes": 496000,
+      "hash": "88e92c456bf533a8dc761c815ac74d0cf466dc89c4df5d0b149eec7e350911d5",
+      "modified": "Thu, 19 Nov 2026 08:43:21 GMT",
+      "encodingReceived": "br",
+      "age": null,
+      "cache": "MISS"
+    }
+  ],
+  "scope": "Read-only diagnosis of a non-deployed control file; first mismatch observed before archive extraction."
+}

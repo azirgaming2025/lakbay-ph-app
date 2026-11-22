@@ -1,0 +1,153 @@
+[
+  {
+    "documentWidth": 375,
+    "h1": "Kapurpurawan Rock Formation",
+    "hero": {
+      "alt": "Pale coastal rocks at Kapurpurawan Rock Formation in Burgos, Ilocos Norte",
+      "loaded": true
+    },
+    "longSection": "Make the most of a Kapurpurawan visit",
+    "map": true,
+    "paragraphs": 10,
+    "planner": "/?destination=kapurpurawan",
+    "url": "http://127.0.0.1:5096/destinations/kapurpurawan/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Tukuran Falls",
+    "hero": {
+      "alt": "Rocky cascade at Tukuran Falls in Puerto Galera, Oriental Mindoro",
+      "loaded": true
+    },
+    "longSection": "Build a workable Tukuran Falls day plan",
+    "map": true,
+    "paragraphs": 10,
+    "planner": "/?destination=tukuran-falls",
+    "url": "http://127.0.0.1:5096/destinations/tukuran-falls/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Pasonanca Natural Park",
+    "hero": {
+      "alt": "Forested landscape of Pasonanca Natural Park in the Zamboanga Peninsula",
+      "loaded": true
+    },
+    "longSection": "Understand Pasonanca before planning a forest visit",
+    "map": true,
+    "paragraphs": 10,
+    "planner": "/?destination=pasonanca-natural-park",
+    "url": "http://127.0.0.1:5096/destinations/pasonanca-natural-park/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Cantabon Cave",
+    "hero": null,
+    "longSection": "Prepare for a Cantabon Cave visit that suits your group",
+    "map": true,
+    "paragraphs": 10,
+    "planner": "/?destination=cantabon-cave",
+    "url": "http://127.0.0.1:5096/destinations/cantabon-cave/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Jawili Falls",
+    "hero": {
+      "alt": "Jawili Falls in Tangalan, Aklan",
+      "loaded": true
+    },
+    "longSection": "Plan a thoughtful Tangalan waterfall outing",
+    "map": true,
+    "paragraphs": 10,
+    "planner": "/?destination=jawili-falls",
+    "url": "http://127.0.0.1:5096/destinations/jawili-falls/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "El Nido",
+    "hero": {
+      "alt": "El Nido — El Nido Bay December 2018.jpg",
+      "loaded": true
+    },
+    "longSection": "Choose the El Nido trip you want to take",
+    "map": true,
+    "paragraphs": 11,
+    "planner": "/?destination=el-nido",
+    "url": "http://127.0.0.1:5096/destinations/el-nido/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Boracay",
+    "hero": {
+      "alt": "Boracay — Boracay White Beach.png",
+      "loaded": true
+    },
+    "longSection": "Plan Boracay beyond the beach photograph",
+    "map": true,
+    "paragraphs": 11,
+    "planner": "/?destination=boracay",
+    "url": "http://127.0.0.1:5096/destinations/boracay/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Chocolate Hills & Bohol",
+    "hero": {
+      "alt": "Chocolate Hills & Bohol — Chocolate Hills Bohol.JPG",
+      "loaded": true
+    },
+    "longSection": "Make the Chocolate Hills part of a coherent Bohol trip",
+    "map": true,
+    "paragraphs": 11,
+    "planner": "/?destination=bohol",
+    "url": "http://127.0.0.1:5096/destinations/bohol/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Vigan",
+    "hero": {
+      "alt": "Vigan — Calle Crisologo, Vigan, Ilocos Sur, Apr 2026 (2).jpg",
+      "loaded": true
+    },
+    "longSection": "Read Vigan as a living historic town",
+    "map": true,
+    "paragraphs": 11,
+    "planner": "/?destination=vigan",
+    "url": "http://127.0.0.1:5096/destinations/vigan/",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "h1": "Intramuros",
+    "hero": {
+      "alt": "Intramuros — Baluartillo de San José, Manila, Filipinas, 2023-08-26, DD 41.jpg",
+      "loaded": true
+    },
+    "longSection": "Build an Intramuros visit around individual sites",
+    "map": true,
+    "paragraphs": 11,
+    "planner": "/?destination=intramuros",
+    "url": "http://127.0.0.1:5096/destinations/intramuros/",
+    "width": 390
+  },
+  {
+    "category": "article",
+    "documentWidth": 375,
+    "h1": "Loboc River Cruise in Bohol: How to Plan Your Visit",
+    "hero": {
+      "alt": "Loboc River beside the town center in Loboc, Bohol",
+      "loaded": true
+    },
+    "longSection": "Choose a river cruise that fits your Bohol day",
+    "paragraphs": 12,
+    "relatedDestination": true,
+    "url": "http://127.0.0.1:5096/articles/loboc-river-cruise-planning.html",
+    "width": 390
+  }
+]

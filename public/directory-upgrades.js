@@ -1,0 +1,1 @@
+loadCorrections().then(drawStays);

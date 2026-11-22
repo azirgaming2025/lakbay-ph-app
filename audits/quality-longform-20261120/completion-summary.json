@@ -1,0 +1,95 @@
+{
+  "status": "Published and verified",
+  "reviewDate": "2026-11-20",
+  "verifiedAt": "2026-11-20T10:28:52.785Z",
+  "newPages": [
+    {
+      "url": "https://lakbay.online/articles/bohol-geopark-landscape-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 3,
+      "canonical": "https://lakbay.online/articles/bohol-geopark-landscape-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/national-museum-manila-three-museums-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 3,
+      "canonical": "https://lakbay.online/articles/national-museum-manila-three-museums-guide.html"
+    }
+  ],
+  "proseWordsPerArticle": 2500,
+  "figuresPerArticle": 3,
+  "primarySourcesReviewed": 9,
+  "existingArticlesRetained": 49,
+  "totalArticles": 51,
+  "sitemapURLs": 534,
+  "sitemapCategories": {
+    "destination": 284,
+    "province": 87,
+    "itinerary": 103,
+    "article": 51,
+    "other": 9
+  },
+  "priorSitemapEntriesRetained": 532,
+  "tests": {
+    "passed": 113,
+    "failed": 0
+  },
+  "internalResourcesChecked": 202,
+  "brokenLinkedResources": 0,
+  "files": [
+    "articles/bohol-geopark-landscape-guide.html",
+    "destinations/bohol/index.html",
+    "articles/national-museum-manila-three-museums-guide.html",
+    "destinations/national-museum-fine-arts/index.html",
+    "travel-guides.html",
+    "sitemap.xml"
+  ],
+  "sourceChanges": [
+    "lib/destination-articles-learning-guides.cjs",
+    "lib/destination-articles.cjs",
+    "scripts/audit-content-depth.cjs",
+    "tests/learning-guides.test.mjs",
+    "tests/quality-longform.test.mjs",
+    "tests/content-depth.test.mjs",
+    "tests/search-priority.test.mjs"
+  ],
+  "preservation": "Live parent pages and travel directory changed only by adding new article links. Prior sitemap entries retained byte-for-byte. Eight live control files unchanged. Full local output was not deployed.",
+  "browserChecks": {
+    "museum": {
+      "overflow": false,
+      "photos": [
+        {
+          "alt": "National Museum of Fine Arts building in Manila",
+          "loaded": true
+        },
+        {
+          "alt": "National Museum of Anthropology building in Manila",
+          "loaded": true
+        },
+        {
+          "alt": "National Museum of Natural History building in Manila",
+          "loaded": true
+        }
+      ],
+      "proseWords": 2500,
+      "title": "National Museum Manila Guide: Choose Among Three Museums",
+      "url": "https://lakbay.online/articles/national-museum-manila-three-museums-guide.html",
+      "width": 1920
+    },
+    "mobile": {
+      "doc": 375,
+      "reading": 343,
+      "width": 390
+    },
+    "bohol": {
+      "proseWords": 2500,
+      "photosLoaded": 3,
+      "overflow": false,
+      "tocHash": "#article-section-4"
+    }
+  },
+  "googleStatus": "Eligible new canonical URLs added to sitemap. No Search Console recrawl requests sent; indexing and rankings not asserted.",
+  "backup": "F:/LakbayHostinger/quality-longform-20261120"
+}

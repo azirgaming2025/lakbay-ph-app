@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/seoulninja/4346524488/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:45.014Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/4025/4346524488_d9059679d0.jpg",
+    "license": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+    "acquireLicensePage": "https://www.flickr.com/photos/seoulninja/4346524488",
+    "author": {
+      "@type": "Person",
+      "name": "Nick Tan",
+      "url": "https://www.flickr.com/photos/seoulninja",
+      "image": "https://live.staticflickr.com/2662/buddyicons/7862527@N02.jpg?1261674044#7862527@N02"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Nick Tan",
+      "url": "https://www.flickr.com/photos/seoulninja",
+      "image": "https://live.staticflickr.com/2662/buddyicons/7862527@N02.jpg?1261674044#7862527@N02"
+    }
+  },
+  "title": "Seance",
+  "description": "Scene from the play &quot;Tarangban&quot;, performed by the University of San Agustin Little Theater.",
+  "licenseModels": [
+    "3",
+    "3"
+  ]
+}

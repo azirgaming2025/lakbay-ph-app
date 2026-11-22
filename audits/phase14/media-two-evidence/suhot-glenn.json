@@ -1,0 +1,25 @@
+{
+  "url": "https://www.flickr.com/photos/lemon_glenn/10129375125/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:16.029Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/7380/10129375125_9ca7ed22c3_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/lemon_glenn/10129375125",
+    "author": {
+      "@type": "Person",
+      "name": "Glenn Mendoza",
+      "url": "https://www.flickr.com/photos/lemon_glenn",
+      "image": "https://live.staticflickr.com/628/buddyicons/11921307@N00.jpg?1444804059#11921307@N00"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Glenn Mendoza",
+      "url": "https://www.flickr.com/photos/lemon_glenn",
+      "image": "https://live.staticflickr.com/628/buddyicons/11921307@N00.jpg?1444804059#11921307@N00"
+    }
+  },
+  "links": []
+}

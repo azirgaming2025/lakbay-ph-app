@@ -1,0 +1,186 @@
+{
+  "status": "Published and verified",
+  "reviewDate": "2026-11-20",
+  "verifiedAt": "2026-11-20T11:12:46.755Z",
+  "newPages": [
+    {
+      "url": "https://lakbay.online/articles/intramuros-walls-gates-heritage-walk.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/intramuros-walls-gates-heritage-walk.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/batanes-ivatan-houses-landscape-travel-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/batanes-ivatan-houses-landscape-travel-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/mount-pulag-first-trek-forests-grassland-planning.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/mount-pulag-first-trek-forests-grassland-planning.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/donsol-whale-shark-responsible-encounter-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/donsol-whale-shark-responsible-encounter-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/bulusan-lake-forest-water-landscape-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/bulusan-lake-forest-water-landscape-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/apo-reef-sablayan-marine-trip-planning.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/apo-reef-sablayan-marine-trip-planning.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/las-pinas-bamboo-organ-listening-heritage-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/las-pinas-bamboo-organ-listening-heritage-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/capisaan-cave-kasibu-guided-visit-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/capisaan-cave-kasibu-guided-visit-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/pinatubo-crater-lake-capas-landscape-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/pinatubo-crater-lake-capas-landscape-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/rizal-calamba-house-museum-history-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/rizal-calamba-house-museum-history-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/molo-iloilo-church-plaza-heritage-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/molo-iloilo-church-plaza-heritage-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/bojo-river-aloguinsan-community-ecotourism-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/bojo-river-aloguinsan-community-ecotourism-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/makiling-forest-botanic-gardens-learning-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/makiling-forest-botanic-gardens-learning-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/baguio-crafts-folk-art-creative-city-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/baguio-crafts-folk-art-creative-city-guide.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/national-museum-davao-nature-textiles-art-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/national-museum-davao-nature-textiles-art-guide.html"
+    }
+  ],
+  "newArticleCount": 15,
+  "wordsPerArticle": 2500,
+  "totalNewProseWords": 37500,
+  "licensedDestinationPhotos": 15,
+  "sourceReferences": 33,
+  "previousArticlesRetained": 51,
+  "totalArticles": 66,
+  "sitemapURLCount": 549,
+  "sitemapCategories": {
+    "destination": 284,
+    "province": 87,
+    "itinerary": 103,
+    "article": 66,
+    "other": 9
+  },
+  "previousSitemapEntriesRetained": 534,
+  "tests": {
+    "passed": 118,
+    "failed": 0
+  },
+  "internalResourcesChecked": 356,
+  "brokenInternalResources": 0,
+  "desktopPagesChecked": 15,
+  "mobilePagesChecked": 15,
+  "duplicateParagraphs": 0,
+  "duplicateTitles": 0,
+  "duplicateDescriptions": 0,
+  "largestSevenWordSequenceJaccard": 0.0017974835230677051,
+  "liveFiles": [
+    "articles/intramuros-walls-gates-heritage-walk.html",
+    "destinations/intramuros/index.html",
+    "articles/batanes-ivatan-houses-landscape-travel-guide.html",
+    "destinations/batanes/index.html",
+    "articles/mount-pulag-first-trek-forests-grassland-planning.html",
+    "destinations/mount-pulag/index.html",
+    "articles/donsol-whale-shark-responsible-encounter-guide.html",
+    "destinations/donsol-whale-sharks/index.html",
+    "articles/bulusan-lake-forest-water-landscape-guide.html",
+    "destinations/bulusan-lake/index.html",
+    "articles/apo-reef-sablayan-marine-trip-planning.html",
+    "destinations/apo-reef/index.html",
+    "articles/las-pinas-bamboo-organ-listening-heritage-guide.html",
+    "destinations/las-pinas-bamboo-organ/index.html",
+    "articles/capisaan-cave-kasibu-guided-visit-guide.html",
+    "destinations/capisaan-cave-system/index.html",
+    "articles/pinatubo-crater-lake-capas-landscape-guide.html",
+    "destinations/mount-pinatubo/index.html",
+    "articles/rizal-calamba-house-museum-history-guide.html",
+    "destinations/rizal-shrine-calamba/index.html",
+    "articles/molo-iloilo-church-plaza-heritage-guide.html",
+    "destinations/molo-church/index.html",
+    "articles/bojo-river-aloguinsan-community-ecotourism-guide.html",
+    "destinations/bojo-river-aloguinsan/index.html",
+    "articles/makiling-forest-botanic-gardens-learning-guide.html",
+    "destinations/mount-makiling/index.html",
+    "articles/baguio-crafts-folk-art-creative-city-guide.html",
+    "destinations/baguio/index.html",
+    "articles/national-museum-davao-nature-textiles-art-guide.html",
+    "destinations/national-museum-davao/index.html",
+    "travel-guides.html",
+    "sitemap.xml"
+  ],
+  "existingLiveContentPreserved": "Each parent destination and travel hub changed only by addition of the new article link. Existing sitemap entries retained byte-for-byte. Eight independent live control files unchanged. No full dist deployment.",
+  "canonicalAndIndexability": "All 15 new URLs self-canonical, HTTP 200, indexable HTML with unique title/description, Article and BreadcrumbList JSON-LD. Existing robots.txt permits article crawling.",
+  "sourceLimits": "Several official full-page requests were unavailable. Recorded official search extracts and previously documented source evidence were used only for supported claims. Current prices, schedules, future activity/access status and firsthand visits are not claimed. See source-review.json for the evidence scope.",
+  "googleStatus": "New canonical URLs added to sitemap; no manual Search Console indexing requests submitted. Google indexing or rankings not verified or asserted.",
+  "archive": "lakbay_series15_20261120_110728.zip",
+  "rollbackArchive": "lakbay_series15_rollback_20261120_110728.zip",
+  "backupRoot": "F:/LakbayHostinger/seo-series15-20261120",
+  "screenshots": [
+    "live-batanes-desktop.jpg",
+    "live-davao-desktop.jpg",
+    "live-davao-mobile.jpg"
+  ]
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "id": "marinduque-national-museum",
+    "name": "National Museum of the Philippines – Marinduque",
+    "province": "Marinduque",
+    "municipality": "Boac",
+    "region": "Luzon",
+    "adminRegion": "MIMAROPA",
+    "category": "Culture & Heritage",
+    "summary": "Explore Marinduque’s shipwreck archaeology and Moryonan traditions in a former school in Boac.",
+    "description": "In Barangay Malusak, Boac, the National Museum occupies the former Escuela de Niños. The building later served as a court and municipal library before its restoration and opening as a museum in 1995.",
+    "access": "Head to Mercader Street in Barangay Malusak, Boac. From mainland Luzon, the Lucena–Balanacan ferry is one approach to Marinduque. Confirm sailings with the operator, then arrange onward road transport to Boac from Balanacan Port in Mogpog.",
+    "tip": "Pair the museum with Boac Cathedral. If visiting during Holy Week, check museum hours and ferry availability separately.",
+    "duration": "Part of a half-day in Boac",
+    "highlights": [
+      "Marinduque shipwreck archaeology",
+      "Moryonan art and devotion",
+      "The former Escuela de Niños"
+    ],
+    "editorial": {
+      "overview": "Start with the shipwreck exhibition to see how underwater archaeology tells the story of maritime trade. Then visit the Moryonan gallery for context on the masks and devotional traditions associated with Marinduque. The museum also features an exhibition on the Philippine Rise.",
+      "location": "Mercader Street, Barangay Malusak, Boac, Marinduque, MIMAROPA.",
+      "transport": "Use the museum’s Mercader Street address for the final leg to Boac town center. If arriving at Balanacan, confirm onward transport before boarding the ferry, especially if you plan to return the same day.",
+      "activities": [
+        "See the exhibitions on the Marinduque shipwrecks and the Philippine Rise.",
+        "Learn about Moryonan art and devotion before exploring Boac’s heritage center."
+      ],
+      "tips": [
+        "Check the branch listing on the official booking portal for published hours and holiday advisories.",
+        "Contact the branch before taking a school or tour group to confirm booking rules.",
+        "For a second stop in Boac, visit the cathedral and check services before touring the interior."
+      ],
+      "verificationGaps": [
+        "Holiday exceptions, ferry departure times and local transfer costs should be confirmed for the travel date."
+      ],
+      "heroAlt": "Boac National Museum facade with red awnings and a stone monument in front",
+      "heroCaption": "Historic exterior of the National Museum in Boac, photographed in 2013.",
+      "sources": [
+        {
+          "url": "https://www.nationalmuseum.gov.ph/our-museums-regional-area-and-site-museums-marinduque-romblon/",
+          "title": "National Museum of the Philippines – Marinduque",
+          "publisher": "National Museum of the Philippines",
+          "verifiedClaims": [
+            "The former Escuela de Niños became a museum in 1995 and reopened after renovations in 2019.",
+            "The museum lists permanent exhibitions on Marinduque shipwrecks, Moryonan art and devotion, and the Philippine Rise."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        },
+        {
+          "url": "https://reservation.nationalmuseum.gov.ph/reservation/book/region-museum",
+          "title": "PAMANA regional museum visitor information",
+          "publisher": "National Museum of the Philippines",
+          "verifiedClaims": [
+            "The branch is on Mercader Street in Barangay Malusak, Boac."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        },
+        {
+          "url": "https://marina.gov.ph/wp-content/uploads/2025/01/Copy-of-Philippine-Nautical-Highway-Matrix-as-of-December-2024-final-version.pdf",
+          "title": "Philippine Nautical Highway route matrix",
+          "publisher": "Maritime Industry Authority",
+          "verifiedClaims": [
+            "The nautical highway includes the Lucena, Quezon–Balanacan, Marinduque ferry route."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        },
+        {
+          "url": "https://marinduque.gov.ph/municipal/",
+          "title": "Municipal profile of Boac",
+          "publisher": "Provincial Government of Marinduque",
+          "verifiedClaims": [
+            "Boac is connected by road to Mogpog and is home to Boac Cathedral."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        }
+      ]
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/marinduque-national-museum.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Museum_Branch_of_Boac,_Marinduque.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Museum_Branch_of_Boac,_Marinduque.jpg",
+      "title": "National Museum Branch of Boac, Marinduque.jpg",
+      "author": "Joelaldor",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "retrieved": "2026-11-15",
+      "rightsProof": "The Commons file page identifies Joelaldor as the creator, records this as own work and provides a CC BY-SA 4.0 license.",
+      "visualReview": "Inspected the downloaded original’s preview. It shows the Boac museum exterior identified by the Commons file description, with red awnings and a stone monument in front."
+    }
+  }
+]

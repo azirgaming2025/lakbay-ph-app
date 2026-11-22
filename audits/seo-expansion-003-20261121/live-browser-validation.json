@@ -1,0 +1,55 @@
+{
+  "checkedOn": "2026-11-22",
+  "environment": "Production lakbay.online",
+  "checks": [
+    {
+      "canonical": "https://lakbay.online/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "credit": "The basilica’s main façade, photographed on 5 July 2024; exterior photograph, not a museum or chapel interior · LMP 2001 · CC BY-SA 4.0 · Cropped to fit.",
+      "h1": "Santo Niño Cebu: Basilica, Museum and Pilgrimage Guide",
+      "images": [
+        {
+          "alt": "Main façade of Basilica Minore del Santo Niño in Cebu City",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "width": 1920
+    },
+    {
+      "images": [
+        {
+          "alt": "Main façade of Basilica Minore del Santo Niño in Cebu City",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/santo-nino-cebu-basilica-pilgrimage-museum-markers-guide.html",
+      "width": 390
+    },
+    {
+      "canonical": "https://lakbay.online/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "credit": "Mount Samat’s colonnade and forecourt; this photograph does not document the museum interior or current cross access · Maningsambale · CC BY-SA 4.0 · Cropped to fit.",
+      "images": [
+        {
+          "alt": "Colonnade and open forecourt at Mount Samat National Shrine in Bataan",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "width": 390
+    },
+    {
+      "images": [
+        {
+          "alt": "Colonnade and open forecourt at Mount Samat National Shrine in Bataan",
+          "loaded": true
+        }
+      ],
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/mount-samat-bataan-memorial-colonnade-museum-guide.html",
+      "width": 1920
+    }
+  ]
+}

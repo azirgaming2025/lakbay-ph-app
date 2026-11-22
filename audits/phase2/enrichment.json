@@ -1,0 +1,1078 @@
+{
+  "generated": "2026-11-06T06:09:06.931Z",
+  "batchSize": 20,
+  "records": {
+    "batad": {
+      "id": "batad",
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/722/",
+          "title": "Rice Terraces of the Philippine Cordilleras",
+          "publisher": "UNESCO World Heritage Centre",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary-source page read",
+          "verifiedClaims": [
+            "Batad is an inscribed terrace cluster in the municipality of Banaue.",
+            "Its terraces form a semicircular amphitheatre around a village.",
+            "The terraces are a living Ifugao agricultural landscape; individual terraces are privately owned."
+          ]
+        }
+      ],
+      "overview": "Batad is one of the five terrace clusters included in the Rice Terraces of the Philippine Cordilleras World Heritage property. Its curved terraces surround a village in an amphitheatre-like setting. This is a working Ifugao agricultural landscape, rather than an ornamental park: the fields, community and watershed are connected.",
+      "location": "Batad terrace cluster, municipality of Banaue, Ifugao. Batad is a specific cluster; a general Banaue viewpoint or town-centre map pin is not an accurate substitute.",
+      "municipality": "Banaue",
+      "transport": null,
+      "activities": [
+        "View the semicircular terrace landscape.",
+        "Learn about the relationship between Ifugao farming, community cooperation and watershed management with locally arranged interpretation."
+      ],
+      "tips": [
+        "Editorial planning advice: ask permission before entering working terraces or photographing private domestic spaces; a World Heritage listing does not make privately owned fields unrestricted public paths."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "No current road-transfer service, walking-route condition or public-transport timetable was verified.",
+        "Entrance/environmental charges, guide requirements and visiting hours need local confirmation.",
+        "No replacement entrance coordinates have been verified; keep the mismatched Banaue reference pin withheld.",
+        "No planting/harvest calendar or site-specific best month was verified."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": true
+    },
+    "puerto-princesa": {
+      "id": "puerto-princesa",
+      "sources": [
+        {
+          "url": "https://citytourism.puertoprincesa.ph/",
+          "title": "City Tourism of Puerto Princesa",
+          "publisher": "Puerto Princesa City Tourism",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary-source page read",
+          "verifiedClaims": [
+            "City tourism distinguishes inner-city attractions from community-based excursions.",
+            "The city tourism page lists Puerto Princesa Baywalk, Iwahig Firefly Watching and Buenavista Viewdeck."
+          ]
+        },
+        {
+          "url": "https://whc.unesco.org/en/list/652/",
+          "title": "Puerto-Princesa Subterranean River National Park",
+          "publisher": "UNESCO World Heritage Centre",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary-source page read",
+          "verifiedClaims": [
+            "The World Heritage property is the national park, not all of Puerto Princesa City.",
+            "The park has limestone karst, an underground river emerging into the sea, forests and a mountain-to-sea ecosystem."
+          ]
+        },
+        {
+          "url": "https://undergroundriver.puertoprincesa.ph/notice-to-the-public/notice-to-the-public/",
+          "title": "Notice to the Public",
+          "publisher": "Puerto Princesa Underground River / City Government",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Primary park notice read; dated 2026-01-09. User comments were excluded.",
+          "verifiedClaims": [
+            "A Visitor Entry Permit must be secured before proceeding to the park.",
+            "Arriving at the park or staying overnight in Sabang does not guarantee a permit.",
+            "The published park notice lists tours from 08:00 to 16:00.",
+            "Visitors must not feed or tease wild macaques."
+          ]
+        }
+      ],
+      "overview": "Puerto Princesa offers a city base as well as separate nature excursions. The city tourism office lists the Baywalk alongside community-based experiences such as Iwahig Firefly Watching and the Buenavista Viewdeck. The UNESCO listing belongs specifically to Puerto-Princesa Subterranean River National Park, whose protected landscape combines forest, limestone karst and an underground river flowing to the sea.",
+      "location": "Puerto Princesa City, Palawan travel area. The city guide covers more than the subterranean-river park; the park's reference location must not be presented as the city-centre pin.",
+      "transport": null,
+      "activities": [
+        "Include the Puerto Princesa Baywalk as an inner-city stop.",
+        "Consider the community-based Iwahig firefly experience or Buenavista Viewdeck separately from the underground-river excursion.",
+        "Plan a permitted underground-river visit if that park is part of the itinerary."
+      ],
+      "tips": [
+        "Editorial planning advice: secure the park's Visitor Entry Permit before travelling there; do not treat a Sabang hotel booking as an admission guarantee.",
+        "For the park excursion, follow the published instruction not to feed or tease macaques."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": {
+        "text": "The park's public notice lists underground-river tours from 08:00 to 16:00. This applies to that excursion, not to every Puerto Princesa attraction.",
+        "sourceURL": "https://undergroundriver.puertoprincesa.ph/notice-to-the-public/notice-to-the-public/",
+        "checkedDate": "2026-11-05",
+        "caveat": "Published notice checked; reconfirm the booked tour slot, operating conditions and any closure directly with the park."
+      },
+      "verificationGaps": [
+        "Current airport-to-city and city-to-Sabang transport services, fares and timetables were not independently verified.",
+        "Current permit/admission amounts and individual city-attraction hours need confirmation.",
+        "No precise city-centre or park-entrance replacement coordinates were verified."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": true
+    },
+    "el-nido": {
+      "id": "el-nido",
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/press-release/el-nido-among-bbcs-top-recommended-beach-escapes-in-the-world/",
+          "title": "El Nido among BBC’s top-recommended beach escapes in the world",
+          "publisher": "Department of Tourism via Philippine Information Agency",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary DOT press release read; published 2026-04-01",
+          "verifiedClaims": [
+            "El Nido's attractions include beaches, lagoons and limestone island scenery in Bacuit Bay.",
+            "The release identifies Las Cabanas, Lio and Corong Corong as mainland beach alternatives."
+          ]
+        },
+        {
+          "url": "https://www.tourismphilippines.com.au/where/palawan",
+          "title": "Palawan",
+          "publisher": "Philippine Department of Tourism Australia & New Zealand",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full official DOT regional page read; airline/frequency assertions omitted because they can become stale",
+          "verifiedClaims": [
+            "The guide names Lio Airport as El Nido's direct air gateway.",
+            "Big Lagoon is on Miniloc Island and the guide describes kayak exploration."
+          ]
+        }
+      ],
+      "overview": "El Nido brings together Bacuit Bay's limestone islands and lagoons with beaches on mainland Palawan. The Department of Tourism's 2026 destination coverage names Las Cabanas, Lio and Corong Corong as mainland beach choices. These are useful alternatives to treating every day as a boat excursion.",
+      "location": "El Nido, Palawan; distinguish mainland beach stops from the offshore Bacuit Bay excursions.",
+      "transport": "The official DOT Palawan guide identifies Lio Airport as the direct air gateway for El Nido. Check current flight availability and the onward transfer with your carrier or accommodation.",
+      "activities": [
+        "Explore Bacuit Bay's island-and-lagoon scenery with a locally arranged excursion.",
+        "Consider Big Lagoon on Miniloc Island for kayaking where currently permitted.",
+        "Compare mainland stops at Lio, Corong Corong or Las Cabanas with an offshore excursion."
+      ],
+      "tips": [
+        "Editorial planning advice: ask which named lagoon and mainland beach are included in your itinerary; do not assume every El Nido tour visits the same places."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current environmental fees, lagoon permits/quotas, tour bundles and opening hours were not verified.",
+        "No current public-transfer timetable, carrier frequency or journey-duration promise is supplied.",
+        "The municipal tourism PDF returned 403 and was not treated as a fully verified source."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "coron": {
+      "id": "coron",
+      "sources": [
+        {
+          "url": "https://www.tourismphilippines.com.au/where/palawan",
+          "title": "Palawan — Coron gateway and Kayangan Lake",
+          "publisher": "Philippine Department of Tourism Australia & New Zealand",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full official DOT regional page read; flight frequency and superlatives omitted",
+          "verifiedClaims": [
+            "Coron is a separate island group from mainland Palawan.",
+            "The air gateway is Francisco B. Reyes / Busuanga Airport.",
+            "The guide distinguishes the well-known viewpoint toward the sea from Kayangan Lake itself."
+          ]
+        }
+      ],
+      "overview": "Coron is an island destination separate from mainland Palawan. Kayangan Lake is one of its landmark excursions; the often-photographed elevated view on the way to it looks toward the sea rather than across the lake itself. Lake excursions and specialist dive trips are different experiences, so choose an itinerary that fits your interests and ability.",
+      "location": "Coron travel area, Palawan. The Busuanga airport gateway is not a lake or attraction-entrance pin.",
+      "transport": "The DOT guide identifies Francisco B. Reyes Airport, also called Busuanga Airport, as the air gateway. Confirm your ground transfer and any subsequent boat excursion separately.",
+      "activities": [
+        "Plan a Kayangan Lake excursion.",
+        "Discuss suitable lake, island or dive excursions with the relevant operator rather than treating them as one interchangeable tour."
+      ],
+      "tips": [
+        "Editorial planning advice: ask whether your booking covers a lake visit or a dive itinerary, and describe your swimming/diving experience before choosing activities."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Lake admission, opening hours, boat rates and current schedules need operator confirmation.",
+        "Direct access to the national DOT Coron page was restricted; no live operating-status claims are based on it.",
+        "No precise replacement coordinates or current road/boat travel-time promise is supplied."
+      ],
+      "corroboratingSources": [
+        {
+          "url": "https://www.tourism.gov.ph/destination/mimaropa/coron/",
+          "title": "Coron — Adventures Above and Below the Surface",
+          "publisher": "Philippine Department of Tourism",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Official search-index text read; direct fetch returned 403. Corroborating source, not evidence of present operating conditions.",
+          "verifiedClaims": [
+            "DOT lists Kayangan Lake, Barracuda Lake, shipwreck diving and Maquinit Hot Spring among Coron attractions."
+          ]
+        }
+      ],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "boracay": {
+      "id": "boracay",
+      "sources": [
+        {
+          "url": "https://www.tourismphilippines.com.au/where/boracay",
+          "title": "Boracay",
+          "publisher": "Philippine Department of Tourism Australia & New Zealand",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full official DOT regional page read; historical fares and transfer durations deliberately omitted",
+          "verifiedClaims": [
+            "The guide distinguishes Caticlan Airport from Kalibo Airport.",
+            "Both access descriptions continue to Caticlan Jetty Port, then a boat crossing and onward island transfer.",
+            "The guide describes December–May as the dry-season travel period.",
+            "White-sand beach visits and activities such as kayaking and snorkelling are featured."
+          ]
+        },
+        {
+          "url": "https://rsso06.psa.gov.ph/content/psa-aklan-brings-national-id-services-boracay",
+          "title": "PSA Aklan brings National ID services to Boracay",
+          "publisher": "Philippine Statistics Authority Aklan",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary-source page read; release dated 2025-12-19, reference PR2025-042",
+          "verifiedClaims": [
+            "Boracay is in Malay, Aklan."
+          ]
+        }
+      ],
+      "overview": "Boracay's beach visit begins with a mainland-to-island transfer, rather than ending when the plane lands. The official tourism guide distinguishes the Caticlan and Kalibo airport approaches and describes the island's beach activities, including kayaking and snorkelling. Its white-sand shoreline can be the focus of a simple beach stay without requiring a different paid activity every day.",
+      "location": "Boracay Island, Malay, Aklan. Keep the island separate from the mainland airport and jetty transfer points.",
+      "municipality": "Malay",
+      "transport": "From either Caticlan Airport or Kalibo Airport, the DOT guide describes continuing by land to Caticlan Jetty Port, crossing by boat to Boracay and then transferring onward on the island. The airport choice therefore changes the mainland leg; confirm the operating arrival jetty and your booked transfers.",
+      "activities": [
+        "Spend time on the island's white-sand beach.",
+        "Consider a locally operated kayaking or snorkelling activity where conditions and rules allow."
+      ],
+      "tips": [
+        "Editorial planning advice: compare airport-to-jetty, boat and island-to-accommodation legs when checking a transfer package, rather than comparing only the airfare."
+      ],
+      "season": {
+        "text": "The official DOT regional guide describes December–May as Boracay's dry-season travel period. This is seasonal guidance, not a guarantee of calm seas or safe swimming on a particular date.",
+        "sourceURL": "https://www.tourismphilippines.com.au/where/boracay",
+        "checkedDate": "2026-11-05"
+      },
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current terminal/environmental fees, boat fares, transfer timetables and beach-activity prices were not verified.",
+        "Arrival-port arrangements and sea conditions must be checked for the travel date.",
+        "The Aklan locality page was readable through official indexed text but its direct request was restricted."
+      ],
+      "corroboratingSources": [
+        {
+          "url": "https://aklan.gov.ph/tourism/malay/",
+          "title": "Malay, Our Home… Your Destination",
+          "publisher": "Provincial Government of Aklan",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Official search-index text read; direct fetch returned 403. Stable locality facts only.",
+          "verifiedClaims": [
+            "Boracay is listed under Malay and comprises Balabag, Manoc-Manoc and Yapak."
+          ]
+        }
+      ],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "siargao": {
+      "id": "siargao",
+      "sources": [
+        {
+          "url": "https://www.tourismphilippines.com.au/where/siargao",
+          "title": "Siargao",
+          "publisher": "Philippine Department of Tourism Australia & New Zealand",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full official DOT regional page read; airline lists and flight frequencies deliberately omitted",
+          "verifiedClaims": [
+            "Sayak Airport is in Del Carmen.",
+            "Cloud 9 is associated with General Luna; Sugba Lagoon is in Del Carmen.",
+            "Magpupungko's pools in Pilar are revealed at low tide.",
+            "The guide separates non-surfing dry-season guidance from its surfing-season guidance."
+          ]
+        }
+      ],
+      "overview": "Siargao visitors can plan around three distinct areas: General Luna for Cloud 9, Del Carmen for Sugba Lagoon, and Pilar for Magpupungko’s tidal pools. Choose a base before arranging excursions across the island.",
+      "location": "Siargao Island, Surigao del Norte. General Luna, Del Carmen and Pilar are separate localities; General Luna should not be assigned as the municipality for the whole island.",
+      "transport": "Sayak Airport is located in Del Carmen, according to the official DOT guide. Confirm an onward transfer to the municipality where you are staying; current carriers, fares and airport-transfer timetables have not been verified.",
+      "activities": [
+        "Arrange a surf activity appropriate to your ability around General Luna.",
+        "Consider a Sugba Lagoon excursion in Del Carmen.",
+        "Check local tide and access guidance before planning Magpupungko's tidal pools in Pilar."
+      ],
+      "tips": [
+        "Editorial planning advice: check the low-tide access window for Magpupungko locally and avoid treating a tide-dependent attraction as an anytime swimming stop."
+      ],
+      "season": {
+        "text": "The DOT guide gives March–September for its non-surfing dry-season guidance and July–November for surfing. These are broad planning periods, not a weather forecast or a promise that a surf break is suitable for beginners.",
+        "sourceURL": "https://www.tourismphilippines.com.au/where/siargao",
+        "checkedDate": "2026-11-05"
+      },
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current lagoon/pool admission charges, opening hours, surf lessons and boat schedules were not verified.",
+        "The precise safe pool-access window and surf conditions require local advice for the date.",
+        "An island-wide destination should not receive one municipality value based on a single attraction."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "bohol": {
+      "id": "bohol",
+      "sources": [
+        {
+          "url": "https://tourism.bohol.gov.ph/visitbohol-carmen/",
+          "title": "Carmen — Behold Bohol",
+          "publisher": "Bohol Provincial Tourism Office",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full provincial tourism page read",
+          "verifiedClaims": [
+            "Carmen is an interior town near the centre of Bohol.",
+            "The Chocolate Hills are described as a limestone/cone-karst landscape.",
+            "The provincial guide lists visiting the Chocolate Hills among Carmen's activities."
+          ]
+        },
+        {
+          "url": "https://whc.unesco.org/en/tentativelists/5024/",
+          "title": "Chocolate Hills Natural Monument — Tentative List",
+          "publisher": "UNESCO World Heritage Centre; submitted by Philippine DENR",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary Tentative List entry read; not mistaken for World Heritage inscription",
+          "verifiedClaims": [
+            "The entry locates the hills across Carmen, Batuan and Sagbayan.",
+            "Grass-covered hills become brown in dry conditions.",
+            "The entry is on UNESCO's Tentative List, not proof of World Heritage inscription."
+          ]
+        },
+        {
+          "url": "https://www.tourismphilippines.com.au/where/bohol",
+          "title": "Bohol",
+          "publisher": "Philippine Department of Tourism Australia & New Zealand",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full official DOT regional page read; flight/ferry frequencies and fares omitted",
+          "verifiedClaims": [
+            "Bohol-Panglao International Airport replaced the old Tagbilaran airport.",
+            "The guide includes a sea approach through Tagbilaran Port.",
+            "The Chocolate Hills Complex has a viewing deck.",
+            "The guide describes December–May as a dry-season planning period."
+          ]
+        }
+      ],
+      "overview": "The Chocolate Hills are a limestone landscape spread across Carmen, Batuan and Sagbayan, rather than one isolated hill or a single entrance point. The provincial tourism guide identifies Carmen as an interior-town base for seeing them. Their familiar brown appearance depends on dry grass; greener hills are part of the same landscape during wetter conditions.",
+      "location": "Bohol island province; the Chocolate Hills component spans Carmen, Batuan and Sagbayan. This combined Bohol destination should not be assigned one municipality for the entire province.",
+      "transport": "Use Bohol-Panglao International Airport for the air gateway, or confirm a sea arrival through Tagbilaran Port. The hills are an inland excursion, so arrange the onward land leg separately rather than treating the airport as the attraction entrance.",
+      "activities": [
+        "View the cone-karst landscape from the Chocolate Hills Complex's viewing deck.",
+        "Explore the Carmen component while distinguishing it from the wider Bohol island itinerary."
+      ],
+      "tips": [
+        "Editorial planning advice: choose the actual viewing site before arranging a transfer; the name Chocolate Hills covers a landscape across multiple towns.",
+        "Do not describe the Chocolate Hills Tentative List entry as a World Heritage inscription."
+      ],
+      "season": {
+        "text": "The official DOT regional guide describes December–May as Bohol's dry-season travel period; the hills' grass tends to brown in dry conditions. Colour and weather on a particular date are not guaranteed.",
+        "sourceURL": "https://www.tourismphilippines.com.au/where/bohol",
+        "checkedDate": "2026-11-05"
+      },
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current viewing-site fees, hours and inland public-transport schedules were not verified.",
+        "No exact viewing-deck entrance coordinates are supplied.",
+        "Seasonal colour is not an assurance that the hills will look brown on a booked date."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "vigan": {
+      "id": "vigan",
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/502/",
+          "title": "Historic City of Vigan",
+          "publisher": "UNESCO World Heritage Centre",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Ilocos Sur location; World Heritage inscription in 1999",
+            "Historic street grid, Plaza Salcedo and Plaza Burgos",
+            "Architecture combines Philippine, Chinese and European influences"
+          ]
+        }
+      ],
+      "overview": "Vigan's heritage value extends beyond a single photogenic street: UNESCO recognizes the historic town's street grid, plazas and buildings as a connected urban landscape. Houses and public buildings show the interaction of Philippine, Chinese and European traditions, making architectural details part of the visit rather than just a backdrop.",
+      "location": "Vigan City is in Ilocos Sur on northwestern Luzon. The UNESCO property is the historic core, not every attraction or business across the wider city.",
+      "transport": null,
+      "activities": [
+        "Explore the street grid connecting Plaza Salcedo and Plaza Burgos.",
+        "Look for the historic houses' capiz-window panels and mixed architectural influences."
+      ],
+      "tips": [
+        "Editorial planning advice: use the two plazas to organize a heritage walk, and check access separately before entering any building; heritage status does not establish visitor opening hours."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current intercity transport routes and fares have not been checked.",
+        "Individual museum access, fees, restoration-related closures and opening hours require operator confirmation.",
+        "No destination-specific best season was verified."
+      ],
+      "municipality": "Vigan City",
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "intramuros": {
+      "id": "intramuros",
+      "sources": [
+        {
+          "url": "https://intramuros.gov.ph/faq/",
+          "title": "Frequently Asked Questions",
+          "publisher": "Intramuros Administration",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Intramuros is the historic walled district in Manila",
+            "Fort Santiago, Casa Manila, Baluarte de San Diego and museums are separate attractions",
+            "Accredited guides may be booked at the Fort Santiago booth"
+          ]
+        },
+        {
+          "url": "https://intramuros.gov.ph/hours/",
+          "title": "Intramuros Sites Operating Hours and Fees",
+          "publisher": "Intramuros Administration",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Fort Santiago regular admission PHP75, discounted admission PHP50",
+            "Fort Santiago weekday/weekend opening and last-entry distinctions",
+            "Casa Manila is closed Monday and opens Tuesday-Sunday"
+          ]
+        }
+      ],
+      "overview": "Intramuros is a district of Manila containing several separately managed heritage attractions, rather than a single museum with one ticket. Fort Santiago, Casa Manila, Baluarte de San Diego and the Intramuros museums provide different ways to explore the walled city's history; Manila Cathedral and San Agustin Church are also inside the district.",
+      "location": "Intramuros is in the City of Manila, Metro Manila. Visitor information is available inside Fort Santiago, at Centro de Turismo and at Luna Gap.",
+      "transport": null,
+      "activities": [
+        "Visit Fort Santiago and the district's museums as separate stops.",
+        "Arrange interpretation with an accredited guide through the Fort Santiago guide booth."
+      ],
+      "tips": [
+        "Editorial planning advice: choose the individual sites first, then check each last-entry time. Do not apply Fort Santiago's ticket price or late opening to the whole district."
+      ],
+      "season": null,
+      "fees": {
+        "text": "The Intramuros Administration lists Fort Santiago admission at PHP75 regular and PHP50 for students, senior citizens and PWDs. This is a Fort Santiago rate, not an all-Intramuros pass.",
+        "sourceURL": "https://intramuros.gov.ph/hours/",
+        "checkedDate": "2026-11-05",
+        "caveat": "Published rates may change; confirm current eligibility and payment details before visiting."
+      },
+      "hours": {
+        "text": "Fort Santiago is listed as 8am-10pm Monday-Friday (ordinary last entry 8pm) and 6am-10pm Saturday-Sunday (ordinary last entry 8:30pm). Casa Manila is closed Monday and listed as 9am-6pm Tuesday-Sunday, with last entry 5pm.",
+        "sourceURL": "https://intramuros.gov.ph/hours/",
+        "checkedDate": "2026-11-05",
+        "caveat": "These are individual-site schedules; later Fort Santiago entry may be restricted to certain bookings. Recheck the official page for changes."
+      },
+      "verificationGaps": [
+        "Public-transport access routes and fares were not verified in this research.",
+        "Other site fees and special-event closures should be checked individually.",
+        "No destination-specific best season was verified."
+      ],
+      "municipality": "City of Manila",
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "sagada": {
+      "id": "sagada",
+      "sources": [
+        {
+          "url": "https://tourism.sagada.gov.ph/",
+          "title": "Sagada Tourism: Official Municipal Tourism Office",
+          "publisher": "Municipal Local Government Unit of Sagada",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Mountain-town setting",
+            "Official guide/provider directories",
+            "Daylight driving and limited town parking advice"
+          ]
+        },
+        {
+          "url": "https://tourism.sagada.gov.ph/getting-here/",
+          "title": "Getting to Sagada",
+          "publisher": "Sagada Tourism Office",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Sagada is reached by land",
+            "Official guidance identifies Cubao-Sagada buses and the Baguio-Halsema approach",
+            "Mountain roads involve winding terrain and weather-dependent conditions"
+          ]
+        }
+      ],
+      "overview": "Sagada is a mountain-town destination whose access needs as much planning as its excursions. The municipal tourism office provides accredited-provider contacts and separate guidance for commuting and driving, so a trip can be organized around confirmed local services rather than assuming every trail or activity is open.",
+      "location": "Sagada is a municipality in Mountain Province in the Cordillera Administrative Region. This guide concerns the town and its local excursions, not all attractions across the Cordillera.",
+      "transport": "The municipal tourism office identifies a direct Cubao-to-Sagada bus option and a route through Baguio along Halsema Highway. Drivers can also approach via the Nueva Vizcaya-Ifugao-Mountain Province road. Confirm the chosen operator's current service and road conditions; no departure schedule or travel duration is guaranteed here.",
+      "activities": [
+        "Consult the official accredited-guide directory to arrange local excursions.",
+        "Use the municipal tourism office's destination and provider information to select activities appropriate to current access."
+      ],
+      "tips": [
+        "Editorial planning advice based on municipal guidance: plan mountain driving for daylight, check the vehicle's brakes and tires, and ask your accommodation about parking before departure."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current registration charges, excursion fees, cave/trail opening status and guide availability remain unverified.",
+        "Operator timetables must be checked directly.",
+        "Road warnings are not a forecast or proof that a particular road is currently open."
+      ],
+      "municipality": "Sagada",
+      "adminRegion": "Cordillera Administrative Region",
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "batanes": {
+      "id": "batanes",
+      "sources": [
+        {
+          "url": "https://www.untourism.int/observatories/batanes",
+          "title": "Batanes Tourism and Hospitality Monitoring Center",
+          "publisher": "UN Tourism",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Northernmost Philippine province; Basco is the capital",
+            "Ivatan cultural landscape and wind-responsive stone-house architecture"
+          ]
+        },
+        {
+          "url": "https://www.region2fun.ph/official/batanes-2/",
+          "title": "Batanes",
+          "publisher": "Department of Tourism Region II",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Batan Island includes Basco, Mahatao, Ivana and Uyugan",
+            "Sabtang access from Ivana by falowa boat",
+            "Naidi Hills, Valugan Bay and traditional stone architecture"
+          ]
+        },
+        {
+          "url": "https://visitors.breathtakingbatanes.com/",
+          "title": "Official Batanes visitor-registration platform relocation notice",
+          "publisher": "Provincial Government of Batanes, Provincial Heritage and Tourism Office",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Official visitor registration has moved to bookings.breathtakingbatanes.com"
+          ]
+        }
+      ],
+      "overview": "Batanes is an island province and an Ivatan cultural landscape, not a single-island resort destination. Basco is the provincial capital, while traditional stone houses and cogon roofs illustrate how local architecture responds to wind and monsoon conditions. A Batan Island itinerary and a Sabtang excursion therefore involve different places and travel arrangements.",
+      "location": "Batanes belongs to Cagayan Valley. Batan Island contains Basco, Mahatao, Ivana and Uyugan; the province-wide page should not be assigned to Basco alone.",
+      "transport": "The DOT Region II guide identifies Ivana's seaport on Batan Island as a departure point for falowa boats to Sabtang. Treat an inter-island visit as a separate transfer, and confirm current sailings and conditions locally. Current flight routes and schedules were not verified in this research.",
+      "activities": [
+        "Explore Batan Island's Naidi Hills and Valugan Bay.",
+        "Learn about Ivatan stone-house architecture and organize any Sabtang excursion separately."
+      ],
+      "tips": [
+        "Editorial planning advice: follow the provincial tourism office's link to its current booking/registration portal before relying on an older saved registration link; leave flexibility around inter-island arrangements."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current registration fee and requirements were not confirmed from the new portal.",
+        "Flight services, boat departures, fares and site-specific access must be reconfirmed.",
+        "No province-wide attraction schedule or site-specific best season was verified."
+      ],
+      "adminRegion": "Cagayan Valley",
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "mayon": {
+      "id": "mayon",
+      "sources": [
+        {
+          "url": "https://hazardhunter.georisk.gov.ph/monitoring/volcano",
+          "title": "Volcano Alert Status",
+          "publisher": "DOST-PHIVOLCS / GeoRiskPH",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Official monitoring page publishes Mayon alert status and links to bulletins",
+            "Volcanic restrictions require current official checks; no alert number copied into evergreen page"
+          ]
+        },
+        {
+          "url": "https://legazpi.gov.ph/travel-2/",
+          "title": "Travel",
+          "publisher": "City Government of Legazpi",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Sawangan Park is on Legazpi Boulevard in Barangay Dap-Dap",
+            "Legazpi Boulevard and Embarcadero are city tourism stops in Albay"
+          ]
+        }
+      ],
+      "overview": "This page combines Mayon sightseeing with a Legazpi city visit; it is not a permit or route guide for entering the volcano. Legazpi's official tourism listings include Sawangan Park and the boulevard area, giving visitors city-based options to consider while checking the current PHIVOLCS bulletin and local access instructions.",
+      "location": "The city portion of this guide is Legazpi City, Albay. Mayon sightseeing spans a wider area, so a city-center map point must not be treated as the volcano's entrance or an approved viewing location.",
+      "transport": null,
+      "activities": [
+        "Consider the Legazpi Boulevard/Sawangan Park area for a city visit, subject to current local instructions.",
+        "Review the official PHIVOLCS/GeoRiskPH monitoring link before selecting any volcano-related excursion."
+      ],
+      "tips": [
+        "Editorial safety planning advice: do not treat a tour advertisement or a scenic map pin as authorization to enter a restricted area. Check the latest official bulletin and local restrictions before paying for a volcano-related activity."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "No evergreen statement of the current alert level, danger-zone boundary extension or site opening status is made.",
+        "Airport transfers, current local transport, attraction fees and hours remain unverified.",
+        "No hiking, summit or lava-trail recommendation is supplied."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "baguio": {
+      "id": "baguio",
+      "sources": [
+        {
+          "url": "https://visita.baguio.gov.ph/",
+          "title": "Baguio VISITA: Official Tourism Portal",
+          "publisher": "City Government of Baguio",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Official city portal lists registered accommodation and attractions",
+            "Portal offers number-coding zone information",
+            "City tourism highlights nature, Cordilleran culture and creative arts"
+          ]
+        },
+        {
+          "url": "https://rssocar.psa.gov.ph/system/files/attachment-dir/PPA_CityofBaguio.pdf",
+          "title": "Baguio City Posts 5.8 Percent Growth in 2024",
+          "publisher": "Philippine Statistics Authority, Cordillera Administrative Region",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Baguio is a highly urbanized city in the Cordillera Administrative Region, distinct from the region's provinces"
+          ]
+        },
+        {
+          "url": "https://www.cdrrmo.baguio.gov.ph/about-us/overview",
+          "title": "Overview",
+          "publisher": "Baguio City Disaster Risk Reduction and Management Office",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Highland city setting in northern Luzon",
+            "City-level jurisdiction and urban tourism/cultural setting"
+          ]
+        }
+      ],
+      "overview": "Baguio combines a highland urban setting with parks, Cordilleran cultural experiences and a strong creative-arts identity. The city's VISITA service lets travelers check registered stays and attractions together, which is useful when choosing a city base rather than treating every nearby Benguet attraction as part of Baguio itself.",
+      "location": "Baguio City is a highly urbanized city in the Cordillera Administrative Region, not a municipality of Benguet. Lakbay's existing Benguet grouping is a regional browsing aid; visitors should check the actual city or municipality on each attraction's address.",
+      "transport": null,
+      "activities": [
+        "Use the official city attraction directory to plan parks and cultural stops.",
+        "Explore the city's creative-arts and Cordilleran cultural offerings through registered local establishments."
+      ],
+      "tips": [
+        "Editorial planning advice: consult VISITA's number-coding information before bringing a vehicle and check a property's registered address to distinguish a Baguio stay from an out-of-city Benguet base."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current bus services, terminal locations and fares were not verified.",
+        "Individual attraction prices and opening hours need separate confirmation.",
+        "No best-month claim or current weather forecast is supplied."
+      ],
+      "municipality": "Baguio City",
+      "adminRegion": "Cordillera Administrative Region",
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false,
+      "scopeNote": "Baguio is a highly urbanized city in CAR; Benguet is the retained travel-browsing group."
+    },
+    "moalboal": {
+      "id": "moalboal",
+      "sources": [
+        {
+          "url": "https://visitcentralvisayas.ph/destinations/sardine-run-panagsama-beach/",
+          "title": "Sardine Run at Panagsama Beach",
+          "publisher": "Department of Tourism Regional Office VII",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Sardine run is off Panagsama Beach in Moalboal, southern Cebu",
+            "Bus approach from Cebu South Bus Terminal to Moalboal town, then local transfer to Panagsama",
+            "Snorkeling and diving are listed activities"
+          ]
+        },
+        {
+          "url": "https://moalboalcebu.gov.ph/what-to-do/",
+          "title": "Top Things to Do in Moalboal, Cebu",
+          "publisher": "Municipality of Moalboal",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Panagsama sardine-run and Basdaku beach are distinct stops",
+            "Municipal site lists Pescador Island excursions",
+            "LGU advises checking sea/weather conditions for island hopping"
+          ]
+        }
+      ],
+      "overview": "Moalboal's main marine attraction is the sardine school off Panagsama Beach, where the coastal setting supports both snorkeling and diving. Panagsama is distinct from the sandy Basdaku beach area, while a Pescador Island outing is a separate excursion; choosing the activity first helps travelers pick the right base and operator.",
+      "location": "Moalboal is a municipality in southern Cebu. The sardine-run activity described here is at Panagsama Beach, rather than every beach in the municipality.",
+      "transport": "The DOT regional guide describes taking a southbound bus from Cebu South Bus Terminal to Moalboal town proper, followed by a local tricycle transfer to Panagsama. Confirm current departures, drop-off arrangements and the onward fare directly; published journey estimates are not guaranteed here.",
+      "activities": [
+        "Arrange snorkeling or diving at Panagsama with an appropriate local operator.",
+        "Choose separately between a Basdaku beach visit and an operator-arranged Pescador Island excursion."
+      ],
+      "tips": [
+        "Editorial planning advice based on the municipal guidance: check sea and weather conditions before an island outing, and make clear whether an operator's meeting point is in town, Panagsama or another beach area."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current municipal water-use fees, snorkeling-guide charges and tour inclusions were not independently checked.",
+        "The regional page publishes a Panagsama visitor-hour window, but it is not treated as a municipality-wide opening schedule.",
+        "No daily wildlife sighting or sea-condition guarantee is made."
+      ],
+      "municipality": "Moalboal",
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "siquijor": {
+      "id": "siquijor",
+      "sources": [
+        {
+          "url": "https://siquijorprovince.com/siquijor-coastal-tour/",
+          "title": "Siquijor Coastal Tour",
+          "publisher": "Provincial Tourism Office of Siquijor",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Cambugahay Falls is in Canclaran, Lazi.",
+            "The provincial coastal itinerary includes Cambugahay Falls and the balete tree at Campalanas, Lazi."
+          ]
+        },
+        {
+          "url": "https://siquijorprovince.com/how-to-get-there/",
+          "title": "How to get there",
+          "publisher": "Provincial Tourism Office of Siquijor",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "An airport-to-port transfer in Dumaguete precedes a ferry crossing to Siquijor.",
+            "Published timetable details are not adopted as current service guarantees."
+          ]
+        },
+        {
+          "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+          "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+          "publisher": "Philippine Statistics Authority",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Siquijor and Negros Oriental are in the Negros Island Region under Republic Act 12000; older Central Visayas labels are outdated."
+          ]
+        }
+      ],
+      "overview": "Siquijor is an island-province whose coastal itinerary links seaside stops with inland attractions in Lazi. The provincial tourism office identifies Cambugahay Falls in Canclaran and the balete tree at Campalanas as separate stops, so a visit can combine different parts of the island rather than treating one beach as the entire destination.",
+      "location": "This guide covers the island-province of Siquijor, not just the municipality of the same name. Its current administrative region is the Negros Island Region.",
+      "transport": "One route described by the provincial tourism office is to arrive at Dumaguete Airport, transfer by road to Dumaguete Port, then take a ferry to Siquijor. Confirm the actual arrival port and sailing with your chosen operator; the tourism page's dated timetable is not a current schedule.",
+      "activities": [
+        "Visit the Cambugahay Falls area in Lazi, subject to current local access and water conditions.",
+        "Include Campalanas' balete-tree stop in a locally planned coastal excursion."
+      ],
+      "tips": [
+        "Planning advice: check the ferry's arrival port before arranging your accommodation pickup.",
+        "Planning advice: ask the local operator about water conditions and permitted swimming areas before entering the falls."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "adminRegion": "Negros Island Region",
+      "verificationGaps": [
+        "Current ferry timetables and fares require operator confirmation.",
+        "Individual attraction fees, hours, accessibility and swimming permissions were not verified.",
+        "The provincial tourism homepage contains old pandemic-entry rules and an outdated Central Visayas label; those statements were not reused.",
+        "No single municipality is assigned to this province-wide guide."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "apo-island": {
+      "id": "apo-island",
+      "sources": [
+        {
+          "url": "https://faspselib.denr.gov.ph/uploads/materials/3776a7f3-f9c1-47cd-b45b-cda524e5761d/fb544f9e-4181-414f-9ba2-8771d1aefd27.pdf",
+          "title": "Philippine Coastal Management Guidebook No. 5: Managing Coastal Habitats and Marine Protected Areas",
+          "publisher": "DENR, DA-BFAR and DILG",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "The guide reproduces the Apo Island protected-area management resolution identifying Dauin, Negros Oriental (printed pages 87–88).",
+            "Apo Island has a marine-reserve and fish-sanctuary conservation history; historical fee tables are not current visitor prices."
+          ]
+        },
+        {
+          "url": "https://www.apoislandresort.com/gettingthere",
+          "title": "Apo Island Beach Resort — Getting There",
+          "publisher": "Apo Island Beach Resort",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "The operator describes a road transfer from Dumaguete to Malatapay, followed by a boat to Apo Island."
+          ]
+        },
+        {
+          "url": "https://www.apoislandresort.com/theresort",
+          "title": "Apo Island Beach Resort — The Resort",
+          "publisher": "Apo Island Beach Resort",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "The operator lists diving, snorkeling and village walks among its activities."
+          ]
+        },
+        {
+          "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+          "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+          "publisher": "Philippine Statistics Authority",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Negros Oriental belongs to the Negros Island Region."
+          ]
+        }
+      ],
+      "overview": "Apo Island in Dauin, Negros Oriental, combines a resident island community with a long-established marine-conservation area. Snorkeling and diving are offered by island operators, while a village walk provides a land-based option; access to the water should be arranged around the protected area's current rules.",
+      "location": "The destination is Apo Island in the municipality of Dauin, Negros Oriental, in the Negros Island Region. Do not confuse the island's administrative address with the mainland departure point at Malatapay.",
+      "transport": "Apo Island Beach Resort describes the journey as a road transfer from Dumaguete to Malatapay, followed by a boat crossing to the island. Arrange and confirm both stages with your operator; this description does not establish public boat departure times or fares.",
+      "activities": [
+        "Ask an island operator about snorkeling or diving under the current protected-area rules.",
+        "Walk through the island village where access is permitted."
+      ],
+      "tips": [
+        "Planning advice: confirm the boat's return arrangement before leaving the mainland.",
+        "Planning advice: distinguish the island address from the boat departure point when arranging a transfer."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "municipality": "Dauin",
+      "adminRegion": "Negros Island Region",
+      "verificationGaps": [
+        "Current protected-area fees, guide requirements, permitted marine zones and visiting hours remain unverified.",
+        "The resort calls Malatapay 'Dauin', whereas other references place Malatapay in Zamboanguita. This research does not adopt the resort's mainland municipal label; independently verify that address before adding it.",
+        "No current boat timetable, crossing duration or sea-safety guarantee is asserted.",
+        "Historical DENR conservation rules establish context, not a complete current visitor rulebook."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "bantayan": {
+      "id": "bantayan",
+      "sources": [
+        {
+          "url": "https://tourism.cebu.gov.ph/explore/santa-fe/",
+          "title": "Santa Fe — Explore Cebu",
+          "publisher": "Cebu Provincial Tourism",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Santa Fe lies on the southeastern part of Bantayan Island and is a ferry gateway from Hagnaya in San Remigio.",
+            "The provincial guide names Kota Sand Bar and Ogtong Cave among local attractions.",
+            "The guide describes a bus transfer from Cebu North Bus Terminal to Hagnaya, followed by a ferry to Santa Fe."
+          ]
+        },
+        {
+          "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+          "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+          "publisher": "Philippine Statistics Authority",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Cebu remains part of Central Visayas after the regional reorganization."
+          ]
+        }
+      ],
+      "overview": "Santa Fe, on Bantayan Island's southeastern coast, is the arrival point for the ferry route from Hagnaya. The Cebu provincial tourism guide pairs its beach setting with attractions such as Kota Sand Bar and Ogtong Cave, giving visitors options beyond staying at a single resort.",
+      "location": "This page covers Bantayan Island in Cebu; Santa Fe is a gateway and beach base, not a synonym for the entire island. Cebu is in Central Visayas.",
+      "transport": "The provincial tourism guide describes taking a bus from Cebu North Bus Terminal to Hagnaya Port in San Remigio, then a ferry to Santa Fe Port. Check the operator's current departures and onward transfer arrangements before travel.",
+      "activities": [
+        "Explore the Santa Fe beach area and Kota Sand Bar where access is permitted.",
+        "Check current visitor access before adding Ogtong Cave to the itinerary."
+      ],
+      "tips": [
+        "Planning advice: confirm your accommodation's distance from Santa Fe Port before booking a transfer.",
+        "Planning advice: check attraction-specific access separately from the ferry ticket; the island does not have one universal admission ticket."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "adminRegion": "Central Visayas",
+      "verificationGaps": [
+        "No single municipality is assigned to the whole-island guide.",
+        "Current ferry fares, schedules, attraction entrance prices and opening hours remain unverified.",
+        "The provincial site's March–April suggestion is not treated as a weather forecast or a guarantee of sea conditions."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "iloilo": {
+      "id": "iloilo",
+      "sources": [
+        {
+          "url": "https://invest.iloilocity.app/?page_id=1224",
+          "title": "Iloilo City Tourism",
+          "publisher": "Iloilo City Local Economic Development and Investment Promotion Office",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "The city's tourism directory lists Iloilo River Esplanade, Molo Church, Jaro Metropolitan Cathedral and Calle Real.",
+            "It places Molo Church in Molo, Jaro Cathedral in Jaro and Calle Real on J.M. Basa Street in City Proper.",
+            "The directory identifies La Paz batchoy and pancit Molo as local dishes."
+          ]
+        },
+        {
+          "url": "https://iloilocity.gov.ph/about-us/",
+          "title": "Iloilo City Government — About Us",
+          "publisher": "Iloilo City Government",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "The city profile locates Iloilo City at the southeastern tip of Panay in Western Visayas."
+          ]
+        },
+        {
+          "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+          "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+          "publisher": "Philippine Statistics Authority",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "PSA lists the City of Iloilo as Western Visayas' highly urbanized city, separately from Iloilo province."
+          ]
+        }
+      ],
+      "overview": "Iloilo City's heritage stops are spread across districts: the official city directory places Molo Church in Molo, Jaro Metropolitan Cathedral in Jaro and Calle Real in City Proper. The Iloilo River Esplanade adds a riverside option, while the same directory highlights dishes including La Paz batchoy and pancit Molo.",
+      "location": "Iloilo City is a highly urbanized city at the southeastern tip of Panay in Western Visayas. Lakbay's Iloilo province link is a travel-browsing grouping; this destination guide covers the city rather than all attractions in the province.",
+      "transport": null,
+      "activities": [
+        "Plan a district-based heritage visit around Molo, Jaro or City Proper.",
+        "Include a walk on the Iloilo River Esplanade.",
+        "Seek local dishes such as La Paz batchoy or pancit Molo."
+      ],
+      "tips": [
+        "Planning advice: group heritage stops by district instead of assuming that all city attractions are on one short walk.",
+        "Planning advice: confirm each museum or church's visitor hours separately before setting the day's route."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "municipality": "Iloilo City",
+      "adminRegion": "Western Visayas",
+      "verificationGaps": [
+        "Airport-to-city transfers, current public-transport routes and fares were not verified in these sources.",
+        "Museum admission fees, opening hours and accessibility details remain unverified.",
+        "City scope is clarified without creating a duplicate city route or changing the existing provincial navigation grouping."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false,
+      "scopeNote": "Iloilo City is a highly urbanized city; its province grouping is for travel browsing."
+    },
+    "camiguin": {
+      "id": "camiguin",
+      "sources": [
+        {
+          "url": "https://camiguin.gov.ph/where-to-go/",
+          "title": "Camiguin — Where To Go",
+          "publisher": "Provincial Government of Camiguin",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Camiguin is an island-province in Northern Mindanao.",
+            "White Island is a sandbar; Mantigue Island Nature Park is a protected marine sanctuary.",
+            "The Sunken Cemetery memorial is in Catarman."
+          ]
+        },
+        {
+          "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+          "title": "Philippine Nautical Highway Matrix — March 2026",
+          "publisher": "Maritime Industry Authority",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "The March 2026 route matrix lists the Benoni, Mahinog, Camiguin–Balingoan, Misamis Oriental sea route (PDF pages 19–20, zero-based).",
+            "Documented timetables and fares are not reused as current booking guarantees."
+          ]
+        }
+      ],
+      "overview": "Camiguin is an island-province in Northern Mindanao with distinct coastal and offshore stops. Its provincial guide distinguishes White Island's sandbar from Mantigue Island Nature Park's protected marine setting, while Catarman's Sunken Cemetery offers a separate memorial and landscape visit.",
+      "location": "This is a province-wide Camiguin guide, not a page for one municipality. The Sunken Cemetery is in Catarman, while the Benoni ferry gateway is in Mahinog.",
+      "transport": "MARINA's March 2026 route matrix records a sea connection between Balingoan in Misamis Oriental and Benoni in Mahinog, Camiguin. Confirm current sailings and arrange your onward island transfer separately; the matrix is not a live reservation system.",
+      "activities": [
+        "Ask local operators about permitted visits to White Island's sandbar and Mantigue Island Nature Park.",
+        "Include the Sunken Cemetery memorial in Catarman as a separate land-based stop."
+      ],
+      "tips": [
+        "Planning advice: distinguish offshore excursions from land-based stops when arranging transport and backup activities.",
+        "Planning advice: check each attraction's current access arrangements rather than assuming that a ferry arrival includes tourist-site entry."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "adminRegion": "Northern Mindanao",
+      "verificationGaps": [
+        "Current attraction fees, opening hours and boat operating conditions remain unverified.",
+        "No claim is made about today's flight availability, ferry departure times or travel duration.",
+        "No single municipality is assigned to this province-wide destination."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    },
+    "samal": {
+      "id": "samal",
+      "sources": [
+        {
+          "url": "https://www.samalcity.gov.ph/our-city/profile",
+          "title": "Island Garden City of Samal — City Profile",
+          "publisher": "Island Garden City of Samal Local Government",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "Samal is a component city of Davao del Norte in Davao Gulf.",
+            "It has two main islands, Samal and Talicud, and smaller islands; Babak, Samal and Kaputian are three city districts.",
+            "The city describes Sasa–Babak and Santa Ana–Kaputian boat access and Sasa–Babak RoRo service."
+          ]
+        },
+        {
+          "url": "https://turismo.samalcity.gov.ph/",
+          "title": "Samal Turismo",
+          "publisher": "Island Garden City of Samal Tourism Office",
+          "checkedDate": "2026-11-05",
+          "verifiedClaims": [
+            "The tourism office groups visits into Sun and Beach Leisure, Central Adventure, North Eco Park and South Gardens circuits.",
+            "Its directory separates beach resorts, inland resorts, attractions, operators, dive shops and guides."
+          ]
+        }
+      ],
+      "overview": "Samal is more than a single beachfront: the Island Garden City of Samal includes the main islands of Samal and Talicud, along with smaller islands in Davao Gulf. The tourism office organizes attractions into named circuits, which can help distinguish a beach-resort stay from an inland or island excursion.",
+      "location": "The Island Garden City of Samal is a component city of Davao del Norte. Babak, Samal and Kaputian are districts, not three separate islands.",
+      "transport": "The city profile describes boat access from Sasa in Davao City to Babak and from Santa Ana Wharf to Kaputian, with vehicle-carrying RoRo service between Sasa and Babak. Match the arrival point to your accommodation and confirm current operator availability before departure.",
+      "activities": [
+        "Use the tourism office's Sun and Beach Leisure circuit to research a beach-focused visit.",
+        "Compare Central Adventure, North Eco Park or South Gardens options before adding inland stops."
+      ],
+      "tips": [
+        "Planning advice: verify whether your booking is on Samal Island or Talicud before arranging boat transfers.",
+        "Planning advice: confirm property day-use access directly; a city destination listing is not a resort admission ticket."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "municipality": "Island Garden City of Samal",
+      "verificationGaps": [
+        "Current ferry schedules, fares, resort prices and activity opening hours remain unverified.",
+        "No boat crossing duration or same-day connection is guaranteed.",
+        "The primary city source describes two main islands, not three; district names must not be mistaken for island names."
+      ],
+      "corroboratingSources": [],
+      "status": "source-checked",
+      "withholdCoordinates": false
+    }
+  }
+}

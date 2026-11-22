@@ -1,0 +1,3017 @@
+{
+  "checked": "2026-11-06T16:02:50.688Z",
+  "scope": "Local built HTML and HTTP server; production unchanged and not tested with this release",
+  "original": false,
+  "total": 300,
+  "unique": 300,
+  "categories": {
+    "homepage": 1,
+    "directory": 2,
+    "utility": 2,
+    "destination": 208,
+    "province-or-area-guide": 87
+  },
+  "failed": [],
+  "rows": [
+    {
+      "url": "https://lakbay.online/",
+      "category": "homepage",
+      "status": 200,
+      "canonical": "https://lakbay.online/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/",
+      "category": "directory",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/",
+      "category": "directory",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/map.html",
+      "category": "utility",
+      "status": 200,
+      "canonical": "https://lakbay.online/map.html",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/accommodation-directory.html",
+      "category": "utility",
+      "status": 200,
+      "canonical": "https://lakbay.online/accommodation-directory.html",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/el-nido/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/el-nido/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/coron/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/coron/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/boracay/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/boracay/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/siargao/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/siargao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bohol/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bohol/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/batad/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/batad/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/vigan/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/vigan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/intramuros/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/intramuros/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sagada/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sagada/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/batanes/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/batanes/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/puerto-princesa/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/puerto-princesa/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mayon/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mayon/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/baguio/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/baguio/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/moalboal/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/moalboal/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/siquijor/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/siquijor/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/apo-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/apo-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bantayan/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bantayan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/iloilo/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/iloilo/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/camiguin/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/camiguin/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/samal/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/samal/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/lake-sebu/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lake-sebu/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/enchanted-river/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/enchanted-river/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/dahican/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/dahican/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/zamboanga/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/zamboanga/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/fort-santiago/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/fort-santiago/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/casa-manila/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/casa-manila/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/baluarte-san-diego/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/baluarte-san-diego/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/san-agustin-manila/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/san-agustin-manila/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/national-museum-fine-arts/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/national-museum-fine-arts/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/national-museum-anthropology/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/national-museum-anthropology/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/national-museum-natural-history/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/national-museum-natural-history/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/paoay-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/paoay-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/santa-maria-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/santa-maria-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/saud-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/saud-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/kapurpurawan/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/kapurpurawan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bangui-wind-farm/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bangui-wind-farm/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/tangadan-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tangadan-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/hundred-islands/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/hundred-islands/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/patar-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/patar-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-pulag/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-pulag/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-ulap/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-ulap/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/northern-blossom/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/northern-blossom/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/la-trinidad-strawberry-farm/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/la-trinidad-strawberry-farm/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/stobosa/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/stobosa/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/hungduan-terraces/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/hungduan-terraces/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bangaan-terraces/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bangaan-terraces/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/callao-cave/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/callao-cave/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/palaui-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/palaui-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cape-engano-lighthouse/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cape-engano-lighthouse/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/ilagan-japanese-tunnel/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/ilagan-japanese-tunnel/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/balete-pass/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/balete-pass/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bayombong-cathedral/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bayombong-cathedral/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/anawangin-cove/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/anawangin-cove/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/nagsasa-cove/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/nagsasa-cove/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/capones-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/capones-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-samat-shrine/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-samat-shrine/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/biak-na-bato/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/biak-na-bato/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/barasoain-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/barasoain-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/minalungao/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/minalungao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/museo-de-baler/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/museo-de-baler/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sabang-beach-baler/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sabang-beach-baler/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/pagsanjan-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/pagsanjan-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/rizal-shrine-calamba/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/rizal-shrine-calamba/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-makiling/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-makiling/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/taal-basilica/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/taal-basilica/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/aguinaldo-shrine/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/aguinaldo-shrine/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/kawit-mary-magdalene/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/kawit-mary-magdalene/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bonifacio-trial-house/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bonifacio-trial-house/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/maragondon-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/maragondon-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sampaloc-lake/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sampaloc-lake/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cagbalete-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cagbalete-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/apo-reef/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/apo-reef/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/tabon-caves/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tabon-caves/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/tubbataha-reefs/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tubbataha-reefs/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/kayangan-lake/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/kayangan-lake/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/barracuda-lake/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/barracuda-lake/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/maquinit-hot-spring/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/maquinit-hot-spring/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bonbon-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bonbon-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/maniwaya-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/maniwaya-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/iglit-baco/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/iglit-baco/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-malindig/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-malindig/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bagasbas-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bagasbas-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/puraran-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/puraran-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/calaguas-islands/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/calaguas-islands/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/caramoan-islands/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/caramoan-islands/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/gota-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/gota-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-isarog/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-isarog/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bulusan-lake/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bulusan-lake/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/donsol-whale-sharks/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/donsol-whale-sharks/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cagsawa-ruins/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cagsawa-ruins/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/daraga-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/daraga-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/first-rizal-monument/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/first-rizal-monument/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/magellans-cross/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/magellans-cross/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/basilica-santo-nino-cebu/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/basilica-santo-nino-cebu/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/fort-san-pedro-cebu/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/fort-san-pedro-cebu/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/osmena-peak/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/osmena-peak/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/kawasan-falls-badian/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/kawasan-falls-badian/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/malapascua-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/malapascua-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/alicia-panoramic-park/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/alicia-panoramic-park/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/the-ruins-talisay/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/the-ruins-talisay/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mambukal-resort-sanctuary/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mambukal-resort-sanctuary/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/balinsasayao-twin-lakes/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/balinsasayao-twin-lakes/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/rizal-boulevard-dumaguete/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/rizal-boulevard-dumaguete/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/casaroro-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/casaroro-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/manjuyod-sandbar/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/manjuyod-sandbar/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cambugahay-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cambugahay-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/lazi-church-convent/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lazi-church-convent/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/miagao-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/miagao-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/molo-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/molo-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/islas-de-gigantes/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/islas-de-gigantes/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bucari-leon/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bucari-leon/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/guisi-lighthouse/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/guisi-lighthouse/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/taklong-marine-reserve/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/taklong-marine-reserve/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/malalison-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/malalison-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/seco-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/seco-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bakhawan-ecopark/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bakhawan-ecopark/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/jawili-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/jawili-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/panay-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/panay-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/baybay-beach-roxas/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/baybay-beach-roxas/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/san-juanico-bridge/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/san-juanico-bridge/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/macarthur-landing-park/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/macarthur-landing-park/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/kalanggaman-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/kalanggaman-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/lake-danao-ormoc/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lake-danao-ormoc/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cuatro-islas/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cuatro-islas/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/limasawa-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/limasawa-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/agas-agas-bridge/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/agas-agas-bridge/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sambawan-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sambawan-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/tinago-falls-biliran/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tinago-falls-biliran/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sohoton-caves-basey/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sohoton-caves-basey/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/langun-gobingob-caves/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/langun-gobingob-caves/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/homonhon-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/homonhon-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/biri-rock-formations/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/biri-rock-formations/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/capul-lighthouse/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/capul-lighthouse/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/capul-church-fortress/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/capul-church-fortress/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/fort-pilar/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/fort-pilar/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/great-santa-cruz-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/great-santa-cruz-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/once-islas/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/once-islas/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/merloquet-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/merloquet-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/pasonanca-natural-park/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/pasonanca-natural-park/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/aliguay-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/aliguay-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/linabo-peak/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/linabo-peak/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/tinago-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tinago-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/white-island-camiguin/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/white-island-camiguin/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mantigue-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mantigue-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sunken-cemetery/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sunken-cemetery/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/katibawasan-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/katibawasan-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-kitanglad-range-natural-park/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-kitanglad-range-natural-park/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/dahilayan-adventure-park/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/dahilayan-adventure-park/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-apo-natural-park/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-apo-natural-park/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/philippine-eagle-center/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/philippine-eagle-center/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/malagos-garden-resort/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/malagos-garden-resort/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/national-museum-davao/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/national-museum-davao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/monfort-bat-sanctuary/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/monfort-bat-sanctuary/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-hamiguitan-range-wildlife-sanctuary/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-hamiguitan-range-wildlife-sanctuary/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/aliwagwag-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/aliwagwag-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cape-san-agustin/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cape-san-agustin/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/pujada-bay/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/pujada-bay/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/baras-bird-sanctuary/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/baras-bird-sanctuary/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/asik-asik-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/asik-asik-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mount-matutum-protected-landscape/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-matutum-protected-landscape/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/britania-islands/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/britania-islands/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cagwait-white-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cagwait-white-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/magpupungko-rock-pools/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/magpupungko-rock-pools/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sugba-lagoon/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sugba-lagoon/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cloud-nine-siargao/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cloud-nine-siargao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/balangay-dig-site/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/balangay-dig-site/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/lake-lanao/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lake-lanao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bud-bongao/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bud-bongao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/panampangan-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/panampangan-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/tayum-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tayum-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/chico-river-rafting/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/chico-river-rafting/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/betis-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/betis-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/san-guillermo-bacolor/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/san-guillermo-bacolor/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/santa-rita-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/santa-rita-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/capas-national-shrine/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/capas-national-shrine/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/monasterio-de-tarlac/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/monasterio-de-tarlac/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/daranak-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/daranak-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/pililla-wind-farm/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/pililla-wind-farm/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/malumpati-cold-spring/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/malumpati-cold-spring/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/roca-encantada/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/roca-encantada/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bojo-river-aloguinsan/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bojo-river-aloguinsan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/punta-bulata-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/punta-bulata-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mabinay-caves/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mabinay-caves/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/canigao-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/canigao-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/hinunangan-twin-islands/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/hinunangan-twin-islands/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/marabut-rock-formations/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/marabut-rock-formations/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/dalupiri-san-antonio/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/dalupiri-san-antonio/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sulangan-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sulangan-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/salagdoong-beach/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/salagdoong-beach/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bulingan-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bulingan-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/initao-lasang/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/initao-lasang/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/blue-lagoon-dos/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/blue-lagoon-dos/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/buluan-island/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/buluan-island/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/lake-wood/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lake-wood/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/cape-bolinao-lighthouse/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cape-bolinao-lighthouse/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bolinao-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bolinao-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/bacarra-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bacarra-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/ditumabo-falls/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/ditumabo-falls/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/nagacadan-terraces/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/nagacadan-terraces/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/mayoyao-terraces/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mayoyao-terraces/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/sumaguing-cave/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sumaguing-cave/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/tumauini-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tumauini-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/lake-mainit/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lake-mainit/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/lake-balanan/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lake-balanan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/boljoon-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/boljoon-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/argao-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/argao-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/dauis-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/dauis-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/destinations/san-joaquin-church/",
+      "category": "destination",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/san-joaquin-church/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/abra/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/abra/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/agusan-del-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/agusan-del-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/agusan-del-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/agusan-del-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/aklan/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/aklan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/albay/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/albay/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/antique/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/antique/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/apayao/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/apayao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/aurora/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/aurora/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/basilan/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/basilan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/bataan/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/bataan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/batanes/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/batanes/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/batangas/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/batangas/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/benguet/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/benguet/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/biliran/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/biliran/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/bohol/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/bohol/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/bukidnon/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/bukidnon/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/bulacan/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/bulacan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/cagayan/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/cagayan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/camarines-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/camarines-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/camarines-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/camarines-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/camiguin/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/camiguin/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/capiz/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/capiz/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/catanduanes/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/catanduanes/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/cavite/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/cavite/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/cebu/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/cebu/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/cotabato/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/cotabato/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/cotabato-city/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/cotabato-city/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/davao-city/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/davao-city/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/davao-de-oro/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/davao-de-oro/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/davao-del-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/davao-del-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/davao-del-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/davao-del-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/davao-occidental/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/davao-occidental/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/davao-oriental/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/davao-oriental/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/dinagat-islands/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/dinagat-islands/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/eastern-samar/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/eastern-samar/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/guimaras/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/guimaras/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/ifugao/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/ifugao/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/iligan-city/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/iligan-city/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/ilocos-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/ilocos-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/ilocos-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/ilocos-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/iloilo/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/iloilo/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/isabela/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/isabela/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/kalinga/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/kalinga/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/la-union/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/la-union/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/laguna/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/laguna/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/lanao-del-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/lanao-del-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/lanao-del-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/lanao-del-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/leyte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/leyte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/maguindanao-del-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/maguindanao-del-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/maguindanao-del-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/maguindanao-del-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/marinduque/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/marinduque/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/masbate/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/masbate/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/metro-manila/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/metro-manila/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/misamis-occidental/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/misamis-occidental/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/misamis-oriental/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/misamis-oriental/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/mountain-province/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/mountain-province/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/negros-occidental/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/negros-occidental/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/negros-oriental/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/negros-oriental/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/northern-samar/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/northern-samar/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/nueva-ecija/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/nueva-ecija/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/nueva-vizcaya/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/nueva-vizcaya/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/occidental-mindoro/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/occidental-mindoro/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/oriental-mindoro/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/oriental-mindoro/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/palawan/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/palawan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/pampanga/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/pampanga/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/pangasinan/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/pangasinan/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/quezon/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/quezon/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/quirino/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/quirino/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/rizal/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/rizal/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/romblon/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/romblon/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/samar/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/samar/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/sarangani/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/sarangani/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/siquijor/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/siquijor/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/sorsogon/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/sorsogon/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/south-cotabato/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/south-cotabato/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/southern-leyte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/southern-leyte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/sultan-kudarat/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/sultan-kudarat/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/sulu/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/sulu/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/surigao-del-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/surigao-del-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/surigao-del-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/surigao-del-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/tarlac/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/tarlac/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/tawi-tawi/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/tawi-tawi/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/zambales/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/zambales/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/zamboanga-city/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/zamboanga-city/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/zamboanga-del-norte/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/zamboanga-del-norte/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/zamboanga-del-sur/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/zamboanga-del-sur/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    },
+    {
+      "url": "https://lakbay.online/provinces/zamboanga-sibugay/",
+      "category": "province-or-area-guide",
+      "status": 200,
+      "canonical": "https://lakbay.online/provinces/zamboanga-sibugay/",
+      "noindex": false,
+      "robotsBlocked": false,
+      "redirect": null,
+      "pass": true
+    }
+  ]
+}

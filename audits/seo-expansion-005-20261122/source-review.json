@@ -1,0 +1,200 @@
+{
+  "checkedDate": "2026-11-22",
+  "scope": "Two individually researched manuscripts, not completion of the 2000-guide commission.",
+  "articles": [
+    {
+      "id": "barasoain-church",
+      "slug": "barasoain-malolos-congress-constitution-museum-guide",
+      "intent": "Connect the church, constitutional text and museum without collapsing the Congress, Constitution and Republic into one event.",
+      "keyword": "Barasoain Church history and museum guide",
+      "volume": null,
+      "verifiedClaims": [
+        "The indexed 1940 NHCP marker identifies Congress under Pedro Paterno, May 1884 fire and 1885 rebuilding. Direct retrieval timed out; this is not a full-body access claim.",
+        "The 1969 marker locates the site in Barasoain, Malolos, Bulacan; identifies the Congress meeting of 15 September 1898 and the constitutional announcement of 21 January 1899.",
+        "The historical E-Library text is headed 20 January 1899; opening articles concern sovereignty and separated powers; Articles 5, 10 and 20 concern religion, home entry and expression/association/petition. These are historical provisions, not current legal guidance.",
+        "NHCP locates the Museo ng Republika ng 1899 at Barasoain and offers a virtual-tour preparation page and an official scheduling-channel reference.",
+        "The presidential proclamation reproduced by LawPhil distinguishes Constitution promulgation on 21 January 1899 from Republic inauguration on 23 January 1899; it is a historical proclamation, not a current holiday or operating-hours guide."
+      ],
+      "sources": [
+        {
+          "title": "NHCP registry: Church of Barasoain, 1940 marker",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-barasoain/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Current indexed primary marker text reviewed; direct full-body request timed out.",
+          "verifiedClaims": [
+            "The indexed 1940 NHCP marker identifies Congress under Pedro Paterno, May 1884 fire and 1885 rebuilding. Direct retrieval timed out; this is not a full-body access claim."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "NHCP registry: Malolos Constitution, 1969 marker",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/site-of-the-ratification-of-the-malolos-constitution/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant full NHCP marker body read through web retrieval.",
+          "verifiedClaims": [
+            "The 1969 marker locates the site in Barasoain, Malolos, Bulacan; identifies the Congress meeting of 15 September 1898 and the constitutional announcement of 21 January 1899."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Supreme Court E-Library: historical Malolos Constitution",
+          "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/3/365",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant historical primary-text body read in the Supreme Court E-Library, including Articles 1–5, 10 and 20.",
+          "verifiedClaims": [
+            "The historical E-Library text is headed 20 January 1899; opening articles concern sovereignty and separated powers; Articles 5, 10 and 20 concern religion, home entry and expression/association/petition. These are historical provisions, not current legal guidance."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "NHCP National Memory Project: Museo ng Republika ng 1899",
+          "url": "https://memory.nhcp.gov.ph/a-v-material/museo-ng-republika-ng-1899-nhcp-museum-virtual-tour/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant full NHCP National Memory Project body read; linked video not claimed watched.",
+          "verifiedClaims": [
+            "NHCP locates the Museo ng Republika ng 1899 at Barasoain and offers a virtual-tour preparation page and an official scheduling-channel reference."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Proclamation No. 533, 2013: Republic commemoration, LawPhil reproduction",
+          "url": "https://www.lawphil.net/executive/proc/proc2013/proc_533_2013.html",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Full relevant primary proclamation text read in LawPhil reproduction; no claim to present legal advice.",
+          "verifiedClaims": [
+            "The presidential proclamation reproduced by LawPhil distinguishes Constitution promulgation on 21 January 1899 from Republic inauguration on 23 January 1899; it is a historical proclamation, not a current holiday or operating-hours guide."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/barasoain-church.jpg",
+          "title": "Barasoain Church 2023.jpg",
+          "author": "Tagaaplaya",
+          "source": "https://commons.wikimedia.org/wiki/File:Barasoain_Church_2023.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "Barasoain Church",
+          "alt": "Stone façade, curved pediment and left bell tower of Barasoain Church in Malolos",
+          "caption": "Barasoain Church in the source photograph dated 6 November 2023; present visitor arrangements should be checked separately",
+          "id": "barasoain-church",
+          "creator": "Tagaaplaya",
+          "description": "Facade of Barasoain Church as of November 2023",
+          "sourceDate": "Taken on 6 November 2023, 10:32:37 (according to Exif data)",
+          "retrievedDate": "2026-11-22",
+          "reuseEvidence": "Current Commons file-specific author/licence metadata; own-work attribution, CC BY-SA 4.0 permits commercial reuse subject to credit, licence link, modifications notice and ShareAlike obligations. Visible credits and crop notice retained.",
+          "visualReview": "Local and live photographs both displayed and inspected: exact named church exterior and tower layout; no interior depiction or present-access assertion.",
+          "localSHA256": "a3aabbf746975ef12b92b6d5e9a9881107135d8ee1e0c37c3c76980425f51c05"
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Live transport services, fares and travel times",
+        "Current exceptional access and museum ticket price",
+        "Step-free access and particular rooms/exhibits available"
+      ],
+      "unresolvedInterpretation": null,
+      "reviewDecision": "Published after source, licence, depiction, exact word-count, regression, production HTTP and desktop/mobile checks. Verification limits retained."
+    },
+    {
+      "id": "san-agustin-manila",
+      "slug": "san-agustin-intramuros-painted-ceiling-museum-guide",
+      "intent": "Offer a focused architectural-looking visit, distinguishing painted illusion from structure and church access from museum access; separate from the existing walls-and-gates walk.",
+      "keyword": "San Agustin Church and Museum guide",
+      "volume": null,
+      "verifiedClaims": [
+        "The NMP account dated 11 May 2023 describes the church in Intramuros, adobe/lime materials, architectural layout, vault, side-chapel supports, woodwork, Macao lectern, 1875 painted decoration and 2015–2018 choir restoration. Its 1607 completion claim is attributed and distinguished from the NHCP marker. No current conservation assessment or upper-floor access is inferred.",
+        "UNESCO identifies the four-church serial property, adapted design/craftsmanship and San Agustin’s religious use. Heritage status is distinguished from visitor access.",
+        "The reviewed directory lists San Agustin Museum on General Luna Street, Monday–Sunday 08:00–12:00 and 13:00–17:00. This is explicitly a listing, not verification of exceptional access on a future visit.",
+        "Current indexed NHCP historical-marker text states completion in 1606. Direct retrieval timed out; the difference from NMP 1607 is disclosed rather than resolved without evidence."
+      ],
+      "sources": [
+        {
+          "title": "National Museum: San Agustin architectural account, 11 May 2023",
+          "url": "https://www.nationalmuseum.gov.ph/2023/05/11/san-agustin-church/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant full canonical NMP article body read through web retrieval.",
+          "verifiedClaims": [
+            "The NMP account dated 11 May 2023 describes the church in Intramuros, adobe/lime materials, architectural layout, vault, side-chapel supports, woodwork, Macao lectern, 1875 painted decoration and 2015–2018 choir restoration. Its 1607 completion claim is attributed and distinguished from the NHCP marker. No current conservation assessment or upper-floor access is inferred."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "UNESCO: Baroque Churches of the Philippines",
+          "url": "https://whc.unesco.org/en/list/677/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Relevant full World Heritage synthesis, attributes and management body read.",
+          "verifiedClaims": [
+            "UNESCO identifies the four-church serial property, adapted design/craftsmanship and San Agustin’s religious use. Heritage status is distinguished from visitor access."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Intramuros Administration: museum and site directory",
+          "url": "https://intramuros.gov.ph/sites-museums/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Actual San Agustin Museum directory row read, with its own distinct hours.",
+          "verifiedClaims": [
+            "The reviewed directory lists San Agustin Museum on General Luna Street, Monday–Sunday 08:00–12:00 and 13:00–17:00. This is explicitly a listing, not verification of exceptional access on a future visit."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "NHCP registry: Church of San Agustin historical marker",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-san-agustin/",
+          "checkedDate": "2026-11-22",
+          "verificationMethod": "Current indexed primary marker text reviewed; direct body request timed out.",
+          "verifiedClaims": [
+            "Current indexed NHCP historical-marker text states completion in 1606. Direct retrieval timed out; the difference from NMP 1607 is disclosed rather than resolved without evidence."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/san-agustin-manila.jpg",
+          "title": "San Agustin Church, Intramuros, Manila City.jpg",
+          "author": "Johngaje92",
+          "source": "https://commons.wikimedia.org/wiki/File:San_Agustin_Church%2C_Intramuros%2C_Manila_City.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "San Agustin Church (Manila)",
+          "alt": "San Agustin Church façade and right bell tower behind a small garden in Intramuros, Manila",
+          "caption": "San Agustin Church exterior photographed on 21 May 2026 according to the Commons source metadata; this exterior image does not show the painted interior",
+          "id": "san-agustin-manila",
+          "creator": "Johngaje92",
+          "description": "San Agustin Church, Intramuros, Manila City, is a UNESCO World Heritage Site listed church.",
+          "sourceDate": "Taken on 21 May 2026, 08:02:21 (according to Exif data)",
+          "retrievedDate": "2026-11-22",
+          "reuseEvidence": "Current Commons file-specific author/licence metadata; own-work attribution, CC BY-SA 4.0 permits commercial reuse subject to credit, licence link, modifications notice and ShareAlike obligations. Visible credits and crop notice retained.",
+          "visualReview": "Local and live photographs both displayed and inspected: exact named church exterior and tower layout; no interior depiction or present-access assertion.",
+          "localSHA256": "63db5b8c53ba58dde871b0a49eaee770bde8a187ec594910d3ff8467f174e833"
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Live transport services, fares and travel times",
+        "Current exceptional access and museum ticket price",
+        "Step-free access and particular rooms/exhibits available"
+      ],
+      "unresolvedInterpretation": "NMP completion 1607 versus NHCP historical marker 1606 is explicitly disclosed; no unsupported reconciliation.",
+      "reviewDecision": "Published after source, licence, depiction, exact word-count, regression, production HTTP and desktop/mobile checks. Verification limits retained."
+    }
+  ],
+  "researchCandidatesNotRegistered": [
+    {
+      "id": "danjugan-island",
+      "reason": "Accessible operator sources but no verified destination-specific reusable photograph obtained; no manuscript or route counted."
+    },
+    {
+      "id": "olango",
+      "reason": "Not an existing catalogue destination; not introduced as a duplicated or incomplete record in this article-only release."
+    }
+  ],
+  "limits": [
+    "No invented keyword volumes, personal visit, Google indexing or ranking claims.",
+    "Search-indexed marker text is distinguished from successful full-body retrieval.",
+    "Public museum hours are a reviewed directory listing, not an exceptional-day access guarantee."
+  ]
+}

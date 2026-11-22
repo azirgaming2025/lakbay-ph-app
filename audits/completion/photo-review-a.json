@@ -1,0 +1,180 @@
+{
+  "checkedDate": "2026-11-06",
+  "scope": "Bounded follow-up of the seven unresolved photo-rights cases in research assignment A. No product edits, downloads, Commons API calls or production changes.",
+  "alreadyRecoveredByParent": [
+    "bonbon-beach",
+    "baclayon-church",
+    "hinagdanan-cave",
+    "loboc-river",
+    "alicia-panoramic-park"
+  ],
+  "reviewed": 7,
+  "verifiedReplacements": 0,
+  "rows": [
+    {
+      "id": "cantabon-cave",
+      "checkedDate": "2026-11-06",
+      "status": "blocked",
+      "replacement": null,
+      "checks": [
+        {
+          "url": "https://siquijorprovince.com/siquijor-mountain-tour/",
+          "method": "Read attraction body and footer",
+          "result": "Correct Cantabon cave context; site identifies official provincial tourism ownership and copyright 2023 but gives no explicit photo license or third-party reuse grant."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Cantabon Cave\"",
+          "method": "Bounded web search; no Commons API used",
+          "result": "No correct openly licensed photo file was verified."
+        }
+      ],
+      "blocker": "A correct Cantabon photograph with documented reuse permission is still required.",
+      "recommendedAction": "Retain audit flag; secure written permission or a verified open-licensed cave photo. Do not substitute another Siquijor cave."
+    },
+    {
+      "id": "alubihod-beach",
+      "checkedDate": "2026-11-06",
+      "status": "blocked",
+      "replacement": null,
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/gabzki/7295997350/",
+          "method": "Direct source-page retrieval attempt",
+          "result": "Cache miss; author identity/permission could not be newly confirmed from the live source."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Alubihod\"",
+          "method": "Bounded web search; no Commons API used",
+          "result": "No correct openly licensed photo file was verified."
+        },
+        {
+          "query": "\"Alubihod\" \"Creative Commons\"",
+          "method": "Bounded web search",
+          "result": "No verified image reuse grant found; unrelated Alubijid place-name result rejected."
+        }
+      ],
+      "blocker": "Existing Flickr image lacks a newly verified open reuse license.",
+      "recommendedAction": "Request permission from the photographer or obtain a different credited photo of Alubihod itself."
+    },
+    {
+      "id": "bugang-river",
+      "checkedDate": "2026-11-06",
+      "status": "blocked",
+      "replacement": null,
+      "checks": [
+        {
+          "url": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+          "method": "Read gallery body, attribution and footer",
+          "result": "The gallery identifies the river and credits photographs to Sofie Hofmann, taken from the Zaldivar bridge in 2001/2006."
+        },
+        {
+          "url": "https://www.pandan.ph/copyright/",
+          "method": "Followed the source's copyright link and read its photograph-specific terms",
+          "result": "The source expressly prohibits republishing its photos without prior written permission and states that linking/acknowledgment does not supply rights."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/User_talk:Brencarpio",
+          "method": "Read substantive indexed Commons discussion; direct retrieval cache miss",
+          "result": "Bugang photo leads are flagged as unclear copyright or deleted for possible infringement. They are not accepted replacement assets."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Bugang River\"",
+          "method": "Bounded web search; no Commons API used",
+          "result": "No verified usable open photo replacement."
+        }
+      ],
+      "blocker": "The existing source explicitly requires prior written permission for photographs; no permission record or safe alternative was verified.",
+      "recommendedAction": "Withhold the disputed photo from any newly published release unless permission is documented; obtain an owner-approved or openly licensed replacement. Current production was not altered."
+    },
+    {
+      "id": "danjugan-island",
+      "checkedDate": "2026-11-06",
+      "status": "blocked",
+      "replacement": null,
+      "checks": [
+        {
+          "url": "https://danjuganisland.ph/about-us/",
+          "method": "Read operator's island account and footer",
+          "result": "Site identifies the sanctuary but its footer states All Rights Reserved; no photographic reuse grant was found."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Danjugan\" island",
+          "method": "Bounded web search and review of existing parent candidate metadata; no Commons API used",
+          "result": "Openly licensed Adonidia palm photographs mention Danjugan as the species' native range, but depict plants at an agriculture college in India. Wrong-location images rejected."
+        }
+      ],
+      "blocker": "Correct sanctuary depiction and documented photographic reuse permission are not both established.",
+      "recommendedAction": "Seek PRRCFI/photographer permission or an actual open-licensed Danjugan photograph; do not use a botanical image from another country as the island hero."
+    },
+    {
+      "id": "lamanok-point",
+      "checkedDate": "2026-11-06",
+      "status": "blocked",
+      "replacement": null,
+      "checks": [
+        {
+          "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+          "method": "Read the Lamanok entries and rights footer",
+          "result": "The page identifies Lamanok Point in Anda; the provincial tourism footer states All rights reserved and supplies no open photo grant."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Lamanok\"",
+          "method": "Bounded web search; no Commons API used",
+          "result": "No correct openly licensed photo file verified."
+        },
+        {
+          "query": "\"Lamanok\" \"Creative Commons\"",
+          "method": "Bounded web search",
+          "result": "A procurement notice text with CC reuse terms was irrelevant to destination photographs and was rejected."
+        }
+      ],
+      "blocker": "Existing destination photo has no verified reuse grant; no correct open replacement found.",
+      "recommendedAction": "Obtain a rights-cleared image of Lamanok rather than another Anda cave or a generic limestone view."
+    },
+    {
+      "id": "cresta-de-gallo",
+      "checkedDate": "2026-11-06",
+      "status": "blocked",
+      "replacement": null,
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+          "method": "Direct source-page retrieval attempt",
+          "result": "Cache miss; no new photo reuse permission could be verified."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Cresta de Gallo\" island",
+          "method": "Bounded web search and review of existing parent candidate metadata; no Commons API used",
+          "result": "Results included an old bird-publication scan, Canary Islands plants and the identically named mountain/coast of Anini-y, Antique. None is a verified depiction of the Romblon island."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Cresta_de_Gallo_MPA_view.jpg",
+          "method": "Read the indexed file description",
+          "result": "Description explicitly identifies Anini-y mountains and coast, not San Fernando, Romblon; rejected regardless of open license."
+        }
+      ],
+      "blocker": "No correct Romblon-island image with documented reuse rights was verified.",
+      "recommendedAction": "Secure rights to an actual Cresta de Gallo Island photo; do not use the Antique namesake."
+    },
+    {
+      "id": "governors-rapids",
+      "checkedDate": "2026-11-06",
+      "status": "blocked",
+      "replacement": null,
+      "checks": [
+        {
+          "url": "https://r2invest.rdc2.gov.ph/?page_id=120",
+          "method": "Read the attraction listing and page footer",
+          "result": "The river is labelled in the official investment profile, but the retrieved page gives no image-specific authorship or explicit reuse license. Government hosting alone is not treated as permission."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Governor\" \"Rapids\" \"Quirino\"",
+          "method": "Bounded web search; no Commons API used",
+          "result": "No correct openly licensed Quirino river photo was verified; unrelated North American government/rapids images were rejected."
+        }
+      ],
+      "blocker": "The existing river photograph has no verified image-specific reuse permission.",
+      "recommendedAction": "Obtain written permission or an openly licensed photograph explicitly identifying Governor’s Rapids in Maddela."
+    }
+  ]
+}

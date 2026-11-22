@@ -1,0 +1,377 @@
+[
+  {
+    "id": "hurom-hurom-spring",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://warangngabinukot.wordpress.com/2016/03/22/taking-a-dip-at-the-hurom-hurom-cold-spring/",
+        "method": "Read actual travelogue body and image links",
+        "result": "Tetay Palma’s dated 2016 spring account identifies the correct place, but no explicit open license or reuse permission was found. Historic prices and bathing descriptions are not new current guidance."
+      },
+      {
+        "url": "https://warangngabinukot.wordpress.com/about/",
+        "method": "Public HTTP200 body read",
+        "result": "No explicit photo-reuse grant established. Bounded Flickr/Commons search returned juicer and neighborhood false positives, which were rejected."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "suhot-cave-spring",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://thecapiztimes.com/articles/the-famous-suhot-cave-and-spring/",
+        "method": "Read actual article and rights footer",
+        "result": "The historical Suhot photo accompanies Ramon Atinon’s 2021 article; footer states All Rights Reserved. No independent reusable exact-location photo was established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "garin-farm-san-joaquin",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://www.flickr.com/photos/rrmronald/6940512023",
+        "method": "Read actual photographer page",
+        "result": "Correct Garin Farm title, but All rights reserved; not used."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:San_Joaquin_town_center.jpg",
+        "method": "Read actual Commons imageinfo extmetadata via public API; downloaded and visually inspected photograph",
+        "result": "Own-work caption explicitly places the camera at Garin Farm looking toward San Joaquin Poblacion. Author A.C.T. Alejandre; CC BY-SA 4.0, explicit license link, 4032×3024 original. It is a documented view FROM the farm, not a depiction of its buildings or pilgrimage facilities."
+      }
+    ],
+    "decision": "resolved",
+    "remainingBlockers": [],
+    "recommendedAction": "Use the authentic documented viewpoint image with the exact qualified caption/alt, author attribution, CC BY-SA 4.0 link and resizing/cropping disclosure. Parent must retain the distinction between a view from the farm and a picture of farm facilities.",
+    "photoCandidate": {
+      "title": "San Joaquin town center.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Joaquin_town_center.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/68/San_Joaquin_town_center.jpg",
+      "thumbnailURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/San_Joaquin_town_center.jpg/1280px-San_Joaquin_town_center.jpg",
+      "author": "A.C.T. Alejandre",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "alt": "View from Garin Farm toward San Joaquin town center and the coast in Iloilo",
+      "caption": "San Joaquin town center and coast as seen from Garin Farm, photographed in December 2025; this is the view from the site, not its farm or pilgrimage facilities.",
+      "depictionEvidence": "Photographer’s Commons description: View of the Poblacion of San Joaquin, Iloilo as seen from the Garin Farm. Visual inspection confirms an elevated panorama of the town, fields and coast.",
+      "checkedDate": "2026-11-06",
+      "dateTaken": "2025-12-14",
+      "width": 4032,
+      "height": 3024,
+      "localEvidence": "audits/phase11/c/garin-view-metadata.json",
+      "localPreview": "audits/phase11/c/garin-view.jpg",
+      "visualReview": "Confirmed relevant documented site viewpoint; use qualified caption"
+    }
+  },
+  {
+    "id": "cabagnow-cave-pool",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://www.flickr.com/photos/travelingmorion/40286528182",
+        "method": "Read actual photographer page",
+        "result": "Jeffrey Rilles identifies Cabagnow Cave Pool, Anda, Bohol; page states All rights reserved. Correct identity does not clear reuse."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "ulan-ulan-falls",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://biliran.gov.ph/2024/11/05/ulan-ulan-falls/",
+        "method": "Reconciled existing verified notes with a fresh bounded photo search",
+        "result": "Existing province-backed location and overview remain valid. No exact open-licensed photo was verified; Commons false positives concern fish called ulan-ulan and unrelated overseas waterfalls. No replacement adopted."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "bega-falls",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+        "method": "Actual public HTTP200 body and footer read; evidence saved c/bega-source.html",
+        "result": "Correct official destination gallery is accessible, but footer states Copyright 2026 Provincial Tourism Office of Agusan del Sur, All rights reserved. Government hosting alone is not a reuse license."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "tugonan-falls",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+        "method": "Read actual official visitor page and rights footer",
+        "result": "Substantive source-backed guidance already exists. Footer states All rights reserved; no image-specific license or staff-ownership clearance was established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "kopiat-island",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://www.flickr.com/photos/louielapat/8874287731",
+        "method": "Read actual photographer page",
+        "result": "Louie Bryan Lapat identifies Kopiat Island, Mabini; page states All rights reserved."
+      },
+      {
+        "url": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+        "method": "Read actual operator page",
+        "result": "Operator materials support the island resort context but do not give this application an explicit reuse grant for its marketing photographs. No permission was inferred from booking availability."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "balut-island",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://gensantos.com/my-journey-to-balut-island-the-series-on-board-mv-song-of-dolly/",
+        "method": "Actual public HTTP200 body and footer read; evidence c/balut-source.html",
+        "result": "Footer states All Rights Reserved. The old story’s historical province/municipality labels and shipping details are not used to replace the newer verified records."
+      },
+      {
+        "url": "https://www.flickr.com/photos/eazy360/14853148788",
+        "method": "Read actual photographer page",
+        "result": "Exact Balut Island, Sarangani, Davao Occidental caption; All rights reserved. A separate Balut Island in Kalamansig was rejected."
+      },
+      {
+        "url": "https://www.flickr.com/photos/29421855@N07/4787976952",
+        "method": "Read actual photographer page",
+        "result": "Correct Sarangani island-group setting but All rights reserved. No reuse permission established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "bitaog-beach",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://www.flickr.com/photos/dotcaraga/3309816301/",
+        "method": "Read actual author account photo page",
+        "result": "DOT Caraga uploader and Bitaog Beach, Dinagat Islands title establish identity, but the specific photo page explicitly says All rights reserved. Government account status is not used to override that statement."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "pangabangan-tidal-pool",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://www.flickr.com/photos/31891584@N02/52463255342/",
+        "method": "Public HTTP200 full body read; evidence c/pangabangan.html",
+        "result": "J. P. Leo Castillo’s Pangabangan Island landscape page explicitly displays All rights reserved. Generic license options embedded in Flickr’s application bundle are not the photo’s license. Its broad karst-island caption also does not identify the tidal pool itself."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "sapang-dalaga-falls",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://misamissociety.wordpress.com/msf-gallery/sapang-dalaga-falls-of-sapang-dalaga/",
+        "method": "Actual public HTTP200 body and image metadata read; evidence c/sapang-source.html",
+        "result": "The source identifies the falls and a 513×590 image, but no explicit photo-reuse permission was established. A Flickr album search alone does not verify exact photo rights."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "mount-minandar",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://travel.betterbarmm.com/places/mount-minandar",
+        "method": "Read third-party attribution and followed its source link",
+        "result": "The independent guide labels the municipality photo a government work, but links only to the LGU homepage. Its own public-domain footer cannot establish another photographer’s rights."
+      },
+      {
+        "url": "https://datuodinsinsuat.gov.ph/",
+        "method": "Read actual LGU homepage",
+        "result": "Correct MINANDAR image labels exist; no explicit creator ownership or image-specific reuse grant was established in the retrieved body. Keep the rights blocker rather than inheriting a third-party assertion."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "mauboh-beach",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+        "method": "Actual public HTTP200 source read; inspected image/caption markup; evidence c/mauboh-source.html",
+        "result": "The government article has an explicit public-domain footer and mentions Mauboh/Umangay Beach. Its accessible images concern infrastructure and lack a caption identifying a specific Mauboh beach view. Rights on a page do not resolve photographic identity; no image was relabelled as this beach."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+  },
+  {
+    "id": "bugtong-bato-falls",
+    "priorBlockers": [
+      "Phase 7 core verification incomplete; editorial approval withheld",
+      "Core factual review: The retrieved primary document identifies Bugtong Bato in Tibiao but does not provide sufficient destination-specific trail, waterfall or visitor-route detail. Obtain a substantive local tourism or guide source before treating the page as complete.",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checkedDate": "2026-11-06",
+    "checks": [
+      {
+        "url": "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times",
+        "method": "Read actual dated field report, author/date, route description and footer",
+        "result": "Alex C. Delos Santos’s 29 December 2020 reporting supplies substantive Tuno approach and organized-guiding evidence. This resolves the previous lack of a meaningful destination description, not current access permission. The article’s photos remain All Rights Reserved."
+      },
+      {
+        "url": "https://experiencewesternvisayas.com/antique/",
+        "method": "Read actual page",
+        "result": "Page still says website is being tested; ownership was not established, so it is not treated as definitive DOT evidence. The 109MB Southwest operator PDF could not be fully retrieved by the web tool and is not counted as a read source."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Correct destination photograph with documented reuse permission remains missing."
+    ],
+    "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content.",
+    "partialResolution": "Substantive destination/route evidence recovered; retain current-access caveats and do not copy historic charges, timings or access limits as current.",
+    "editorialPatch": {
+      "sources": [
+        {
+          "url": "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times",
+          "title": "Tuno’s tourism: thriving through tough times",
+          "publisher": "VERA Files — Alex C. Delos Santos",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the dated 2020 field report and its photographed route description; used as attributed historical context.",
+          "verifiedClaims": [
+            "Bugtong Bato is approached from Tuno village in Tibiao through ricefields and forest.",
+            "The report describes several waterfall tiers and barangay-organized site guiding."
+          ]
+        }
+      ],
+      "overview": "Bugtong Bato is a waterfall excursion from Tuno, Tibiao, with ricefields and forest along the approach. A 2020 VERA Files field report describes local site guides and several waterfall tiers. Use that account to understand the route’s character, then confirm today’s trailhead, authorized sections and guiding arrangements with Tibiao tourism. Historical access descriptions do not establish current swimming permission or safe water conditions.",
+      "location": "Tuno, Tibiao, Antique",
+      "municipality": "Tibiao",
+      "transport": "The 2020 report describes a village-center walking approach through ricefields and forest. Confirm the present meeting point and final road transfer locally; no current timetable or fare was verified.",
+      "activities": [
+        "Following a locally authorized waterfall walk",
+        "Observing the waterfall and rural landscape"
+      ],
+      "tips": [
+        "Use locally authorized guides and confirm which tiers are open.",
+        "Keep water entry conditional on current local advice."
+      ],
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current trail conditions, authorized waterfall sections, public transport, charges and bathing permission remain unverified.",
+        "A correctly identified reusable photograph is still required."
+      ],
+      "blockingIssues": []
+    }
+  }
+]

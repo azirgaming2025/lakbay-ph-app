@@ -1,0 +1,99 @@
+{
+  "retrievedAt": "2026-11-21T14:31:34.211Z",
+  "requestedURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata&titles=File%3AHungduan+rice+terraces+overlooking+%28Hungduan%2C+Ifugao%3B+11-29-2022%29.jpg",
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "129007925": {
+          "pageid": 129007925,
+          "ns": 6,
+          "title": "File:Hungduan rice terraces overlooking (Hungduan, Ifugao; 11-29-2022).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Hungduan_rice_terraces_overlooking_%28Hungduan%2C_Ifugao%3B_11-29-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Hungduan_rice_terraces_overlooking_(Hungduan,_Ifugao;_11-29-2022).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/129007925",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2023-02-10 14:35:47",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Hungduan rice terraces overlooking (Hungduan, Ifugao; 11-29-2022)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "GFDL|License migration not eligible|Self-published work|Philippines photographs taken on 2022-11-29|Photographs by Patrick Roque|Rice terraces in Hungduan",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Hungduan rice terraces overlooking, Hungduan, Ifugao",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "Taken on 29 November 2022 (according to <span lang=\"en\" dir=\"ltr\"><a href=\"https://en.wikipedia.org/wiki/Exif\" class=\"extiw\" title=\"en:Exif\">Exif</a></span> data)",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\">Self-photographed</span> EOS M100",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Patrickroque01",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

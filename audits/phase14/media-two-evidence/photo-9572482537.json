@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/100186463@N07/9572482537/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:48.905Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/7356/9572482537_56871f5534_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/100186463@N07/9572482537",
+    "author": {
+      "@type": "Person",
+      "name": "Francis Serva",
+      "url": "https://www.flickr.com/photos/100186463@N07",
+      "image": "https://live.staticflickr.com/3762/buddyicons/100186463@N07.jpg?1376363706#100186463@N07"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Francis Serva",
+      "url": "https://www.flickr.com/photos/100186463@N07",
+      "image": "https://live.staticflickr.com/3762/buddyicons/100186463@N07.jpg?1376363706#100186463@N07"
+    }
+  },
+  "title": "Tarangban Falls",
+  "description": "Refreshing Waters",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "checked": "2026-11-14T10:35:17.699Z",
+  "sitemapEntries": 322,
+  "destinationsInSitemap": 230,
+  "reviewed": [
+    {
+      "id": "governors-rapids",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/governors-rapids/",
+      "inSitemap": false
+    },
+    {
+      "id": "cantabon-cave",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cantabon-cave/",
+      "inSitemap": false
+    },
+    {
+      "id": "danjugan-island",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/danjugan-island/",
+      "inSitemap": false
+    },
+    {
+      "id": "lamanok-point",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lamanok-point/",
+      "inSitemap": false
+    },
+    {
+      "id": "balay-negrense",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/balay-negrense/",
+      "inSitemap": false
+    },
+    {
+      "id": "cresta-de-gallo",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cresta-de-gallo/",
+      "inSitemap": false
+    },
+    {
+      "id": "alubihod-beach",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/alubihod-beach/",
+      "inSitemap": false
+    },
+    {
+      "id": "bugang-river",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bugang-river/",
+      "inSitemap": false
+    },
+    {
+      "id": "panublion-museum",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/panublion-museum/",
+      "inSitemap": false
+    },
+    {
+      "id": "napantao-dive-site",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/napantao-dive-site/",
+      "inSitemap": false
+    },
+    {
+      "id": "lulugayan-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lulugayan-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "tarangban-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tarangban-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "divinubo-island",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/divinubo-island/",
+      "inSitemap": false
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/pinipisakan-falls-las-navas/",
+      "inSitemap": false
+    },
+    {
+      "id": "maria-cristina-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/maria-cristina-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "lang-dulay-weaving-center",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lang-dulay-weaving-center/",
+      "inSitemap": false
+    },
+    {
+      "id": "lake-holon",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lake-holon/",
+      "inSitemap": false
+    },
+    {
+      "id": "laswitan-lagoon",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/laswitan-lagoon/",
+      "inSitemap": false
+    },
+    {
+      "id": "dupag-rock-formation",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/dupag-rock-formation/",
+      "inSitemap": false
+    },
+    {
+      "id": "lussok-crystal-cave",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/lussok-crystal-cave/",
+      "inSitemap": false
+    },
+    {
+      "id": "balbalasang",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/balbalasang/",
+      "inSitemap": false
+    },
+    {
+      "id": "calinawan-cave",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/calinawan-cave/",
+      "inSitemap": false
+    },
+    {
+      "id": "catandayagan-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/catandayagan-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "halea-nature-park",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/halea-nature-park/",
+      "inSitemap": false
+    },
+    {
+      "id": "borobangcaso",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/borobangcaso/",
+      "inSitemap": false
+    },
+    {
+      "id": "aslom-island",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/aslom-island/",
+      "inSitemap": false
+    },
+    {
+      "id": "suguicay-island",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/suguicay-island/",
+      "inSitemap": false
+    },
+    {
+      "id": "hurom-hurom-spring",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/hurom-hurom-spring/",
+      "inSitemap": false
+    },
+    {
+      "id": "suhot-cave-spring",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/suhot-cave-spring/",
+      "inSitemap": false
+    },
+    {
+      "id": "cabagnow-cave-pool",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/cabagnow-cave-pool/",
+      "inSitemap": false
+    },
+    {
+      "id": "ulan-ulan-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/ulan-ulan-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "bega-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bega-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "tugonan-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/tugonan-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "kopiat-island",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/kopiat-island/",
+      "inSitemap": false
+    },
+    {
+      "id": "bitaog-beach",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bitaog-beach/",
+      "inSitemap": false
+    },
+    {
+      "id": "pangabangan-tidal-pool",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/pangabangan-tidal-pool/",
+      "inSitemap": false
+    },
+    {
+      "id": "sapang-dalaga-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/sapang-dalaga-falls/",
+      "inSitemap": false
+    },
+    {
+      "id": "mount-minandar",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mount-minandar/",
+      "inSitemap": false
+    },
+    {
+      "id": "mauboh-beach",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/mauboh-beach/",
+      "inSitemap": false
+    },
+    {
+      "id": "bugtong-bato-falls",
+      "status": 200,
+      "canonical": "https://lakbay.online/destinations/bugtong-bato-falls/",
+      "inSitemap": false
+    }
+  ]
+}

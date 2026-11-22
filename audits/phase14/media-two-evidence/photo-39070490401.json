@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/rawen/39070490401/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:42.050Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/4566/39070490401_4343a58933_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/rawen/39070490401",
+    "author": {
+      "@type": "Person",
+      "name": "Rawen Balmaña",
+      "url": "https://www.flickr.com/photos/rawen",
+      "image": "https://live.staticflickr.com/2843/buddyicons/38362664@N06.jpg?1384738163#38362664@N06"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Rawen Balmaña",
+      "url": "https://www.flickr.com/photos/rawen",
+      "image": "https://live.staticflickr.com/2843/buddyicons/38362664@N06.jpg?1384738163#38362664@N06"
+    }
+  },
+  "title": "Tarangban",
+  "description": "Shooting a back lit waterfall is equally daunting as climbing on high vantage point to reduce unwanted lens flare. Our guided made a nice scale. Nevertheless, we own this spot for the duration of our near high noon take.  No part of the photograph or image may be reproduced, duplicated, manipulated and transmitted without prior written permission of the owner.  If you wish to use the image for commercial ads, academic and scientific journals, feel free to be in contact.  ",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

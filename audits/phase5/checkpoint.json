@@ -1,0 +1,775 @@
+{
+  "phase": 5,
+  "checked": "2026-11-06T11:27:10.123Z",
+  "reviewed": 20,
+  "improved": 20,
+  "newlyReady": 18,
+  "totalReady": 186,
+  "pending": 84,
+  "sitemapURLs": 278,
+  "categories": {
+    "homepage": 1,
+    "directory": 2,
+    "utility": 2,
+    "destination": 186,
+    "province-or-area-guide": 87
+  },
+  "tests": {
+    "passed": 54,
+    "failed": 0
+  },
+  "brokenInternalLinksOrAssets": 0,
+  "production": "Not deployed",
+  "rows": [
+    {
+      "id": "maniwaya-island",
+      "name": "Maniwaya Island",
+      "province": "Marinduque",
+      "priorRank": 61,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/maniwaya-island/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current boat routes, admission rules, visitor facilities and present water service are not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://winnerme0616.wixsite.com/marikitnabeachresort",
+          "title": "Welcome — Marikit-Na Beach Resort",
+          "publisher": "Marikit-Na Beach Resort",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; historical material is not represented as current visitor access.",
+          "verifiedClaims": [
+            "The accommodation operator identifies its beachfront location as Maniwaya Island and describes white sand and shoreline sunset scenery."
+          ]
+        },
+        {
+          "url": "https://mirror.pia.gov.ph/press-releases/2021/07/22/dost-mimaropa-installs-a-solar-powered-water-pumping-station-on-maniwaya-island-in-sta-cruz-marinduque",
+          "title": "DOST-MIMAROPA installs a solar-powered water pumping station on Maniwaya Island in Sta. Cruz, Marinduque",
+          "publisher": "DOST-MIMAROPA via Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant cached press-release body supplied through web search. Direct mirror fetch timed out; it is dated community context, not current visitor-access verification.",
+          "verifiedClaims": [
+            "Maniwaya is an island in Santa Cruz, Marinduque.",
+            "The July 2021 release reports a water-supply project for a water-scarce community."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "manjuyod-sandbar",
+      "name": "Manjuyod White Sandbar",
+      "province": "Negros Oriental",
+      "priorRank": 62,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/manjuyod-sandbar/",
+      "status": "ready",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current water-quality status, opening conditions, tide window, operator availability and fares were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/features/dole-grants-p9m-livelihood-aid-to-9-youth-groups-in-negros-oriental/",
+          "title": "DOLE grants P9M livelihood aid to 9 youth groups in Negros Oriental",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the substantive cached PIA feature body returned through web search; direct fetch timed out. The livelihood project is historical context, not a current service guarantee.",
+          "verifiedClaims": [
+            "The White Sandbar is a Manjuyod attraction.",
+            "A local youth livelihood project sought to address limited visitor transport through pump-boat services."
+          ]
+        },
+        {
+          "url": "https://www.pna.gov.ph/index.php/articles/1263680",
+          "title": "Coast Guard resumes sea travel as White Sandbar opens",
+          "publisher": "Philippine News Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant dated cached government report body returned through web search; direct URL returned 404. No inference is made about current water quality.",
+          "verifiedClaims": [
+            "A November 2025 report records resumption of boat travel following a temporary closure and wastewater investigation."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "maria-cristina-falls",
+      "name": "Maria Cristina Falls",
+      "province": "Iligan City",
+      "priorRank": 63,
+      "priorityScore": 25,
+      "issues": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "url": "https://lakbay.online/destinations/maria-cristina-falls/",
+      "status": "editorial-review",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "The NPC advisory's date and current reopening/closure chronology could not be reconciled.",
+        "Current permits, visiting hours, entry charges and approved vehicle arrangements were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://www.napocor.gov.ph/%F0%9D%90%80%F0%9D%90%83%F0%9D%90%95%F0%9D%90%88%F0%9D%90%92%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%98-temporary-suspension-of-maria-cristina-falls-viewing-activities-and-plant-tours-at-agus-6-hydroelectr/",
+          "title": "Advisory: Temporary Suspension of Maria Cristina Falls Viewing Activities and Plant Tours at Agus 6 Hydroelectric Power Plant",
+          "publisher": "National Power Corporation",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the operator's accessible advisory text; no publication date was visible in that text, so no claim that it supersedes every reopening announcement is made.",
+          "verifiedClaims": [
+            "The accessible NPC advisory states that Maria Cristina Falls viewing activities and Agus 6 plant tours/visits are temporarily suspended."
+          ]
+        },
+        {
+          "url": "https://pia.gov.ph/news/iligan-city-ratifies-cultural-properties-ordinance/",
+          "title": "Iligan City ratifies cultural properties ordinance",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the August 11, 2025 report on the city ordinance; used only for the falls' cultural-heritage context.",
+          "verifiedClaims": [
+            "Maria Cristina Falls is among five sites covered by Iligan's Cultural Properties Ordinance."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": [
+        "Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary."
+      ]
+    },
+    {
+      "id": "molo-church",
+      "name": "Molo Church",
+      "province": "Iloilo",
+      "priorRank": 64,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/molo-church/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current visiting hours, worship schedules, convent access and any fees were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://talapamana.ncca.gov.ph/index.php/component/content/article/talapamana-visayas?Itemid=101&catid=10",
+          "title": "TALAPAMANA Visayas — Molo Church Historical Landmark",
+          "publisher": "National Commission for Culture and the Arts",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; historical material is not represented as current visitor access.",
+          "verifiedClaims": [
+            "Molo Church is in Iloilo City opposite the district plaza.",
+            "The record describes Gothic-Renaissance architecture, dedication to St. Anne and sixteen images of women saints."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "monfort-bat-sanctuary",
+      "name": "Monfort Bat Sanctuary",
+      "province": "Davao del Norte",
+      "priorRank": 65,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/monfort-bat-sanctuary/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current admission prices, visitor hours, exact visitor entrance and public transport details were not verified.",
+        "A current colony count and species claims were not established by the source used here."
+      ],
+      "sources": [
+        {
+          "url": "https://www.samalcity.gov.ph/our-city/samal-news/igacos-welcomes-dot-officials-for-regional-tourism-strategic-planning",
+          "title": "IGACOS welcomes DOT Officials for Regional Tourism Strategic Planning",
+          "publisher": "Island Garden City of Samal",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the city government’s October 28, 2026 report naming a visit to Monfort Bat Conservation Park; not evidence of general walk-in admission.",
+          "verifiedClaims": [
+            "The city identifies Monfort Bat Conservation Park among its natural tourism destinations.",
+            "DOT delegates visited it on October 26, 2026."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "museo-de-baler",
+      "name": "Museo de Baler",
+      "province": "Aurora",
+      "priorRank": 66,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/museo-de-baler/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current museum hours, admission arrangements and exhibition list were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://baler.gov.ph/about-baler/",
+          "title": "About Baler",
+          "publisher": "Municipality of Baler",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant body of the primary source through web retrieval on 2026-11-06; operating conditions are not inferred from historical descriptions.",
+          "verifiedClaims": [
+            "The municipality lists Museo de Baler among Baler’s tourist sites."
+          ]
+        },
+        {
+          "url": "https://rcmb3.ncmb.gov.ph/stronger-together-rcmb-iii-sparks-team-spirit-and-history-in-baler/",
+          "title": "Stronger Together: RCMB III Sparks Team Spirit and History in Baler",
+          "publisher": "Regional Conciliation and Mediation Branch III",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the dated government activity report returned in web retrieval; it establishes the museum's cultural focus, not current visitor hours.",
+          "verifiedClaims": [
+            "A February 2026 government visit described the museum’s presentation of the Siege of Baler and the town’s cultural history."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "national-museum-davao",
+      "name": "National Museum of the Philippines – Davao",
+      "province": "Davao City",
+      "priorRank": 67,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/national-museum-davao/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current admission policy, visiting hours, accessible routes and gallery closures were not established by the operator page."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nationalmuseum.gov.ph/nmp-davao/",
+          "title": "National Museum of the Philippines – Davao",
+          "publisher": "National Museum of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the museum operator description, floor allocation, collections and full address.",
+          "verifiedClaims": [
+            "The museum is at the People’s Park Compound on J. Palma Gil Street, Barangay 4-A, Poblacion District, Davao City.",
+            "The durian-inspired six-storey building houses natural-history, cultural, historical and art exhibits.",
+            "The operator assigns its first four floors to NMP exhibits and the fifth to Museo Dabawenyo."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "national-museum-fine-arts",
+      "name": "National Museum of Fine Arts",
+      "province": "Metro Manila",
+      "priorRank": 68,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/national-museum-fine-arts/",
+      "status": "ready",
+      "missingFields": [
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current gallery closures and visitor-entry arrangements were not verified in this building-history source."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nationalmuseum.gov.ph/our-museums/national-museum-of-fine-arts/",
+          "title": "National Museum of Fine Arts",
+          "publisher": "National Museum of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant body of the primary source through web retrieval on 2026-11-06; operating conditions are not inferred from historical descriptions.",
+          "verifiedClaims": [
+            "The museum occupies the Old Legislative Building along Padre Burgos Street.",
+            "The building was constructed between 1918 and 1926 and rebuilt after wartime damage."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "osmena-peak",
+      "name": "Osmeña Peak",
+      "province": "Cebu",
+      "priorRank": 69,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/osmena-peak/",
+      "status": "ready",
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current access route, transport service, trail fees and resolution of the reported municipal jurisdiction dispute were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://tpb.gov.ph/press_releases/tpb-dot-launch-tourism-wayfinder-in-badian-cebu/",
+          "title": "TPB, DOT launch tourism Wayfinder in Badian, Cebu",
+          "publisher": "Tourism Promotions Board",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "Osmeña Peak is among the attractions included in TPB and DOT's Badian wayfinding program."
+          ]
+        },
+        {
+          "url": "https://www.pna.gov.ph/articles/1023642",
+          "title": "Cebu Capitol to resolve Osmeña Peak jurisdictional dispute",
+          "publisher": "Philippine News Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete cached PNA report body returned through web search; direct URL returned 404. Historical jurisdiction and access context is dated explicitly, not represented as a current transport timetable.",
+          "verifiedClaims": [
+            "A January 2018 report describes a jurisdiction dispute involving Badian and Dalaguete and access via Dalaguete."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "paoay-church",
+      "name": "Paoay Church",
+      "province": "Ilocos Norte",
+      "priorRank": 70,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/paoay-church/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current church visiting hours, services, tower access and any fees were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/list/677/",
+          "title": "Baroque Churches of the Philippines",
+          "publisher": "UNESCO World Heritage Centre",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant body of the primary source through web retrieval on 2026-11-06; operating conditions are not inferred from historical descriptions.",
+          "verifiedClaims": [
+            "Paoay is one of four components of the Baroque Churches of the Philippines World Heritage property.",
+            "Paoay’s church features buttresses, pyramidal finials and a detached bell tower."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "rizal-boulevard-dumaguete",
+      "name": "Rizal Boulevard",
+      "province": "Negros Oriental",
+      "priorRank": 71,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/rizal-boulevard-dumaguete/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current access restrictions, works, lighting and accessibility of specific promenade sections were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://dumaguetecity.gov.ph/2018/11/19/paseo-de-rizal-or-the-rizal-boulevard/",
+          "title": "Paseo de Rizal, or the Rizal Boulevard",
+          "publisher": "Dumaguete City Government",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete cached city-government historical article returned through web search; direct fetch returned 403. Historical length measurements and claimed personal anecdotes are not treated as current route or verified first-hand experience.",
+          "verifiedClaims": [
+            "Rizal Boulevard follows Dumaguete’s shoreline.",
+            "The city account connects it with former sugar houses, Silliman University buildings and the development of the port."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "rizal-shrine-calamba",
+      "name": "Rizal Shrine, Calamba",
+      "province": "Laguna",
+      "priorRank": 72,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/rizal-shrine-calamba/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current admission hours, accessible routes and fees were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-calamba/",
+          "title": "Rizal Shrine Calamba",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant body of the primary source through web retrieval on 2026-11-06; operating conditions are not inferred from historical descriptions.",
+          "verifiedClaims": [
+            "The shrine is on Jose Rizal Street in Calamba, Laguna.",
+            "The marker records restoration, inauguration in 1950 and architect Juan F. Nakpil; the site is an NHCP museum and National Shrine."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "salagdoong-beach",
+      "name": "Salagdoong Beach",
+      "province": "Siquijor",
+      "priorRank": 73,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/salagdoong-beach/",
+      "status": "ready",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "A 2023 PIA reopening article remains indexed but its original mirror URL returned 404; it was not counted as a newly read source.",
+        "The provincial page's undated swimming restriction needs reconciliation with current resort guidance; no swimming or cliff-diving permission is asserted.",
+        "Current admission, hours and transport details were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://siquijorprovince.com/siquijor-coastal-tour/",
+          "title": "Siquijor Coastal Tour — Salagdoong Beach",
+          "publisher": "Siquijor Provincial Tourism",
+          "verifiedClaims": [
+            "The provincial itinerary identifies Salagdoong Beach in Olang, Maria.",
+            "It describes a sandy cove and nearby islet viewpoint.",
+            "The page includes an undated swimming restriction; current permission cannot be inferred from its promotional description."
+          ],
+          "verificationMethod": "Read the destination-specific live page and its relevant visitor information.",
+          "checkedDate": "2026-11-06"
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "sambawan-island",
+      "name": "Sambawan Island",
+      "province": "Biliran",
+      "priorRank": 74,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/sambawan-island/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current boat schedules, fares, entry charges and accommodation availability were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://biliran.gov.ph/2024/10/08/sambawan-island/",
+          "title": "Sambawan Island",
+          "publisher": "Province of Biliran",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the provincial island guide; retained geographic and route information but did not present dated journey estimates or animal sightings as guarantees.",
+          "verifiedClaims": [
+            "Sambawan belongs to Maripipi, Biliran.",
+            "The island group has a beach, rocky connections and steps to a hilltop viewing deck.",
+            "The provincial guide identifies boat approaches from Ol-og in Maripipi, Kawayan and Naval."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "sampaloc-lake",
+      "name": "Sampaloc Lake",
+      "province": "Laguna",
+      "priorRank": 75,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/sampaloc-lake/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Water-contact safety, current visitor amenities, transport details and fees were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://www.pcaarrd.dost.gov.ph/index.php/quick-information-dispatch-qid-articles/saribuhay-delves-into-the-water-quality-of-san-pablos-seven-lakes",
+          "title": "Saribuhay delves into the water quality of San Pablo’s seven lakes",
+          "publisher": "DOST-PCAARRD",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the dated 16 October 2024 agency article body; unrelated injected-looking footer links are excluded and are not sources.",
+          "verifiedClaims": [
+            "Sampaloc is the largest of San Pablo’s seven lakes and is used for fishing and ecotourism.",
+            "Research monitors changing lake water quality."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "saud-beach",
+      "name": "Saud Beach",
+      "province": "Ilocos Norte",
+      "priorRank": 76,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/saud-beach/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current beach-access rates, opening arrangements and site-specific safe-swimming conditions remain unverified."
+      ],
+      "sources": [
+        {
+          "url": "https://www.tourism.gov.ph/article/enjoy-the-island-life-in-these-award-winning-beaches-3/",
+          "title": "Enjoy the Island Life in These Award-Winning Beaches",
+          "publisher": "Department of Tourism",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete cached DOT article returned by web search, including the Saud section; direct fetch returned 403. No live tariff or swimming-safety claim is verified.",
+          "verifiedClaims": [
+            "Saud Beach is in Pagudpud, Ilocos Norte.",
+            "DOT describes its white sand and clear water, with Bangui and Kapurpurawan as separate sightseeing stops."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "seco-island",
+      "name": "Seco Island",
+      "province": "Antique",
+      "priorRank": 77,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/seco-island/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current boat availability, port approval, environmental-fee collection and visitor facilities were not independently verified."
+      ],
+      "sources": [
+        {
+          "url": "https://tibiaoantique.gov.ph/wp-content/uploads/2025/12/Municipal-Ordinance-No.-2023-26-or-the-Revised-Revenue-Code-of-the-Municipality-of-Tibiao-shall-take-effect-on-January-02-2026.pdf",
+          "title": "Revised Revenue Code — Seco Island environmental registration",
+          "publisher": "Municipality of Tibiao",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the Seco-specific registration provision in the cached municipal PDF body returned through web search; direct PDF fetch returned 403. No penalties or numerical tariff is promoted as current operational advice.",
+          "verifiedClaims": [
+            "The published code directs Seco visitors and tour operators to register with the Tibiao Tourism Office."
+          ]
+        },
+        {
+          "url": "https://www.pna.gov.ph/articles/1176554",
+          "title": "Antique promotes Seco Island as tourist destination",
+          "publisher": "Philippine News Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the full cached government report body returned by web search; direct URL returned 404. The reported 2022 crossing is historical route context, not a current service timetable.",
+          "verifiedClaims": [
+            "Seco Island is associated with Tibiao, Antique.",
+            "The June 2022 report describes white-sand scenery and a boat approach from Lipata Port in Culasi."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "sohoton-caves-basey",
+      "name": "Sohoton Caves and Natural Bridge",
+      "province": "Samar",
+      "priorRank": 78,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/sohoton-caves-basey/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current river transfers, permits, tour fees, water conditions and opening hours were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/guardians-of-sohoton-protecting-nature-empowering-communities/",
+          "title": "Guardians of Sohoton: Protecting nature, empowering communities",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the June 26, 2026 report quoting the SINP superintendent and cooperative members.",
+          "verifiedClaims": [
+            "Sohoton Cave and Natural Bridge are in Basey, Samar within Samar Island Natural Park.",
+            "The Sohoton Cave Services Cooperative participates in visitor guiding and conservation.",
+            "The account describes limestone formations, forest and water landscapes."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "sohoton-cove",
+      "name": "Sohoton Cove",
+      "province": "Surigao del Norte",
+      "priorRank": 79,
+      "priorityScore": 25,
+      "issues": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "url": "https://lakbay.online/destinations/sohoton-cove/",
+      "status": "editorial-review",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current public boat schedules, tariffs, permits and accessible cave sections were not independently verified.",
+        "The existing photograph is labelled Middle Bucas Grande; it should not be described as a verified photograph inside Sohoton Cove without additional depiction evidence."
+      ],
+      "sources": [
+        {
+          "url": "https://tieza.gov.ph/one-with-nature-tiezas-bucas-grande-flagship-tourism-enterprise-zone/",
+          "title": "One with Nature: TIEZA's Bucas Grande Flagship Tourism Enterprise Zone",
+          "publisher": "Tourism Infrastructure and Enterprise Zone Authority",
+          "verifiedClaims": [
+            "Bucas Grande is associated with Socorro; the article identifies Sohoton Bay's islands and coves and the jellyfish sanctuary."
+          ],
+          "verificationMethod": "Read the destination-specific live page and its relevant visitor information.",
+          "checkedDate": "2026-11-06"
+        },
+        {
+          "url": "https://kalipaysiargao.com/siargao-tours-and-activities/sohoton-cove/",
+          "title": "Sohoton Cove Trip",
+          "publisher": "Kalipay Resort Siargao",
+          "verifiedClaims": [
+            "The resort describes Sohoton as a full-day boat trip to neighboring Bucas Grande with limestone-islet and cave scenery.",
+            "Its own package includes resort pickup and return, boat, guide, entrance fees and lunch; these are not universal public tariff inclusions."
+          ],
+          "verificationMethod": "Read the destination-specific live page and its relevant visitor information.",
+          "checkedDate": "2026-11-06"
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": [
+        "The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement."
+      ]
+    },
+    {
+      "id": "tabon-caves",
+      "name": "Tabon Cave Complex",
+      "province": "Palawan",
+      "priorRank": 80,
+      "priorityScore": 25,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/tabon-caves/",
+      "status": "ready",
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current access arrangements from Quezon, boat schedules, entrance fees and open cave routes were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/tentativelists/1860/",
+          "title": "The Tabon Cave Complex and all of Lipuun",
+          "publisher": "NCCA tentative-list submission hosted by UNESCO",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant body of the primary source through web retrieval on 2026-11-06; operating conditions are not inferred from historical descriptions.",
+          "verifiedClaims": [
+            "Lipuun Point is a limestone promontory on Palawan’s west coast with numerous caves and rock shelters.",
+            "The caves preserve archaeological evidence of long human occupation; this record is a tentative-list submission, not a World Heritage inscription."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    }
+  ]
+}

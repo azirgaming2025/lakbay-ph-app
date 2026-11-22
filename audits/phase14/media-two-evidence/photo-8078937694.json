@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos/8078937694",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:55.098Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/8051/8078937694_39d7dfb41d_c.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos/8078937694",
+    "author": {
+      "@type": "Person",
+      "name": "FLICKERJOE2010",
+      "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos",
+      "image": "https://live.staticflickr.com/5006/buddyicons/57890760@N08.jpg?1294067656#57890760@N08"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "FLICKERJOE2010",
+      "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos",
+      "image": "https://live.staticflickr.com/5006/buddyicons/57890760@N08.jpg?1294067656#57890760@N08"
+    }
+  },
+  "title": "GUINABOT FALLS OF SAPANG DALAGA, MIS OCCIDENTAL,. MIS OCC WATERFALLS,.. (SUROY2 PROBINSYA)",
+  "description": "",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

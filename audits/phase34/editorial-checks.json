@@ -1,0 +1,173 @@
+{
+  "reviewedOn": "2026-11-19",
+  "pages": 8,
+  "checkedParagraphs": 48,
+  "duplicateParagraphs": 0,
+  "records": [
+    {
+      "id": "tabon-caves",
+      "slug": "tabon-caves-quezon-palawan-archaeology-visit",
+      "title": "Tabon Caves in Palawan: Planning an Archaeology Visit",
+      "wordCount": 294,
+      "sourceUrls": [
+        "https://www.nationalmuseum.gov.ph/our-museums/regional-area-and-site-museums/tabon-cave-complex/",
+        "https://weblinks.nationalmuseum.gov.ph/wp-content/uploads/2023/07/03110829/Briefer-on-Tabon-Cave.pdf",
+        "https://www.nationalmuseum.gov.ph/2022/10/28/60th-anniversary-of-the-tabon-caves-archaeological-research-and-opening-of-the-stories-of-origins-exhibit/"
+      ],
+      "photo": {
+        "src": "images/tabon-caves.jpg",
+        "title": "TabonCaves.JPG",
+        "author": "Alexcooper1 ( talk · contribs )",
+        "source": "https://commons.wikimedia.org/wiki/File:TabonCaves.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "description": "Tabon caves in Quezon , Palawan , Philippines"
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    },
+    {
+      "id": "national-museum-natural-history",
+      "slug": "manila-natural-history-lolong-tree-of-life",
+      "title": "Manila Natural History Museum: Lolong and Tree of Life",
+      "wordCount": 294,
+      "sourceUrls": [
+        "https://www.nationalmuseum.gov.ph/our-museums/national-museum-of-natural-history/",
+        "https://www.nationalmuseum.gov.ph/exhibitions/natural-history/the-ayala-reception-hall/",
+        "https://www.nationalmuseum.gov.ph/exhibitions/natural-history/"
+      ],
+      "photo": {
+        "src": "images/national-museum-natural-history.jpg",
+        "title": "National Museum of Natural History in February 2026.jpg",
+        "author": "Sean Ronquillo",
+        "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Natural_History_in_February_2026.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "wikiTitle": "National Museum of Natural History (Manila)"
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    },
+    {
+      "id": "cape-bojeador-lighthouse",
+      "slug": "cape-bojeador-lighthouse-burgos-architecture",
+      "title": "Cape Bojeador Lighthouse: What to See in Burgos",
+      "wordCount": 290,
+      "sourceUrls": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/ang-parola-ng-cape-bojeador/"
+      ],
+      "photo": {
+        "src": "images/expansion-20261114/cape-bojeador-lighthouse.webp",
+        "title": "Burgos Lighthouse (Cape Bojeador).jpg",
+        "author": "Ranieljosecastaneda",
+        "source": "https://commons.wikimedia.org/wiki/File:Burgos_Lighthouse_(Cape_Bojeador).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Burgos_Lighthouse_%28Cape_Bojeador%29.jpg",
+        "changes": "Resized and converted to WebP. Display may crop to fit."
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    },
+    {
+      "id": "santa-maria-church",
+      "slug": "santa-maria-church-ilocos-sur-hilltop-layout",
+      "title": "Santa Maria Church: Understanding Its Hilltop Layout",
+      "wordCount": 279,
+      "sourceUrls": [
+        "https://whc.unesco.org/document/154012",
+        "https://whc.unesco.org/en/list/677/"
+      ],
+      "photo": {
+        "src": "images/santa-maria-church.jpg",
+        "title": "Santa Maria Church Ilocos facade and tower (Santa Maria-Burgos Road, Santa Maria, Ilocos Sur; 11-14-2022).jpg",
+        "author": "Patrickroque01",
+        "source": "https://commons.wikimedia.org/wiki/File:Santa_Maria_Church_Ilocos_facade_and_tower_(Santa_Maria-Burgos_Road%2C_Santa_Maria%2C_Ilocos_Sur%3B_11-14-2022).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "wikiTitle": "Santa Maria Church"
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    },
+    {
+      "id": "balinsasayao-twin-lakes",
+      "slug": "balinsasayao-twin-lakes-viewpoints-visit",
+      "title": "Balinsasayao Twin Lakes: Viewpoints, Boats and Forest",
+      "wordCount": 291,
+      "sourceUrls": [
+        "https://lawphil.net/executive/proc/proc2000/pdf/proc_414_2000.pdf",
+        "https://www.pna.gov.ph/articles/1194030"
+      ],
+      "photo": {
+        "src": "images/balinsasayao-twin-lakes.jpg",
+        "title": "LakeDanaoNearBais.jpg",
+        "author": "Singapore.Alice",
+        "source": "https://commons.wikimedia.org/wiki/File:LakeDanaoNearBais.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "description": "Lake Danao is the second and smaller of the two lakes in the eponymous Twin Lakes National Park near Bais City in the Philippines"
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    },
+    {
+      "id": "hinagdanan-cave",
+      "slug": "hinagdanan-cave-dauis-light-lagoon",
+      "title": "Hinagdanan Cave in Dauis: Light, Limestone and Lagoon",
+      "wordCount": 272,
+      "sourceUrls": [
+        "https://tourism.bohol.gov.ph/visitbohol-dauis/",
+        "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/"
+      ],
+      "photo": {
+        "src": "images/editorial-completion/hinagdanan-cave.webp",
+        "title": "Hinagdanan cave, Bohol.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hinagdanan_cave,_Bohol.jpg",
+        "author": "Qaalvin",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    },
+    {
+      "id": "marinduque-national-museum",
+      "slug": "boac-marinduque-museum-moryonan-masks",
+      "title": "Boac’s National Museum: Reading the Moryonan Masks",
+      "wordCount": 286,
+      "sourceUrls": [
+        "https://www.nationalmuseum.gov.ph/our-museums-regional-area-and-site-museums-marinduque-romblon/",
+        "https://www.nationalmuseum.gov.ph/exhibitions/nm-marinduque-romblon-area-museum/moryonan/"
+      ],
+      "photo": {
+        "src": "images/expansion-20261115/marinduque-national-museum.webp",
+        "title": "National Museum Branch of Boac, Marinduque.jpg",
+        "author": "Joelaldor",
+        "source": "https://commons.wikimedia.org/wiki/File:National_Museum_Branch_of_Boac,_Marinduque.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/d4/National_Museum_Branch_of_Boac,_Marinduque.jpg",
+        "changes": "Resized and converted to WebP. Display may crop to fit."
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    },
+    {
+      "id": "sunken-cemetery",
+      "slug": "camiguin-sunken-cemetery-shore-visit",
+      "title": "Camiguin’s Sunken Cemetery: A Visit from the Shore",
+      "wordCount": 300,
+      "sourceUrls": [
+        "https://camiguin.gov.ph/where-to-go/"
+      ],
+      "photo": {
+        "src": "images/sunken-cemetery-remaining.jpg",
+        "title": "Sunken Cemetery - Camiguin - panoramio.jpg",
+        "author": "jackylim",
+        "source": "https://commons.wikimedia.org/wiki/File:Sunken_Cemetery_-_Camiguin_-_panoramio.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping."
+      },
+      "photoReview": "Previously licensed catalog image visually checked against the article caption"
+    }
+  ]
+}

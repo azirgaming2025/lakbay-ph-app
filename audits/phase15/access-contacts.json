@@ -1,0 +1,227 @@
+{
+  "checked": "2026-11-07T08:07:31.545Z",
+  "checkedDate": "2026-11-07",
+  "officialAccessDecisionsResolved": 0,
+  "records": [
+    {
+      "id": "lake-holon",
+      "destination": "Lake Holon",
+      "province": "South Cotabato",
+      "municipality": "T’boli",
+      "url": "https://lakbay.online/destinations/lake-holon/",
+      "authority": "T’boli Municipal Tourism / responsible DENR Region XII protected-area authority; initial routing via T’boli Mayor office or South Cotabato provincial tourism unit",
+      "rightsholderStatus": "Access authority inquiry; no third-party photograph ownership inferred",
+      "verifiedContactSourceURL": "https://southcotabato.gov.ph/invest-in-south-cotabato/mayors-offices-telephone-numbers/",
+      "contactDetails": "T’boli Mayor office: (083)237-1002. Provincial Arts, Culture, Tourism and Sports Promotions Unit: (083)878-2140; Telefax(083)228-3447. Provincial Information Office routing email: info@southcotabato.gov.ph.",
+      "contactSources": [
+        {
+          "url": "https://southcotabato.gov.ph/invest-in-south-cotabato/mayors-offices-telephone-numbers/",
+          "method": "Actual HTTP200 and readable official provincial directory, line89",
+          "verifiedFacts": [
+            "T’boli Mayor office: (083)2371002"
+          ],
+          "limits": "Request referral to responsible municipal tourism/protected-area authority; no direct current municipal tourism email confirmed."
+        },
+        {
+          "url": "https://southcotabato.gov.ph/contact/",
+          "method": "Actual HTTP200 and readable official contact page, lines103–117",
+          "verifiedFacts": [
+            "Arts,Culture,Tourism and Sports Promotions Unit: (083)8782140; Telefax(083)2283447",
+            "Provincial Information Office: info@southcotabato.gov.ph"
+          ],
+          "limits": "PIO email is routing only, not proof of access authorization."
+        }
+      ],
+      "currentDecisionFindings": "No dated primary decision after the reported June2026 earthquake closure was verified. Earlier April2026 reopening coverage cannot settle later closure. Current access remains unresolved for normal-visit readiness.",
+      "newChecks": [
+        {
+          "url": "https://southcotabato.gov.ph/tboli-suspends-tourism-activities-amid-security-concerns/",
+          "method": "Re-read official provincial April14,2026 article body returned by search",
+          "finding": "Earlier security-related suspension, not a post-June reopening decision."
+        },
+        {
+          "query": "site.denr.gov.ph Holon 2026 reopened; site.southcotabato.gov.ph Holon November2026; site.tboli.gov.ph LakeHolon2026",
+          "method": "Current primary-domain targeted web discovery",
+          "finding": "No later primary access decision independently read. Secondary guides/social posts not adopted as authority."
+        }
+      ],
+      "exactQuestionsEnglish": [
+        "As of your reply date, is Lake Holon open, closed, or open only for specified controlled visits?",
+        "Please provide the dated order/advisory and issuing authority resolving the reported June2026 closure, including any later replacement or extension.",
+        "Which trails, activities and visitor categories are currently permitted, and which remain restricted?",
+        "What is the official current registration/permission channel, and who issues the final access decision?",
+        "May Lakbay.online cite your written reply and link the public advisory? Please identify any information that must remain private."
+      ],
+      "exactQuestionsFilipino": [
+        "Sa petsa ng inyong sagot, bukas ba ang Lake Holon, sarado, o bukas lamang para sa partikular na kontroladong pagbisita?",
+        "Maaari po bang ibigay ang may-petsang kautusan o abiso at ahensiyang naglabas nito tungkol sa naiulat na pagsasara noong Hunyo2026, kasama ang anumang sumunod na pagbabago o pagpapalawig?",
+        "Aling mga trail, aktibidad at uri ng bisita ang pinahihintulutan ngayon, at alin ang nananatiling bawal?",
+        "Ano ang opisyal na paraan ng pagpaparehistro o paghingi ng pahintulot, at sino ang nagbibigay ng pinal na pasya sa pagpasok?",
+        "Maaari po bang sipiin ng Lakbay.online ang inyong nakasulat na sagot at ilink ang pampublikong abiso? Pakitukoy kung may impormasyong dapat manatiling pribado."
+      ],
+      "retrievedDate": "2026-11-07",
+      "retrievedAt": "2026-11-07T08:07:31.545Z",
+      "approvedResolution": false,
+      "permissionStatus": "Not requested; dated written official access decision outstanding",
+      "photosAlreadyAssigned": "Existing assigned photograph has recorded CC BY-SA rights; access is the unresolved gate. No replacement or new grant claimed.",
+      "mediaPolicyFinding": "No new exact-photo agency publication grant was verified; a publicly accessible official page/contact listing is not photograph permission.",
+      "exactEvidenceRequired": "As of your reply date, is Lake Holon open, closed, or open only for specified controlled visits? Please provide the dated order/advisory and issuing authority resolving the reported June2026 closure, including any later replacement or extension. Which trails, activities and visitor categories are currently permitted, and which remain restricted? What is the official current registration/permission channel, and who issues the final access decision? May Lakbay.online cite your written reply and link the public advisory? Please identify any information that must remain private.",
+      "proposedRequestMessageEnglish": "Dear responsible tourism office or site administrator, Lakbay.online is updating its public Philippine tourism guide and requests written editorial confirmation, not a visitor booking. As of your reply date, is Lake Holon open, closed, or open only for specified controlled visits? Please provide the dated order/advisory and issuing authority resolving the reported June2026 closure, including any later replacement or extension. Which trails, activities and visitor categories are currently permitted, and which remain restricted? What is the official current registration/permission channel, and who issues the final access decision? May Lakbay.online cite your written reply and link the public advisory? Please identify any information that must remain private. Thank you. This request has not been sent.",
+      "proposedRequestMessageFilipino": "Magandang araw po. Ina-update ng Lakbay.online ang pampublikong gabay nito sa mga destinasyon sa Pilipinas. Humihingi po kami ng nakasulat na kumpirmasyon para sa wastong impormasyong editoryal, hindi ng booking para sa isang pagbisita. Sa petsa ng inyong sagot, bukas ba ang Lake Holon, sarado, o bukas lamang para sa partikular na kontroladong pagbisita? Maaari po bang ibigay ang may-petsang kautusan o abiso at ahensiyang naglabas nito tungkol sa naiulat na pagsasara noong Hunyo2026, kasama ang anumang sumunod na pagbabago o pagpapalawig? Aling mga trail, aktibidad at uri ng bisita ang pinahihintulutan ngayon, at alin ang nananatiling bawal? Ano ang opisyal na paraan ng pagpaparehistro o paghingi ng pahintulot, at sino ang nagbibigay ng pinal na pasya sa pagpasok? Maaari po bang sipiin ng Lakbay.online ang inyong nakasulat na sagot at ilink ang pampublikong abiso? Pakitukoy kung may impormasyong dapat manatiling pribado. Maraming salamat po. Hindi pa naipapadala ang kahilingang ito."
+    },
+    {
+      "id": "maria-cristina-falls",
+      "destination": "Maria Cristina Falls",
+      "province": "Iligan City",
+      "municipality": "Iligan City",
+      "url": "https://lakbay.online/destinations/maria-cristina-falls/",
+      "authority": "National Power Corporation Agus6 / Mindanao Generation and Iligan City Tourism Office; verified initial routing through City Information Office or City Administrator",
+      "rightsholderStatus": "NPC/city access decision required; government contact listing is not permission to publish photographs",
+      "verifiedContactSourceURL": "https://iligan.gov.ph/forresidents/departments",
+      "contactDetails": "Official City Information Office routing email: cioiligan2022@gmail.com. City Administrator: 221-1562 (local number as printed; source does not reprint area code). Official city-government Facebook: https://www.facebook.com/iligancitygovernment. Direct tourism-office email not primary-verified in this pass.",
+      "contactSources": [
+        {
+          "url": "https://iligan.gov.ph/forresidents/departments",
+          "method": "Read current official-government page with web reader, lines103–149. Direct HTTP retrieval returned307 redirect challenge, not the same readable body.",
+          "verifiedFacts": [
+            "City Information Office: cioiligan2022@gmail.com (routing office, not NPC final access authority)",
+            "City Administrator: 221-1562, as printed local number",
+            "Official city-government Facebook profile linked: https://www.facebook.com/iligancitygovernment"
+          ],
+          "limits": "No primary tourism-office email found in the readable city directory. tourism@iligan.gov.ph is published on secondary/city-branded non.gov pages, retained only as a secondary lead. No guessed email or normalized international phone added."
+        }
+      ],
+      "secondaryContactLeads": [
+        {
+          "email": "tourism@iligan.gov.ph",
+          "source": "https://goiligan.com/maria-cristina-falls-iligan-city-guide/",
+          "status": "Actually published on secondary guide; not primary-verified; confirm via city before use."
+        }
+      ],
+      "currentDecisionFindings": "No dated NPC or Iligan decision was independently verified that reconciles the undated suspension advisory with later reports of preapproved visits. Do not publish reported fees, hours, slots or booking lead time as verified current rules.",
+      "newChecks": [
+        {
+          "url": "https://www.napocor.gov.ph/%F0%9D%90%80%F0%9D%90%83%F0%9D%90%95%F0%9D%90%88%F0%9D%90%92%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%98-temporary-suspension-of-maria-cristina-falls-viewing-activities-and-plant-tours-at-agus-6-hydroelectr/",
+          "method": "Fresh web-reader retrieval",
+          "finding": "424-line navigation-heavy output; advisory title recovered, no dated advisory body. Prior fully read text retained as historical evidence, not silently re-dated."
+        },
+        {
+          "url": "https://www.napocor.gov.ph/directory-of-offices/",
+          "method": "Followed actual NPC Contact Us link",
+          "finding": "Timed out; no operator phone/email inferred from unrelated procurement/SPUG contacts."
+        },
+        {
+          "url": "https://www.iligannews.com/new-visiting-schedule-set-for-maria-cristina-falls-advance-booking-now-required/",
+          "method": "Read dated secondary March19,2026 report",
+          "finding": "Describes advance requests; not the issuing-authority access decision. No Google form submitted or ID supplied."
+        }
+      ],
+      "exactQuestionsEnglish": [
+        "As of your reply date, are falls-viewing visits and Agus6 plant tours permitted, suspended, or available only by individual approval? Please distinguish these activities.",
+        "What is the publication/effective date of the NPC suspension advisory, and which dated decision, if any, supersedes it?",
+        "Which authority grants final approval and what is the verified official request channel? Please distinguish an application from confirmed permission to enter.",
+        "What current restrictions apply to vehicles, visitor numbers, weather, permitted areas and visit days? Include fees or hours only if formally confirmed.",
+        "May Lakbay.online cite your written reply and link the dated public advisory without publishing applicant IDs or private security instructions?"
+      ],
+      "exactQuestionsFilipino": [
+        "Sa petsa ng inyong sagot, pinahihintulutan ba, suspendido, o kailangan ng indibidwal na pag-apruba ang pagtanaw sa talon at ang plant tour sa Agus6? Pakilinaw nang hiwalay ang dalawang aktibidad.",
+        "Kailan inilabas at naging epektibo ang abiso ng NPC sa suspensiyon, at anong may-petsang pasya, kung mayroon, ang pumalit dito?",
+        "Aling tanggapan ang nagbibigay ng pinal na pag-apruba at ano ang beripikadong opisyal na paraan ng paghiling? Pakilinaw na magkaiba ang aplikasyon at kumpirmadong pahintulot na makapasok.",
+        "Ano ang kasalukuyang limitasyon sa sasakyan, dami ng bisita, lagay ng panahon, mga lugar na puwedeng puntahan at araw ng pagbisita? Isama lamang ang bayad at oras kung pormal na kumpirmado.",
+        "Maaari po bang sipiin ng Lakbay.online ang inyong nakasulat na sagot at ilink ang may-petsang pampublikong abiso nang hindi inilalathala ang ID ng aplikante o pribadong tagubiling panseguridad?"
+      ],
+      "retrievedDate": "2026-11-07",
+      "retrievedAt": "2026-11-07T08:07:31.545Z",
+      "approvedResolution": false,
+      "permissionStatus": "Not requested; dated written official access decision outstanding",
+      "photosAlreadyAssigned": "Existing assigned photograph has recorded CC BY-SA rights; access is the unresolved gate. No replacement or new grant claimed.",
+      "mediaPolicyFinding": "No new exact-photo agency publication grant was verified; a publicly accessible official page/contact listing is not photograph permission.",
+      "exactEvidenceRequired": "As of your reply date, are falls-viewing visits and Agus6 plant tours permitted, suspended, or available only by individual approval? Please distinguish these activities. What is the publication/effective date of the NPC suspension advisory, and which dated decision, if any, supersedes it? Which authority grants final approval and what is the verified official request channel? Please distinguish an application from confirmed permission to enter. What current restrictions apply to vehicles, visitor numbers, weather, permitted areas and visit days? Include fees or hours only if formally confirmed. May Lakbay.online cite your written reply and link the dated public advisory without publishing applicant IDs or private security instructions?",
+      "proposedRequestMessageEnglish": "Dear responsible tourism office or site administrator, Lakbay.online is updating its public Philippine tourism guide and requests written editorial confirmation, not a visitor booking. As of your reply date, are falls-viewing visits and Agus6 plant tours permitted, suspended, or available only by individual approval? Please distinguish these activities. What is the publication/effective date of the NPC suspension advisory, and which dated decision, if any, supersedes it? Which authority grants final approval and what is the verified official request channel? Please distinguish an application from confirmed permission to enter. What current restrictions apply to vehicles, visitor numbers, weather, permitted areas and visit days? Include fees or hours only if formally confirmed. May Lakbay.online cite your written reply and link the dated public advisory without publishing applicant IDs or private security instructions? Thank you. This request has not been sent.",
+      "proposedRequestMessageFilipino": "Magandang araw po. Ina-update ng Lakbay.online ang pampublikong gabay nito sa mga destinasyon sa Pilipinas. Humihingi po kami ng nakasulat na kumpirmasyon para sa wastong impormasyong editoryal, hindi ng booking para sa isang pagbisita. Sa petsa ng inyong sagot, pinahihintulutan ba, suspendido, o kailangan ng indibidwal na pag-apruba ang pagtanaw sa talon at ang plant tour sa Agus6? Pakilinaw nang hiwalay ang dalawang aktibidad. Kailan inilabas at naging epektibo ang abiso ng NPC sa suspensiyon, at anong may-petsang pasya, kung mayroon, ang pumalit dito? Aling tanggapan ang nagbibigay ng pinal na pag-apruba at ano ang beripikadong opisyal na paraan ng paghiling? Pakilinaw na magkaiba ang aplikasyon at kumpirmadong pahintulot na makapasok. Ano ang kasalukuyang limitasyon sa sasakyan, dami ng bisita, lagay ng panahon, mga lugar na puwedeng puntahan at araw ng pagbisita? Isama lamang ang bayad at oras kung pormal na kumpirmado. Maaari po bang sipiin ng Lakbay.online ang inyong nakasulat na sagot at ilink ang may-petsang pampublikong abiso nang hindi inilalathala ang ID ng aplikante o pribadong tagubiling panseguridad? Maraming salamat po. Hindi pa naipapadala ang kahilingang ito."
+    },
+    {
+      "id": "balay-negrense",
+      "destination": "Balay Negrense",
+      "province": "Negros Occidental",
+      "municipality": "Silay City",
+      "url": "https://lakbay.online/destinations/balay-negrense/",
+      "authority": "Current Balay Negrense museum administrator / Provincial Government of Negros Occidental / Silay City Tourism Division; ask verified general offices for referral",
+      "rightsholderStatus": "Government and historical museum-foundation contact routes; current museum operating authority must be confirmed",
+      "verifiedContactSourceURL": "https://www.negros-occ.gov.ph/contact-us/",
+      "contactDetails": "Provincial Capitol: govnegocc@gmail.com; (034)434-1153 (request referral to tourism/current museum administrator). Silay City Administrator: (034)495-0587; Mayor office also lists(034)495-0061 and(034)495-5269.",
+      "contactSources": [
+        {
+          "url": "https://www.negros-occ.gov.ph/contact-us/",
+          "method": "Actual HTTP200 official contact page and web reader; decoded the publicly displayed data-cfemail email obfuscation.",
+          "verifiedFacts": [
+            "Provincial Capitol contact: govnegocc@gmail.com",
+            "Telephone: (034)4341153"
+          ],
+          "limits": "General capitol contact, for referral to tourism/current museum administrator; not itself a reopening decision."
+        },
+        {
+          "url": "https://silaycity.gov.ph/caption-silay-city-department-offices/",
+          "method": "Read actual official-government contact table with web reader, lines73–98; direct HTTP download returned403, saved response is not the directory body.",
+          "verifiedFacts": [
+            "Mayor office: (034)495-0061, (034)495-0587, (034)495-5269",
+            "City Administrator: (034)495-0587"
+          ],
+          "limits": "Cloudflare email not recovered from the fresh403 body; no guessed email included."
+        }
+      ],
+      "additionalContactRoutes": [
+        {
+          "authority": "Negros Cultural Foundation, Inc. — historical museum-founder contact, not proof it currently operates Balay Negrense",
+          "source": "https://www.ncfiph.org/",
+          "details": "info@ncfiph.org; negrosculturalfoundation.inc@gmail.com; +63(34)703-4339 / +63(34)433-4764",
+          "verificationMethod": "Actual HTTP200 homepage and web reader lines124–130; does not establish current operating responsibility."
+        }
+      ],
+      "currentDecisionFindings": "No dated reopening/interior-access announcement verified. The October2023 restoration agreement and historical museum founding do not establish completed works or permitted interior admission today.",
+      "newChecks": [
+        {
+          "url": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/",
+          "method": "Fresh web-reader attempt; retain prior fully-read October2023 source",
+          "finding": "Fresh403. Restoration agreement is not a reopening decision."
+        },
+        {
+          "url": "https://silaycity.gov.ph/tourism/",
+          "method": "Read official tourism page linked by Silay government",
+          "finding": "No dated current interior-access decision verified."
+        },
+        {
+          "url": "https://www.ncfiph.org/",
+          "method": "Read actual homepage body and public contact section",
+          "finding": "Historical opening of two museums described; only The Negros Museum explicitly said to continue operating. Do not infer Balay Negrense reopening from generic invitation."
+        }
+      ],
+      "exactQuestionsEnglish": [
+        "Who currently administers Balay Negrense and has authority to confirm visitor access?",
+        "As of your reply date, are interior museum visits permitted, closed for restoration, or available only for specified appointments? Please distinguish exterior viewing from interior entry.",
+        "Please supply a dated public reopening/continued-closure notice, effective date and any superseding decision.",
+        "Which visitor restrictions, booking procedures and accessible areas are currently confirmed? Include hours or entrance charges only if officially established.",
+        "May Lakbay.online quote your written confirmation and link the official notice? If photos are supplied, please separately identify the photographer, exact subject and explicit website reuse/adaptation license."
+      ],
+      "exactQuestionsFilipino": [
+        "Sino po ang kasalukuyang namamahala sa Balay Negrense at may awtoridad na magkumpirma ng pagpasok ng bisita?",
+        "Sa petsa ng inyong sagot, pinahihintulutan ba ang pagbisita sa loob ng museo, sarado pa ito para sa restorasyon, o may piling pagbisitang kailangan ng appointment? Pakilinaw ang pagkakaiba ng pagtanaw sa labas at pagpasok sa loob.",
+        "Maaari po bang ibigay ang may-petsang pampublikong abiso ng muling pagbubukas o patuloy na pagsasara, petsa ng bisa at anumang sumunod na pasya?",
+        "Anong mga limitasyon sa bisita, proseso ng booking at lugar na maaaring puntahan ang kumpirmado ngayon? Isama lamang ang oras at bayad kung opisyal na itinakda.",
+        "Maaari po bang sipiin ng Lakbay.online ang inyong nakasulat na kumpirmasyon at ilink ang opisyal na abiso? Kung may ibibigay na larawan, pakitukoy nang hiwalay ang photographer, eksaktong paksa at malinaw na lisensiya para sa paggamit at pag-aangkop nito sa website."
+      ],
+      "retrievedDate": "2026-11-07",
+      "retrievedAt": "2026-11-07T08:07:31.545Z",
+      "approvedResolution": false,
+      "permissionStatus": "Not requested; dated written official access decision outstanding",
+      "photosAlreadyAssigned": "Existing assigned photograph has recorded CC BY-SA rights; access is the unresolved gate. No replacement or new grant claimed.",
+      "mediaPolicyFinding": "No new exact-photo agency publication grant was verified; a publicly accessible official page/contact listing is not photograph permission.",
+      "exactEvidenceRequired": "Who currently administers Balay Negrense and has authority to confirm visitor access? As of your reply date, are interior museum visits permitted, closed for restoration, or available only for specified appointments? Please distinguish exterior viewing from interior entry. Please supply a dated public reopening/continued-closure notice, effective date and any superseding decision. Which visitor restrictions, booking procedures and accessible areas are currently confirmed? Include hours or entrance charges only if officially established. May Lakbay.online quote your written confirmation and link the official notice? If photos are supplied, please separately identify the photographer, exact subject and explicit website reuse/adaptation license.",
+      "proposedRequestMessageEnglish": "Dear responsible tourism office or site administrator, Lakbay.online is updating its public Philippine tourism guide and requests written editorial confirmation, not a visitor booking. Who currently administers Balay Negrense and has authority to confirm visitor access? As of your reply date, are interior museum visits permitted, closed for restoration, or available only for specified appointments? Please distinguish exterior viewing from interior entry. Please supply a dated public reopening/continued-closure notice, effective date and any superseding decision. Which visitor restrictions, booking procedures and accessible areas are currently confirmed? Include hours or entrance charges only if officially established. May Lakbay.online quote your written confirmation and link the official notice? If photos are supplied, please separately identify the photographer, exact subject and explicit website reuse/adaptation license. Thank you. This request has not been sent.",
+      "proposedRequestMessageFilipino": "Magandang araw po. Ina-update ng Lakbay.online ang pampublikong gabay nito sa mga destinasyon sa Pilipinas. Humihingi po kami ng nakasulat na kumpirmasyon para sa wastong impormasyong editoryal, hindi ng booking para sa isang pagbisita. Sino po ang kasalukuyang namamahala sa Balay Negrense at may awtoridad na magkumpirma ng pagpasok ng bisita? Sa petsa ng inyong sagot, pinahihintulutan ba ang pagbisita sa loob ng museo, sarado pa ito para sa restorasyon, o may piling pagbisitang kailangan ng appointment? Pakilinaw ang pagkakaiba ng pagtanaw sa labas at pagpasok sa loob. Maaari po bang ibigay ang may-petsang pampublikong abiso ng muling pagbubukas o patuloy na pagsasara, petsa ng bisa at anumang sumunod na pasya? Anong mga limitasyon sa bisita, proseso ng booking at lugar na maaaring puntahan ang kumpirmado ngayon? Isama lamang ang oras at bayad kung opisyal na itinakda. Maaari po bang sipiin ng Lakbay.online ang inyong nakasulat na kumpirmasyon at ilink ang opisyal na abiso? Kung may ibibigay na larawan, pakitukoy nang hiwalay ang photographer, eksaktong paksa at malinaw na lisensiya para sa paggamit at pag-aangkop nito sa website. Maraming salamat po. Hindi pa naipapadala ang kahilingang ito."
+    }
+  ],
+  "messagesSent": 0,
+  "formsSubmitted": 0,
+  "productionChanges": 0
+}

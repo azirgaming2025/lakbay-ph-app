@@ -1,0 +1,52 @@
+[
+  {
+    "documentWidth": 375,
+    "photos": [
+      {
+        "alt": "Limestone islands and waterfront scenery in El Nido Bay, Palawan",
+        "loaded": true,
+        "src": "/images/el-nido.jpg"
+      },
+      {
+        "alt": "Island landscape in Coron, Palawan",
+        "loaded": true,
+        "src": "/images/coron.jpg"
+      },
+      {
+        "alt": "Puerto-Princesa Subterranean River National Park in Palawan",
+        "loaded": true,
+        "src": "/images/puerto-princesa.jpg"
+      }
+    ],
+    "proseWords": 2500,
+    "readingWidth": 343,
+    "tocLinks": 13,
+    "url": "https://lakbay.online/articles/palawan-el-nido-coron-puerto-princesa-comparison.html",
+    "width": 390
+  },
+  {
+    "documentWidth": 375,
+    "photos": [
+      {
+        "alt": "Historic buildings along Calle Crisologo in Vigan, Ilocos Sur",
+        "loaded": true,
+        "src": "/images/vigan.jpg"
+      },
+      {
+        "alt": "Paoay Church and the detached bell tower in Ilocos Norte",
+        "loaded": true,
+        "src": "/images/paoay-church.jpg"
+      },
+      {
+        "alt": "Curved rice terraces surrounding Batad in Ifugao",
+        "loaded": true,
+        "src": "/images/batad.jpg"
+      }
+    ],
+    "proseWords": 2500,
+    "readingWidth": 343,
+    "tocLinks": 13,
+    "url": "https://lakbay.online/articles/philippines-world-heritage-cultural-trip-planning.html",
+    "width": 390
+  }
+]

@@ -1,0 +1,1014 @@
+[
+  {
+    "id": "alubihod-beach",
+    "url": "https://www.flickr.com/photos/gabzki/7295957768/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:50.838Z",
+    "proofFile": "audits/phase14/media-one-evidence/7295957768.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/gabzki",
+                  "name": "Pinoy Travel Freak",
+                  "image": "https://live.staticflickr.com/7062/buddyicons/75428303@N04.jpg?1330073519#75428303@N04"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/gabzki/7295957768",
+                  "name": "Alubihod Beach, Guimaras",
+                  "image": "https://live.staticflickr.com/8021/7295957768_00a7784d21_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/8021/7295957768_00a7784d21_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/gabzki/7295957768",
+            "author": {
+              "@type": "Person",
+              "name": "Pinoy Travel Freak",
+              "url": "https://www.flickr.com/photos/gabzki",
+              "image": "https://live.staticflickr.com/7062/buddyicons/75428303@N04.jpg?1330073519#75428303@N04"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Pinoy Travel Freak",
+              "url": "https://www.flickr.com/photos/gabzki",
+              "image": "https://live.staticflickr.com/7062/buddyicons/75428303@N04.jpg?1330073519#75428303@N04"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "alubihod-beach",
+    "url": "https://www.flickr.com/photos/iloilocity/104590801/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:51.347Z",
+    "proofFile": "audits/phase14/media-one-evidence/104590801.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/iloilocity",
+                  "name": "Marcos Detourist",
+                  "image": "https://live.staticflickr.com/1052/buddyicons/14036343@N00.jpg?1191074243#14036343@N00"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/iloilocity/104590801",
+                  "name": "Raymen Beach Resort",
+                  "image": "https://live.staticflickr.com/40/104590801_80ca5755a7.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/40/104590801_80ca5755a7.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/iloilocity/104590801",
+            "author": {
+              "@type": "Person",
+              "name": "Marcos Detourist",
+              "url": "https://www.flickr.com/photos/iloilocity",
+              "image": "https://live.staticflickr.com/1052/buddyicons/14036343@N00.jpg?1191074243#14036343@N00"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Marcos Detourist",
+              "url": "https://www.flickr.com/photos/iloilocity",
+              "image": "https://live.staticflickr.com/1052/buddyicons/14036343@N00.jpg?1191074243#14036343@N00"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "lang-dulay-weaving-center",
+    "url": "https://www.flickr.com/photos/govph/16385951462/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:51.806Z",
+    "proofFile": "audits/phase14/media-one-evidence/16385951462.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/govph",
+                  "name": "Presidential Museum and Library PH  (2010-2016)",
+                  "image": "https://live.staticflickr.com/7383/buddyicons/78470270@N08.jpg?1378869482#78470270@N08"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/govph/16385951462",
+                  "name": "Lang Dulay",
+                  "image": "https://live.staticflickr.com/7308/16385951462_17bed56a64_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/7308/16385951462_17bed56a64_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/govph/16385951462",
+            "author": {
+              "@type": "Person",
+              "name": "Presidential Museum and Library PH  (2010-2016)",
+              "url": "https://www.flickr.com/photos/govph",
+              "image": "https://live.staticflickr.com/7383/buddyicons/78470270@N08.jpg?1378869482#78470270@N08"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Presidential Museum and Library PH  (2010-2016)",
+              "url": "https://www.flickr.com/photos/govph",
+              "image": "https://live.staticflickr.com/7383/buddyicons/78470270@N08.jpg?1378869482#78470270@N08"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "laswitan-lagoon",
+    "url": "https://www.flickr.com/photos/frozenblizzard/43589133690/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:52.578Z",
+    "proofFile": "audits/phase14/media-one-evidence/43589133690.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/frozenblizzard",
+                  "name": "Mert Docdor",
+                  "image": "https://farm66.staticflickr.com/65535/buddyicons/32668685@N03.jpg?1699060527#32668685@N03"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/frozenblizzard/43589133690",
+                  "name": "Laswitan Lagoon",
+                  "image": "https://live.staticflickr.com/1949/43589133690_bd36e398e8_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/1949/43589133690_bd36e398e8_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/frozenblizzard/43589133690",
+            "author": {
+              "@type": "Person",
+              "name": "Mert Docdor",
+              "url": "https://www.flickr.com/photos/frozenblizzard",
+              "image": "https://farm66.staticflickr.com/65535/buddyicons/32668685@N03.jpg?1699060527#32668685@N03"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Mert Docdor",
+              "url": "https://www.flickr.com/photos/frozenblizzard",
+              "image": "https://farm66.staticflickr.com/65535/buddyicons/32668685@N03.jpg?1699060527#32668685@N03"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "laswitan-lagoon",
+    "url": "https://www.flickr.com/photos/131490746@N05/16037770424/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:53.302Z",
+    "proofFile": "audits/phase14/media-one-evidence/16037770424.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/131490746@N05",
+                  "name": "Cathe&#x27; Duero",
+                  "image": "https://live.staticflickr.com/8571/buddyicons/131490746@N05.jpg?1425007717#131490746@N05"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/131490746@N05/16037770424",
+                  "name": "Laswitan Ocean Falls",
+                  "image": "https://live.staticflickr.com/8636/16037770424_52b91920f0_c.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/8636/16037770424_52b91920f0_c.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/131490746@N05/16037770424",
+            "author": {
+              "@type": "Person",
+              "name": "Cathe&#x27; Duero",
+              "url": "https://www.flickr.com/photos/131490746@N05",
+              "image": "https://live.staticflickr.com/8571/buddyicons/131490746@N05.jpg?1425007717#131490746@N05"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Cathe&#x27; Duero",
+              "url": "https://www.flickr.com/photos/131490746@N05",
+              "image": "https://live.staticflickr.com/8571/buddyicons/131490746@N05.jpg?1425007717#131490746@N05"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "lulugayan-falls",
+    "url": "https://www.flickr.com/photos/151190150@N03/32818211384/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:54.035Z",
+    "proofFile": "audits/phase14/media-one-evidence/32818211384.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/151190150@N03",
+                  "name": "Lloyd Lelina",
+                  "image": "https://live.staticflickr.com/4251/buddyicons/151190150@N03.jpg?1496134792#151190150@N03"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/151190150@N03/32818211384",
+                  "name": "Lulugayan Falls h (HDR)",
+                  "image": "https://live.staticflickr.com/2876/32818211384_1c845d65c8_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/2876/32818211384_1c845d65c8_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/151190150@N03/32818211384",
+            "author": {
+              "@type": "Person",
+              "name": "Lloyd Lelina",
+              "url": "https://www.flickr.com/photos/151190150@N03",
+              "image": "https://live.staticflickr.com/4251/buddyicons/151190150@N03.jpg?1496134792#151190150@N03"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Lloyd Lelina",
+              "url": "https://www.flickr.com/photos/151190150@N03",
+              "image": "https://live.staticflickr.com/4251/buddyicons/151190150@N03.jpg?1496134792#151190150@N03"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "cantabon-cave",
+    "url": "https://www.flickr.com/photos/storm-crypt/2467070734/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:54.740Z",
+    "proofFile": "audits/phase14/media-one-evidence/2467070734.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/storm-crypt",
+                  "name": "Storm Crypt",
+                  "image": "https://live.staticflickr.com/7366/buddyicons/21366409@N00.jpg?1394544223#21366409@N00"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/storm-crypt/2467070734",
+                  "name": "Stalactites",
+                  "image": "https://live.staticflickr.com/2324/2467070734_bc1d580aa0_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/2324/2467070734_bc1d580aa0_b.jpg",
+            "license": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+            "acquireLicensePage": "https://www.flickr.com/photos/storm-crypt/2467070734",
+            "author": {
+              "@type": "Person",
+              "name": "Storm Crypt",
+              "url": "https://www.flickr.com/photos/storm-crypt",
+              "image": "https://live.staticflickr.com/7366/buddyicons/21366409@N00.jpg?1394544223#21366409@N00"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Storm Crypt",
+              "url": "https://www.flickr.com/photos/storm-crypt",
+              "image": "https://live.staticflickr.com/7366/buddyicons/21366409@N00.jpg?1394544223#21366409@N00"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "3"
+    ]
+  },
+  {
+    "id": "kopiat-island",
+    "url": "https://www.flickr.com/photos/louielapat/8874287731/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:56.401Z",
+    "proofFile": "audits/phase14/media-one-evidence/8874287731.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/louielapat",
+                  "name": "Louie Bryan Lapat",
+                  "image": "https://live.staticflickr.com/5452/buddyicons/19051500@N04.jpg?1369372047#19051500@N04"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/louielapat/8874287731",
+                  "name": "Kopiat Island",
+                  "image": "https://live.staticflickr.com/5337/8874287731_4b1f2fc79b_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/5337/8874287731_4b1f2fc79b_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/louielapat/8874287731",
+            "author": {
+              "@type": "Person",
+              "name": "Louie Bryan Lapat",
+              "url": "https://www.flickr.com/photos/louielapat",
+              "image": "https://live.staticflickr.com/5452/buddyicons/19051500@N04.jpg?1369372047#19051500@N04"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "Louie Bryan Lapat",
+              "url": "https://www.flickr.com/photos/louielapat",
+              "image": "https://live.staticflickr.com/5452/buddyicons/19051500@N04.jpg?1369372047#19051500@N04"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "aslom-island",
+    "url": "https://www.flickr.com/photos/jpleo/43023314802/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:57.611Z",
+    "proofFile": "audits/phase14/media-one-evidence/43023314802.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/jpleo",
+                  "name": "J. P. Leo Castillo",
+                  "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/jpleo/43023314802",
+                  "name": "Aslom&#x27;s Curves",
+                  "image": "https://live.staticflickr.com/1807/43023314802_d0ef630aaa_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/1807/43023314802_d0ef630aaa_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/jpleo/43023314802",
+            "author": {
+              "@type": "Person",
+              "name": "J. P. Leo Castillo",
+              "url": "https://www.flickr.com/photos/jpleo",
+              "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "J. P. Leo Castillo",
+              "url": "https://www.flickr.com/photos/jpleo",
+              "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "calinawan-cave",
+    "url": "https://www.flickr.com/photos/dhainel/6073266149/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:58.087Z",
+    "proofFile": "audits/phase14/media-one-evidence/6073266149.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/dhainel",
+                  "name": "danelia dani ponciano",
+                  "image": "https://live.staticflickr.com/3260/buddyicons/34547821@N06.jpg?1243823540#34547821@N06"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/dhainel/6073266149",
+                  "name": "Calinawan Cave",
+                  "image": "https://live.staticflickr.com/6070/6073266149_71ac8406a5_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/6070/6073266149_71ac8406a5_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/dhainel/6073266149",
+            "author": {
+              "@type": "Person",
+              "name": "danelia dani ponciano",
+              "url": "https://www.flickr.com/photos/dhainel",
+              "image": "https://live.staticflickr.com/3260/buddyicons/34547821@N06.jpg?1243823540#34547821@N06"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "danelia dani ponciano",
+              "url": "https://www.flickr.com/photos/dhainel",
+              "image": "https://live.staticflickr.com/3260/buddyicons/34547821@N06.jpg?1243823540#34547821@N06"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  },
+  {
+    "id": "suguicay-island",
+    "url": "https://www.flickr.com/photos/jpleo/41301345185/",
+    "status": 200,
+    "retrievedAt": "2026-11-07T06:53:58.808Z",
+    "proofFile": "audits/phase14/media-one-evidence/41301345185.html",
+    "jsonLD": [
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "Organization",
+            "url": "http://www.flickr.com",
+            "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+          },
+          {
+            "@type": "Person",
+            "name": "Flickr",
+            "url": "https://www.flickr.com",
+            "sameAs": [
+              "https://www.facebook.com/flickr",
+              "https://instagram.com/flickr",
+              "https://flickr.tumblr.com",
+              "https://twitter.com/flickr",
+              "https://www.youtube.com/user/smugmug",
+              "https://www.pinterest.com/flickr"
+            ]
+          }
+        ]
+      },
+      {
+        "@context": "http://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/jpleo",
+                  "name": "J. P. Leo Castillo",
+                  "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@id": "https://www.flickr.com/photos/jpleo/41301345185",
+                  "name": "Tres Rocas",
+                  "image": "https://live.staticflickr.com/966/41301345185_7339342126_b.jpg"
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org/",
+            "@type": "ImageObject",
+            "contentUrl": "https://live.staticflickr.com/966/41301345185_7339342126_b.jpg",
+            "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+            "acquireLicensePage": "https://www.flickr.com/photos/jpleo/41301345185",
+            "author": {
+              "@type": "Person",
+              "name": "J. P. Leo Castillo",
+              "url": "https://www.flickr.com/photos/jpleo",
+              "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+            },
+            "creator": {
+              "@type": "Person",
+              "name": "J. P. Leo Castillo",
+              "url": "https://www.flickr.com/photos/jpleo",
+              "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+            }
+          }
+        ]
+      }
+    ],
+    "licenseIDs": [
+      "0"
+    ]
+  }
+]

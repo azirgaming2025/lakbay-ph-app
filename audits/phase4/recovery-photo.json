@@ -1,0 +1,13 @@
+{
+  "id":"balbalasang-eco-village",
+  "checkedDate":"2026-11-06",
+  "resolved":false,
+  "issue":"The existing Commons image of Balbalasang-Balbalan National Park depicts a river gorge; it does not verify depiction of the eco-village or its church.",
+  "replacement":null,
+  "researchScope":"Bounded searches of Wikimedia Commons and primary Episcopal archival material for actual village or church photographs with an explicit reuse license.",
+  "candidates":[
+    {"sourcePage":"https://www.episcopalarchives.org/files/som/Spirit_of_Missions_19260901.pdf","imageURL":null,"author":null,"explicitLicense":null,"depictionVerification":"Search indexing identifies a caption naming St. Paul's Church at Balbalasang in the September 1926 publication, but the PDF fetch failed because of document size. The image was not visually examined or cleared for reuse.","decision":"Not usable as a replacement without viewing the actual photograph, confirming its caption and documenting explicit rights information."},
+    {"sourcePage":"https://commons.wikimedia.org/wiki/File:UpperUma2206.jpg","imageURL":null,"author":"Gubernatoria (indexed Commons attribution)","explicitLicense":"CC BY 2.5 Australia appears in indexed Commons text; direct file-page retrieval failed.","depictionVerification":"Indexed description and categories identify Upper Uma/Lubuagan rather than the requested Balbalasang village. Sharing a national-park category is insufficient geographic evidence.","decision":"Reject: wrong or unverified village depiction, regardless of apparent reuse license."}
+  ],
+  "recommendedAction":"Keep the village image blocker open. Obtain a specifically identified village or St. Paul's church photograph from the rights holder with written reuse permission, or locate a file whose description and explicit license both verify the correct subject. Do not substitute the gorge photograph or assume government photographs are unrestricted."
+}

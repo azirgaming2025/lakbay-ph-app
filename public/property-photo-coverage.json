@@ -1,0 +1,35 @@
+{
+  "checked": "2026-11-05",
+  "properties": 284,
+  "withPhotos": 279,
+  "withoutPhotos": 5,
+  "addedThisUpdate": 77,
+  "detailsUpdated": 82,
+  "missing": [
+    {
+      "id": "sesame-hilltop-villa",
+      "name": "Sesame-Hilltop Villa Rental",
+      "source": "https://www.puertoprincesatourism.com/accommodations"
+    },
+    {
+      "id": "lodging-federicos-buenavista",
+      "name": "Federico’s Place Transient Rooms",
+      "source": "https://cdnc.heyzine.com/files/uploaded/v3/076483ef01cdb6ae9781ebbf0646b56fb863bcb4.pdf"
+    },
+    {
+      "id": "lodging-roca-sogod",
+      "name": "Roca Pensione",
+      "source": "https://sites.google.com/view/toursouthernleyte/travel-tourism/accommodation"
+    },
+    {
+      "id": "lodging-sinp-calbiga",
+      "name": "Calbiga–SINP Ecolodge",
+      "source": "https://kotheexplorer.net/2019/02/26/exploring-samars-langun-gobingob-caves-the-largest-cave-system-in-the-philippines/"
+    },
+    {
+      "id": "lodging-johannas-las-navas",
+      "name": "Johanna’s Lodging House",
+      "source": "https://www.rcbc.com/uploads/media/ATM-Go-Locations-as-of-February-2024.pdf"
+    }
+  ]
+}

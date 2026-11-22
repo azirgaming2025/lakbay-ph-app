@@ -1,0 +1,934 @@
+{
+  "generated": "2026-11-06T15:57:20.358Z",
+  "batchSize": 20,
+  "records": {
+    "taklong-marine-reserve": {
+      "id": "taklong-marine-reserve",
+      "sources": [
+        {
+          "url": "https://guimaras.gov.ph/news-and-updates/dot-6-guimras-lgus-successfully-conclude-advocacy-swim-race/",
+          "title": "DOT-6, Guimaras LGUs successfully conclude advocacy swim race",
+          "publisher": "Provincial Government of Guimaras",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "A June 2024 event report places the Taklong Island National Marine Reserve event in San Roque, Nueva Valencia.",
+            "The organized race was a specific managed event and does not establish unrestricted recreational swimming permission."
+          ]
+        },
+        {
+          "url": "https://nuevavalencia.gov.ph/attractions/",
+          "title": "Historical and Tourist Attractions — TINMR",
+          "publisher": "Municipality of Nueva Valencia",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "The municipal directory lists the reserve with a La Paz, Nueva Valencia locality."
+          ]
+        }
+      ],
+      "overview": "Taklong Island National Marine Reserve is a Guimaras conservation destination in Nueva Valencia. Official pages refer to different local access contexts: the municipal attraction list names La Paz, while a provincial report places a managed 2024 swim event in San Roque. These references should not be collapsed into one assumed visitor entrance. Coordinate the precise meeting and landing point with the reserve or local tourism office. An organized open-water race demonstrates event use, not blanket permission to swim or enter every protected area independently.",
+      "location": "Nueva Valencia, Guimaras; official listings mention La Paz and a San Roque event locality",
+      "municipality": "Nueva Valencia",
+      "transport": null,
+      "activities": [
+        "Arranging an authorized reserve visit",
+        "Learning about marine conservation and the site’s managed visitor use"
+      ],
+      "tips": [
+        "Confirm your actual boarding and landing point rather than relying on a generic map pin.",
+        "Observe protected-area boundaries and request permission for any water activity."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "The current public visitor entrance, boat route, permit rules, activity zones, fees and hours were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Taklong Island National Marine Reserve in Guimaras",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "tinago-falls": {
+      "id": "tinago-falls",
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/iligan-city-ratifies-cultural-properties-ordinance/",
+          "title": "Iligan City ratifies cultural properties ordinance",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the August 2025 ordinance report; this is heritage evidence, not proof of current visitor entry.",
+          "verifiedClaims": [
+            "Tinago Falls is among the sites covered by Iligan's cultural-properties ordinance."
+          ]
+        },
+        {
+          "url": "https://suroy.ph/iligan-waterfalls-one-day/",
+          "title": "Iligan Waterfalls in One Day: Tinago at Seven, Mimbalut by Lunch",
+          "publisher": "Suroy.ph",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the photographic travel report and its dated captions; used broad landscape/approach observations, not asserted present-day fares, clock hours or no-guide permission.",
+          "verifiedClaims": [
+            "The report documents a stairway approach and ravine basin at Tinago with photographs dated November 2022."
+          ]
+        }
+      ],
+      "overview": "Tinago's ravine setting makes the approach part of the visit: Suroy.ph's photographed account shows the stairway descent and basin below. Iligan also includes the falls in its local cultural-heritage ordinance. Plan for the return climb, not just the descent, and ask which entrance serves your arranged route. This guide's Iligan/Lanao del Norte scope is deliberately broader than one entrance; do not use a general map pin as confirmation of a particular path or operator.",
+      "location": "Iligan / Linamon area, Lanao del Norte visitor region; confirm the chosen entrance",
+      "transport": null,
+      "activities": [
+        "Viewing the basin from a permitted visitor area",
+        "Following the authorized stairway route"
+      ],
+      "tips": [
+        "Check the entrance and stairway condition before travelling.",
+        "Allow energy and drinking water for the climb back."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current entrance management, public transport, fees, hours and water activity permissions were not operator-verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://philippines.travel/destinations/iligan-city/index",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Tinago Falls in Iligan City / Lanao del Norte",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "white-island-camiguin": {
+      "id": "white-island-camiguin",
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/camiguin-town-raises-tourism-standards-as-visitor-arrivals-surge/",
+          "title": "Camiguin town raises tourism standards as visitor arrivals surge",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the July 9, 2026 report quoting Mambajao's mayor and its White Island conservation photo caption.",
+          "verifiedClaims": [
+            "White Island is named among Mambajao's major tourist destinations.",
+            "The report describes municipal tourism-establishment inspections and accreditation requirements.",
+            "The accompanying municipal conservation account concerns marine debris and crown-of-thorns removal around White Island."
+          ]
+        }
+      ],
+      "overview": "White Island is one of Mambajao's principal Camiguin destinations, with the surrounding marine environment also receiving conservation attention. A July 2026 PIA report links the municipality's tourism growth with operator inspections and describes local coastal-conservation work around the island. Use that context when choosing a visitor arrangement: ask who operates the trip and what conditions or restrictions apply, rather than treating an island photograph as a guarantee of unrestricted access. Plan the outing around the day's sea conditions and keep the marine setting free from waste.",
+      "location": "White Island, Mambajao, Camiguin",
+      "municipality": "Mambajao",
+      "transport": null,
+      "activities": [
+        "Viewing the island's permitted visitor areas",
+        "Asking an accredited local operator about a suitable outing",
+        "Learning about marine-conservation work around the island"
+      ],
+      "tips": [
+        "Ask the operator about current municipal permissions and sea-condition decisions.",
+        "Carry waste back and avoid contact with marine organisms."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current boat gateway, fares, trip windows, tide suitability and admission arrangements were not established by the report."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "White Island in Camiguin",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "agas-agas-bridge": {
+      "id": "agas-agas-bridge",
+      "sources": [
+        {
+          "url": "https://southernleyte.gov.ph/sogod/sogod-tourism/agas-agas-bridge-2/",
+          "title": "Agas-agas Bridge",
+          "publisher": "Province of Southern Leyte",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the bridge-specific government tourism text and viewing-deck description.",
+          "verifiedClaims": [
+            "The bridge is in Barangay Kahupian, Sogod.",
+            "It spans the Mahaplag-Sogod part of the Maharlika Highway between mountains.",
+            "The province describes viewing decks at both ends."
+          ]
+        }
+      ],
+      "overview": "Agas-Agas is both a working highway bridge and a place to appreciate Southern Leyte's mountain terrain. The provincial guide places it in Barangay Kahupian, Sogod, along the Mahaplag–Sogod section of the Maharlika Highway. It describes viewing decks at either end, giving visitors a way to understand the valley crossing without treating the traffic lanes as a sightseeing area. Plan a viewpoint stop with a safe parking arrangement, and ask locally which decks or visitor facilities are accessible on the day.",
+      "location": "Barangay Kahupian, Sogod, Southern Leyte",
+      "municipality": "Sogod",
+      "transport": "Use the Mahaplag–Sogod section of the Maharlika Highway as the road reference for Barangay Kahupian; arrange safe parking or drop-off rather than stopping in an active traffic lane.",
+      "activities": [
+        "Viewing the mountain crossing from an authorized deck",
+        "Photographing the bridge and surrounding valley from a safe stopping place"
+      ],
+      "tips": [
+        "Keep people and vehicles out of the bridge's live traffic lanes.",
+        "Confirm which viewing facilities are open before relying on a planned stop."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current visitor-facility hours, any viewing charges and public transport timetables were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Agas-Agas Bridge in Southern Leyte",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "balay-negrense": {
+      "id": "balay-negrense",
+      "sources": [
+        {
+          "url": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/",
+          "title": "Deed of Usufruct",
+          "publisher": "Provincial Government of Negros Occidental",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "Balay Negrense Museum is in Silay City.",
+            "The October 2023 report describes a conservation, repair and restoration agreement, not a present reopening announcement."
+          ]
+        }
+      ],
+      "overview": "Balay Negrense is a Silay City heritage museum whose conservation history is important to visitor planning. The provincial government’s October 2023 report describes an agreement covering conservation, repair and restoration, including work intended to make the museum safe for public use. That report should not be turned into a claim that all interiors are currently open. Confirm with the local tourism office or museum custodian before planning an interior visit, and consider viewing the building only from permitted public areas if access is restricted.",
+      "location": "Silay City, Negros Occidental",
+      "municipality": "Silay City",
+      "transport": null,
+      "activities": [
+        "Learning about the museum’s conservation context",
+        "Viewing the heritage building from permitted areas"
+      ],
+      "tips": [
+        "Confirm whether interior visits are currently possible before travelling specifically for the museum.",
+        "Respect barriers and ongoing conservation work."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current restoration completion and interior reopening were not verified; current fees and visitor hours remain unknown."
+      ],
+      "blockingIssues": [
+        "Current museum reopening/access after reported restoration work requires operator or local-government confirmation."
+      ],
+      "phase": 6,
+      "heroAlt": "Balay Negrense in Negros Occidental",
+      "approvedForIndexing": false,
+      "status": "source-checked-partial"
+    },
+    "balinsasayao-twin-lakes": {
+      "id": "balinsasayao-twin-lakes",
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/negors-twin-lakes-now-an-asean-heritage-park/",
+          "title": "NegOr’s Twin Lakes now an ASEAN Heritage Park",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "Lake Balinsasayao and Lake Danao are adjacent lakes separated by a narrow mountain range.",
+            "The protected area supports biodiversity, water supply and community-led boating, kayaking and guiding, according to a March 2025 DENR interview."
+          ]
+        }
+      ],
+      "overview": "Balinsasayao Twin Lakes Natural Park brings together Lake Balinsasayao and Lake Danao within an upland conservation landscape in Negros Oriental. PIA’s March 2025 interview with DENR describes the lakes’ biodiversity and water-supply role, alongside a local people’s organization involved in guiding, boating and other visitor services. A visit is therefore more than a lake photograph: it connects landscape protection with community livelihoods. Ask which locally managed activities and routes are currently available, and avoid confusing this Lake Danao with other Philippine lakes of the same name.",
+      "location": "Balinsasayao and Danao lakes, Negros Oriental",
+      "municipality": null,
+      "transport": null,
+      "activities": [
+        "Viewing the twin-lake landscape through authorized access",
+        "Arranging currently offered community-led guiding or boating"
+      ],
+      "tips": [
+        "Choose authorized community services and ask how conservation rules affect your route.",
+        "Do not collect plants or disturb wildlife; boating availability is not guaranteed."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Exact current visitor route, multi-municipality park boundary scope, fees and operating hours were not newly verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://www.negor.gov.ph/tourist-destination/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Balinsasayao Twin Lakes Natural Park in Negros Oriental",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "baybay-beach-roxas": {
+      "id": "baybay-beach-roxas",
+      "sources": [
+        {
+          "url": "https://roxascity.gov.ph/roxas-city/",
+          "title": "Roxas City",
+          "publisher": "Roxas City Government",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the city guide's Baybay Beach paragraph and city identification.",
+          "verifiedClaims": [
+            "Baybay Beach is a Roxas City attraction looking over the Sibuyan Sea.",
+            "The city guide recommends shoreline walking and the area's restaurants."
+          ]
+        }
+      ],
+      "overview": "Baybay Beach offers a coastal counterpart to a heritage walk in central Roxas City. The city government's guide points visitors toward its shoreline, restaurants and views over the Sibuyan Sea, making it a place to plan a seaside meal or a walk rather than an activity requiring a packed itinerary. Keep the beach visit flexible around actual weather and water conditions. Restaurant opening times and individual property access are separate matters, so confirm arrangements with the particular business instead of assuming every part of the beachfront works the same way.",
+      "location": "Baybay, Roxas City, Capiz",
+      "municipality": "Roxas City",
+      "transport": null,
+      "activities": [
+        "Walking along an accessible section of the shoreline",
+        "Looking over the Sibuyan Sea",
+        "Exploring the local beachfront dining area"
+      ],
+      "tips": [
+        "Ask about water conditions before swimming; a dining destination is not a supervised-swimming guarantee.",
+        "Confirm restaurant hours and keep food packaging off the shore."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current access charges, local transfers, lifeguard coverage and restaurant hours were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Baybay Beach in Capiz",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "cambugahay-falls": {
+      "id": "cambugahay-falls",
+      "sources": [
+        {
+          "url": "https://siquijorprovince.com/siquijor-coastal-tour/",
+          "title": "Siquijor Coastal Tour — Cambugahay Falls",
+          "publisher": "Siquijor Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "Cambugahay Falls is in Canclaran, Lazi, Siquijor.",
+            "The provincial tourism account describes three waterfall tiers and a pool in a wooded setting."
+          ]
+        }
+      ],
+      "overview": "Cambugahay Falls is the Lazi waterfall stop in Siquijor’s provincial coastal-tour listing. The tourism office places it in Canclaran and describes a three-tiered cascade with a natural pool surrounded by vegetation. Use that layout to ask which viewing or bathing areas are currently permitted rather than assuming every pool has the same depth or access conditions. Plan the visit around safe footing and staff instructions. A promotional description of clear water does not replace a same-day assessment of flow, weather and water-entry rules.",
+      "location": "Canclaran, Lazi, Siquijor",
+      "municipality": "Lazi",
+      "transport": null,
+      "activities": [
+        "Viewing the three-tiered waterfall from permitted areas",
+        "Observing the wooded pool setting"
+      ],
+      "tips": [
+        "Confirm water-entry rules locally before entering any pool.",
+        "Use suitable footwear and keep children close on wet approaches."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current swimming conditions, swing-operation rules, fees, access stairs and visitor hours were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Cambugahay Falls in Siquijor",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "guisi-lighthouse": {
+      "id": "guisi-lighthouse",
+      "sources": [
+        {
+          "url": "https://nuevavalencia.gov.ph/attractions/",
+          "title": "Historical and Tourist Attractions — Guisi Lighthouse",
+          "publisher": "Municipality of Nueva Valencia",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "The municipality lists Guisi Lighthouse in Sitio Guisi, Barangay Dolores, Nueva Valencia, Guimaras."
+          ]
+        }
+      ],
+      "overview": "Guisi Lighthouse is the heritage stop identified by Nueva Valencia’s municipal attraction directory in Sitio Guisi, Barangay Dolores. Use the exact locality when arranging your visit, since beach resorts and other Guimaras attractions are separate places even when they serve the same travel base. Appreciate the lighthouse setting from areas currently open to visitors and ask locally about any protected or fragile sections. A directory listing establishes the destination’s identity and locality; it does not establish permission to climb a tower or enter every structure.",
+      "location": "Sitio Guisi, Barangay Dolores, Nueva Valencia, Guimaras",
+      "municipality": "Nueva Valencia",
+      "transport": null,
+      "activities": [
+        "Viewing the lighthouse from authorized visitor areas",
+        "Connecting its coastal location with a Guimaras heritage itinerary"
+      ],
+      "tips": [
+        "Respect structural barriers and do not climb a restricted tower.",
+        "Confirm the drop-off and return pickup separately from any beach-resort booking."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current tower/ruin access, visiting hours, entry charges and last-mile transport were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://guimaras.gov.ph/wp-content/uploads/2019/01/2016-Butlak-2nd-Qrarter.pdf",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Guisi Lighthouse in Guimaras",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "lazi-church-convent": {
+      "id": "lazi-church-convent",
+      "sources": [
+        {
+          "url": "https://whc.unesco.org/en/tentativelists/3860/",
+          "title": "Baroque Churches of the Philippines (Extension) — Lazi component",
+          "publisher": "NCCA tentative-list submission hosted by UNESCO",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "The San Isidro Labrador church complex in Lazi was built by Augustinian Recollects in the later nineteenth century.",
+            "Its church and the large convent across from it form a complex; this is a tentative-list submission rather than an inscribed World Heritage property."
+          ]
+        }
+      ],
+      "overview": "Lazi’s San Isidro Labrador complex should be appreciated as a church-and-convent ensemble, not just a church façade. The NCCA tentative-list submission hosted by UNESCO describes the nineteenth-century church and the large convent across from it, with stone and timber construction used in different parts of the buildings. Its UNESCO reference is a tentative-list entry, not confirmation of inscription as World Heritage. Plan any convent or museum access separately from the parish, and let worship and conservation restrictions determine where you can enter.",
+      "location": "Lazi, Siquijor",
+      "municipality": "Lazi",
+      "transport": null,
+      "activities": [
+        "Observing the church-and-convent relationship",
+        "Studying the permitted architectural details and heritage interpretation"
+      ],
+      "tips": [
+        "Ask separately about parish and convent/museum access.",
+        "Do not describe tentative-list inclusion as an inscribed World Heritage designation."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current interior access, museum displays, fees and worship/visitor schedules were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Lazi Church and Convent in Siquijor",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "mambukal-resort-sanctuary": {
+      "id": "mambukal-resort-sanctuary",
+      "sources": [
+        {
+          "url": "https://www.negros-occ.gov.ph/news/new-facilities-at-mambukal/",
+          "title": "New Facilities at Mambukal",
+          "publisher": "Provincial Government of Negros Occidental",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "A March 2026 report records new wildlife/waterfall trekking, river-dipping and garden-café facilities at Mambukal."
+          ]
+        },
+        {
+          "url": "https://www.negros-occ.gov.ph/news/mambukal-resort-reopens-this-month/",
+          "title": "Reopening of Mambukal Resort and Wildlife Sanctuary",
+          "publisher": "Provincial Government of Negros Occidental",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "The resort is in Barangay Minoyan, Murcia.",
+            "The December 2021 reopening report is historical and is not a current health-entry policy."
+          ]
+        }
+      ],
+      "overview": "Mambukal Resort and Wildlife Sanctuary is a provincial destination in Barangay Minoyan, Murcia. A March 2026 provincial report describes newly inaugurated wildlife-and-waterfall trekking facilities, a river-dipping area and a garden café. Use that report to understand the range of experiences rather than assuming every feature is open under the same admission arrangement. Confirm the specific walk or water facility you intend to use, along with any activity restrictions. Older reopening notices carry historical health requirements that should not be repeated as today’s visitor policy.",
+      "location": "Barangay Minoyan, Murcia, Negros Occidental",
+      "municipality": "Murcia",
+      "transport": null,
+      "activities": [
+        "Using currently open nature and trekking facilities",
+        "Learning about the resort’s wildlife-sanctuary setting"
+      ],
+      "tips": [
+        "Ask which waterfalls and water facilities are operating that day.",
+        "Choose a route suited to your group’s walking ability and heed weather closures."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current activity availability, admission rates, hours and access requirements were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Mambukal Resort and Wildlife Sanctuary in Negros Occidental",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "panay-church": {
+      "id": "panay-church",
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-pan-ay/",
+          "title": "Church of Pan-ay",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "The church is in Pan-ay, Capiz and is a National Historical Landmark.",
+            "The marker describes reconstruction after typhoon damage and a large bell funded through townspeople’s donated coins."
+          ]
+        }
+      ],
+      "overview": "Santa Monica Church in Panay, Capiz is a religious heritage stop with a story of rebuilding and community contribution. The NHCP marker describes the earlier church’s typhoon damage, the later structure and the casting of a large bell using coins donated by townspeople. Read the marker to place the building and bell within that local history rather than relying only on size superlatives. Plan respectfully around worship, and ask parish staff about any belfry visit; landmark designation does not make every part of the building publicly accessible.",
+      "location": "Panay, Capiz",
+      "municipality": "Panay",
+      "transport": null,
+      "activities": [
+        "Reading the church’s historical marker",
+        "Observing the church and bell-related heritage interpretation where open"
+      ],
+      "tips": [
+        "Ask whether belfry access is currently permitted and supervised.",
+        "Avoid disturbing services or entering restricted parish areas for photographs."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current belfry access, visitor fees, parish hours and worship schedule were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Santa Monica Church, Panay in Capiz",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "the-ruins-talisay": {
+      "id": "the-ruins-talisay",
+      "sources": [
+        {
+          "url": "https://theruins.com.ph/our-story/",
+          "title": "Our Story",
+          "publisher": "The Ruins",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "The operator associates the mansion with Mariano Lacson and Maria Braga.",
+            "The surviving structure is the frame of a mansion burned during the Second World War."
+          ]
+        },
+        {
+          "url": "https://theruins.com.ph/how-to-get-in-here/",
+          "title": "How To Get Here",
+          "publisher": "The Ruins",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "The operator gives private-car, taxi or Grab directions from the airport and Bacolod using Don Mariano L. Lacson Highway."
+          ]
+        },
+        {
+          "url": "https://theruins.com.ph/",
+          "title": "The Ruins — visitor information",
+          "publisher": "The Ruins",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "The operator publishes adult, concession and student admission rates and normal opening hours."
+          ]
+        }
+      ],
+      "overview": "The Ruins in Talisay presents the surviving frame of the Lacson family mansion. The operator’s account links its construction to Mariano Lacson’s remembrance of Maria Braga and describes its wartime burning; those family-history details should be attributed to the site’s own interpretation. Look at the remaining columns and decorative work before following the story through the grounds. The venue also hosts events, so check whether your intended visit overlaps a private function and keep ordinary admission separate from photoshoot arrangements.",
+      "location": "Talisay City, Negros Occidental",
+      "municipality": "Talisay City",
+      "transport": "The operator provides road directions from Bacolod and the airport by private car, taxi or Grab via Don Mariano L. Lacson Highway. Check current pickup availability and the exact drop-off directly; this is a route description, not a guaranteed ride service.",
+      "activities": [
+        "Examining the surviving mansion frame",
+        "Reading the operator’s family-history interpretation"
+      ],
+      "tips": [
+        "Ask about event-related access changes before making a special trip.",
+        "Distinguish general admission from organized photoshoot charges."
+      ],
+      "season": null,
+      "fees": {
+        "text": "The operator publishes PHP150 for adults, PHP100 for senior citizens/PWD and PHP80 for students; children below eight accompanied by an adult are listed free.",
+        "sourceURL": "https://theruins.com.ph/",
+        "checkedDate": "2026-11-06",
+        "caveat": "Published general admission only. Confirm current rates, discount eligibility, events and separate photoshoot charges."
+      },
+      "hours": {
+        "text": "The operator lists normal hours of 9am–8pm every day.",
+        "sourceURL": "https://theruins.com.ph/",
+        "checkedDate": "2026-11-06",
+        "caveat": "Normal operations are subject to special-event and closure changes. Reconfirm directly."
+      },
+      "verificationGaps": [
+        "Transport fares and live ride availability are not verified; reconfirm special-event access."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://www.talisaycity.gov.ph/talisaycity-news/pagdayaw-2023-department-tourism-region-vi-appreciation-night?page=2",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "hoursScope": "destination",
+      "heroAlt": "The Ruins in Negros Occidental",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "tinago-falls-biliran": {
+      "id": "tinago-falls-biliran",
+      "sources": [
+        {
+          "url": "https://biliran.gov.ph/2024/11/05/tinago-eco-tourism-park/",
+          "title": "Tinago Eco-Tourism Park",
+          "publisher": "Province of Biliran",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the provincial park listing, address and waterfall category.",
+          "verifiedClaims": [
+            "The park's address is Barangay Cabibihan, Caibiran, Biliran.",
+            "The listing describes walking trails, viewpoints and river paths.",
+            "The provincial directory classifies it among waterfalls and eco-tourism establishments."
+          ]
+        }
+      ],
+      "overview": "Tinago Eco-Tourism Park is the Biliran waterfall destination in Barangay Cabibihan, Caibiran, rather than the similarly named attraction near Iligan. The provincial listing describes green walking trails, viewpoints and river paths, making a visit about the surrounding landscape as well as the cascade. Ask park staff which visitor routes are open before walking toward the water. This is a useful stop to plan with Caibiran's local tourism contacts, particularly when recent rainfall may have changed trail and river conditions.",
+      "location": "Barangay Cabibihan, Caibiran, Biliran",
+      "municipality": "Caibiran",
+      "transport": null,
+      "activities": [
+        "Following currently open park walking trails",
+        "Viewing the waterfall landscape from authorized areas",
+        "Observing the riverside greenery"
+      ],
+      "tips": [
+        "Specify Caibiran, Biliran when arranging transport to avoid confusion with other Tinago Falls.",
+        "Ask about rainfall-related restrictions before entering river paths."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current entry fees, visiting hours, transfer routes and permission to enter the water were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "heroAlt": "Tinago Falls Eco-Tourism Park in Biliran",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "alicia-panoramic-park": {
+      "id": "alicia-panoramic-park",
+      "sources": [
+        {
+          "url": "https://tourism.bohol.gov.ph/visitbohol-alicia/",
+          "title": "Alicia",
+          "publisher": "Bohol Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "Alicia Panoramic Park features the Binabaje Hills in Barangay Cambaol, Alicia.",
+            "The hills are mostly covered in cogon grass."
+          ]
+        }
+      ],
+      "overview": "Alicia Panoramic Park focuses on the Binabaje Hills of Barangay Cambaol, rather than the better-known Chocolate Hills viewpoints elsewhere in Bohol. The provincial tourism description identifies a grass-covered hill landscape, giving this visit a ridge-and-terrain focus instead of a roadside viewing-stop format. Confirm the authorized route and guide arrangements locally before starting. Ask what walking effort and exposure your chosen route involves, and leave enough flexibility to turn back if conditions change rather than following a fixed photo itinerary.",
+      "location": "Barangay Cambaol, Alicia, Bohol",
+      "municipality": "Alicia",
+      "transport": null,
+      "activities": [
+        "Viewing the Binabaje hill landscape along permitted routes",
+        "Learning about the grass-covered terrain"
+      ],
+      "tips": [
+        "Ask the local tourism office about the correct trail and guide arrangements.",
+        "Carry water and sun protection appropriate to an exposed hill walk."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current trail openings, guide requirements, hiking duration and fees were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Hilly landscape of Alicia Panoramic Park in Bohol",
+      "photoOverride": {
+        "src": "images/editorial-completion/alicia-panoramic-park.webp",
+        "title": "Alicia Park Bohol.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Alicia_Park_Bohol.jpg",
+        "author": "Nairbest10",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Alicia_Park_Bohol.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "File Alicia Park Bohol and own-work caption identify Alicia hills used for trekking; no specific route or access inferred.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "alubihod-beach": {
+      "id": "alubihod-beach",
+      "sources": [
+        {
+          "url": "https://nuevavalencia.gov.ph/beach-resorts/",
+          "title": "Resorts — Alubihod listings",
+          "publisher": "Municipality of Nueva Valencia",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "The municipal directory lists several beach resorts in Sitio Alubihod, Barangay Poblacion, Nueva Valencia, Guimaras."
+          ]
+        }
+      ],
+      "overview": "Alubihod is a coastal area of Barangay Poblacion in Nueva Valencia, with several separate beach-resort properties listed by the municipality. That distinction matters when planning a beach visit: a resort’s entry terms, facilities and boat arrangements apply to that property, not automatically to the whole shoreline. Choose the access point that fits your plans and ask what is included before arriving. Keep accommodation listings separate from the attraction itself, and confirm any island excursion directly rather than assuming it is part of beach admission.",
+      "location": "Sitio Alubihod, Barangay Poblacion, Nueva Valencia, Guimaras",
+      "municipality": "Nueva Valencia",
+      "transport": null,
+      "activities": [
+        "Enjoying a beach visit through the chosen authorized property access",
+        "Comparing property-specific facilities and excursion arrangements"
+      ],
+      "tips": [
+        "Confirm which entrance and facilities your payment covers.",
+        "Ask separately about boat departures, marine conditions and return transfers."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Shore-wide access rights, current property rates, operating hours and boat schedules were not verified.",
+        "Existing photograph reuse permission remains unresolved."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://guimaras.gov.ph/wp-content/uploads/2019/01/2016-Butlak-2nd-Qrarter.pdf",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Alubihod Beach in Guimaras",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "aslom-island": {
+      "id": "aslom-island",
+      "overview": "Aslom Island is listed in Milagrosa, Bulalacao, with a crescent-shaped sandbar as its distinguishing landscape feature. The Travel Oriental Mindoro portal connects the name with tamarind trees and their sour fruit. That combination of island vegetation and shifting shoreline gives the stop a different focus from mainland beaches. Plan a boat visit through local contacts, asking how tide and sea conditions affect landing and sandbar visibility. Leave space in the itinerary for the return journey rather than treating a photograph of exposed sand as a promise of identical conditions.",
+      "location": "Milagrosa, Bulalacao, Oriental Mindoro",
+      "sources": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/aslom-island",
+          "title": "Aslom Island — Bulalacao",
+          "publisher": "Travel Oriental Mindoro tourism portal",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the destination-specific primary page, including its location and visitor guidance.",
+          "verifiedClaims": [
+            "The listing locates Aslom in Milagrosa, Bulalacao.",
+            "It describes a crescent-shaped sandbar and a name associated with tamarind."
+          ]
+        }
+      ],
+      "activities": [
+        "Viewing the crescent-shaped sandbar when exposed",
+        "Observing island vegetation and shoreline scenery"
+      ],
+      "tips": [
+        "Ask the boat operator about tide-dependent landing and sandbar conditions.",
+        "Carry waste back and agree on a return pickup."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current boat arrangements, landing permission and charges were not verified.",
+        "The portal's free-admission label does not establish a free boat trip or waive local charges."
+      ],
+      "blockingIssues": [],
+      "municipality": "Bulalacao",
+      "phase": 6,
+      "heroAlt": "Aslom Island in Oriental Mindoro",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "balut-island": {
+      "id": "balut-island",
+      "overview": "Balut is one of the two major islands forming Sarangani municipality in Davao Occidental, together with Sarangani Island and the smaller Olanivan islet. The provincial government places this island group south of mainland Mindanao in the Celebes Sea. Its accommodation directory identifies Mabila as a Balut Island locality, useful when discussing where to base a visit. Keep that municipality distinct from Sarangani province when making inquiries. Any coastal outing needs current local coordination; the provincial geographic description does not establish a ferry timetable, landing permission or operating tour.",
+      "location": "Balut Island, Sarangani municipality, Davao Occidental",
+      "sources": [
+        {
+          "url": "https://davaooccidental.gov.ph/municipalities-sarangani/",
+          "title": "Municipal Government of Sarangani",
+          "publisher": "Provincial Government of Davao Occidental",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "Sarangani municipality includes Balut, Sarangani and Olanivan islands south of mainland Mindanao in the Celebes Sea."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        },
+        {
+          "url": "https://davaooccidental.gov.ph/hotel-and-resort/",
+          "title": "Hotels and Resorts",
+          "publisher": "Provincial Government of Davao Occidental",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The provincial directory lists a Balut Island accommodation address in Poblacion, Barangay Mabila, Sarangani, Davao Occidental."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        }
+      ],
+      "activities": [
+        "Learning the geography of the Sarangani island group",
+        "Locally arranged coastal sightseeing when access is confirmed"
+      ],
+      "tips": [
+        "Specify Sarangani municipality, Davao Occidental, in transport and accommodation inquiries.",
+        "Obtain current boat and landing advice before making a sea crossing."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current ferry routes, fares, landing permissions, visitor facilities and excursion operations were not verified.",
+        "No accommodation vacancy or public-property access is implied by the directory."
+      ],
+      "blockingIssues": [],
+      "municipality": "Sarangani",
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://dro11.depdev.gov.ph/davao-region/davao-occidental/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Balut Island in Davao Occidental",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "baras-bird-sanctuary": {
+      "id": "baras-bird-sanctuary",
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/sultan-kudarat-partners-with-miss-universe-shows-off-tourism-destinations-inaul-cloth/",
+          "title": "Sultan Kudarat partners with Miss Universe, shows off tourism destinations, inaul cloth",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the April 2024 tourism briefing and the provincial-tourism photograph caption locating the sanctuary and identifying bird groups; no current bird count or public opening policy inferred.",
+          "verifiedClaims": [
+            "The sanctuary is in Barangay Baras, Tacurong City.",
+            "The province identifies it among its tourism destinations.",
+            "Its tourism-office caption identifies egrets and herons among the sanctuary birds."
+          ]
+        }
+      ],
+      "overview": "Baras Bird Sanctuary offers a wildlife-observation stop in Barangay Baras, Tacurong City. A provincial-tourism account carried by PIA identifies egrets and herons among the birds associated with the site, but a dated population estimate is not a promise about what will be seen on a particular visit. Plan to observe quietly from the positions permitted by the hosts or guide. Confirm current visiting arrangements and ask about appropriate observation conditions rather than arriving with expectations of handling, feeding or approaching the birds.",
+      "location": "Barangay Baras, Tacurong City, Sultan Kudarat",
+      "municipality": "Tacurong City",
+      "transport": null,
+      "activities": [
+        "Quiet bird observation from approved positions",
+        "Learning about local wildlife-conservation efforts",
+        "Identifying birds with an appropriate local guide"
+      ],
+      "tips": [
+        "Keep your distance, avoid feeding birds and follow restrictions on sound or flash.",
+        "Ask the hosts about current access and observation arrangements."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current visitor hours, admission, transport, guide provision and bird population were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 6,
+      "sourceReplacement": {
+        "previousURL": "https://tacurong.gov.ph/destinations/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Entrance sign at Baras Bird Sanctuary in Tacurong",
+      "photoOverride": {
+        "src": "images/editorial-completion/baras-bird-sanctuary.webp",
+        "title": "Baras Bird Sanctuary 01.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Baras_Bird_Sanctuary_01.jpg",
+        "author": "Teemu Väisänen",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Baras_Bird_Sanctuary_01.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Own-work description identifies Baras Bird Sanctuary, Tacurong; avoid unrelated plant result.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "bega-falls": {
+      "id": "bega-falls",
+      "overview": "Bega Falls Ecotourism Park in Mabuhay, Prosperidad, combines waterfall scenery with the provincial tourism office's emphasis on nature education and biodiversity. The official page lists hiking and birdwatching alongside recreation, so a visit need not be limited to entering the water. Plan the trip through the park's reception arrangements and ask which paths and viewing areas are open. Its published entrance and environmental charges are useful for an initial budget, but guides, equipment and other rentals should be confirmed separately rather than treated as included.",
+      "location": "Barangay Mabuhay, Prosperidad, Agusan del Sur",
+      "sources": [
+        {
+          "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+          "title": "Bega Falls Ecotourism Park",
+          "publisher": "Agusan del Sur Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The park is in Mabuhay, Prosperidad.",
+            "The page lists hiking, birdwatching, picnics and swimming.",
+            "Directions use Prosperidad Terminal and the Awa–Lianga approach or a hired motorcycle to reception.",
+            "Published entrance/environmental fees are PHP70 adults,35children/students,56seniorcitizens,30personswithspecialneeds."
+          ],
+          "verificationMethod": "Read the full public HTTP200 page after the web extractor could not access it."
+        }
+      ],
+      "activities": [
+        "Viewing the waterfall landscape from approved paths",
+        "Birdwatching and learning about the park's biodiversity",
+        "Hiking locally open trails"
+      ],
+      "tips": [
+        "Check which trails and water areas are currently permitted.",
+        "Ask what guide or equipment charges are separate from entry."
+      ],
+      "transport": "The provincial office describes traveling from Butuan on a Davao-bound bus to Prosperidad Terminal, followed by local road transport along the Awa–Lianga approach. Its alternative is a hired motorcycle to the park reception. Confirm the actual departure and return service locally.",
+      "fees": {
+        "text": "The provincial page lists combined entrance/environmental fees of PHP70 for adults, PHP35 for children and students, PHP56 for senior citizens and PHP30 for persons with special needs.",
+        "sourceURL": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+        "checkedDate": "2026-11-06",
+        "caveat": "Reconfirm eligibility and current rates; rentals and other user fees are listed separately."
+      },
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "blockingIssues": [],
+      "municipality": "Prosperidad",
+      "phase": 6,
+      "heroAlt": "Bega Falls in Agusan del Sur",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    }
+  },
+  "combinedNotes": 100
+}

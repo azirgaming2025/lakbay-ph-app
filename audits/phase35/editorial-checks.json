@@ -1,0 +1,160 @@
+{
+  "reviewedOn": "2026-11-19",
+  "articles": 8,
+  "paragraphsChecked": 48,
+  "duplicateParagraphs": 0,
+  "records": [
+    {
+      "id": "boracay",
+      "title": "Boracay White Beach: Choosing a Station and a Walk",
+      "slug": "boracay-white-beach-stations-walking-guide",
+      "sourceUrls": [
+        "https://www.tpb.gov.ph/wp-content/uploads/2023/10/Boracay-Map.pdf",
+        "https://aklan.gov.ph/authorized-accommodation-establishments-in-boracay-island/"
+      ],
+      "photo": {
+        "src": "images/boracay.png",
+        "title": "Boracay White Beach.png",
+        "author": "Jhun Sacapano",
+        "source": "https://commons.wikimedia.org/wiki/File:Boracay_White_Beach.png",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Boracay_White_Beach.png/1280px-Boracay_White_Beach.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+        "changes": "Wikimedia thumbnail; displayed with responsive cropping."
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    },
+    {
+      "id": "patar-beach",
+      "title": "Patar Beach in Bolinao: Planning a Shore Day",
+      "slug": "patar-beach-bolinao-day-trip-access",
+      "sourceUrls": [
+        "https://www.pangasinan.gov.ph/city-municipalities/bolinao/"
+      ],
+      "photo": {
+        "src": "images/patar-beach.jpg",
+        "title": "Patar Pangasinan white sand beach.jpg",
+        "author": "SimplyLhen",
+        "source": "https://commons.wikimedia.org/wiki/File:Patar_Pangasinan_white_sand_beach.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "description": "beautiful island of Pangasina, province of Philippines. i already uploaded it on my Facebook acount. just want to share the beauty of Philippine Island."
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    },
+    {
+      "id": "saud-beach",
+      "title": "Saud Beach in Pagudpud: A Stay and Coastal Walk",
+      "slug": "saud-beach-pagudpud-stay-and-coastal-walk",
+      "sourceUrls": [
+        "https://philippines.travel/beaches/saud-beach-pagudpud/index",
+        "https://philippines.travel/spots/pagudpud/index"
+      ],
+      "photo": {
+        "src": "images/saud-beach-luzon.jpg",
+        "title": "Saud Beach - panoramio.jpg",
+        "author": "Sindre Helvik",
+        "source": "https://commons.wikimedia.org/wiki/File:Saud_Beach_-_panoramio.jpg",
+        "license": "CC BY 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping."
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    },
+    {
+      "id": "bantayan",
+      "title": "Bantayan Island Beaches: Ferry, Base and Shore Time",
+      "slug": "bantayan-island-beaches-ferry-and-base",
+      "sourceUrls": [
+        "https://tourism.cebu.gov.ph/explore/santa-fe/",
+        "https://tourism.cebu.gov.ph/explore/bantayan/"
+      ],
+      "photo": {
+        "src": "images/bantayan.jpg",
+        "title": "Bantigue shore.jpg",
+        "author": "John Martin PERRY",
+        "source": "https://commons.wikimedia.org/wiki/File:Bantigue_shore.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Bantigue_shore.jpg/1280px-Bantigue_shore.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+        "changes": "Wikimedia thumbnail; displayed with responsive cropping."
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    },
+    {
+      "id": "sabang-beach-baler",
+      "title": "Sabang Beach in Baler: Planning Your First Surf Lesson",
+      "slug": "sabang-beach-baler-first-surf-lesson",
+      "sourceUrls": [
+        "https://philippines.travel/spots/baler/index",
+        "https://pia.gov.ph/news/aurora-showcases-vibrant-coastal-culture-tourism-at-18th-surfing-challenge/"
+      ],
+      "photo": {
+        "src": "images/sabang-beach-baler.jpg",
+        "title": "Sabang Beach, Baler, Aurora, April 2023.jpg",
+        "author": "Ralff Nestor Nacor",
+        "source": "https://commons.wikimedia.org/wiki/File:Sabang_Beach,_Baler,_Aurora,_April_2023.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "description": "Sabang Beach, Baler, Aurora, April 2023"
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    },
+    {
+      "id": "bonbon-beach",
+      "title": "Bonbon Beach in Romblon: Planning a Sandbar Visit",
+      "slug": "bonbon-beach-romblon-sandbar-visit",
+      "sourceUrls": [
+        "https://www.pna.gov.ph/articles/1224174"
+      ],
+      "photo": {
+        "src": "images/editorial-completion/bonbon-beach.webp",
+        "title": "Bonbon beach in the morning.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bonbon_beach_in_the_morning.jpg",
+        "author": "Aerous",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    },
+    {
+      "id": "dahican",
+      "title": "Dahican Beach in Mati: Boards, Shore Walks and Turtles",
+      "slug": "dahican-beach-mati-skimboarding-turtles",
+      "sourceUrls": [
+        "https://phworldexpo.tpb.gov.ph/dahican-beach/",
+        "https://faspselib.denr.gov.ph/uploads/materials/1b1cf44a-4c26-4694-a650-7e0964f7df1f/78f7581d-2f92-40a4-a76a-0c774c9ae6b3.pdf"
+      ],
+      "photo": {
+        "src": "images/dahican.jpg",
+        "title": "Dahican Beach, Mati City 2.jpg",
+        "author": "I Travel Philippines",
+        "source": "https://commons.wikimedia.org/wiki/File:Dahican%20Beach%2C%20Mati%20City%202.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Dahican_Beach%2C_Mati_City_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled",
+        "changes": "Wikimedia thumbnail; displayed with responsive cropping."
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    },
+    {
+      "id": "cagwait-white-beach",
+      "title": "Cagwait White Beach: A Cove Day in Surigao del Sur",
+      "slug": "cagwait-white-beach-cove-day-guide",
+      "sourceUrls": [
+        "https://surigaodelsur.gov.ph/tourism/cagwait"
+      ],
+      "photo": {
+        "src": "images/editorial-completion/cagwait-white-beach.webp",
+        "title": "Cagwait White Beach, Cagwait.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cagwait_White_Beach,_Cagwait.jpg",
+        "author": "JasmineGoforth",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "photoReview": "Existing licensed catalog image visually checked; precise place named in caption"
+    }
+  ]
+}

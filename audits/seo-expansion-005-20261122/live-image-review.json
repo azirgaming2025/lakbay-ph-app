@@ -1,0 +1,31 @@
+{
+  "checkedDate": "2026-11-22",
+  "records": [
+    {
+      "id": "barasoain-church",
+      "source": "https://commons.wikimedia.org/wiki/File:Barasoain_Church_2023.jpg",
+      "creator": "Tagaaplaya",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "liveSHA256": "ad8262465d17637d1e47fba582eb234556c5dc8296f4af90a84442a1ae7ab06b",
+      "localSHA256": "a3aabbf746975ef12b92b6d5e9a9881107135d8ee1e0c37c3c76980425f51c05",
+      "livePath": "images/barasoain-church.jpg",
+      "width": 1000,
+      "height": 750,
+      "visualReview": "Both local and live files displayed and visually inspected: same exact source exterior photograph, framing, facade and tower layout. Byte encoding differs; no cause is inferred. Existing live bytes retained."
+    },
+    {
+      "id": "san-agustin-manila",
+      "source": "https://commons.wikimedia.org/wiki/File:San_Agustin_Church%2C_Intramuros%2C_Manila_City.jpg",
+      "creator": "Johngaje92",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "liveSHA256": "d805e03f1cde4ea2cacd683864f3ef0a4fca8bfd451935ad119607bb618bb7cc",
+      "localSHA256": "63db5b8c53ba58dde871b0a49eaee770bde8a187ec594910d3ff8467f174e833",
+      "livePath": "images/san-agustin-manila.jpg",
+      "width": 750,
+      "height": 1000,
+      "visualReview": "Both local and live files displayed and visually inspected: same exact source exterior photograph, framing, facade and tower layout. Byte encoding differs; no cause is inferred. Existing live bytes retained."
+    }
+  ]
+}

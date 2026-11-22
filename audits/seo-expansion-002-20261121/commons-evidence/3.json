@@ -1,0 +1,99 @@
+{
+  "retrievedAt": "2026-11-21T14:31:35.124Z",
+  "requestedURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata&titles=File%3AIloilo+River%2C+Tabucan%2C+Mandurriao+drone+%28Iloilo+City%3B+01-24-2026%29.jpg",
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "199510856": {
+          "pageid": 199510856,
+          "ns": 6,
+          "title": "File:Iloilo River, Tabucan, Mandurriao drone (Iloilo City; 01-24-2026).jpg",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Iloilo_River%2C_Tabucan%2C_Mandurriao_drone_%28Iloilo_City%3B_01-24-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:Iloilo_River,_Tabucan,_Mandurriao_drone_(Iloilo_City;_01-24-2026).jpg",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/199510856",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2026-09-13 00:06:31",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "Iloilo River, Tabucan, Mandurriao drone (Iloilo City; 01-24-2026)",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "GFDL|License migration not eligible|Self-published work|Images with extracted images|Photographs by Patrick Roque|Cityscapes of Iloilo City|Photos from unmanned aerial vehicles in the Philippines|Aerial photographs of Iloilo River|Aerial photographs of buildings in Iloilo City|Overcast in Iloilo City",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Iloilo River, Mandurriao",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2026-01-24",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "Taken using my own DJI Mavic 3 drone",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "Patrickroque01",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 4.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 4.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/4.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-4.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

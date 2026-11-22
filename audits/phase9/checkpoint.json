@@ -1,0 +1,748 @@
+{
+  "phase": 9,
+  "checked": "2026-11-06T16:04:39.509Z",
+  "reviewed": 20,
+  "improved": 19,
+  "newlyReady": 8,
+  "totalReady": 222,
+  "pending": 48,
+  "sitemapURLs": 314,
+  "categories": {
+    "homepage": 1,
+    "directory": 2,
+    "utility": 2,
+    "destination": 222,
+    "province-or-area-guide": 87
+  },
+  "tests": {
+    "passed": 55,
+    "failed": 0
+  },
+  "brokenInternalLinksOrAssets": 0,
+  "production": "Not deployed",
+  "rows": [
+    {
+      "id": "mount-minandar",
+      "name": "Mount Minandar",
+      "province": "Maguindanao del Norte",
+      "priorRank": 141,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/mount-minandar/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current trail opening, guide arrangements and safety status require authoritative confirmation.",
+        "The exact trailhead, recent boundary changes, fees and public transport were not re-verified; no new coordinates are assigned."
+      ],
+      "sources": [
+        {
+          "url": "https://bboi.bangsamoro.gov.ph/wp-content/uploads/2024/03/BBOI-Coffee-Table.pdf",
+          "title": "Visit Bangsamoro — Mt. Minandar, printed page 13",
+          "publisher": "Bangsamoro Board of Investments",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The Maguindanao del Norte spread describes Teduray community connections and views toward beaches, the Grand Mosque and Bongo Island."
+          ],
+          "verificationMethod": "Downloaded HTTP200 scanned PDF, rendered and visually read PDF page 8, printed 13; evidence bboi-page 8-c.png. No current trail operation inferred."
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "napantao-dive-site",
+      "name": "Napantao Marine Sanctuary",
+      "province": "Southern Leyte",
+      "priorRank": 142,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/napantao-dive-site/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current sanctuary fees, permitted routes, transport arrangements and operating hours require local confirmation."
+      ],
+      "sources": [
+        {
+          "url": "https://southernleyte.gov.ph/san-francisco/san-francisco-tourism/napantao-dive-site-2/",
+          "title": "Napantao Dive Site",
+          "publisher": "Province of Southern Leyte",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the destination text after the government-site navigation, including the coral wall and barangay location.",
+          "verifiedClaims": [
+            "The destination is in Barangay Napantao under the provincial San Francisco tourism directory.",
+            "The province describes a marine protected area in Sogod Bay with a coral wall and gorgonian fans.",
+            "Its listed activities include diving, underwater photography and snorkeling."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "pangabangan-tidal-pool",
+      "name": "Pangabangan Tidal Pool",
+      "province": "Dinagat Islands",
+      "priorRank": 143,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/pangabangan-tidal-pool/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sources": [
+        {
+          "url": "https://dinagatislands.gov.ph/attractions/pangabangan-island-tidal-pool/",
+          "title": "Pangabangan Island (Tidal Pool)",
+          "publisher": "Provincial Government of Dinagat Islands",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The tidal pool is in Barangay Magsaysay, Libjo, and also called Blue Lagoon.",
+            "The province describes surrounding rock formations and a short cream-colored beach.",
+            "Its road option reaches Magsaysay then continues by boat; a direct boat approach is also described."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "panublion-museum",
+      "name": "Ang Panublion Museum",
+      "province": "Capiz",
+      "priorRank": 144,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/panublion-museum/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current admission charges, gallery hours and accessible entrances were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+          "title": "The Heritage Walk – Roxas City’s 9 Cultural Gems",
+          "publisher": "Roxas City Government",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the Ang Panublion Museum section of the city government's heritage guide.",
+          "verifiedClaims": [
+            "The museum occupies a former water tank whose construction began in 1916 near the presidencia.",
+            "Its collections include historical and archaeological artifacts.",
+            "An adjacent building was inaugurated in 2017 for additional exhibits."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "name": "Pinipisakan Falls, Las Navas",
+      "province": "Northern Samar",
+      "priorRank": 145,
+      "priorityScore": 15,
+      "issues": [
+        "Phase 9 core verification incomplete; editorial approval withheld",
+        "Core factual review: Destination-specific source access and identity-safe route guidance remain unverified. Obtain a readable Las Navas tourism or SINP source; do not substitute the separate San Jorge Pinipisakan Falls.",
+        "Core factual review: No accessible source was fully read to support a new destination overview.",
+        "Core factual review: Source-backed core planning content is insufficient.",
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/pinipisakan-falls-las-navas/",
+      "status": "editorial-review",
+      "missingFields": [
+        "municipality-not-recorded",
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "The PIA source in the existing record could not be fully retrieved.",
+        "Search distinguishes the Las Navas, Northern Samar falls from a similarly named San Jorge, Samar destination, but usable full destination-specific text was not retrieved.",
+        "A Las Navas legislative bill and House journal were located in search; retrieval failed, so they are not presented as verified source material."
+      ],
+      "sources": [],
+      "photoChanged": false,
+      "blockingIssues": [
+        "Destination-specific source access and identity-safe route guidance remain unverified. Obtain a readable Las Navas tourism or SINP source; do not substitute the separate San Jorge Pinipisakan Falls.",
+        "No accessible source was fully read to support a new destination overview.",
+        "Source-backed core planning content is insufficient."
+      ]
+    },
+    {
+      "id": "rizal-shrine-dapitan",
+      "name": "Rizal Shrine, Dapitan",
+      "province": "Zamboanga del Norte",
+      "priorRank": 146,
+      "priorityScore": 15,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/rizal-shrine-dapitan/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current gallery hours, admission policy, accessible routes and local transfers were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-dapitan/",
+          "title": "Rizal Shrine, Dapitan",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the official site's location, museum classification and National Shrine status.",
+          "verifiedClaims": [
+            "The shrine is an NHCP museum/site in Dapitan City, Zamboanga del Norte, Region IX.",
+            "The registry lists it as a National Shrine with Proclamation 6, s.1940 as legal basis."
+          ]
+        },
+        {
+          "url": "https://memory.nhcp.gov.ph/a-v-material/museo-ni-jose-rizal-dapitan-nhcp-museum-virtual-tour/",
+          "title": "Museo ni Jose Rizal Dapitan – NHCP Museum Virtual Tour",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read NHCP's virtual-tour introduction and visit-scheduling direction; did not claim to have viewed the embedded video.",
+          "verifiedClaims": [
+            "NHCP publishes a virtual-tour entry for the Dapitan museum.",
+            "Its scheduling instruction directs visitors to the museum's official Facebook presence."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "sapang-dalaga-falls",
+      "name": "Sapang Dalaga Falls",
+      "province": "Misamis Occidental",
+      "priorRank": 147,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/sapang-dalaga-falls/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/misocc-gears-to-be-top-tourism-destination-in-mindanao/",
+          "title": "MisOcc gears to be top tourism destination in Mindanao",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The 15 August 2023 article places the waterfall near Sapang Dalaga town center in Misamis Occidental.",
+            "The maiden account is explicitly local folklore, not a verified encounter."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "seven-falls-lake-sebu",
+      "name": "Seven Falls, Lake Sebu",
+      "province": "South Cotabato",
+      "priorRank": 148,
+      "priorityScore": 15,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/seven-falls-lake-sebu/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current visitor limits, fees, zipline availability, trail openings and transport services were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://southcotabato.gov.ph/south-cotabato-moves-to-protect-seven-falls-with-carrying-capacity-study/",
+          "title": "South Cotabato moves to protect Seven Falls with carrying capacity study",
+          "publisher": "Province of South Cotabato",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the article's April 27, 2026 date and planned study; did not convert an intended study into an established numeric visitor limit.",
+          "verifiedClaims": [
+            "Seven Falls is an eco-tourism destination in Lake Sebu with waterfalls and zipline attractions.",
+            "The provincial government reported steps toward a carrying-capacity study in April 2026.",
+            "The stated objective is balancing visitor management with ecological protection."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "sheikh-karimul-makhdum-mosque",
+      "name": "Sheikh Karimul Makhdum Mosque",
+      "province": "Tawi-Tawi",
+      "priorRank": 149,
+      "priorityScore": 15,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/sheikh-karimul-makhdum-mosque/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "The registry's location line uses the former ARMM label; do not use that historical field as a current administrative-region verification.",
+        "Current visitor access, prayer schedules, fares and fees were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/sheik-makhdum-mosque/",
+          "title": "Sheik Makhdum Mosque",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the destination-specific primary page, including its location and visitor guidance.",
+          "verifiedClaims": [
+            "The registry locates this National Historical Landmark in Tubig Indangan, Simunul, Tawi-Tawi.",
+            "Its marker associates the mosque with the missionary's 1380 arrival and describes preserved ipil posts."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "suguicay-island",
+      "name": "Suguicay Island",
+      "province": "Oriental Mindoro",
+      "priorRank": 150,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/suguicay-island/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current boat fares, departure schedules, landing terms and visitor hours were not verified.",
+        "The directory's free-admission label does not establish a free total excursion."
+      ],
+      "sources": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+          "title": "Suguicay Island — Bulalacao",
+          "publisher": "Travel Oriental Mindoro tourism portal",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the destination-specific primary page, including its location and visitor guidance.",
+          "verifiedClaims": [
+            "The portal locates Suguicay at San Juan, Bulalacao.",
+            "Its described boat approach uses Bangkal Staging Point in Barangay San Juan."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "suhot-cave-spring",
+      "name": "Suhot Cave and Spring",
+      "province": "Capiz",
+      "priorRank": 151,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/suhot-cave-spring/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "The municipal page is undated; current facilities, cave-entry permissions, guides, fees and hours were not verified.",
+        "Promotional medicinal-water statements are not used as verified health claims."
+      ],
+      "sources": [
+        {
+          "url": "https://municipalityofdumalag.weebly.com/tourism.html",
+          "title": "Suhot Cave and Spring Resort",
+          "publisher": "Municipality of Dumalag tourism website",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The municipal page locates Suhot at Barangay Dolores, Dumalag.",
+            "It describes a flowing spring and cave chambers, tunnels, stalactites and stalagmites."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "sultan-haji-hassanal-bolkiah-mosque",
+      "name": "Sultan Haji Hassanal Bolkiah Mosque",
+      "province": "Cotabato City",
+      "priorRank": 152,
+      "priorityScore": 15,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/sultan-haji-hassanal-bolkiah-mosque/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+      ],
+      "sources": [
+        {
+          "url": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-newly-rehabilitated-sultan-haji-hassanal-bolkiah-mosque/",
+          "title": "BARMM inaugurates newly rehabilitated Sultan Haji Hassanal Bolkiah Mosque",
+          "publisher": "Bangsamoro Information Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the full public article via HTTP 200 after the web extractor returned 403; no claim is based solely on its search excerpt.",
+          "verifiedClaims": [
+            "The mosque is in Barangay Kalanganan II, Cotabato City.",
+            "The 2 July 2025 report documents rehabilitation and continuing religious and community functions.",
+            "Visitors are asked to observe proper decorum."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "tarangban-falls",
+      "name": "Tarangban Falls",
+      "province": "Samar",
+      "priorRank": 153,
+      "priorityScore": 15,
+      "issues": [
+        "No usable destination photograph",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/tarangban-falls/",
+      "status": "editorial-review",
+      "missingFields": [
+        "image-unusable",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "The city profile PDF and city attractions pages returned access errors; the fully read House bill is the source used here.",
+        "Current trail access, guide requirements, admission, transport and hours were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB01309.pdf",
+          "title": "House Bill 1309, Twentieth Congress — proposed Tarangban Falls Ecotourism Act",
+          "publisher": "House of Representatives of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the filed bill's explanatory note and location title; treated it as a proposal, not an enacted law or current access instruction.",
+          "verifiedClaims": [
+            "The July 2025 bill identifies Tarangban Falls in Barangay Tinaplacan, Calbayog City, Samar.",
+            "Its explanatory note describes water passing through rock formations.",
+            "The document proposes ecotourism development; it does not establish that the proposed law was enacted."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "timoga-cold-springs",
+      "name": "Timoga Cold Springs",
+      "province": "Iligan City",
+      "priorRank": 154,
+      "priorityScore": 15,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/timoga-cold-springs/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current resort hours, charges, local transfers, pool supervision and water quality were not verified.",
+        "The proposed tourism designation and development framework are not represented as enacted law or completed works."
+      ],
+      "sources": [
+        {
+          "url": "https://docs.congress.hrep.online/legisdocs/basic_20/HB02936.pdf",
+          "title": "House Bill 2936, Twentieth Congress — proposed Timoga Ecotourism Site",
+          "publisher": "House of Representatives of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Downloaded the original four-page PDF after web extraction returned no text. It is scanned: pypdf also yielded blank pages. Rendered page 1 using bundled Poppler and visually read the explanatory note and August 4, 2025 receipt stamp. Used geographic and spring-resort facts only; no claim of enactment or current operator availability.",
+          "verifiedClaims": [
+            "The explanatory note identifies Sitio Timoga in Barangay Buru-un, Iligan City.",
+            "It describes natural cold springs and several natural spring resorts in the area.",
+            "It proposes an ecotourism-site framework and raises environmental-management concerns; it is not evidence that the proposed designation became law."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "tinuy-an-falls",
+      "name": "Tinuy-an Falls",
+      "province": "Surigao del Sur",
+      "priorRank": 155,
+      "priorityScore": 15,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/tinuy-an-falls/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current admission, visitor hours, precise transfer route, bathing or raft permissions and trail access were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://surigaodelsur.gov.ph/tourism/spotlight",
+          "title": "Provincial Tourism SurSur – Spotlight",
+          "publisher": "Provincial Tourism Office, Surigao del Sur",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the Tinuy-an entry and tourism-circuit grouping; used the provincial location listing, not its attributed legend as established history.",
+          "verifiedClaims": [
+            "The provincial tourism directory places Tinuy-an Falls in Bislig, Surigao del Sur.",
+            "Bislig is grouped in the southern tourism circuit with Tagbina, Hinatuan and Lingig."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "tugonan-falls",
+      "name": "Tugonan Falls",
+      "province": "Agusan del Sur",
+      "priorRank": 156,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/tugonan-falls/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sources": [
+        {
+          "url": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+          "title": "Tugonan Falls Nature Resort",
+          "publisher": "Agusan del Sur Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The attraction is in Barangay San Lorenzo, Prosperidad.",
+            "It is described as a waterfall with a broad basin and a local ecotourism/conservation designation.",
+            "The page gives a route via Prosperidad and lists PHP20 entrance."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "tukuran-falls",
+      "name": "Tukuran Falls",
+      "province": "Oriental Mindoro",
+      "priorRank": 157,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/tukuran-falls/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "The portal displays free admission, but package inclusions and current cart, guide or access charges were not verified; no free-total-visit claim is made.",
+        "Current hours, route operation and swimming permission require local confirmation."
+      ],
+      "sources": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+          "title": "Tukuran Falls — Puerto Galera",
+          "publisher": "Travel Oriental Mindoro tourism portal",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the destination-specific primary page, including its location and visitor guidance.",
+          "verifiedClaims": [
+            "The portal lists the destination in Villaflor, Puerto Galera.",
+            "Its description mentions a carabao-drawn cart approach and a lagoon below cascades."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "ulan-ulan-falls",
+      "name": "Ulan-Ulan Falls",
+      "province": "Biliran",
+      "priorRank": 158,
+      "priorityScore": 15,
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "url": "https://lakbay.online/destinations/ulan-ulan-falls/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sources": [
+        {
+          "url": "https://biliran.gov.ph/2024/11/05/ulan-ulan-falls/",
+          "title": "Ulan-ulan Falls",
+          "publisher": "Province of Biliran",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The province lists Ulan-Ulan in Barangay Sampao, Almeria.",
+            "Its description links the name to rain-like spray in a forest setting.",
+            "The listed contact is MTO Almeria."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": []
+    },
+    {
+      "id": "baclayon-church",
+      "name": "Baclayon Church and Museum",
+      "province": "Bohol",
+      "priorRank": 159,
+      "priorityScore": 10,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/baclayon-church/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current museum admission, parish hours, worship schedule and accessible entry were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
+          "title": "Baclayon",
+          "publisher": "Bohol Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "The church is La Purisima Concepcion de la Virgen Maria Parish Church in Baclayon.",
+            "The adjacent museum houses religious artifacts; the church was damaged in 2013 and subsequently restored."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "calicoan-island",
+      "name": "Calicoan Island",
+      "province": "Eastern Samar",
+      "priorRank": 160,
+      "priorityScore": 10,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/calicoan-island/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Specific beach access, current surf-school operations, transport routes, fees and seasonal suitability were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://easternsamar.gov.ph/guiuan/",
+          "title": "Guiuan",
+          "publisher": "Province of Eastern Samar",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the geography and scenic-spots sections, retaining island identity and protected-landscape context rather than stale officeholder data or historical wording.",
+          "verifiedClaims": [
+            "Calicoan is among the islands associated with Guiuan, Eastern Samar.",
+            "The province places the island group within the Guiuan Protected Landscape and Seascape.",
+            "Guiuan's coastal tourism includes beach and surfing destinations."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    }
+  ]
+}

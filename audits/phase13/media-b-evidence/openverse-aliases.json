@@ -1,0 +1,1044 @@
+{
+  "calinawan-cave": {
+    "id": "calinawan-cave",
+    "query": "Calinawan",
+    "url": "https://api.openverse.org/v1/images/?q=Calinawan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:01.835Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "catandayagan-falls": {
+    "id": "catandayagan-falls",
+    "query": "Catandayagan",
+    "url": "https://api.openverse.org/v1/images/?q=Catandayagan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:04.703Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "halea-nature-park": {
+    "id": "halea-nature-park",
+    "query": "Halea",
+    "url": "https://api.openverse.org/v1/images/?q=Halea&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:07.465Z",
+    "resultCount": 2,
+    "candidates": [
+      {
+        "id": "772e3fa9-95a8-4fba-b69b-bbc86e149c69",
+        "title": "Passing squall. Halea Kauai observatory. Note wind. Maui",
+        "source": "https://www.flickr.com/photos/139791896@N06/37066686054",
+        "imageURL": "https://live.staticflickr.com/4464/37066686054_74e4edac37_b.jpg",
+        "creator": "Mary Gillham Archive Project",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "63211",
+          "hawaii",
+          "industry",
+          "landscape",
+          "maui",
+          "planttree"
+        ]
+      },
+      {
+        "id": "a803b7d7-debb-4855-9ee1-16d393192a21",
+        "title": "Park skulptura na Štrandu - The Croucher",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=14497233",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/Park_skulptura_na_%C5%A0trandu_-_The_Croucher.JPG",
+        "creator": "Micki",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      }
+    ]
+  },
+  "borobangcaso": {
+    "id": "borobangcaso",
+    "query": "Borobangcaso",
+    "url": "https://api.openverse.org/v1/images/?q=Borobangcaso&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:10.080Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "aslom-island": {
+    "id": "aslom-island",
+    "query": "Aslom",
+    "url": "https://api.openverse.org/v1/images/?q=Aslom&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:13.619Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "suguicay-island": {
+    "id": "suguicay-island",
+    "query": "Suguicay",
+    "url": "https://api.openverse.org/v1/images/?q=Suguicay&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:16.245Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "hurom-hurom-spring": {
+    "id": "hurom-hurom-spring",
+    "query": "Hurom",
+    "url": "https://api.openverse.org/v1/images/?q=Hurom&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:20.287Z",
+    "resultCount": 14,
+    "candidates": [
+      {
+        "id": "5ef6b8bd-bfc5-44ee-ae77-aaf3a1707200",
+        "title": "Hurom juicer3",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19623116",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Hurom_juicer3.jpg",
+        "creator": "Hurom_juicer2.jpg: Fa. eujuicers Auger_hurom_juicer.JPG: Fa. eujuicers derivative work: Fritzs",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "b4e724db-0e69-4aec-b5b8-12ac8fe00319",
+        "title": "Hurom juicer1",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19509435",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Hurom_juicer1.jpg",
+        "creator": "Fa. eujuicers",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "a2daace3-dc5a-49d0-afcb-e1b13ff22961",
+        "title": "Auger hurom juicer",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19509497",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Auger_hurom_juicer.JPG",
+        "creator": "Fa. eujuicers",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "78373974-62fe-4968-9522-7cd30ee10730",
+        "title": "Filter hurom juicer",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19509473",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Filter_hurom_juicer.jpg",
+        "creator": "Fa. eujuicers",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "c9e9a48f-a96a-4a3d-ac6f-54a1bfee6838",
+        "title": "Hurom juicer2",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=19509458",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Hurom_juicer2.jpg",
+        "creator": "Fa. eujuicers",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "735da63a-d719-4768-b8a5-ea26dd225603",
+        "title": "My awesome new juicer!",
+        "source": "https://www.flickr.com/photos/48600087038@N01/5892839184",
+        "imageURL": "https://live.staticflickr.com/5067/5892839184_7049a198fe.jpg",
+        "creator": "Aine D",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "tags": [
+          "birthday",
+          "hurom",
+          "instagramapp",
+          "iphoneography",
+          "juicier",
+          "lomofi",
+          "square"
+        ]
+      },
+      {
+        "id": "4718a7af-351d-427c-94e1-f793ddd01a6d",
+        "title": "Potato juice",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20360324",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Potato_juice.jpg",
+        "creator": "Fritzs",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "084db31e-0daa-48d6-adcb-3a285c148226",
+        "title": "Apple juice2",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20143571",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/5/56/Apple_juice2.JPG",
+        "creator": "Fritzs",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "53ee9b4e-c4aa-41c3-9b88-95a45d366583",
+        "title": "Apple juice4",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20380809",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/15/Apple_juice4.JPG",
+        "creator": "Fritzs",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "d992b942-9931-4b98-87a4-fe71c857e0f6",
+        "title": "Apple juice3",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20359507",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Apple_juice3.JPG",
+        "creator": "Fritzs",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "eeb0c939-8752-4646-8723-7e60b7ebfd83",
+        "title": "Apple juice5",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20417856",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Apple_juice5.JPG",
+        "creator": "Fritzs",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "9dd5fb4b-2b51-4abb-a474-9131df7177a9",
+        "title": "File:Schnecken1.JPG",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20368531",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/47/Schnecken1.JPG",
+        "creator": "Fa. eujuicers",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      }
+    ]
+  },
+  "suhot-cave-spring": {
+    "id": "suhot-cave-spring",
+    "query": "Suhot",
+    "url": "https://api.openverse.org/v1/images/?q=Suhot&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:24.742Z",
+    "resultCount": 1,
+    "candidates": [
+      {
+        "id": "eadc0ccf-42ce-4528-bd94-fb6142c7456b",
+        "title": "Kota Tua Padang O022",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=178119369",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/5/54/Kota_Tua_Padang_O022.jpg",
+        "creator": "Syurida",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "tags": []
+      }
+    ]
+  },
+  "cabagnow-cave-pool": {
+    "id": "cabagnow-cave-pool",
+    "query": "Cabagnow",
+    "url": "https://api.openverse.org/v1/images/?q=Cabagnow&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:27.468Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "ulan-ulan-falls": {
+    "id": "ulan-ulan-falls",
+    "query": "Ulanulan",
+    "url": "https://api.openverse.org/v1/images/?q=Ulanulan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:32.408Z",
+    "resultCount": 12,
+    "candidates": [
+      {
+        "id": "40d89fe5-b326-430f-8931-27103898a03a",
+        "title": "THE MAGIC MOMENT",
+        "source": "https://www.flickr.com/photos/28077178@N04/36923279106",
+        "imageURL": "https://live.staticflickr.com/4343/36923279106_62c4e3fbe3_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "f46cb788-81ab-4fde-a231-a08c15578472",
+        "title": "THE MAGIC MOMENT",
+        "source": "https://www.flickr.com/photos/28077178@N04/37111721245",
+        "imageURL": "https://live.staticflickr.com/4344/37111721245_708c23cdbd_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "4099e9eb-ffbc-47ec-b380-2eabad2461db",
+        "title": "AGAINST ALL ODDS",
+        "source": "https://www.flickr.com/photos/28077178@N04/37111722095",
+        "imageURL": "https://live.staticflickr.com/4338/37111722095_08e4bc9b6d_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "70e71c5a-af05-4149-acf2-bf6a11ef8d51",
+        "title": "TOP DOWN",
+        "source": "https://www.flickr.com/photos/28077178@N04/36941533722",
+        "imageURL": "https://live.staticflickr.com/4373/36941533722_679971b841_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "08eaed5b-55e2-42fd-b26c-b7cce092697f",
+        "title": "LETS STAY TOGETHER",
+        "source": "https://www.flickr.com/photos/28077178@N04/36923286556",
+        "imageURL": "https://live.staticflickr.com/4383/36923286556_5c51133d55_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "7af88bce-5645-49ca-8eb6-3ebac56073c0",
+        "title": "CRAZY IN LOVE",
+        "source": "https://www.flickr.com/photos/28077178@N04/37111726755",
+        "imageURL": "https://live.staticflickr.com/4343/37111726755_7423b3dda0_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "9eb23663-9a59-4ed3-82c3-3af5bc26b0a4",
+        "title": "LOST IN PARADISE",
+        "source": "https://www.flickr.com/photos/28077178@N04/36970331141",
+        "imageURL": "https://live.staticflickr.com/4364/36970331141_6ffecc668d_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "84c41cd2-29e0-48fc-94f0-1ed9873b62ab",
+        "title": "LET YOUR LOVE FLOW",
+        "source": "https://www.flickr.com/photos/28077178@N04/37111725055",
+        "imageURL": "https://live.staticflickr.com/4349/37111725055_3d45cc682c_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "be3e7aa2-0098-46c8-8f63-b5fbceaf0cdd",
+        "title": "MADE IN HEAVEN",
+        "source": "https://www.flickr.com/photos/28077178@N04/36970329301",
+        "imageURL": "https://live.staticflickr.com/4353/36970329301_b514e55460_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "dd40956e-0172-403b-b016-f754f866b907",
+        "title": "SUN GOES DOWN",
+        "source": "https://www.flickr.com/photos/28077178@N04/36970326841",
+        "imageURL": "https://live.staticflickr.com/4334/36970326841_0a30bfddf9_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "225c7f31-2012-4105-b80a-ff4b8d3f85ff",
+        "title": "LAST RESORT",
+        "source": "https://www.flickr.com/photos/28077178@N04/37111724515",
+        "imageURL": "https://live.staticflickr.com/4434/37111724515_7b9f4576e6_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      },
+      {
+        "id": "57b2d649-61b9-494b-b3dd-580ebd9c0e6c",
+        "title": "PURE IMAGINATION",
+        "source": "https://www.flickr.com/photos/28077178@N04/36970336241",
+        "imageURL": "https://live.staticflickr.com/4399/36970336241_c7c44e1de3_b.jpg",
+        "creator": "jopetsy",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": [
+          "bagongbong",
+          "biliran",
+          "falls",
+          "fujifilm",
+          "jopetsy",
+          "leyte",
+          "longexposure",
+          "seascape",
+          "sun",
+          "sunset",
+          "tinago",
+          "ulan",
+          "ulanulan",
+          "waterfalls",
+          "xt2"
+        ]
+      }
+    ]
+  },
+  "bega-falls": {
+    "id": "bega-falls",
+    "query": "Bega Agusan",
+    "url": "https://api.openverse.org/v1/images/?q=Bega+Agusan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:36.280Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "tugonan-falls": {
+    "id": "tugonan-falls",
+    "query": "Tugonan",
+    "url": "https://api.openverse.org/v1/images/?q=Tugonan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:40.891Z",
+    "resultCount": 16,
+    "candidates": [
+      {
+        "id": "f61ef59f-360e-4cef-9bcb-f01f518e604f",
+        "title": "Leyna Bloom modeling Chromat Spring-Summer 2018, headshot",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870731",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/11/Leyna_Bloom_modeling_Chromat_Spring-Summer_2018%2C_headshot.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "6f43df96-984a-4e5c-99fd-63137634344e",
+        "title": "Sabina Karlsson modeling Chromat Spring-Summer 2018, headshot",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870699",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Sabina_Karlsson_modeling_Chromat_Spring-Summer_2018%2C_headshot.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "4dad5657-42f4-4005-9703-f671015d249c",
+        "title": "Priscilla Huggins modeling Chromat Spring-Summer 2018, headshot",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870712",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Priscilla_Huggins_modeling_Chromat_Spring-Summer_2018%2C_headshot.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "c41e492e-7f1b-4fc1-8907-7d6982b801da",
+        "title": "Lauren Chan at CHROMAT SS18",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=154751946",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Lauren_Chan_at_CHROMAT_SS18.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "af40ed11-3c50-4a47-8257-5201421f29e1",
+        "title": "Nathalia Novaes modeling Chromat Spring-Summer 2018, headshot",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870689",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Nathalia_Novaes_modeling_Chromat_Spring-Summer_2018%2C_headshot.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "5c5abf34-18a1-480d-8f08-289c359a4c46",
+        "title": "Leyna Bloom modeling Chromat Spring-Summer 2018, full length",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870737",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/8/87/Leyna_Bloom_modeling_Chromat_Spring-Summer_2018%2C_full_length.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "0d975b6a-6dfd-44fe-8c6a-c01cb1223f5f",
+        "title": "Janine Tugonon modeling Chromat Spring-Summer 2018, headshot",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870727",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/68/Janine_Tugonon_modeling_Chromat_Spring-Summer_2018%2C_headshot.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "40c3d930-4656-4465-962e-a470aa1881d9",
+        "title": "Suzi Analogue presenting Chromat Spring-Summer 2018",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870736",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Suzi_Analogue_presenting_Chromat_Spring-Summer_2018.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "f4379ff3-70c4-40a3-b7d3-e34fbb340f3c",
+        "title": "Sabina Karlsson modeling Chromat Spring-Summer 2018, full length",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870703",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sabina_Karlsson_modeling_Chromat_Spring-Summer_2018%2C_full_length.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "70af451a-bd7f-4df9-8be0-4080fb6eb141",
+        "title": "Hunter McGrady modeling Chromat Spring-Summer 2018, full length",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870704",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/21/Hunter_McGrady_modeling_Chromat_Spring-Summer_2018%2C_full_length.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "1ca3f3d1-d1e7-4d34-a66e-8a67ba85424d",
+        "title": "Janine Tugonon modeling Chromat Spring-Summer 2018, full length",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870716",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Janine_Tugonon_modeling_Chromat_Spring-Summer_2018%2C_full_length.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "bc45b724-5cf6-45a4-81f9-7f40c7045a3a",
+        "title": "Janine Tugonon modeling Chromat Spring-Summer 2018, walking",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=108870725",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/0/08/Janine_Tugonon_modeling_Chromat_Spring-Summer_2018%2C_walking.jpg",
+        "creator": "CHROMAT",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      }
+    ]
+  },
+  "kopiat-island": {
+    "id": "kopiat-island",
+    "query": "Kopiat",
+    "url": "https://api.openverse.org/v1/images/?q=Kopiat&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:44.118Z",
+    "resultCount": 18,
+    "candidates": [
+      {
+        "id": "55488162-2b4b-4028-90ee-968d021c6d82",
+        "title": "Kopiator",
+        "source": "https://www.flickr.com/photos/59445288@N07/15058708891",
+        "imageURL": "https://live.staticflickr.com/3912/15058708891_8acd963ea0_b.jpg",
+        "creator": "Magnus MWW",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "tags": [
+          "abandoned",
+          "övergivet",
+          "ruintourism",
+          "ruinturism",
+          "school",
+          "skola",
+          "sverige",
+          "sweden",
+          "u00f6vergivet",
+          "\\xf6vergivet"
+        ]
+      },
+      {
+        "id": "e98656f6-8ada-4c28-87ad-22d4f3302eed",
+        "title": "Konstnärligt upptäckande av kopiator 3",
+        "source": "https://www.flickr.com/photos/33352876@N06/4944946438",
+        "imageURL": "https://live.staticflickr.com/4140/4944946438_9d50d386f7_b.jpg",
+        "creator": "Gullspångsmodellen",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": []
+      },
+      {
+        "id": "47da99f4-5c70-4a41-b300-b4b4028de813",
+        "title": "Konstnärligt upptäckande av kopiator 2",
+        "source": "https://www.flickr.com/photos/33352876@N06/4944364127",
+        "imageURL": "https://live.staticflickr.com/4096/4944364127_cf91e49cc4_b.jpg",
+        "creator": "Gullspångsmodellen",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": []
+      },
+      {
+        "id": "35bb164e-1428-4705-ace7-dd35cec37d63",
+        "title": "Konstnärligt upptäckande av kopiator",
+        "source": "https://www.flickr.com/photos/33352876@N06/4944366195",
+        "imageURL": "https://live.staticflickr.com/4141/4944366195_f26e893cfd_b.jpg",
+        "creator": "Gullspångsmodellen",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "tags": []
+      },
+      {
+        "id": "c0d73a25-41a9-41dd-b65d-75f8438f2026",
+        "title": "Kopiator",
+        "source": "https://digitaltmuseum.se/0210213431433",
+        "imageURL": "https://mm.dimu.org/image/019EBxExnStPs?dimension=1200x1200",
+        "creator": null,
+        "license": "by",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "tags": []
+      },
+      {
+        "id": "2ed9690a-d5b5-486c-bc69-ab298e056812",
+        "title": "Kopiator",
+        "source": "https://digitaltmuseum.se/0210213431431",
+        "imageURL": "https://ems.dimu.org/image/019EBxExnStPr?dimension=1200x1200",
+        "creator": null,
+        "license": "by",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "tags": []
+      },
+      {
+        "id": "eb2c9d3f-d4fb-4b1b-8fc4-de61e249ecf6",
+        "title": "Kopiator",
+        "source": "https://digitaltmuseum.se/0210213431431",
+        "imageURL": "https://mm.dimu.org/image/019EBxExnStPr?dimension=1200x1200",
+        "creator": null,
+        "license": "by",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "tags": []
+      },
+      {
+        "id": "2208b443-123c-48a4-8851-87c0faf6eae6",
+        "title": "Kopiator",
+        "source": "https://digitaltmuseum.se/0210213435124",
+        "imageURL": "https://mm.dimu.org/image/019EE5EZFMoVg?dimension=1200x1200",
+        "creator": null,
+        "license": "by",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "tags": []
+      },
+      {
+        "id": "f5262a8e-03f6-431a-b5a8-92d284aeaa37",
+        "title": "Kopiator",
+        "source": "https://digitaltmuseum.se/0210211360273",
+        "imageURL": "https://mm.dimu.org/image/013AitcQbXYN?dimension=1200x1200",
+        "creator": null,
+        "license": "by",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "tags": []
+      },
+      {
+        "id": "b2a8921f-e4d9-4edb-ad2d-6f395c259b54",
+        "title": "Kopiator",
+        "source": "https://digitaltmuseum.se/0210213435124",
+        "imageURL": "https://ems.dimu.org/image/019EE5EZFMoVg?dimension=1200x1200",
+        "creator": null,
+        "license": "by",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "tags": []
+      },
+      {
+        "id": "d6920068-e60f-4861-98f7-903fad1c689e",
+        "title": "Gång, kopiator och del av trappa i stadshushallen, Mölndals stadshus, juni 1994.",
+        "source": "https://digitaltmuseum.org/011014707581/gang-kopiator-och-del-av-trappa-i-stadshushallen-molndals-stadshus-juni/media?slide=0",
+        "imageURL": "https://dms-cf-01.dimu.org/image/022uK2eWyGd3?dimension=1200x1200",
+        "creator": "Mölndals stadsmuseum",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "tags": [
+          "indoors",
+          "light",
+          "monochrome",
+          "people",
+          "room"
+        ]
+      },
+      {
+        "id": "8e671b8e-27f5-4b5d-83e7-a2cdab80ee6a",
+        "title": "Kopiator",
+        "source": "https://digitaltmuseum.se/0210211354785",
+        "imageURL": "https://mm.dimu.org/image/013AitVtW14K?dimension=1200x1200",
+        "creator": null,
+        "license": "by",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+        "tags": []
+      }
+    ]
+  },
+  "balut-island": {
+    "id": "balut-island",
+    "query": "Balut Sarangani",
+    "url": "https://api.openverse.org/v1/images/?q=Balut+Sarangani&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:47.257Z",
+    "resultCount": 1,
+    "candidates": [
+      {
+        "id": "c288f09f-53f7-4cb8-a9f5-873b71548c79",
+        "title": "The Blue Sea",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=135582456",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Blue_Sea.jpg",
+        "creator": "Bongtok",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "tags": []
+      }
+    ]
+  },
+  "bitaog-beach": {
+    "id": "bitaog-beach",
+    "query": "Bitaog Dinagat",
+    "url": "https://api.openverse.org/v1/images/?q=Bitaog+Dinagat&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:49.192Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "pangabangan-tidal-pool": {
+    "id": "pangabangan-tidal-pool",
+    "query": "Pangabangan",
+    "url": "https://api.openverse.org/v1/images/?q=Pangabangan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:53.114Z",
+    "resultCount": 5,
+    "candidates": [
+      {
+        "id": "39a2b3c4-3209-4f13-ad36-40fda8145cc5",
+        "title": "Pangabangan - panoramio",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=50431148",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/23/Pangabangan_-_panoramio.jpg",
+        "creator": "Mestiso",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "2f11fa47-4875-4fdc-9e04-786433ce3229",
+        "title": "Pangabangan - panoramio - Mestiso",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=50431151",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Pangabangan_-_panoramio_-_Mestiso.jpg",
+        "creator": "Mestiso",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "6212cf01-bf3c-4248-b278-4bbd9149cdfb",
+        "title": "Pangabangan - panoramio - Mestiso (2)",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=50431169",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Pangabangan_-_panoramio_-_Mestiso_%282%29.jpg",
+        "creator": "Mestiso",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "4468880a-6041-4f89-a541-3740468fe239",
+        "title": "Pangabangan - panoramio - Mestiso (3)",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=50431171",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pangabangan_-_panoramio_-_Mestiso_%283%29.jpg",
+        "creator": "Mestiso",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      },
+      {
+        "id": "f8461f97-64f7-48ad-9d5d-be3b073bb224",
+        "title": "Pangabangan - panoramio - Mestiso (1)",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=50431159",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pangabangan_-_panoramio_-_Mestiso_%281%29.jpg",
+        "creator": "Mestiso",
+        "license": "by",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+        "tags": []
+      }
+    ]
+  },
+  "sapang-dalaga-falls": {
+    "id": "sapang-dalaga-falls",
+    "query": "Sapang Dalaga",
+    "url": "https://api.openverse.org/v1/images/?q=Sapang+Dalaga&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:55.727Z",
+    "resultCount": 2,
+    "candidates": [
+      {
+        "id": "0aff5532-3a9c-40f7-b85e-068c8593ddb3",
+        "title": "Ph locator misamis occidental sapang dalaga",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=481031",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/63/Ph_locator_misamis_occidental_sapang_dalaga.png",
+        "creator": "Mike Gonzalez (TheCoffee)",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      },
+      {
+        "id": "7ead11d5-d50c-4d45-a9f5-ef950912f50a",
+        "title": "Dinalupihan,Bataajf2663 09",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=23852314",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/24/Dinalupihan%2CBataajf2663_09.JPG",
+        "creator": "Ramon FVelasquez",
+        "license": "by-sa",
+        "licenseVersion": "3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "tags": []
+      }
+    ]
+  },
+  "mount-minandar": {
+    "id": "mount-minandar",
+    "query": "Minandar",
+    "url": "https://api.openverse.org/v1/images/?q=Minandar&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:32:58.612Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "mauboh-beach": {
+    "id": "mauboh-beach",
+    "query": "Mauboh",
+    "url": "https://api.openverse.org/v1/images/?q=Mauboh&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:01.313Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "bugtong-bato-falls": {
+    "id": "bugtong-bato-falls",
+    "query": "Bugtong Bato",
+    "url": "https://api.openverse.org/v1/images/?q=Bugtong+Bato&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:03.802Z",
+    "resultCount": 0,
+    "candidates": []
+  }
+}

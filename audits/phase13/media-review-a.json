@@ -1,0 +1,1596 @@
+[
+  {
+    "id": "governors-rapids",
+    "name": "Governor’s Rapids",
+    "slug": "governors-rapids",
+    "province": "Quirino",
+    "currentPhoto": {
+      "src": "images/governors-rapids-backup.png",
+      "title": "Governor’s Rapids",
+      "author": "r2invest.rdc2.gov.ph",
+      "source": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://r2invest.rdc2.gov.ph/wp-content/uploads/2024/04/governors-rapids-300x300.png"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Governor Rapids Quirino",
+        "url": "https://api.openverse.org/v1/images/?q=Governor+Rapids+Quirino&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "governorsrapids",
+        "url": "https://api.openverse.org/v1/images/?q=governorsrapids&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "cresta-de-gallo",
+    "name": "Cresta de Gallo",
+    "slug": "cresta-de-gallo",
+    "province": "Romblon",
+    "currentPhoto": {
+      "src": "images/cresta-de-gallo-luzon.jpg",
+      "title": "Cresta de Gallo South, Sibuyan",
+      "author": "J. P. Leo Castillo (engrjpleo)",
+      "source": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+      "license": "© J. P. Leo Castillo · rights retained by photographer",
+      "licenseURL": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+      "changes": "Source photograph; responsive display cropping."
+    },
+    "originalBlockers": [
+      "Phase 7 core verification incomplete; editorial approval withheld",
+      "Core factual review: A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal.",
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient.",
+      "A substantive, readable local tourism/operator or other reliable source establishing the destination and a useful visitor approach; a proposed development notice alone does not satisfy the content gate."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Cresta de Gallo",
+        "url": "https://api.openverse.org/v1/images/?q=Cresta+de+Gallo&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 240,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "crestadegallo",
+        "url": "https://api.openverse.org/v1/images/?q=crestadegallo&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 14,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Neither bounded query returned an authenticated photograph of the Romblon island; results are flowers, food and unrelated places. Existing J. P. Leo Castillo photo retains rights and needs permission. Substantive visitor-information gate remains under separate official review."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient.",
+      "A substantive, readable local tourism/operator or other reliable source establishing the destination and a useful visitor approach; a proposed development notice alone does not satisfy the content gate."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Cresta de gallo y pintxo de salmón y queso",
+        "source": "https://www.flickr.com/photos/25658898@N00/417331353",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Cresta de Gallo (Isoplexis canariensis) - panoramio",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=54788612",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Crestas de gallo del Xukela",
+        "source": "https://www.flickr.com/photos/25658898@N00/242605173",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Crestas de gallo",
+        "source": "https://www.flickr.com/photos/25658898@N00/4551188499",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Crestas de Gallo - Toro (España)",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20310767",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Crestas de gallo",
+        "source": "https://www.flickr.com/photos/25658898@N00/4551193767",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Verdinas con crestas de gallo",
+        "source": "https://www.flickr.com/photos/25658898@N00/4551208139",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Verdinas con crestas de gallo",
+        "source": "https://www.flickr.com/photos/25658898@N00/4551212041",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Crestas de gallo",
+        "source": "https://www.flickr.com/photos/25658898@N00/470220969",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Ostra cresta de gallo (Lopha cristagalli), Anilao, Filipinas, 2023-08-25, DD 110",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=149512757",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Cresta de gallo (Erythrina crista-galli) - Flickr - Alejandro Bayer",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=63379720",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Cresta de Gallo (Isoplexis canariensis)",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=20058784",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Dia de las fl✿res en flickr ¸.•*¨¨*•.¸ ¸.•*¨¨*•.¸ ♥ 'Flor de terciopelo'",
+        "source": "https://www.flickr.com/photos/70626035@N00/7938270606",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Martini preparado con pintxos",
+        "source": "https://www.flickr.com/photos/25658898@N00/417331352",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142316480",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142308756",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Buscando formas. ¿Montera de torero, cabeza de toro?",
+        "source": "https://www.flickr.com/photos/9538787@N07/1070227330",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142283123",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142274859",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Buscando formas. ¿Copa?",
+        "source": "https://www.flickr.com/photos/9538787@N07/1070230526",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Isoplexis isabelliana",
+        "source": "https://www.flickr.com/photos/81724454@N00/234197803",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Isoplexis isabelliana",
+        "source": "https://www.flickr.com/photos/81724454@N00/234197801",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Isoplexis isabelliana",
+        "source": "https://www.flickr.com/photos/81724454@N00/234197804",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "lamanok-point",
+    "name": "Lamanok Point",
+    "slug": "lamanok-point",
+    "province": "Bohol",
+    "currentPhoto": {
+      "src": "images/lamanok-point-visayas.webp",
+      "title": "Lamanok Point",
+      "author": "Bohol Provincial Tourism Office",
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://tourism.bohol.gov.ph/wp-content/uploads/2026/09/lamanok_point.webp"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Lamanok Point",
+        "url": "https://api.openverse.org/v1/images/?q=Lamanok+Point&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "Lamanoc",
+        "url": "https://api.openverse.org/v1/images/?q=Lamanoc&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "danjugan-island",
+    "name": "Danjugan Island",
+    "slug": "danjugan-island",
+    "province": "Negros Occidental",
+    "currentPhoto": {
+      "src": "images/danjugan-island-final.jpg",
+      "title": "Danjugan Island sanctuary",
+      "author": "Danjugan Island Sanctuary / PRRCFI",
+      "source": "https://danjuganisland.ph/about-us/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://danjuganisland.ph/about-us/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://danjuganisland.ph/wp-content/uploads/2022/07/Cover-eagletree3-2.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Danjugan Island",
+        "url": "https://api.openverse.org/v1/images/?q=Danjugan+Island&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "danjuganisland",
+        "url": "https://api.openverse.org/v1/images/?q=danjuganisland&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Plant photograph does not establish an authentic depiction of Danjugan Island."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Adonidia merilii",
+        "source": "https://www.flickr.com/photos/11018968@N00/50657049022",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "cantabon-cave",
+    "name": "Cantabon Cave",
+    "slug": "cantabon-cave",
+    "province": "Siquijor",
+    "currentPhoto": {
+      "src": "images/cantabon-cave-backup.jpg",
+      "title": "Cantabon Cave",
+      "author": "Siquijor Provincial Tourism Office",
+      "source": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://siquijorprovince.com/wp-content/uploads/2021/03/DSC01137-3-1536x864.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Cantabon Cave",
+        "url": "https://api.openverse.org/v1/images/?q=Cantabon+Cave&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "Cantabon",
+        "url": "https://api.openverse.org/v1/images/?q=Cantabon&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "alubihod-beach",
+    "name": "Alubihod Beach",
+    "slug": "alubihod-beach",
+    "province": "Guimaras",
+    "currentPhoto": {
+      "src": "images/alubihod-beach.jpg",
+      "title": "Alubihod Beach, Guimaras",
+      "author": "PinoyTravelFreak",
+      "source": "https://www.flickr.com/photos/gabzki/7295997350/",
+      "license": "© PinoyTravelFreak · rights retained by photographer",
+      "licenseURL": "https://www.flickr.com/photos/gabzki/7295997350/",
+      "changes": "Source photograph; responsive display cropping."
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Alubihod Beach",
+        "url": "https://api.openverse.org/v1/images/?q=Alubihod+Beach&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 5,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "alubihod",
+        "url": "https://api.openverse.org/v1/images/?q=alubihod&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 5,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Two original Flickr photographs are current CC BY 2.0, but photographer captions identify Buenavista; general province text mentioning Alubihod does not verify Alubihod Beach in Nueva Valencia."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Yungib (Cave)",
+        "source": "https://www.flickr.com/photos/8696648@N03/3588330839",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Dalampasigan",
+        "source": "https://www.flickr.com/photos/8696648@N03/3589128628",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Baka (Cow)",
+        "source": "https://www.flickr.com/photos/8696648@N03/3589105664",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Duyan",
+        "source": "https://www.flickr.com/photos/8696648@N03/3588524501",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Duyan",
+        "source": "https://www.flickr.com/photos/8696648@N03/3588524825",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "bugang-river",
+    "name": "Bugang River",
+    "slug": "bugang-river",
+    "province": "Antique",
+    "currentPhoto": {
+      "src": "images/bugang-river-final.jpg",
+      "title": "Bugang River, Pandan, Antique",
+      "author": "Sofie Hofmann",
+      "source": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.pandan.ph/home/wp-content/files/photos/2009-11-24-pandan-bugang-river-01.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Bugang River",
+        "url": "https://api.openverse.org/v1/images/?q=Bugang+River&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "Bugang",
+        "url": "https://api.openverse.org/v1/images/?q=Bugang&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 8,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      },
+      {
+        "url": "https://www.flickr.com/photos/60417477@N00/6244707765",
+        "method": "Original Flickr source photo-specific caption and current license read",
+        "result": "Caption identifies Bugang flower and bird food; reject wrong subject.",
+        "evidence": "audits/phase13/media-a-evidence/bugang-metadata.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Alias results include plants and a station, not Bugang River. Original Flickr BUGANG photograph explicitly describes a flower; no exact river image established."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "BUGANG",
+        "source": "https://www.flickr.com/photos/60417477@N00/6244707765",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123685",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 4",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123689",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 3",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123688",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 1",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123686",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 2",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123687",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "File:Bugang Station.jpg",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=37245423",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "23JPEG",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=105817172",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "panublion-museum",
+    "name": "Ang Panublion Museum",
+    "slug": "panublion-museum",
+    "province": "Capiz",
+    "currentPhoto": {
+      "src": "images/panublion-museum-visayas.jpg",
+      "title": "Ang Panublion Museum",
+      "author": "Roxas City Government",
+      "source": "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://roxascity.gov.ph/wp-content/uploads/2022/01/Ang-Panublion-Museum-1024x683.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Panublion",
+        "url": "https://api.openverse.org/v1/images/?q=Panublion&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "panublionmuseum",
+        "url": "https://api.openverse.org/v1/images/?q=panublionmuseum&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Jaro belfry in Iloilo is not Ang Panublion Museum in Roxas City."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Campanario sang Jaro; Panublion sang kahapon",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=139894446",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "napantao-dive-site",
+    "name": "Napantao Marine Sanctuary",
+    "slug": "napantao-dive-site",
+    "province": "Southern Leyte",
+    "currentPhoto": {
+      "src": "images/napantao-dive-site-final.jpg",
+      "title": "Napantao marine protected area reef",
+      "author": "Coral Cay Conservation / CoralNet public Napantao MPA collection",
+      "source": "https://coralnet.ucsd.edu/source/1768/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://coralnet.ucsd.edu/source/1768/",
+      "changes": "Source photograph; responsive display cropping."
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Napantao",
+        "url": "https://api.openverse.org/v1/images/?q=Napantao&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "napantao sanctuary",
+        "url": "https://api.openverse.org/v1/images/?q=napantao+sanctuary&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "lulugayan-falls",
+    "name": "Lulugayan Falls",
+    "slug": "lulugayan-falls",
+    "province": "Samar",
+    "currentPhoto": {
+      "src": "images/lulugayan-falls-final.jpg",
+      "title": "Lulugayan Falls, Calbiga",
+      "author": "RJ Abellera / RJdEXPLORER",
+      "source": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.rjdexplorer.com/wp-content/uploads/2026/07/batch_6-3-1024x709.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Lulugayan Falls",
+        "url": "https://api.openverse.org/v1/images/?q=Lulugayan+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "lulugayan",
+        "url": "https://api.openverse.org/v1/images/?q=lulugayan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "tarangban-falls",
+    "name": "Tarangban Falls",
+    "slug": "tarangban-falls",
+    "province": "Samar",
+    "currentPhoto": {
+      "src": "images/tarangban-falls-final.jpg",
+      "title": "Tarangban Falls, Calbayog",
+      "author": "Edgar Alan Zeta-Yap / eazytraveler, via iTravelRox",
+      "source": "https://www.itravelrox.com/majestic-tarangban-falls-calbayog-city-samar/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.itravelrox.com/majestic-tarangban-falls-calbayog-city-samar/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.itravelrox.com/wp-content/uploads/2017/09/tarangban-falls-calbayog-samar-01.jpg"
+    },
+    "originalBlockers": [
+      "No usable destination photograph",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient.",
+      "A decodable photograph meeting the existing usable-image threshold; the current tiny placeholder does not qualify."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Tarangban Falls",
+        "url": "https://api.openverse.org/v1/images/?q=Tarangban+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "tarangbanfalls",
+        "url": "https://api.openverse.org/v1/images/?q=tarangbanfalls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient.",
+      "A decodable photograph meeting the existing usable-image threshold; the current tiny placeholder does not qualify."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "divinubo-island",
+    "name": "Divinubo Island",
+    "slug": "divinubo-island",
+    "province": "Eastern Samar",
+    "currentPhoto": {
+      "src": "images/divinubo-island-visayas.jpg",
+      "title": "Divinubo Island",
+      "author": "Eastern Samar Provincial Government",
+      "source": "https://easternsamar.gov.ph/divinubo-island/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://easternsamar.gov.ph/divinubo-island/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://easternsamar.gov.ph/wp-content/uploads/2017/11/Divinubo-Island.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Divinubo Island",
+        "url": "https://api.openverse.org/v1/images/?q=Divinubo+Island&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "divinubo",
+        "url": "https://api.openverse.org/v1/images/?q=divinubo&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "pinipisakan-falls-las-navas",
+    "name": "Pinipisakan Falls, Las Navas",
+    "slug": "pinipisakan-falls-las-navas",
+    "province": "Northern Samar",
+    "currentPhoto": {
+      "src": "images/pinipisakan-falls-las-navas-final.jpg",
+      "title": "Pinipisakan Falls, Las Navas",
+      "author": "Trails of Abigael · original travel post",
+      "source": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg7V5s1G5HRIv-MLmKfbK00vR3oEuYxgeADaPeaMC1xwJsEzuMaOKFSDrX6wC5LG9NBm28c1eFgzwnnUEtve5YonHKqcj8K61T0yvz073QZOuqYnlDIoMfU-WXkT69jsolPdpGWliwFzI/s640/FB_IMG_1433373727965.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Pinipisakan Las Navas",
+        "url": "https://api.openverse.org/v1/images/?q=Pinipisakan+Las+Navas&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "pinipisakan",
+        "url": "https://api.openverse.org/v1/images/?q=pinipisakan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "malagos-chocolate-museum",
+    "name": "Malagos Chocolate Museum",
+    "slug": "malagos-chocolate-museum",
+    "province": "Davao City",
+    "currentPhoto": {
+      "src": "images/malagos-chocolate-museum-backup.webp",
+      "title": "Malagos Chocolate Museum",
+      "author": "Malagos Garden Resort",
+      "source": "https://www.malagos.com/highlights/2020/9/25/malagos-chocolate-museum-of-what-once-was-and-what-it-will-be",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://www.malagos.com/highlights/2020/9/25/malagos-chocolate-museum-of-what-once-was-and-what-it-will-be",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://images.squarespace-cdn.com/content/v1/5c64dd0a2727be078751d911/1600742214907-DKHX9LZADPAITSYYILA4/89495940_2784943764886617_3038015000514920448_o.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "verified-replacement-candidate",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Malagos Chocolate Museum",
+        "url": "https://api.openverse.org/v1/images/?q=Malagos+Chocolate+Museum&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 20,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      }
+    ],
+    "remainingBlockers": [],
+    "status": "ready-for-parent-integration-and-quality-gates",
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "candidate": {
+      "source": "https://www.flickr.com/photos/101561334@N08/49482721153",
+      "title": "Grinding Cacao Beans",
+      "author": "Gary Todd",
+      "creatorURL": "https://www.flickr.com/photos/101561334@N08/",
+      "license": "Public domain (marked by photographer)",
+      "licenseVersion": "1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "imageURL": "https://live.staticflickr.com/65535/49482721153_0f94599d5f_k.jpg",
+      "localPreview": "audits/phase13/media-a-evidence/malagos-grinding.jpg",
+      "sourceEvidence": "audits/phase13/media-a-evidence/malagos-grinding.html",
+      "metadataEvidence": "audits/phase13/media-a-evidence/malagos-grinding-metadata.json",
+      "alt": "Stone cacao-grinding tools photographed at Malagos Chocolate Museum in Davao City",
+      "caption": "A photographed cacao-grinding exhibit at Malagos Chocolate Museum; current exhibits may differ.",
+      "rightsProof": "Current photo-specific ImageObject license is Public Domain Mark 1.0; current photoModel license 10. Caption explicitly identifies Chocolate Museum, Malagos Garden Resort, Davao City, Mindanao, Philippines.",
+      "visualReview": "Inspected photograph of physical functional stone grinding tools on cloth with small incidental interpretive label. Selected instead of dominant copyrighted text panels or artwork; public-domain marking applies to photographer image, no general claim that all museum artworks are public domain.",
+      "verificationMethod": "HTTP 200 actual Flickr photo page read; photo-specific JSON-LD and photoModel parsed; visually inspected downloaded source photograph.",
+      "retrievedDate": "2026-11-06",
+      "attribution": "Gary Todd — Public domain (marked by photographer); link original source and license; identify resizing/cropping."
+    },
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Cacao Seeds for Making Chocolate",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483153581",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Chocolate-Making Materials",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483368772",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1150 BC to 1550 AD, Olmec & Maya",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483371597",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1376-1520 AD, Aztecs & Quetzalcoatl",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483161141",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1753, Official Name Theobroma Cacao",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483395542",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Grinding Cacao Beans",
+        "source": "https://www.flickr.com/photos/101561334@N08/49482721153",
+        "reason": "Chosen candidate; see original-source verification, discovery metadata was not relied on alone."
+      },
+      {
+        "title": "Cacao Beans on Tree",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483420972",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1528, Spain Falls for Cacao",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483170241",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1828, Cocoa Powder",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483185261",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1502, Columbus Brings Cacao Beans to Spain",
+        "source": "https://www.flickr.com/photos/101561334@N08/49482680328",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1727, First Milk Chocolate",
+        "source": "https://www.flickr.com/photos/101561334@N08/49482692468",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "History of Chocolate, 1847, First Chocolate Bar",
+        "source": "https://www.flickr.com/photos/101561334@N08/49483401757",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "lang-dulay-weaving-center",
+    "name": "Lang Dulay Weaving Center",
+    "slug": "lang-dulay-weaving-center",
+    "province": "South Cotabato",
+    "currentPhoto": {
+      "src": "images/lang-dulay-weaving-center-backup.jpg",
+      "title": "Lang Dulay Weaving Center",
+      "author": "Provincial Government of South Cotabato",
+      "source": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://southcotabato.gov.ph/wp-content/uploads/2023/02/A-lang-dulay.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Lang Dulay Weaving Center",
+        "url": "https://api.openverse.org/v1/images/?q=Lang+Dulay+Weaving+Center&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "langdulay",
+        "url": "https://api.openverse.org/v1/images/?q=langdulay&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "laswitan-lagoon",
+    "name": "Laswitan Lagoon",
+    "slug": "laswitan-lagoon",
+    "province": "Surigao del Sur",
+    "currentPhoto": {
+      "src": "images/laswitan-lagoon-backup.webp",
+      "title": "Laswitan Lagoon",
+      "author": "Provincial Government of Surigao del Sur",
+      "source": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://surigaodelsur.gov.ph/tourism//img/spotlights-page/CORTES/LASWITAN.webp"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Laswitan Lagoon",
+        "url": "https://api.openverse.org/v1/images/?q=Laswitan+Lagoon&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "laswitan",
+        "url": "https://api.openverse.org/v1/images/?q=laswitan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "No exact-destination photograph with independently verified admissible reuse permission was established in this bounded search."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": []
+  },
+  {
+    "id": "sohoton-cove",
+    "name": "Sohoton Cove",
+    "slug": "sohoton-cove",
+    "province": "Surigao del Norte",
+    "currentPhoto": {
+      "src": "images/sohoton-cove.jpg",
+      "title": "Middle Bucas Grande in Dapa, Siargao.jpg",
+      "author": "Michael Angelo Luna",
+      "source": "https://commons.wikimedia.org/wiki/File:Middle_Bucas_Grande_in_Dapa,_Siargao.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "A scene from Middle Bucas Grande in Siargao. A place often passed by tourists doing island hopping tours en route to Sohoton Cove."
+    },
+    "originalBlockers": [
+      "Phase 5 core verification incomplete; editorial approval withheld",
+      "Core factual review: The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "evidenceRequired": [
+      "A photograph actually depicting Sohoton Cove, supported by the photographer caption or direct site-identification evidence; the existing en-route Middle Bucas Grande view does not establish that.",
+      "The actual photographer/rightsholder identity and an admissible explicit reuse license or written grant covering website publication and responsive cropping, with source URL and license terms.",
+      "A usable original or high-resolution file for visual review and decoding; retain a precise, qualified alt text and credit."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "verified-replacement-candidate",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Sohoton Cove",
+        "url": "https://api.openverse.org/v1/images/?q=Sohoton+Cove&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 2,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      }
+    ],
+    "remainingBlockers": [],
+    "status": "ready-for-parent-integration-and-quality-gates",
+    "manualAction": [
+      "A photograph actually depicting Sohoton Cove, supported by the photographer caption or direct site-identification evidence; the existing en-route Middle Bucas Grande view does not establish that.",
+      "The actual photographer/rightsholder identity and an admissible explicit reuse license or written grant covering website publication and responsive cropping, with source URL and license terms.",
+      "A usable original or high-resolution file for visual review and decoding; retain a precise, qualified alt text and credit."
+    ],
+    "candidate": {
+      "source": "https://www.flickr.com/photos/93788068@N02/51959825160",
+      "title": "Sohoton Cove",
+      "author": "WayPH.com",
+      "creatorURL": "https://www.flickr.com/photos/93788068@N02/",
+      "license": "CC BY 2.0",
+      "licenseVersion": "2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "requiredCreditURL": "https://wayph.com/",
+      "imageURL": "https://live.staticflickr.com/65535/51959825160_f0c7c32694_k.jpg",
+      "localPreview": "audits/phase13/media-a-evidence/sohoton-cove.jpg",
+      "sourceEvidence": "audits/phase13/media-a-evidence/sohoton-cove.html",
+      "metadataEvidence": "audits/phase13/media-a-evidence/sohoton-cove-metadata.json",
+      "alt": "Sohoton Cove landscape with an outrigger boat, photographed by WayPH.com",
+      "caption": "Sohoton Cove, as identified by the photographer; this view does not identify a particular cave or sanctuary stop.",
+      "rightsProof": "Photo-specific current ImageObject license is CC BY 2.0; current photoModel license 4 corroborates. Photographer description requests hyperlink to WayPH.com, required in attribution.",
+      "visualReview": "Inspected downloaded photograph of blue cove, green limestone islets, outrigger boat and shore structures. Photographer exact title establishes Sohoton Cove; no claim of a particular cave or sanctuary.",
+      "verificationMethod": "HTTP 200 actual Flickr photo page read; extracted photo-specific JSON-LD and photoModel, not generic license-chooser links; visually inspected downloaded source photograph.",
+      "retrievedDate": "2026-11-06",
+      "attribution": "Sohoton Cove by WayPH.com, CC BY 2.0; link source, https://wayph.com/, license; identify cropping/resizing.",
+      "depictionEvidence": "Exact current Flickr title Sohoton Cove, with photo-specific meta keywords siargao, surigao, philippines. Creator own tour page separately locates Sohoton Cove at Bucas Grande, Socorro, Surigao del Norte. Actual image is a cove/islets setting, not a river cave in Samar. Do not claim this depicts a particular cave entrance or sanctuary.",
+      "identitySupportingURL": "https://wayph.com/package/sohoton-bucas-grande-tour-package/",
+      "identityVerificationMethod": "Read source page title, photo-specific keywords from saved original Flickr HTML, and relevant location passage of creator tour page through web retrieval on 2026-11-06.",
+      "retrievedAt": "2026-11-07T01:38:05.432Z",
+      "identityEvidence": "audits/phase13/media-a-evidence/sohoton-location-proof.json"
+    },
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Sohoton Cove",
+        "source": "https://www.flickr.com/photos/93788068@N02/51959825160",
+        "reason": "Chosen candidate; see original-source verification, discovery metadata was not relied on alone."
+      },
+      {
+        "title": "Middle Bucas Grande in Dapa, Siargao",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=136686496",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "masjid-dimaukom",
+    "name": "Masjid Dimaukom",
+    "slug": "masjid-dimaukom",
+    "province": "Maguindanao del Sur",
+    "currentPhoto": {
+      "src": "images/masjid-dimaukom-final.jpg",
+      "title": "Masjid Dimaukom, Datu Saudi Ampatuan",
+      "author": "RJ Abellera / RJdEXPLORER",
+      "source": "https://www.rjdexplorer.com/pink-mosque-masjid-dimaukom/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.rjdexplorer.com/pink-mosque-masjid-dimaukom/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.rjdexplorer.com/wp-content/uploads/2026/10/batch_4-43-1024x709.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "verified-replacement-candidate",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Masjid Dimaukom",
+        "url": "https://api.openverse.org/v1/images/?q=Masjid+Dimaukom&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 2,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "Dimaukom",
+        "url": "https://api.openverse.org/v1/images/?q=Dimaukom&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 8,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [],
+    "status": "ready-for-parent-integration-and-quality-gates",
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "candidate": {
+      "source": "https://www.flickr.com/photos/93788068@N02/52000362044",
+      "title": "Dimaukom Mosque or  Pink Mosque in Maguindanao",
+      "author": "WayPH.com",
+      "creatorURL": "https://www.flickr.com/photos/93788068@N02/",
+      "license": "CC BY 2.0",
+      "licenseVersion": "2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "requiredCreditURL": "https://wayph.com/",
+      "imageURL": "https://live.staticflickr.com/65535/52000362044_d4c3168861_k.jpg",
+      "localPreview": "audits/phase13/media-a-evidence/masjid-new.jpg",
+      "sourceEvidence": "audits/phase13/media-a-evidence/masjid-new.html",
+      "metadataEvidence": "audits/phase13/media-a-evidence/masjid-new-metadata.json",
+      "retrievedAt": "2026-11-07T01:37:07.712Z",
+      "retrievedDate": "2026-11-06",
+      "alt": "Pink domes and minarets of Masjid Dimaukom in Maguindanao",
+      "caption": "Dimaukom Mosque, identified by the photographer; worship and visitor access rules must be confirmed locally.",
+      "rightsProof": "Current photo-specific ImageObject license is CC BY 2.0, corroborated by photoModel license4. Creator description explicitly permits use and requests website credit link to wayph.com.",
+      "depictionEvidence": "Exact photographer title identifies Dimaukom Mosque or Pink Mosque in Maguindanao; downloaded image visually shows distinctive pink mosque domes and minarets.",
+      "visualReview": "Downloaded actual photograph inspected; authentic architectural photograph of exact named mosque, not earlier false-positive plaza image.",
+      "verificationMethod": "HTTP 200 actual Flickr source read; current photo-specific JSON-LD author/license and photoModel title/description/license parsed. Downloaded photograph visually inspected.",
+      "attribution": "Dimaukom Mosque or Pink Mosque in Maguindanao by WayPH.com, CC BY 2.0; link source, https://wayph.com/, license; identify cropping/resizing."
+    },
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "File:Masjid Pink.jpg",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=74574555",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Cotabato City Plaza stage, Sinsuat Avenue top view night (Cotabato City; 08-16-2023)",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=136887621",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Dimaukom Mosque (Pink Mosque) 03",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=185454460",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Dimaukom Mosque or Pink Mosque in Maguindanao",
+        "source": "https://www.flickr.com/photos/93788068@N02/52000165758",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Dimaukom Mosque or Pink Mosque in Maguindanao",
+        "source": "https://www.flickr.com/photos/93788068@N02/52000362044",
+        "reason": "Chosen candidate; see original-source verification, discovery metadata was not relied on alone."
+      },
+      {
+        "title": "Dimaukom Mosque or Pink Mosque in Maguindanao",
+        "source": "https://www.flickr.com/photos/93788068@N02/52000165823",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Dimaukom Mosque (Pink Mosque) 02",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=185454459",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Dimaukom Mosque (Pink Mosque) 01",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=185454458",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "kaparkan-falls",
+    "name": "Kaparkan Falls",
+    "slug": "kaparkan-falls",
+    "province": "Abra",
+    "currentPhoto": {
+      "src": "images/provinces/kaparkan-falls.jpg",
+      "title": "Kaparkan Falls and Balete Tree",
+      "author": "ABRAmazing (publisher; photographer not stated)",
+      "source": "https://abramazing.com/",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://abramazing.com/",
+      "changes": "Cropped to emphasize waterfall terraces; resized and JPEG optimized; responsive display cropping."
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "verified-replacement-candidate",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Kaparkan Falls",
+        "url": "https://api.openverse.org/v1/images/?q=Kaparkan+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      }
+    ],
+    "remainingBlockers": [],
+    "status": "ready-for-parent-integration-and-quality-gates",
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "candidate": {
+      "source": "https://wordpress.org/photos/photo/450672f0fd/",
+      "title": "Kaparkan Falls in Tineg, Abra",
+      "author": "elronnaranja",
+      "license": "CC0 1.0",
+      "licenseVersion": "1.0",
+      "licenseURL": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageURL": "https://pd.w.org/2024/11/450672f0fd9897e77.73873104.jpg",
+      "localPreview": "audits/phase13/media-a-evidence/kaparkan.jpg",
+      "sourceEvidence": "audits/phase13/media-a-evidence/kaparkan-wordpress.html",
+      "alt": "Tiered limestone cascades at Kaparkan Falls in Tineg, Abra",
+      "caption": "Kaparkan Falls, identified by the photographer; water levels and access may differ from this photograph.",
+      "rightsProof": "Original WordPress Photo Directory page explicitly provides CC0 grant and identifies the creator; original photography caption identifies Kaparkan Falls in Tineg, Abra.",
+      "visualReview": "Inspected downloaded photograph: limestone terraces, flowing water and forest. No generic substitution.",
+      "verificationMethod": "Read original source page via web retrieval and saved HTTP HTML; visually inspected downloaded source photograph.",
+      "retrievedDate": "2026-11-06",
+      "attribution": "elronnaranja — CC0 1.0; link original source and license; identify resizing/cropping.",
+      "additionalSourceReview": {
+        "url": "https://wordpress.org/photos/guidelines/",
+        "checkedDate": "2026-11-06",
+        "finding": "Read provider guidelines: photographic images only, creator must hold copyright or other legal right, CC0 required, moderation before acceptance; not predominantly third-party artwork or text."
+      }
+    },
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Majestic tiered limestone terraces of Kaparkan Falls in Tineg, Abra, cascading with crystal-clear waters surrounded by lush green forest, creating a breathtaking natural wonder in the heart of the Philippines.",
+        "source": "https://wordpress.org/photos/photo/450672f0fd/",
+        "reason": "Chosen candidate; see original-source verification, discovery metadata was not relied on alone."
+      }
+    ]
+  },
+  {
+    "id": "dupag-rock-formation",
+    "name": "Dupag Rock Formation",
+    "slug": "dupag-rock-formation",
+    "province": "Apayao",
+    "currentPhoto": {
+      "src": "images/provinces/dupag-rock-formation.jpg",
+      "title": "Dupag Rock Formation",
+      "author": "Municipality of Luna (publisher; individual photographer not stated)",
+      "source": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Dupag Rock Formation",
+        "url": "https://api.openverse.org/v1/images/?q=Dupag+Rock+Formation&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "Dupag",
+        "url": "https://api.openverse.org/v1/images/?q=Dupag&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 240,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Alias search results refer to DuPage County in Illinois and college events, not Dupag Rock Formation in Marag, Luna, Apayao. Existing municipal photograph still requires exact-rightsholder reuse grant or confirmed licensed replacement."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Champagne Lodge & Luxury Suites (DuPage County, IL)",
+        "source": "https://www.flickr.com/photos/25787577@N03/2760493435",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Entertainment Cruises (DuPage County, IL)",
+        "source": "https://www.flickr.com/photos/25787577@N03/2763151135",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "College of DuPage 2014 Commencement Ceremony 65",
+        "source": "https://www.flickr.com/photos/41431665@N07/14222252894",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 35",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438785593",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 54",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438922214",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 58",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438873434",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 11",
+        "source": "https://www.flickr.com/photos/41431665@N07/12439028663",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 52",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438609913",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 38",
+        "source": "https://www.flickr.com/photos/41431665@N07/12439109024",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "College of DuPage 2014 Commencement Ceremony 167",
+        "source": "https://www.flickr.com/photos/41431665@N07/14035836847",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 53",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438593533",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      },
+      {
+        "title": "Career Fair at College of DuPage 2014 14",
+        "source": "https://www.flickr.com/photos/41431665@N07/12439343164",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "lussok-crystal-cave",
+    "name": "Lussok Crystal Cave",
+    "slug": "lussok-crystal-cave",
+    "province": "Apayao",
+    "currentPhoto": {
+      "src": "images/provinces/lussok-crystal-cave.jpg",
+      "title": "Lussok Cave river approach (municipal documentary gallery)",
+      "author": "Municipality of Luna (publisher; individual photographer not stated)",
+      "source": "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+      "changes": "Resized and JPEG optimized; responsive display cropping.",
+      "imageURL": "https://lunaapayao.gov.ph/wp-content/uploads/2026/10/lussokcave4-768x1024.jpg"
+    },
+    "originalBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Lussok Crystal Cave",
+        "url": "https://api.openverse.org/v1/images/?q=Lussok+Crystal+Cave&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "Lussok Luna",
+        "url": "https://api.openverse.org/v1/images/?q=Lussok+Luna&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Calayan Island photograph does not depict Lussok Cave in Luna, Apayao."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Lussok Cave and Subterranean Lagoon, Calayan Island",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=168406349",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  },
+  {
+    "id": "balbalasang",
+    "name": "Balbalasang Eco-Village",
+    "slug": "balbalasang",
+    "province": "Kalinga",
+    "currentPhoto": {
+      "src": "images/provinces/balbalasang.jpg",
+      "title": "Balbalasang-Balbalan National Park.jpg",
+      "author": "Jsinglador",
+      "source": "https://commons.wikimedia.org/wiki/File:Balbalasang-Balbalan_National_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "originalBlockers": [
+      "Phase 3 core verification incomplete; editorial approval withheld",
+      "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "evidenceRequired": [
+      "A village-specific photograph, or direct primary depiction evidence establishing that the selected image actually represents the eco-village rather than only its wider national park.",
+      "The actual photographer/rightsholder identity and an admissible explicit reuse license or written grant covering website publication and responsive cropping, with source URL and license terms.",
+      "A usable original or high-resolution file for visual review and decoding; retain a precise, qualified alt text and credit."
+    ],
+    "checkedDate": "2026-11-06",
+    "decision": "unresolved",
+    "checks": [
+      {
+        "type": "Openverse discovery; not original-source rights proof",
+        "query": "Balbalasang village",
+        "url": "https://api.openverse.org/v1/images/?q=Balbalasang+village&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidence": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "type": "One bounded alias discovery query; not proof of absence",
+        "query": "Balbalasang",
+        "url": "https://api.openverse.org/v1/images/?q=Balbalasang&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidence": "audits/phase13/media-a-evidence/aliases.json"
+      }
+    ],
+    "remainingBlockers": [
+      "Only the wider national park photograph was returned; it does not establish the eco-village depiction."
+    ],
+    "status": "needs-rightsholder-or-confirmed-open-photo",
+    "manualAction": [
+      "A village-specific photograph, or direct primary depiction evidence establishing that the selected image actually represents the eco-village rather than only its wider national park.",
+      "The actual photographer/rightsholder identity and an admissible explicit reuse license or written grant covering website publication and responsive cropping, with source URL and license terms.",
+      "A usable original or high-resolution file for visual review and decoding; retain a precise, qualified alt text and credit."
+    ],
+    "searchCompleted": true,
+    "searchLimit": "Initial discovery plus one alias refinement where unresolved; all returned candidate titles/source identities reviewed. Zero results mean no candidate found in this bounded search, not proof no licensed image exists.",
+    "rejectedOrUnconfirmedDiscoveryCandidates": [
+      {
+        "title": "Balbalasang-Balbalan National Park",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=119798333",
+        "reason": "Not accepted: exact-destination identity and current admissible rights not jointly established; search-index license alone insufficient."
+      }
+    ]
+  }
+]

@@ -1,0 +1,39 @@
+name: Content and site quality
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    env:
+      SITE_URL: https://lakbay.online
+      SUPABASE_URL: https://ci-example.supabase.co
+      SUPABASE_PUBLISHABLE_KEY: sb_publishable_ci_dummy_not_a_live_credential
+      LAKBAY_ADSENSE: '1'
+    steps:
+      - name: Check out reviewed source
+        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@395ad3262231945c25e8478fd5baf05154b1d79f # v6.1.0
+        with:
+          node-version: '22'
+          package-manager-cache: false
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Generate test build
+        run: npm run build
+      - name: Run editorial, SEO, routing and functionality regressions
+        run: npm test
+      - name: Check expansion ledger and research records
+        run: node scripts/check-expansion-ledger.cjs
+
+# This workflow tests a dummy account configuration. It does not publish, deploy,
+# generate articles, call a paid language model, or submit URLs to Search Console.

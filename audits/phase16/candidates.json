@@ -1,0 +1,841 @@
+[
+  {
+    "id": "las-pinas-bamboo-organ",
+    "name": "Las Piñas Bamboo Organ",
+    "province": "Metro Manila",
+    "municipality": "Las Piñas City",
+    "region": "Luzon",
+    "adminRegion": "National Capital Region",
+    "category": "Culture & heritage",
+    "summary": "A working 19th-century pipe organ in St. Joseph Parish Church, with scheduled museum and choir-loft tours.",
+    "description": "Fray Diego Cera completed the Las Piñas Bamboo Organ in 1824. It stands inside St. Joseph Parish Church, where its pipes and choir loft connect the city’s musical history with the active parish.",
+    "access": "Go to St. Joseph Parish Church on Padre Diego Cera Avenue in Barangay Daniel Fajardo. Arrange a scheduled visit with the Bamboo Organ Foundation.",
+    "tip": "Ask whether the organ will be played on your tour date. The foundation lists scheduled tours and mini-concert bookings separately.",
+    "duration": "A short visit or scheduled tour",
+    "highlights": [
+      "19th-century bamboo pipes",
+      "St. Joseph Parish Church",
+      "Scheduled museum and choir-loft tours"
+    ],
+    "editorial": {
+      "overview": "Fray Diego Cera built the organ between 1816 and 1824 in Las Piñas. Of its 1,031 pipes, 902 are bamboo according to the city government. After years out of service, the instrument was restored in Germany and returned to Las Piñas in 1975. The National Museum recognized it as a National Cultural Treasure in 2003.",
+      "location": "St. Joseph Parish Church, Padre Diego Cera Avenue, Barangay Daniel Fajardo, Las Piñas City.",
+      "transport": "Set your route to St. Joseph Parish Church, also known as the Bamboo Organ Church, on Padre Diego Cera Avenue. Confirm your meeting point when booking.",
+      "activities": [
+        "Book a scheduled church, museum and choir-loft tour through the foundation.",
+        "Ask about a mini-concert or check the foundation’s published festival programme."
+      ],
+      "tips": [
+        "Check the booking page for current availability and rates.",
+        "Respect worship while visiting the parish."
+      ],
+      "verificationGaps": [
+        "Current availability, entrance fees and concert schedules depend on the foundation’s booking calendar."
+      ],
+      "sources": [
+        {
+          "url": "https://laspinascity.gov.ph/lifestyle/18/index",
+          "title": "Bamboo Organ",
+          "publisher": "City Government of Las Piñas",
+          "verifiedClaims": [
+            "Cera began construction in 1816 and completed the organ in 1824.",
+            "The city identifies the church location, instrument composition and 1975 return after restoration."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://laspinascity.gov.ph/news-and-events/news/215/index.html",
+          "title": "Bamboo Organ National Cultural Treasure marker",
+          "publisher": "City Government of Las Piñas",
+          "verifiedClaims": [
+            "The National Museum designated the Las Piñas Bamboo Organ a National Cultural Treasure."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://bamboo-organ.com/",
+          "title": "Visit the Bamboo Organ",
+          "publisher": "Bamboo Organ Foundation Inc.",
+          "verifiedClaims": [
+            "The foundation offers scheduled tour and mini-concert bookings.",
+            "Its tour includes the church, museum and choir loft."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        }
+      ],
+      "heroAlt": "Bamboo pipes above the choir loft of St. Joseph Parish Church in Las Piñas",
+      "heroCaption": "The Las Piñas Bamboo Organ viewed from below the loft inside St. Joseph Parish Church."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/las-pinas-bamboo-organ.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Organ_in_Las_Pinas_City_(2021).jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bamboo_Organ_in_Las_Pinas_City_%282021%29.jpg",
+      "title": "Bamboo Organ in Las Pinas City (2021).jpg",
+      "author": "Ralff Nestor Nacor",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "Commons own work, Ralff Nestor Nacor, CC BY-SA 4.0, source revision 887573817. Organs from 1824 are historical artifacts.",
+      "visualReview": "Downloaded original 1440×1080. Visually inspected the pipes, wooden case, and choir loft. Exact pictured instrument and city correspond to original Commons file caption."
+    }
+  },
+  {
+    "id": "san-sebastian-basilica-manila",
+    "name": "San Sebastian Basilica",
+    "province": "Metro Manila",
+    "municipality": "Manila",
+    "region": "Luzon",
+    "adminRegion": "National Capital Region",
+    "category": "Culture & heritage",
+    "summary": "A steel church with twin Gothic spires on Pasaje del Carmen in Quiapo.",
+    "description": "San Sebastian Basilica’s steel construction distinguishes it from Manila’s masonry churches. Start with the twin spires and pointed arches of the façade, then use the landmark marker to place the church in Quiapo’s history.",
+    "access": "Find San Sebastian Church on Pasaje del Carmen Street in Quiapo, Manila. Start with the façade and ask the parish about interior access.",
+    "tip": "Check with the parish before planning an interior visit. Allow for services and conservation work when choosing a time.",
+    "duration": "A short architecture stop",
+    "highlights": [
+      "Steel structure and twin spires",
+      "National Historical Landmark marker",
+      "Quiapo religious heritage"
+    ],
+    "editorial": {
+      "overview": "San Sebastian Basilica in Quiapo was inaugurated in 1891. The NCCA heritage registry describes the prefabricated steel used in its construction, while the National Historical Commission records it as a National Historical Landmark. The tall pointed openings and twin spires make the exterior a useful starting point for an architecture visit.",
+      "location": "Pasaje del Carmen Street, Quiapo, Manila.",
+      "transport": "Set your map search to San Sebastian Basilica in Quiapo, Manila. The landmark is recorded on Pasaje del Carmen Street.",
+      "activities": [
+        "Look for the pointed arches, rose window and twin spires on the façade.",
+        "Compare the exterior with the NHCP’s historical marker record."
+      ],
+      "tips": [
+        "Ask parish staff before entering during services or photographing indoors.",
+        "Check current access and conservation restrictions with the parish."
+      ],
+      "verificationGaps": [
+        "Interior visitor hours, fees and tours were not independently verified. The guide focuses on the exterior and historical context."
+      ],
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-san-sebastian/",
+          "title": "Simbahan ng San Sebastian",
+          "publisher": "National Historical Commission of the Philippines",
+          "verifiedClaims": [
+            "The church stands on Pasaje del Carmen Street in Quiapo, Manila.",
+            "The registry records National Historical Landmark status and a 1976 declaration marker."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://talapamana.ncca.gov.ph/index.php/component/content/article/talapamana-metro-manila?Itemid=101&catid=12",
+          "title": "TALAPAMANA Metro Manila",
+          "publisher": "National Commission for Culture and the Arts",
+          "verifiedClaims": [
+            "The basilica was inaugurated on August 15, 1891.",
+            "The registry describes its prefabricated steel construction."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://rcam.org/dungaw-remains-a-highlight-of-traslacion-2025/",
+          "title": "Dungaw remains a highlight of Traslacion 2025",
+          "publisher": "Roman Catholic Archdiocese of Manila",
+          "verifiedClaims": [
+            "The basilica is associated with Our Lady of Mount Carmel and the traditional Quiapo Dungaw."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        }
+      ],
+      "heroAlt": "The twin spires and pointed arches of the front façade of San Sebastian Basilica in Quiapo, Manila",
+      "heroCaption": "The exterior of San Sebastian Basilica, photographed from the front in 2024."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/san-sebastian-basilica-manila.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Front_of_the_San_Sebastian_Basilica,_Manila.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Front_of_the_San_Sebastian_Basilica%2C_Manila.jpg",
+      "title": "Front of the San Sebastian Basilica, Manila.jpg",
+      "author": "Johnpaulo5860",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsProof": "Commons own work, Johnpaulo5860, CC BY 4.0. The photograph depicts the exterior of the historic 1891 church.",
+      "visualReview": "Downloaded original 1500×2000. Visually inspected the twin spires, central rose window and pointed entrance. The file caption confirms the front of San Sebastian Basilica, Manila."
+    }
+  },
+  {
+    "id": "mactan-shrine",
+    "name": "Mactan Shrine (Liberty Shrine)",
+    "province": "Cebu",
+    "municipality": "Lapu-Lapu City",
+    "region": "Visayas",
+    "adminRegion": "Central Visayas",
+    "category": "Culture & heritage",
+    "summary": "A national shrine on Mactan commemorating Lapulapu’s defense of the island in 1521.",
+    "description": "Liberty Shrine in Barangay Mactan marks the approximate site of the Battle of Mactan. Historical markers and the Magellan Monument help explain the encounter between Lapulapu’s warriors and Ferdinand Magellan’s expedition.",
+    "access": "Look for Liberty Shrine on Punta Engaño Road in Barangay Mactan, Lapu-Lapu City. Check for event-related restrictions before traveling.",
+    "tip": "Start with the NHCP historical markers and allow for temporary crowd controls during city commemorations.",
+    "duration": "A short outdoor heritage stop",
+    "highlights": [
+      "Battle of Mactan markers",
+      "Historic Magellan Monument",
+      "National shrine in Barangay Mactan"
+    ],
+    "editorial": {
+      "overview": "On April 27, 1521, Lapulapu and his warriors resisted Magellan’s expedition at Mactan. Republic Act No. 5695 established Liberty Shrine in 1969 and identifies the grounds as the approximate site of the battle. The national shrine includes the Magellan Monument, and the NHCP’s markers describe the battle and its place in the Magellan–Elcano expedition.",
+      "location": "Liberty Shrine, Punta Engaño Road, Barangay Mactan, Lapu-Lapu City, Cebu.",
+      "transport": "Use Liberty Shrine or Mactan Shrine as the map destination. The NHCP records the site on Punta Engaño Road in Lapu-Lapu City.",
+      "activities": [
+        "Read the Lapulapu and 2021 expedition markers.",
+        "View the historic Magellan Monument from the grounds where access is permitted."
+      ],
+      "tips": [
+        "Check city advisories for temporary restrictions, especially during public events.",
+        "Bring water and sun protection for an outdoor visit."
+      ],
+      "verificationGaps": [
+        "Current hours, fees and any event-related restrictions should be confirmed with Lapu-Lapu City."
+      ],
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/site-of-the-battle-of-mactan-liberty-shrine/",
+          "title": "Site of the Battle of Mactan (Liberty Shrine)",
+          "publisher": "National Historical Commission of the Philippines",
+          "verifiedClaims": [
+            "The site is in Lapu-Lapu City and listed as a Level I National Shrine."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/7658",
+          "title": "Republic Act No. 5695",
+          "publisher": "Supreme Court E-Library",
+          "verifiedClaims": [
+            "The 1969 law established Liberty Shrine, including the Magellan Monument and the approximate Battle of Mactan site."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/lapulapu/",
+          "title": "Lapulapu historical marker",
+          "publisher": "National Historical Commission of the Philippines",
+          "verifiedClaims": [
+            "The marker is at Liberty Shrine on Punta Engaño Road.",
+            "The marker records Lapulapu’s resistance to Magellan on April 27, 1521."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/mactan-ruta-ng-ekspedisyon-magallanes-elcano-sa-pilipinas/",
+          "title": "Mactan–Magellan–Elcano Expedition Route marker",
+          "publisher": "National Historical Commission of the Philippines",
+          "verifiedClaims": [
+            "The 2021 marker at Liberty Shrine commemorates the battle as part of the expedition’s route."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        },
+        {
+          "url": "https://lapulapucitygov.ph/barangays/mactan",
+          "title": "Barangay Mactan",
+          "publisher": "City Government of Lapu-Lapu",
+          "verifiedClaims": [
+            "The city identifies Barangay Mactan as the shrine’s location."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the official published source and cross-checked the destination name and location."
+        }
+      ],
+      "heroAlt": "Historic stone Magellan Monument obelisk at Mactan Shrine in Lapu-Lapu City",
+      "heroCaption": "The Magellan Monument within Liberty Shrine in Barangay Mactan."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/mactan-shrine.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Magellan_monument,_Mactan_Shrine,_Aug_2026.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/60/Magellan_monument%2C_Mactan_Shrine%2C_Aug_2026.jpg",
+      "downloadURL": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Magellan_monument%2C_Mactan_Shrine%2C_Aug_2026.jpg/960px-Magellan_monument%2C_Mactan_Shrine%2C_Aug_2026.jpg",
+      "title": "Magellan monument, Mactan Shrine, Aug 2026.jpg",
+      "author": "A.C.T. Alejandre",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "Commons own work, A.C.T. Alejandre, CC BY-SA 4.0, source revision 1289311447. The photo centers on the historic 1866 obelisk. Download is the Commons 960px derivative.",
+      "visualReview": "Downloaded 960×1280 Commons rendition after the original returned HTTP 429. Visually inspected the listed historic obelisk. The file title and Commons GPS data confirm Liberty Shrine, Mactan."
+    }
+  },
+  {
+    "id": "buntod-reef",
+    "name": "Buntod Reef Marine Sanctuary & Sandbar",
+    "province": "Masbate",
+    "municipality": "Masbate City",
+    "region": "Luzon",
+    "adminRegion": "Bicol Region",
+    "category": "Beaches & islands",
+    "summary": "A sandbar and shallow mangrove flats off Masbate City.",
+    "description": "Buntod is a coastal conservation area where a shallow sandbar and mangroves meet offshore waters. Plan a visit around the tide and verify boating conditions locally before leaving the city.",
+    "access": "Start in Masbate City and confirm the current departure point and permitted boat service with local tourism staff.",
+    "tip": "Wear a life jacket, avoid walking on coral, and follow the sanctuary’s posted restrictions.",
+    "duration": "Half day",
+    "highlights": [
+      "Sandbar",
+      "Mangrove habitat",
+      "Coastal conservation"
+    ],
+    "editorial": {
+      "overview": "Buntod Reef Marine Sanctuary and Sandbar gives Masbate City a coastal outing with a conservation story. DENR Bicol documented a cleanup and mangrove planting on the sandbar and shoreline in March 2026. The planting helps protect the coast and maintains habitat for marine life. The view from the shallows changes with tide and weather, so ask about conditions before arranging a boat.",
+      "location": "Off Masbate City, Masbate",
+      "transport": "Ask Masbate City tourism staff for the current boat boarding point, access restrictions and which operators may carry visitors. Confirm the return trip and weather before boarding.",
+      "activities": [
+        "Observe the mangroves and coastal habitat from visitor areas.",
+        "Photograph the sandbar when local staff confirm it is accessible."
+      ],
+      "tips": [
+        "Ask staff which areas are open to visitors.",
+        "Do not collect marine life or disturb mangroves."
+      ],
+      "verificationGaps": [
+        "Current boat timetable, fees, authorized boarding point and opening hours were not confirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://r5.denr.gov.ph/news-events/penro-masbate-samapusi-clean-coast-plant-mangroves-to-culminate-womens-month/",
+          "title": "PENRO Masbate, SAMAPUSI clean coast, plant mangroves",
+          "publisher": "DENR Bicol",
+          "verifiedClaims": [
+            "A coastal cleanup and mangrove planting at the sanctuary took place on March 26, 2026.",
+            "DENR describes the sandbar, coastal habitat and mangrove conservation."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the source body and support each listed claim with the published text."
+        },
+        {
+          "url": "https://www.tpb.gov.ph/wp-content/uploads/2023/09/Annex-E_-Itinerary-of-Travel.pdf",
+          "title": "Masbate Provincial Tourism itinerary",
+          "publisher": "Masbate Provincial Tourism Culture & Arts Office / Tourism Promotions Board",
+          "verifiedClaims": [
+            "The published itinerary lists Buntod Sandbar as a stop on an island-hopping trip departing from Masbate City."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the source body and support each listed claim with the published text."
+        }
+      ],
+      "heroAlt": "Visitors wade in pale shallow water in front of mangroves at Buntod Reef",
+      "heroCaption": "Mangroves and shallow water at Buntod Reef Marine Sanctuary and Sandbar."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/buntod-reef.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Buntod_Reef_Marine_Sanctuary_%26_Sandbar.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Buntod_Reef_Marine_Sanctuary_%26_Sandbar.jpg",
+      "title": "Buntod Reef Marine Sanctuary & Sandbar.jpg",
+      "author": "Bert Andone",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons original file page identifies the author, labels this own work, and grants the stated Creative Commons license. Link the source and license, note any resize or conversion, and retain the stated license on the adapted photo.",
+      "visualReview": "Shallow sand and water, visitors and a row of mangroves at the exact sanctuary. Visually inspected a resized preview of the original.",
+      "sha1": "60e922d92f419ac4b393289ca6c27c16f5ad2788"
+    }
+  },
+  {
+    "id": "national-museum-cebu",
+    "name": "National Museum of the Philippines – Cebu",
+    "province": "Cebu",
+    "municipality": "Cebu City",
+    "region": "Visayas",
+    "adminRegion": "Central Visayas",
+    "category": "Culture & heritage",
+    "summary": "Cebu’s former customs house now holds archaeology, natural history and art galleries.",
+    "description": "Visit the former Aduana in Cebu City’s port district and explore galleries about regional history, culture and the natural world.",
+    "access": "Go to A. Pigafetta Street in San Roque, Cebu City, near Plaza Independencia and Fort San Pedro.",
+    "tip": "Check the museum’s booking portal for current hours and confirm group arrangements before visiting.",
+    "duration": "Half day",
+    "highlights": [
+      "Former Cebu Customs House",
+      "Permanent and changing galleries",
+      "Cebu maritime heritage"
+    ],
+    "editorial": {
+      "overview": "The former Cebu Customs House opened as the National Museum of the Philippines – Cebu in 2023. William Edward Parsons designed the building, which served the port from 1910 and later housed Malacañan sa Sugbo. The museum describes three permanent galleries on the first floor and two changing galleries upstairs. A visit fits in the same heritage outing as nearby Fort San Pedro.",
+      "location": "A. Pigafetta St., Barangay San Roque, Cebu City",
+      "transport": "Head to Plaza Independencia in the port district, then continue to the former Aduana building on A. Pigafetta Street.",
+      "activities": [
+        "See the permanent collections and check which changing exhibitions are on.",
+        "Look for clues to the building’s former role beside the port.",
+        "Pair the museum with a visit to Fort San Pedro."
+      ],
+      "tips": [
+        "The official booking portal lists daily hours of 9 a.m. to 6 p.m. Check for holiday or event advisories before going.",
+        "Contact cebu.reservations@nationalmuseum.gov.ph for group arrangements."
+      ],
+      "verificationGaps": [
+        "Temporary closures and the exact lineup of changing exhibitions can vary."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nationalmuseum.gov.ph/nmp-cebu-2/",
+          "title": "National Museum of the Philippines – Cebu",
+          "publisher": "National Museum of the Philippines",
+          "verifiedClaims": [
+            "The building was constructed in 1910 as the Cebu Customs House.",
+            "The museum records three permanent galleries and two changing galleries.",
+            "Its address is A. Pigafetta Street and cebu.reservations@nationalmuseum.gov.ph is the reservations address."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the source body and support each listed claim with the published text."
+        },
+        {
+          "url": "https://reservation.nationalmuseum.gov.ph/reservation/book/region-museum",
+          "title": "PAMANA regional museums booking",
+          "publisher": "National Museum of the Philippines",
+          "verifiedClaims": [
+            "The Cebu entry lists daily visiting hours of 9 a.m. to 6 p.m."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the source body and support each listed claim with the published text."
+        }
+      ],
+      "heroAlt": "Front of the former Cebu Customs House with the Malacañan sa Sugbo inscription",
+      "heroCaption": "The former Aduana building, now the National Museum of the Philippines – Cebu."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/national-museum-cebu-facade.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cebu_National_Museum_Building_2025.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/8/85/Cebu_National_Museum_Building_2025.jpg",
+      "title": "Cebu National Museum Building 2025.jpg",
+      "author": "Kozak005",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "rightsProof": "The Commons original file page identifies the author, labels this own work, and grants the stated Creative Commons license. Link the source and license, note any resize or conversion, and retain the stated license on the adapted photo.",
+      "visualReview": "Front facade, old Malacañan sa Sugbo inscription and tower visible. Visually inspected a resized preview of the original.",
+      "sha1": "f99333cbdd60bd4fd2f2acd6a797bea46a565250"
+    }
+  },
+  {
+    "id": "national-museum-iloilo",
+    "name": "National Museum Western Visayas – Iloilo",
+    "province": "Iloilo",
+    "municipality": "Iloilo City",
+    "region": "Visayas",
+    "adminRegion": "Western Visayas",
+    "category": "Culture & heritage",
+    "summary": "Regional textiles and fossils fill a museum in Iloilo’s former provincial jail.",
+    "description": "Explore Panay and Negros weaving traditions, geological collections and the former jail building at the Iloilo Provincial Capitol Complex.",
+    "access": "Go to the Iloilo Provincial Capitol Complex on Bonifacio Drive in Iloilo City Proper.",
+    "tip": "Use the official booking portal to check visiting hours and contact the museum for group arrangements.",
+    "duration": "Half day",
+    "highlights": [
+      "Habol Panay textile gallery",
+      "Geology and Paleontology Gallery",
+      "1911 heritage building"
+    ],
+    "editorial": {
+      "overview": "The National Museum converted Iloilo’s former provincial jail into a regional museum after the province turned the building over in 2018. The 1911 structure now houses exhibits about Western Visayas. Habol Panay documents the region’s weaving and embroidery traditions. The geology and paleontology gallery includes fossil teeth from extinct animals that lived in the region.",
+      "location": "Iloilo Provincial Capitol Complex, Bonifacio Drive, Iloilo City Proper",
+      "transport": "Head to the Capitol Complex in Barangay Danao. Ask for the regional museum in the Old Provincial Jail building.",
+      "activities": [
+        "Explore the Habol Panay gallery to compare textiles and techniques from different parts of Western Visayas.",
+        "See the geology and paleontology exhibits.",
+        "Look for the jail’s architectural features as you approach the museum."
+      ],
+      "tips": [
+        "The official booking portal lists daily hours of 9 a.m. to 6 p.m. Check for holiday or event advisories.",
+        "Contact iloilo@nationalmuseum.gov.ph for current gallery access and group arrangements."
+      ],
+      "verificationGaps": [
+        "Temporary gallery closures and special-event hours may vary."
+      ],
+      "sources": [
+        {
+          "url": "https://www.nationalmuseum.gov.ph/our-museums/regional-area-and-site-museums/western-visayas/",
+          "title": "NM Western Visayas Regional Museum",
+          "publisher": "National Museum of the Philippines",
+          "verifiedClaims": [
+            "The regional museum occupies the former 1911 provincial jail at the Iloilo Provincial Capitol Complex.",
+            "Habol Panay and Geology and Paleontology are listed exhibitions."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the source body and support each listed claim with the published text."
+        },
+        {
+          "url": "https://reservation.nationalmuseum.gov.ph/reservation/book/region-museum",
+          "title": "PAMANA regional museums booking",
+          "publisher": "National Museum of the Philippines",
+          "verifiedClaims": [
+            "The Iloilo entry lists daily visiting hours of 9 a.m. to 6 p.m."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the source body and support each listed claim with the published text."
+        },
+        {
+          "url": "https://weblinks.nationalmuseum.gov.ph/wp-content/uploads/2026/03/31132441/NMP-CC_FY2026_1stEdition.pdf",
+          "title": "National Museum Citizen’s Charter FY 2026",
+          "publisher": "National Museum of the Philippines",
+          "verifiedClaims": [
+            "The directory lists iloilo@nationalmuseum.gov.ph for the Iloilo branch."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the source body and support each listed claim with the published text."
+        }
+      ],
+      "heroAlt": "White facade and rounded corner tower of the Old Provincial Jail in Iloilo City",
+      "heroCaption": "The Old Provincial Jail building that houses the National Museum Western Visayas."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/national-museum-iloilo-facade.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Old_Provincial_Jail,_Iloilo_City,_Aug_2024.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/df/Old_Provincial_Jail%2C_Iloilo_City%2C_Aug_2024.jpg",
+      "title": "Old Provincial Jail, Iloilo City, Aug 2024.jpg",
+      "author": "Ralff Nestor Nacor",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons original file page identifies the author, labels this own work, and grants the stated Creative Commons license. Link the source and license, note any resize or conversion, and retain the stated license on the adapted photo.",
+      "visualReview": "Exterior with rounded corner tower and barred window openings. Visually inspected a resized preview of the original.",
+      "sha1": "17201b4fca0e4f89eddbabd1c80d80ded31d0d9a"
+    }
+  },
+  {
+    "id": "paco-park",
+    "name": "Paco Park",
+    "province": "Metro Manila",
+    "municipality": "Manila",
+    "region": "Luzon",
+    "adminRegion": "National Capital Region",
+    "category": "Culture & heritage",
+    "summary": "Explore Manila’s circular former cemetery and its quiet heritage grounds.",
+    "description": "Paco Park preserves a nineteenth-century cemetery, a chapel inside its circular walls, and the site of José Rizal’s original burial.",
+    "access": "Head to Paco, Manila. Check with the National Parks Development Committee about public access and events before leaving.",
+    "tip": "Keep noise low around the chapel and memorial areas, and check whether an event limits access.",
+    "duration": "Half day",
+    "highlights": [
+      "Circular cemetery walls",
+      "Saint Pancratius Chapel exterior",
+      "José Rizal’s original burial site"
+    ],
+    "editorial": {
+      "overview": "Paco Park began as a cemetery completed in 1822 in what is now Manila’s Paco district. The National Parks Development Committee records that José Rizal was initially buried here after his execution. The concentric masonry walls and Saint Pancratius Chapel help explain the site's original layout and its later use as a park.",
+      "location": "Paco district, Manila, Metro Manila",
+      "transport": "Use the Paco Park entrance as your map destination. Ask the park operator whether private events affect access.",
+      "activities": [
+        "Walk around the historic enclosure",
+        "See the chapel exterior and burial-site memorial"
+      ],
+      "tips": [
+        "Keep noise low around the chapel and memorial areas, and check whether an event limits access."
+      ],
+      "verificationGaps": [
+        "Confirm current hours, entry fees where applicable, and event-related closures with NPDC."
+      ],
+      "sources": [
+        {
+          "url": "https://npdc.gov.ph/paco-park-2/",
+          "title": "Paco Park visitor and heritage information",
+          "publisher": "National Parks Development Committee",
+          "verifiedClaims": [
+            "The cemetery was completed in 1822.",
+            "Paco Park contains Saint Pancratius Chapel and was José Rizal’s original burial site."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the park operator’s published destination page."
+        }
+      ],
+      "heroAlt": "Stone entrance and walls of Paco Park in Manila",
+      "heroCaption": "Entrance to Paco Park, Manila."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/paco-park.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Paco_Park_Manila.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/13/Paco_Park_Manila.jpg",
+      "title": "Paco Park Manila.jpg",
+      "author": "Matthew Gan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons file page records the photographer’s own work and a CC BY-SA 4.0 grant.",
+      "visualReview": "Inspected the downloaded photograph and matched the landmark to the original file description."
+    }
+  },
+  {
+    "id": "rizal-park-luneta",
+    "name": "Rizal Park (Luneta)",
+    "province": "Metro Manila",
+    "municipality": "Manila",
+    "region": "Luzon",
+    "adminRegion": "National Capital Region",
+    "category": "Culture & heritage",
+    "summary": "Walk Manila’s historic park from the Rizal Monument to its gardens and plazas.",
+    "description": "Rizal Park, also called Luneta, is a public park in Manila with the Rizal Monument, gardens, plazas, and sites connected to Philippine national history.",
+    "access": "Head to Rizal Park in Manila. Check the park operator’s notices for entrance changes, special events, and access to individual sections.",
+    "tip": "Start with the monument and plan garden stops separately because some sections may have their own arrangements.",
+    "duration": "Half day",
+    "highlights": [
+      "Rizal Monument",
+      "Historic public plazas",
+      "Gardens and landscaped walks"
+    ],
+    "editorial": {
+      "overview": "Luneta combines public gardens and plazas with sites tied to José Rizal’s execution and commemoration. The Rizal Monument marks his final resting place. A walk through the park offers space to explore Manila’s public landscape while putting the monument and nearby memorial sites in their historical context.",
+      "location": "Rizal Park, Manila, Metro Manila",
+      "transport": "Choose the entrance closest to the part of the park you plan to see. Check event advisories before picking a meeting point.",
+      "activities": [
+        "Visit the Rizal Monument",
+        "Explore the park’s gardens and plazas"
+      ],
+      "tips": [
+        "Start with the monument and plan garden stops separately because some sections may have their own arrangements."
+      ],
+      "verificationGaps": [
+        "Confirm current hours, entry fees where applicable, and event-related closures with NPDC."
+      ],
+      "sources": [
+        {
+          "url": "https://npdc.gov.ph/rizal-park-2/",
+          "title": "Rizal Park (Luneta) visitor and heritage information",
+          "publisher": "National Parks Development Committee",
+          "verifiedClaims": [
+            "Rizal Park is also called Luneta.",
+            "The park includes gardens, plazas and monuments, and contains José Rizal’s final resting place."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the park operator’s published destination page."
+        }
+      ],
+      "heroAlt": "Rizal Monument and lawn at Luneta in Manila",
+      "heroCaption": "Rizal Monument at Rizal Park, photographed in 2019."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/rizal-park.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jose_Rizal%E2%80%99s_Monument_in_Luneta.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/28/Jose_Rizal%E2%80%99s_Monument_in_Luneta.jpg",
+      "title": "Jose Rizal’s Monument in Luneta.jpg",
+      "author": "Julan Shirwod Nueva",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons file page records the photographer’s own work and a CC BY-SA 4.0 grant.",
+      "visualReview": "Inspected the downloaded photograph and matched the landmark to the original file description."
+    }
+  },
+  {
+    "id": "capisaan-cave-system",
+    "name": "Capisaan Cave System",
+    "province": "Nueva Vizcaya",
+    "municipality": "Kasibu",
+    "region": "Luzon",
+    "adminRegion": "Cagayan Valley",
+    "category": "Adventure",
+    "summary": "Explore a cave system in Kasibu known for its layered mineral curtains and columns.",
+    "description": "In the uplands of Kasibu, Capisaan Cave System is known for curtain-shaped mineral deposits, columns and varied rock formations. The Capisaan Tourism and Information Center provides a place to orient visitors. Start there by checking which sections are available and arranging a suitable guided visit.",
+    "access": "Ask Kasibu Municipal Tourism or the Capisaan Tourism and Information Center for the approved route and starting point. Confirm which cave sections are available before traveling.",
+    "tip": "Check recent weather, water levels and the equipment your guide recommends. Leave formations untouched.",
+    "duration": "Depends on route",
+    "highlights": [
+      "Curtain-shaped cave formations",
+      "Capisaan Tourism and Information Center"
+    ],
+    "editorial": {
+      "overview": "The cave is a stop on Kasibu's Trails & Traditions tourism circuit, which DOT Region 2 and Kasibu's tourism office tested in November 2026. The route also featured an eco-trail and the Mun-Abol weaving community. The provincial government documented groups using a shorter cave traverse during a June 2026 tourism event. Ask the tourism office which routes are suitable for your group and how visits are arranged.",
+      "location": "Barangay Capisaan, Kasibu, Nueva Vizcaya",
+      "transport": "Coordinate the upland approach and meeting point with Kasibu tourism. Ask whether transport is arranged from the municipal center or directly to the Capisaan Tourism and Information Center.",
+      "activities": [
+        "See mineral curtains and columns during a guided visit on an approved route.",
+        "Ask local tourism about combining the cave with the Capisaan Eco-Trail or locally arranged weaving visits."
+      ],
+      "tips": [
+        "Follow the guide's route and equipment instructions.",
+        "Check water conditions, guide availability and current charges before leaving."
+      ],
+      "verificationGaps": [
+        "Ordinary opening hours, fees, current water conditions and available cave sections were not confirmed by the event reports."
+      ],
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/luzon/cv/dot-helps-develop-nueva-vizcaya-town-tourism-circuit-promote-local-livelihoods/",
+          "title": "DOT helps develop Nueva Vizcaya town tourism circuit, promote local livelihoods",
+          "publisher": "Philippine Information Agency",
+          "verifiedClaims": [
+            "DOT Region 2 and Kasibu's Municipal Tourism Office led development of the local circuit.",
+            "The November 4–6, 2026 dry run included Capisaan Cave System, Capisaan Eco-Trail and the Mun-Abol Weaving Community."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the PIA report dated November 11, 2026."
+        },
+        {
+          "url": "https://nuevavizcaya.gov.ph/outdoors-enthusiasts-congregate-for-capisaan-c3-experience/",
+          "title": "Outdoors Enthusiasts Congregate for Capisaan C3 Experience",
+          "publisher": "Provincial Government of Nueva Vizcaya",
+          "verifiedClaims": [
+            "The June 2026 event took place in Barangay Capisaan, Kasibu.",
+            "Groups traversed the halfway route during the event; the Capisaan cave management plan was turned over."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the provincial government article dated June 18, 2026."
+        },
+        {
+          "url": "https://pia.gov.ph/news/nueva-vizcaya-opens-p10-4-m-tourism-center/",
+          "title": "Nueva Vizcaya opens P10.4-M tourism center",
+          "publisher": "Philippine Information Agency",
+          "verifiedClaims": [
+            "The visitor information center opened in September 2025 and serves as an orientation hub.",
+            "Capisaan Cave has curtain-like formations, pillars and columns."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the PIA report dated September 15, 2025."
+        }
+      ],
+      "heroAlt": "Cream and amber mineral curtains above the floor of Capisaan Cave",
+      "heroCaption": "Mineral curtains inside Capisaan Cave System in Kasibu."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/province/capisaan-cave-system.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Capisaan_Cave_System_of_Nueva_Vizcaya.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Capisaan_Cave_System_of_Nueva_Vizcaya.jpg",
+      "title": "Capisaan Cave System of Nueva Vizcaya.jpg",
+      "author": "Jsinglador",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons file page lists the author's own work and the photo-specific CC BY-SA 4.0 license. Its caption identifies Capisaan Cave in Barangay Capisaan, Kasibu; downloaded the original linked JPEG. If resized or cropped, credit creator, link the license and state the change.",
+      "visualReview": "Original JPEG opened and visually inspected; cream and amber mineral draperies above a cave floor with pools."
+    }
+  },
+  {
+    "id": "bessang-pass-memorial",
+    "name": "Bessang Pass Memorial",
+    "province": "Ilocos Sur",
+    "municipality": "Cervantes",
+    "region": "Luzon",
+    "adminRegion": "Ilocos Region",
+    "category": "Culture & heritage",
+    "summary": "Read the World War II marker at a mountain pass in Cervantes.",
+    "description": "The roadside memorial at Bessang Pass honors those who fought in the World War II campaign in Ilocos Sur. Read the historical marker for an account of the fighting along the mountain road and the capture of the pass in June 1945.",
+    "access": "Find the memorial on the Tagudin–Cervantes–Sabangan Road in Barangay Malaya, Cervantes. Ask Cervantes tourism or check municipal road advisories for the current approach before driving.",
+    "tip": "Check road and weather advisories before a mountain drive. Park only in a safe, permitted area.",
+    "duration": "Short stop",
+    "highlights": [
+      "World War II memorial and 1954 historical marker",
+      "Mountain setting in Barangay Malaya"
+    ],
+    "editorial": {
+      "overview": "The National Historical Commission of the Philippines records a 1954 marker at Cervantes. The marker describes how the campaign began at Bitalag in January 1945 before forces pushed along Highway 4 and captured the pass on June 14. The roadside monument gives visitors a place to read the inscription and see the mountainous terrain where the campaign took place.",
+      "location": "Barangay Malaya, Cervantes, Ilocos Sur",
+      "transport": "The cultural property registry places Bessang Pass along the Tagudin–Cervantes–Sabangan Road. Suyo has issued landslide-related advisories affecting this approach in the past, so check current conditions and follow the latest directions from local authorities.",
+      "activities": [
+        "Read the historical marker at the roadside memorial.",
+        "View the mountain setting from permitted stopping areas."
+      ],
+      "tips": [
+        "Plan the stop in daylight, especially during wet weather.",
+        "Keep clear of traffic and respect barriers."
+      ],
+      "verificationGaps": [
+        "Current access conditions, visitor facilities and any fee were not confirmed."
+      ],
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/the-battle-of-bessang-pass/",
+          "title": "The Battle of Bessang Pass",
+          "publisher": "National Historical Commission of the Philippines",
+          "verifiedClaims": [
+            "The registry places the historical marker in Cervantes, Ilocos Sur, and dates it to 1954.",
+            "The marker records the capture of Bessang Pass on June 14, 1945 and commemorates those killed and wounded."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the NHCP registry entry and its transcription of the marker."
+        },
+        {
+          "url": "https://talapamana.ncca.gov.ph/index.php/talapamana/cultural-property-database/talapamana",
+          "title": "TALAPAMANA cultural property database",
+          "publisher": "National Commission for Culture and the Arts",
+          "verifiedClaims": [
+            "Bessang Pass is in Barangay Malaya, Cervantes, along the Tagudin–Cervantes–Sabangan Road.",
+            "The database identifies the roadside monument and the separately listed historical marker."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the Bessang Pass entries in the national cultural property database."
+        },
+        {
+          "url": "https://www.suyoilocossur.gov.ph/situational-report-ilocos-sur-second-district-engineering-office/",
+          "title": "Situational Report: Ilocos Sur Second District Engineering Office",
+          "publisher": "Municipality of Suyo, Ilocos Sur",
+          "verifiedClaims": [
+            "The municipal website documented an August 2026 rockslide and temporary closure on the Tagudin–Cervantes approach."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the dated historical road advisory. It does not establish current closure."
+        }
+      ],
+      "heroAlt": "White Bessang Pass memorial with historical plaques and flags against a misty hillside",
+      "heroCaption": "The roadside Bessang Pass memorial in Cervantes."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/province/bessang-pass-memorial.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bessang_Pass_Monument.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bessang_Pass_Monument.jpg",
+      "title": "Bessang Pass Monument.jpg",
+      "author": "Warrendering",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons file page lists this as self-photographed, explicitly licenses the file CC BY-SA 4.0 and identifies the memorial. Downloaded the linked original. Credit the creator, link the license and disclose any resize or crop.",
+      "visualReview": "Downloaded image inspected; white roadside memorial with three dark plaques, flags and fog behind it."
+    }
+  },
+  {
+    "id": "cape-bojeador-lighthouse",
+    "name": "Cape Bojeador Lighthouse",
+    "province": "Ilocos Norte",
+    "municipality": "Burgos",
+    "region": "Luzon",
+    "adminRegion": "Ilocos Region",
+    "category": "Culture & heritage",
+    "summary": "See the historic hilltop lighthouse tower and pavilions in Burgos.",
+    "description": "Cape Bojeador Lighthouse stands on a hill above Burgos, Ilocos Norte. Its tower and adjoining pavilions date to the Spanish colonial period, and the historical marker records that it began guiding maritime traffic in 1892. Check local access before planning a visit.",
+    "access": "Head for the lighthouse in Burgos. Confirm current access to the compound and where visitors can stop before making the uphill approach.",
+    "tip": "Ask the site staff which areas can be visited. Plan around the exterior and the historical marker if interior access is limited.",
+    "duration": "Short stop",
+    "highlights": [
+      "Historic lighthouse tower and pavilions",
+      "National Historical Landmark in Burgos"
+    ],
+    "editorial": {
+      "overview": "The historical marker credits engineer Magín Pers y Pers with the original design and records that the lighthouse service completed the project under Guillermo Brockman. The tower and pavilions on Vigia de Nagparitan Hill are the main features to look for. The lighthouse is both a National Historical Landmark and a National Cultural Treasure.",
+      "location": "Burgos, Ilocos Norte",
+      "transport": "Burgos is the municipality to plan around. Confirm local transport, the uphill approach and the current visitor entrance with the municipality before departure.",
+      "activities": [
+        "Look for the tower and attached pavilions from authorized exterior areas.",
+        "Read the historical marker if the grounds are open."
+      ],
+      "tips": [
+        "Check current visitor hours and interior access before going.",
+        "Follow parking signs and staff instructions on the hill."
+      ],
+      "verificationGaps": [
+        "Current admission fees, opening times, and tower or museum access were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/ang-parola-ng-cape-bojeador/",
+          "title": "Ang Parola ng Cape Bojeador",
+          "publisher": "National Historical Commission of the Philippines",
+          "verifiedClaims": [
+            "The lighthouse is in Burgos, Ilocos Norte and is a National Historical Landmark.",
+            "The historical marker identifies Pers y Pers and Brockman, the hilltop tower and pavilions, and use as a maritime light from 1892.",
+            "The National Museum declared the lighthouse a National Cultural Treasure in 2005."
+          ],
+          "checkedDate": "2026-11-14",
+          "verificationMethod": "Read the NHCP registry entry and historical marker transcription."
+        }
+      ],
+      "heroAlt": "Cape Bojeador Lighthouse tower centered above the pavilions and framed by open metal gates",
+      "heroCaption": "Cape Bojeador Lighthouse and its pavilions in Burgos."
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/province/cape-bojeador-lighthouse.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Burgos_Lighthouse_(Cape_Bojeador).jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Burgos_Lighthouse_%28Cape_Bojeador%29.jpg",
+      "title": "Burgos Lighthouse (Cape Bojeador).jpg",
+      "author": "Ranieljosecastaneda",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons file page lists the photographer's own work and the photo-specific CC BY-SA 4.0 license. The description names the exact lighthouse in Burgos. Downloaded the original linked JPEG; credit the author, link the license and disclose any resize or crop.",
+      "visualReview": "Downloaded image inspected; tower and pavilions are framed by open iron gates in a clear, horizontal photograph."
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "confirmedBy": "User scope reply: Destination guides and articles only",
+  "recordedOn": "2026-11-19",
+  "categories": ["destination", "article"],
+  "minimumWords": 1200,
+  "maximumWords": 2500,
+  "excludedFromExpansion": ["province-guide", "itinerary", "navigation", "utility"],
+  "indexingPolicy": "Length is an editorial target, not an indexing gate. Preserve existing eligibility decisions."
+}

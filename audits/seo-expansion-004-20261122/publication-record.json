@@ -1,0 +1,60 @@
+{
+  "verifiedAt": "2026-11-22T13:36:31.383Z",
+  "publicationDate": "2026-11-22",
+  "timezone": "Asia/Shanghai",
+  "target": "https://lakbay.online",
+  "authorization": "Continued creation and publication explicitly requested by the user.",
+  "pages": [
+    {
+      "id": "sampaloc-lake",
+      "slug": "sampaloc-lake-san-pablo-ecology-shore-guide",
+      "url": "https://lakbay.online/articles/sampaloc-lake-san-pablo-ecology-shore-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/sampaloc-lake-san-pablo-ecology-shore-guide.html",
+      "sha256": "69fd674d68f710e2a858908eb15765cae239afdfe3effd6040f489af1d4601f7"
+    },
+    {
+      "id": "baclayon-church",
+      "slug": "baclayon-church-bohol-conservation-museum-guide",
+      "url": "https://lakbay.online/articles/baclayon-church-bohol-conservation-museum-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/baclayon-church-bohol-conservation-museum-guide.html",
+      "sha256": "4dc230f91ded23a318b9aa5e1c009c125d67bf5f53fd01de2be6620a19f8a3e3"
+    },
+    {
+      "id": "museo-de-baler",
+      "slug": "baler-museums-town-history-siege-guide",
+      "url": "https://lakbay.online/articles/baler-museums-town-history-siege-guide.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 1,
+      "canonical": "https://lakbay.online/articles/baler-museums-town-history-siege-guide.html",
+      "sha256": "b09aa1045c35c15fff9d30fee15b009a4fbae4c3cadffc38acd819e32569fd03"
+    }
+  ],
+  "filesMatched": 8,
+  "priorSitemapEntriesRetained": 561,
+  "sitemapEntries": 564,
+  "sitemapCategories": {
+    "destinations": 284,
+    "provinceAndAreaGuides": 87,
+    "itineraries": 103,
+    "articles": 81,
+    "other": 9
+  },
+  "unchangedControls": 29,
+  "internalResourcesChecked": 243,
+  "errors": [],
+  "productionBrowserChecks": 6,
+  "allImagesLoaded": true,
+  "mobileWidth": 390,
+  "existingLiveImagesPreserved": true,
+  "scope": "Three new articles, three additive parent backlinks, guide directory additions and sitemap only",
+  "releaseArchive": "lakbay_expansion004_20261122_133023.zip",
+  "rollbackArchive": "lakbay_expansion004_rollback_20261122_133023.zip",
+  "searchConsoleSubmission": false
+}

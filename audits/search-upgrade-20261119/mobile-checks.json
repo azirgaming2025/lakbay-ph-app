@@ -1,0 +1,34 @@
+[
+  {
+    "id": "tukuran-falls",
+    "h1": "Tukuran Falls",
+    "loadedImageErrors": [],
+    "planningSection": true,
+    "viewport": 390,
+    "width": 375
+  },
+  {
+    "id": "pasonanca-natural-park",
+    "h1": "Pasonanca Natural Park",
+    "loadedImageErrors": [],
+    "planningSection": true,
+    "viewport": 390,
+    "width": 375
+  },
+  {
+    "id": "cantabon-cave",
+    "h1": "Cantabon Cave",
+    "loadedImageErrors": [],
+    "planningSection": true,
+    "viewport": 390,
+    "width": 375
+  },
+  {
+    "id": "jawili-falls",
+    "h1": "Jawili Falls",
+    "loadedImageErrors": [],
+    "planningSection": true,
+    "viewport": 390,
+    "width": 375
+  }
+]

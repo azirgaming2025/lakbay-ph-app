@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/196311935@N05/52304467881",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:56.266Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/65535/52304467881_a8c3dbdd2a_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/196311935@N05/52304467881",
+    "author": {
+      "@type": "Person",
+      "name": "John Madrid",
+      "url": "https://www.flickr.com/photos/196311935@N05",
+      "image": "https://combo.staticflickr.com/pw/images/bbuddyicon11.png#196311935@N05"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "John Madrid",
+      "url": "https://www.flickr.com/photos/196311935@N05",
+      "image": "https://combo.staticflickr.com/pw/images/bbuddyicon11.png#196311935@N05"
+    }
+  },
+  "title": "Cresta de Gallo",
+  "description": "",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

@@ -1,0 +1,11 @@
+const fs=require('node:fs'),cp=require('node:child_process');
+const phase=Number(process.argv[2]),dir='audits/phase'+phase;
+const b=JSON.parse(fs.readFileSync(dir+'/baseline.json')),e=JSON.parse(fs.readFileSync(dir+'/enrichment.json')),m=JSON.parse(fs.readFileSync('audits/destination-seo-manifest.json'));
+const links=JSON.parse(fs.readFileSync('audits/seo-internal-links.json')),s=JSON.parse(fs.readFileSync(dir+'/sitemap-after-validation.json'));
+const text=fs.readFileSync(dir+'/test-run.txt','utf8'),pass=Number(text.match(/(?:# |ℹ )pass (\d+)/)?.[1]),fail=Number(text.match(/(?:# |ℹ )fail (\d+)/)?.[1]);
+if(!pass||fail!==0||links.broken.length||s.failed.length)throw Error('Critical checkpoint failed; stop automatic changes');
+const rows=b.selected.map(r=>{const n=m.rows.find(p=>p.id===r.id),notes=e.records[r.id];return {...r,url:'https://lakbay.online'+n.path,status:n.status,issues:n.issues,missingFields:n.missingFields,verificationGaps:notes.verificationGaps,sources:notes.sources,photoChanged:!!notes.photoOverride,blockingIssues:notes.blockingIssues};});
+const result={phase,checked:new Date().toISOString(),reviewed:rows.length,improved:rows.filter(r=>e.records[r.id].status!=='draft'&&!/Existing verified notes retained/.test(e.records[r.id].implementation||'')).length,newlyReady:m.readyForIndexing-b.manifest.readyForIndexing,totalReady:m.readyForIndexing,pending:m.editorialReview,sitemapURLs:m.sitemapURLs,categories:s.categories,tests:{passed:pass,failed:fail},brokenInternalLinksOrAssets:links.broken.length,production:'Not deployed',rows};
+fs.writeFileSync(dir+'/checkpoint.json',JSON.stringify(result,null,2));
+fs.writeFileSync(dir+'/CHECKPOINT.md',`# Phase ${phase} completion checkpoint\n\nLocal only; no production deployment.\n\nReviewed ${result.reviewed}; improved ${result.improved}; newly ready ${result.newlyReady}. Total ready ${result.totalReady}; pending ${result.pending}. Sitemap ${result.sitemapURLs}: ${JSON.stringify(result.categories)}. Tests ${pass} passed, ${fail} failed. Broken internal links/assets: ${links.broken.length}.\n\n`+rows.map(r=>`- ${r.name}: ${r.status}${r.issues.length?' — '+r.issues.join('; '):''}. See enrichment.json for source-read provenance and optional confirmation gaps.`).join('\n')+'\n');
+console.log(JSON.stringify({...result,rows:undefined}));

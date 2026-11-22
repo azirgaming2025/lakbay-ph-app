@@ -1,0 +1,164 @@
+{
+  "checkedDate": "2026-11-21",
+  "articles": [
+    {
+      "id": "basilica-santo-nino-cebu",
+      "slug": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "intent": "Understand the different purposes of the chapel, museum and historical markers; plan a worship-sensitive visit rather than repeat the Cebu museum circuit.",
+      "keyword": "Santo Niño Cebu basilica guide",
+      "volume": null,
+      "verifiedClaims": [
+        "The basilica describes Santo Niño chapel devotion, the image’s connection to Queen Juana in 1521, and an orderly quiet queue; devotional tradition is attributed to the institution.",
+        "The museum began in 1965, subsequently moved to the Pilgrim Center basement, and interprets Santo Niño religious history through objects including vestments and offerings. The published museum address is Osmeña Boulevard corner P. Burgos Street, Cebu City.",
+        "The 2022 institutional account identifies four markers: church/convent and Magellan’s Cross (1941), Augustinians (2018), and National Cultural Treasure (2021). These are marker dates, not dates for all events described.",
+        "Institutional history places foundation in 1565 and describes subsequent fires and building campaigns; foundation is distinguished from surviving building fabric."
+      ],
+      "sources": [
+        {
+          "title": "Basilica: pilgrimage guidance",
+          "url": "https://santoninodecebubasilica.org/8-ways-to-have-a-meaningful-pilgrimage-at-the-home-of-the-sto-nino/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "The basilica describes Santo Niño chapel devotion, the image’s connection to Queen Juana in 1521, and an orderly quiet queue; devotional tradition is attributed to the institution."
+          ],
+          "verificationMethod": "Relevant primary institutional body passages reviewed through web tools.",
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Basilica: museum and published address",
+          "url": "https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/museum/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "The museum began in 1965, subsequently moved to the Pilgrim Center basement, and interprets Santo Niño religious history through objects including vestments and offerings. The published museum address is Osmeña Boulevard corner P. Burgos Street, Cebu City."
+          ],
+          "verificationMethod": "Relevant primary institutional body passages reviewed through web tools.",
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Basilica: four historical markers, 11 May 2022",
+          "url": "https://santoninodecebubasilica.org/chronicles/the-four-historical-markers-of-the-basilica/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "The 2022 institutional account identifies four markers: church/convent and Magellan’s Cross (1941), Augustinians (2018), and National Cultural Treasure (2021). These are marker dates, not dates for all events described."
+          ],
+          "verificationMethod": "Relevant primary institutional body passages reviewed through web tools.",
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Basilica: institutional history",
+          "url": "https://santoninodecebubasilica.org/basilica-history/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "Institutional history places foundation in 1565 and describes subsequent fires and building campaigns; foundation is distinguished from surviving building fabric."
+          ],
+          "verificationMethod": "Relevant primary institutional body passages reviewed through web tools.",
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/basilica-santo-nino-cebu.jpg",
+          "title": "Basilica del Santo Niño 2024-07-05.jpg",
+          "author": "LMP 2001",
+          "source": "https://commons.wikimedia.org/wiki/File:Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "description": "Basilica del Santo Niño main façade",
+          "alt": "Main façade of Basilica Minore del Santo Niño in Cebu City",
+          "caption": "The basilica’s main façade, photographed on 5 July 2024; exterior photograph, not a museum or chapel interior",
+          "depictionEvidence": "Local file visually inspected against the current Commons description: Main façade of Basilica Minore del Santo Niño in Cebu City"
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Current fees and special opening arrangements",
+        "Live transport services, fares and times",
+        "Current church, chapel and museum access arrangements"
+      ],
+      "reviewDecision": "Published and verified 22 November 2026; see publication-record.json for canonical HTTP, content, resource and sitemap checks.",
+      "editorialRecommendations": "Planning questions, visit sequences and observation exercises are original recommendations; no firsthand experience or operator endorsement."
+    },
+    {
+      "id": "mount-samat-shrine",
+      "slug": "mount-samat-bataan-memorial-colonnade-museum-guide",
+      "intent": "Interpret the memorial landscape and distinguish wartime history, memorial construction and dated museum announcements without promising current facility access.",
+      "keyword": "Mount Samat National Shrine guide",
+      "volume": null,
+      "verifiedClaims": [
+        "NHCP classifies Mount Samat in Bataan/Region III as a national shrine. The cornerstone marker identifies Pilar and is dated 14 April 1966.",
+        "The 10 April 2025 TIEZA report describes the shrine’s inauguration on 9 April 1970, the redeveloped museum beneath the colonnade, a 9 April 2025 viewing and a planned June 2025 public reopening. This is not evidence of current admission.",
+        "The 28 February 2025 PIA account locates the shrine at Mount Samat’s summit and describes a winding road approach to the memorial cross. It is not current road, vehicle, elevator or facility-access confirmation.",
+        "The NHCP starting-points marker identifies Mariveles and Bagac and separate April 1942 starting dates. The article uses the geographic distinction only and does not claim that Mount Samat is the march’s starting point."
+      ],
+      "sources": [
+        {
+          "title": "NHCP registry: Mount Samat cornerstone marker",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/mt-samat-national-shrine/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "NHCP classifies Mount Samat in Bataan/Region III as a national shrine. The cornerstone marker identifies Pilar and is dated 14 April 1966."
+          ],
+          "verificationMethod": "Relevant primary institutional body passages reviewed through web tools.",
+          "currentAccessVerified": false
+        },
+        {
+          "title": "TIEZA: museum and commemorations, 10 April 2025",
+          "url": "https://tieza.gov.ph/tieza-honors-war-heroes-with-series-of-events-at-mt-samat-shrine/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "The 10 April 2025 TIEZA report describes the shrine’s inauguration on 9 April 1970, the redeveloped museum beneath the colonnade, a 9 April 2025 viewing and a planned June 2025 public reopening. This is not evidence of current admission."
+          ],
+          "verificationMethod": "Relevant primary institutional body passages reviewed through web tools.",
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Philippine Information Agency: shrine setting, 28 February 2025",
+          "url": "https://pia.gov.ph/press-release/from-one-marcos-to-another-marcos-towering-heroism-and-hope-at-the-dambana-ng-kagitingan/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "The 28 February 2025 PIA account locates the shrine at Mount Samat’s summit and describes a winding road approach to the memorial cross. It is not current road, vehicle, elevator or facility-access confirmation."
+          ],
+          "verificationMethod": "Relevant primary institutional body passages reviewed through web tools.",
+          "currentAccessVerified": false
+        },
+        {
+          "title": "NHCP registry: Death March starting points",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/pinagsimulan-ng-death-march/",
+          "checkedDate": "2026-11-21",
+          "verifiedClaims": [
+            "The NHCP starting-points marker identifies Mariveles and Bagac and separate April 1942 starting dates. The article uses the geographic distinction only and does not claim that Mount Samat is the march’s starting point."
+          ],
+          "verificationMethod": "Current indexed NHCP marker excerpt reviewed; direct full body retrieval timed out. No additional dates or numerical estimates inferred.",
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/mount-samat-shrine.jpg",
+          "title": "Colonnade Mount Samat National Shrine.jpg",
+          "author": "Maningsambale",
+          "source": "https://commons.wikimedia.org/wiki/File:Colonnade_Mount_Samat_National_Shrine.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "description": "Colonnade Mount Samat National Shrine",
+          "alt": "Colonnade and open forecourt at Mount Samat National Shrine in Bataan",
+          "caption": "Mount Samat’s colonnade and forecourt; this photograph does not document the museum interior or current cross access",
+          "depictionEvidence": "Local file visually inspected against the current Commons description: Colonnade and open forecourt at Mount Samat National Shrine in Bataan"
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Current fees and special opening arrangements",
+        "Live transport services, fares and times",
+        "Current museum admission and cross/elevator access"
+      ],
+      "reviewDecision": "Published and verified 22 November 2026; see publication-record.json for canonical HTTP, content, resource and sitemap checks.",
+      "editorialRecommendations": "Planning questions, visit sequences and observation exercises are original recommendations; no firsthand experience or operator endorsement."
+    }
+  ],
+  "limits": [
+    "No search volumes, traffic estimates, Google indexing or ranking claims.",
+    "Dated institutional reports are not live access verification.",
+    "Existing open-licensed photographs rechecked; no new private permission claimed."
+  ]
+}

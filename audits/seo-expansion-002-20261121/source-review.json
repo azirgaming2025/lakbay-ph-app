@@ -1,0 +1,529 @@
+{
+  "reviewedOn": "2026-11-21",
+  "release": 2,
+  "scope": "Five new articles, not completion of 2000-page target",
+  "keywords": "Coverage-gap and reader-intent phrases; current search volumes and topic-level performance unknown, no numerical traffic claims.",
+  "articles": [
+    {
+      "id": "puerto-princesa",
+      "slug": "puerto-princesa-underground-river-karst-visitor-guide",
+      "intent": "Interpret the national park’s connected landscape and plan an authorised river visit; distinct from the Palawan destination comparison.",
+      "primaryKeyword": "Puerto Princesa underground river guide",
+      "supportingKeywords": [
+        "underground river permit",
+        "Puerto Princesa karst",
+        "Sabang underground river visit"
+      ],
+      "volume": null,
+      "verifiedClaims": [
+        "The listed World Heritage property is the national park, with limestone karst, a river reaching the sea, tidal influence and a connected mountain-to-sea ecosystem.",
+        "The dated park notice requires a Visitor Entry Permit before travel to the park.",
+        "Staying in Sabang or travelling directly does not guarantee a permit; the notice prohibits feeding or teasing macaques.",
+        "Stalactites hang from ceilings, stalagmites grow from floors and joined counterparts can form columns; general explanation only, not a guaranteed local formation inventory.",
+        "Karst commonly develops through dissolution of soluble rock such as limestone; general interpretation background."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO: Puerto-Princesa Subterranean River National Park",
+          "url": "https://whc.unesco.org/en/list/652/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "The listed World Heritage property is the national park, with limestone karst, a river reaching the sea, tidal influence and a connected mountain-to-sea ecosystem."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Park notice: permits and wildlife, 9 January 2026",
+          "url": "https://undergroundriver.puertoprincesa.ph/notice-to-the-public/notice-to-the-public/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "The dated park notice requires a Visitor Entry Permit before travel to the park.",
+            "Staying in Sabang or travelling directly does not guarantee a permit; the notice prohibits feeding or teasing macaques."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "National Park Service: cave formations",
+          "url": "https://www.nps.gov/subjects/caves/speleothems.htm",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "Stalactites hang from ceilings, stalagmites grow from floors and joined counterparts can form columns; general explanation only, not a guaranteed local formation inventory."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "National Park Service: karst interpretation resources",
+          "url": "https://www.nps.gov/subjects/caves/park-resources.htm",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Indexed NPS primary explanatory passage reviewed",
+          "verifiedClaims": [
+            "Karst commonly develops through dissolution of soluble rock such as limestone; general interpretation background."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/puerto-princesa.jpg",
+          "title": "Puerto-Princesa Subterranean River National Park-112012.jpg",
+          "author": "© UNESCO / Ron Van Oers",
+          "source": "https://commons.wikimedia.org/wiki/File:Puerto-Princesa_Subterranean_River_National_Park-112012.jpg",
+          "license": "CC BY-SA 3.0 igo",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+          "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Puerto-Princesa_Subterranean_River_National_Park-112012.jpg/1280px-Puerto-Princesa_Subterranean_River_National_Park-112012.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+          "alt": "Limestone and forest around the Puerto Princesa underground river entrance",
+          "caption": "River entrance in Puerto-Princesa Subterranean River National Park, photographed in 2008",
+          "evidence": {
+            "title": "File:Puerto-Princesa Subterranean River National Park-112012.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Puerto-Princesa_Subterranean_River_National_Park-112012.jpg",
+            "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/09/Puerto-Princesa_Subterranean_River_National_Park-112012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "creator": "Ron Van Oers",
+            "license": "CC BY-SA 3.0 igo",
+            "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/igo/deed.en",
+            "description": "Puerto-Princesa Subterranean River National Park (Philippines)",
+            "credit": "This file has been provided by UNESCO ( unesco.org ) as part of a GLAM-Wiki partnership. It is also available on the UNESCO website .",
+            "restrictions": null
+          },
+          "depictionEvidence": "Current Commons file description/API and displayed local image reviewed",
+          "reviewedOn": "2026-11-21"
+        }
+      ],
+      "editorialRecommendations": "Observation exercises, sample booking briefs, comparison methods and suggested visit structures are original editorial recommendations.",
+      "unverifiedOptionalFields": [
+        "Current ticket prices",
+        "Live opening times",
+        "Future access decisions",
+        "Transport schedules and fares"
+      ],
+      "reviewDecision": "Published after editorial, license, duplication, regression, live HTTP/canonical/sitemap and responsive checks"
+    },
+    {
+      "id": "hungduan-terraces",
+      "slug": "hungduan-rice-terraces-water-forest-living-heritage",
+      "intent": "Read the field–forest–water system and respect working-landscape access; distinct from the existing Batad walking article.",
+      "primaryKeyword": "Hungduan rice terraces guide",
+      "supportingKeywords": [
+        "Ifugao living cultural landscape",
+        "Hungduan terrace visit",
+        "muyong rice terraces"
+      ],
+      "volume": null,
+      "verifiedClaims": [
+        "Hungduan is one of five named World Heritage clusters, alongside Nagacadan, Mayoyao, Bangaan and Batad.",
+        "The description discusses terrace construction, irrigation and forested watersheds as a living cultural landscape.",
+        "FAO describes five components: woodlots/communal forest, swidden farms, terraces, settlements and water/irrigation.",
+        "FAO’s Ifugao muyong account describes capturing and slowly releasing rainfall to support terrace irrigation."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO: Rice Terraces of the Philippine Cordilleras",
+          "url": "https://whc.unesco.org/en/list/722/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "Hungduan is one of five named World Heritage clusters, alongside Nagacadan, Mayoyao, Bangaan and Batad.",
+            "The description discusses terrace construction, irrigation and forested watersheds as a living cultural landscape."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "FAO GIAHS: Ifugao agricultural heritage system",
+          "url": "https://www.fao.org/giahs/giahs-around-the-world/philippines-ifugao-rice-terraces-system/en",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "FAO describes five components: woodlots/communal forest, swidden farms, terraces, settlements and water/irrigation."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "FAO: Ifugao muyong forest-management account",
+          "url": "https://www.fao.org/4/ae542e/ae542e05.htm",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "FAO’s Ifugao muyong account describes capturing and slowly releasing rainfall to support terrace irrigation."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/hungduan-terraces.jpg",
+          "title": "Hungduan rice terraces overlooking (Hungduan, Ifugao; 11-29-2022).jpg",
+          "author": "Patrickroque01",
+          "source": "https://commons.wikimedia.org/wiki/File:Hungduan_rice_terraces_overlooking_(Hungduan,_Ifugao;_11-29-2022).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "description": "Hungduan rice terraces overlooking, Hungduan, Ifugao",
+          "alt": "Rice terraces and wooded mountain slopes in Hungduan, Ifugao",
+          "caption": "A broad Hungduan landscape; the source does not identify this view as a particular named village",
+          "evidence": {
+            "title": "File:Hungduan rice terraces overlooking (Hungduan, Ifugao; 11-29-2022).jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Hungduan_rice_terraces_overlooking_(Hungduan,_Ifugao;_11-29-2022).jpg",
+            "originalURL": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Hungduan_rice_terraces_overlooking_%28Hungduan%2C_Ifugao%3B_11-29-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "creator": "Patrickroque01",
+            "license": "CC BY-SA 4.0",
+            "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+            "description": "Hungduan rice terraces overlooking, Hungduan, Ifugao",
+            "credit": "Self-photographed EOS M100",
+            "restrictions": null
+          },
+          "depictionEvidence": "Current Commons file description/API and displayed local image reviewed",
+          "reviewedOn": "2026-11-21"
+        }
+      ],
+      "editorialRecommendations": "Observation exercises, sample booking briefs, comparison methods and suggested visit structures are original editorial recommendations.",
+      "unverifiedOptionalFields": [
+        "Current ticket prices",
+        "Live opening times",
+        "Future access decisions",
+        "Transport schedules and fares"
+      ],
+      "reviewDecision": "Published after editorial, license, duplication, regression, live HTTP/canonical/sitemap and responsive checks"
+    },
+    {
+      "id": "camiguin",
+      "slug": "camiguin-inland-waterfalls-forest-landscape-guide",
+      "intent": "Choose an inland landscape visit and interpret watershed and historical connections; existing White Island and Sunken Cemetery articles remain distinct.",
+      "primaryKeyword": "Camiguin inland itinerary",
+      "supportingKeywords": [
+        "Camiguin waterfalls guide",
+        "Katibawasan or Tuasan",
+        "Camiguin nature trip"
+      ],
+      "volume": null,
+      "verifiedClaims": [
+        "Camiguin is in Northern Mindanao. The directory distinguishes White Island, Mantigue, Katibawasan, Tuasan and Guiob.",
+        "The directory associates Guiob ruins with Mount Vulcan’s 1871 eruption; not used as a claim about Hibok-Hibok’s current activity.",
+        "Timpoong–Hibok-Hibok is an ASEAN Heritage Park; its profile describes biodiversity, a watershed role, waterfalls and springs.",
+        "PHIVOLCS lists Hibok-Hibok as active; no alert level, current zone or access decision claimed.",
+        "The official project title locates Katibawasan tourism facilities in Mambajao; no current facility condition claimed.",
+        "Existing March 2026 MARINA route evidence identifies Balingoan–Benoni; no current sailing or fare repeated."
+      ],
+      "sources": [
+        {
+          "title": "Camiguin Provincial Government: places to visit",
+          "url": "https://camiguin.gov.ph/where-to-go/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "Camiguin is in Northern Mindanao. The directory distinguishes White Island, Mantigue, Katibawasan, Tuasan and Guiob.",
+            "The directory associates Guiob ruins with Mount Vulcan’s 1871 eruption; not used as a claim about Hibok-Hibok’s current activity."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "ASEAN Centre for Biodiversity: Timpoong–Hibok-Hibok",
+          "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/mts-timpoong-hibok-hibok-natural-monument/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "Timpoong–Hibok-Hibok is an ASEAN Heritage Park; its profile describes biodiversity, a watershed role, waterfalls and springs."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "PHIVOLCS: volcanoes of the Philippines",
+          "url": "https://www.phivolcs.dost.gov.ph/volcanoes-of-the-philippines/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "PHIVOLCS lists Hibok-Hibok as active; no alert level, current zone or access decision claimed."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "TIEZA: Katibawasan facility project in Mambajao",
+          "url": "https://tieza.gov.ph/rehabilitation-and-development-of-katibawasan-falls-facility-mambajao-camiguin-2/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "The official project title locates Katibawasan tourism facilities in Mambajao; no current facility condition claimed."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "MARINA: March 2026 nautical route matrix",
+          "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Previously verified catalog evidence checked 5 November 2026 reviewed; fresh full PDF not retrieved in this batch",
+          "verifiedClaims": [
+            "Existing March 2026 MARINA route evidence identifies Balingoan–Benoni; no current sailing or fare repeated."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/camiguin.jpg",
+          "title": "Timpoong and Hibok-Hibok Natural Monument in Camiguin - Allan Jay Quesada.jpg",
+          "author": "Allan Jay Quesada",
+          "source": "https://commons.wikimedia.org/wiki/File:Timpoong_and_Hibok-Hibok_Natural_Monument_in_Camiguin_-_Allan_Jay_Quesada.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Timpoong_and_Hibok-Hibok_Natural_Monument_in_Camiguin_-_Allan_Jay_Quesada.jpg/1280px-Timpoong_and_Hibok-Hibok_Natural_Monument_in_Camiguin_-_Allan_Jay_Quesada.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+          "alt": "White Island sandbar with Camiguin’s mountain landscape behind it",
+          "caption": "Camiguin’s mountains behind White Island; this is an offshore landscape view, not a waterfall or trail photograph",
+          "evidence": {
+            "title": "File:Timpoong and Hibok-Hibok Natural Monument in Camiguin - Allan Jay Quesada.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Timpoong_and_Hibok-Hibok_Natural_Monument_in_Camiguin_-_Allan_Jay_Quesada.jpg",
+            "originalURL": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Timpoong_and_Hibok-Hibok_Natural_Monument_in_Camiguin_-_Allan_Jay_Quesada.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "creator": "Allan Jay Quesada",
+            "license": "CC BY-SA 4.0",
+            "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+            "description": "9°10′21″N 124°43′24″E",
+            "credit": "Own work",
+            "restrictions": null
+          },
+          "depictionEvidence": "Current Commons file description/API and displayed local image reviewed",
+          "reviewedOn": "2026-11-21"
+        }
+      ],
+      "editorialRecommendations": "Observation exercises, sample booking briefs, comparison methods and suggested visit structures are original editorial recommendations.",
+      "unverifiedOptionalFields": [
+        "Current ticket prices",
+        "Live opening times",
+        "Future access decisions",
+        "Transport schedules and fares"
+      ],
+      "reviewDecision": "Published after editorial, license, duplication, regression, live HTTP/canonical/sitemap and responsive checks"
+    },
+    {
+      "id": "iloilo",
+      "slug": "iloilo-food-heritage-batchoy-molo-kbl-guide",
+      "intent": "Understand different dishes and their urban context without invented restaurant reviews or rankings.",
+      "primaryKeyword": "Iloilo food heritage guide",
+      "supportingKeywords": [
+        "La Paz batchoy and pancit Molo",
+        "Iloilo KBL",
+        "Iloilo food trip planning"
+      ],
+      "volume": null,
+      "verifiedClaims": [
+        "UNESCO identifies Iloilo City as a Creative City of Gastronomy and connects gastronomy with cultural and urban activity; not World Heritage inscription or restaurant certification.",
+        "City directory names La Paz batchoy, pancit Molo, KBL, biscocho and tablea.",
+        "KBL is expanded as kadyos, baboy and langka; the directory distinguishes Molo/Jaro/City Proper attractions.",
+        "The regional page describes La Paz batchoy as noodle soup and pancit Molo as a soup using filled wrappers; individual recipes may differ.",
+        "The 2025 proceedings document a September 2024 stakeholder workshop discussing batchoy, identity, tradition and livelihoods."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO Creative Cities Network: Iloilo gastronomy",
+          "url": "https://www.unesco.org/en/creative-cities/iloilo-city",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "UNESCO identifies Iloilo City as a Creative City of Gastronomy and connects gastronomy with cultural and urban activity; not World Heritage inscription or restaurant certification."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Iloilo City LEDIP: city attractions and food",
+          "url": "https://invest.iloilocity.app/?page_id=1224",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "City directory names La Paz batchoy, pancit Molo, KBL, biscocho and tablea.",
+            "KBL is expanded as kadyos, baboy and langka; the directory distinguishes Molo/Jaro/City Proper attractions."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Bureau of Local Government Finance: regional food descriptions",
+          "url": "https://blgf.gov.ph/regional-offices/region-6-2/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Indexed government primary text reviewed; direct request returned 403",
+          "verifiedClaims": [
+            "The regional page describes La Paz batchoy as noodle soup and pancit Molo as a soup using filled wrappers; individual recipes may differ."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "UP CIDS: The Making of Batchoy, 2025 proceedings",
+          "url": "https://cids.up.edu.ph/wp-content/uploads/2025/09/The-Making-of-Batchoy_The-Stories-That-Bind-Us.pdf",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "The 2025 proceedings document a September 2024 stakeholder workshop discussing batchoy, identity, tradition and livelihoods."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/iloilo.jpg",
+          "title": "Iloilo River, Tabucan, Mandurriao drone (Iloilo City; 01-24-2026).jpg",
+          "author": "Patrickroque01",
+          "source": "https://commons.wikimedia.org/wiki/File:Iloilo_River%2C_Tabucan%2C_Mandurriao_drone_(Iloilo_City%3B_01-24-2026).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Iloilo_River%2C_Tabucan%2C_Mandurriao_drone_%28Iloilo_City%3B_01-24-2026%29.jpg/1280px-Iloilo_River%2C_Tabucan%2C_Mandurriao_drone_%28Iloilo_City%3B_01-24-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+          "alt": "Iloilo River and the Mandurriao urban landscape",
+          "caption": "Iloilo’s river and city setting; this photograph does not depict a restaurant",
+          "evidence": {
+            "title": "File:Iloilo River, Tabucan, Mandurriao drone (Iloilo City; 01-24-2026).jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:Iloilo_River,_Tabucan,_Mandurriao_drone_(Iloilo_City;_01-24-2026).jpg",
+            "originalURL": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Iloilo_River%2C_Tabucan%2C_Mandurriao_drone_%28Iloilo_City%3B_01-24-2026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "creator": "Patrickroque01",
+            "license": "CC BY-SA 4.0",
+            "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+            "description": "Iloilo River, Mandurriao",
+            "credit": "Taken using my own DJI Mavic 3 drone",
+            "restrictions": null
+          },
+          "depictionEvidence": "Current Commons file description/API and displayed local image reviewed",
+          "reviewedOn": "2026-11-21"
+        },
+        {
+          "src": "images/articles/iloilo-batchoy.webp",
+          "beforeSection": 2,
+          "alt": "Bowl of La Paz batchoy with noodles, meat and toppings",
+          "caption": "A bowl of La Paz batchoy, photographed in 2010; this illustrates the dish rather than a reviewed venue",
+          "author": "Heidigutierrez",
+          "source": "https://commons.wikimedia.org/wiki/File:LaPazBatchoy.jpg",
+          "license": "CC BY 3.0",
+          "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+          "width": 1000,
+          "height": 563,
+          "loading": "lazy",
+          "resized": true,
+          "changes": "Resized and converted from JPEG to WebP; responsive display cropping.",
+          "evidence": {
+            "title": "File:LaPazBatchoy.jpg",
+            "source": "https://commons.wikimedia.org/wiki/File:LaPazBatchoy.jpg",
+            "originalURL": "https://upload.wikimedia.org/wikipedia/commons/7/76/LaPazBatchoy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "creator": "Heidigutierrez",
+            "license": "CC BY 3.0",
+            "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+            "description": "Bowl of La Paz Batchoy",
+            "credit": "Own work",
+            "restrictions": null
+          },
+          "depictionEvidence": "Commons identifies a bowl of La Paz batchoy; used as dish illustration, no venue or tasting claim",
+          "reviewedOn": "2026-11-21"
+        }
+      ],
+      "editorialRecommendations": "Observation exercises, sample booking briefs, comparison methods and suggested visit structures are original editorial recommendations.",
+      "unverifiedOptionalFields": [
+        "Current ticket prices",
+        "Live opening times",
+        "Future access decisions",
+        "Transport schedules and fares"
+      ],
+      "reviewDecision": "Published after editorial, license, duplication, regression, live HTTP/canonical/sitemap and responsive checks"
+    },
+    {
+      "id": "aguinaldo-shrine",
+      "slug": "aguinaldo-shrine-kawit-independence-house-museum-guide",
+      "intent": "Distinguish the proclamation, building alterations, museum interpretation and commemoration through identified evidence.",
+      "primaryKeyword": "Aguinaldo Shrine Kawit guide",
+      "supportingKeywords": [
+        "Emilio Aguinaldo house museum",
+        "Kawit independence history",
+        "Aguinaldo Shrine visit"
+      ],
+      "volume": null,
+      "verifiedClaims": [
+        "NHCP identifies the Kawit house museum/national shrine; the indexed marker text connects the road-facing window with the 12 June 1898 proclamation.",
+        "The 20 March 2015 official report describes museum modernisation, a ground-floor historical narrative and early-1920s remodelling.",
+        "Those are dated descriptions, not a guarantee of current room or exhibit access.",
+        "The NHCP flag marker distinguishes the May 1898 Alapan story and the June Kawit proclamation; no claim about a present displayed textile’s provenance."
+      ],
+      "sources": [
+        {
+          "title": "NHCP registry: Emilio Aguinaldo Shrine and marker",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/emilio-aguinaldo-shrine/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Current indexed NHCP primary marker passage plus existing recorded registry evidence; full shrine retrieval timed out",
+          "verifiedClaims": [
+            "NHCP identifies the Kawit house museum/national shrine; the indexed marker text connects the road-facing window with the 12 June 1898 proclamation."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Presidential Communications: museum modernisation, 20 March 2015",
+          "url": "https://pco.gov.ph/news_releases/president-aquino-inaugurates-modernized-museo-ni-emilio-aguinaldo-in-cavite/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary body passages reviewed through web tools; retrieval limitations recorded separately",
+          "verifiedClaims": [
+            "The 20 March 2015 official report describes museum modernisation, a ground-floor historical narrative and early-1920s remodelling.",
+            "Those are dated descriptions, not a guarantee of current room or exhibit access."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "NHCP registry: Philippine National Flag marker",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/the-philippine-national-flag/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Current indexed NHCP primary marker passage plus existing recorded registry evidence; full shrine retrieval timed out",
+          "verifiedClaims": [
+            "The NHCP flag marker distinguishes the May 1898 Alapan story and the June Kawit proclamation; no claim about a present displayed textile’s provenance."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "src": "images/aguinaldo-shrine.jpg",
+          "title": "AguinaldoShrinejf0944 13.JPG",
+          "author": "Ramon FVelasquez",
+          "source": "https://commons.wikimedia.org/wiki/File:AguinaldoShrinejf0944_13.JPG",
+          "license": "CC BY-SA 3.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "Aguinaldo Shrine",
+          "alt": "Exterior of Aguinaldo Shrine in Kawit, Cavite",
+          "caption": "Aguinaldo Shrine’s house and commemorative exterior; its present appearance is not presented as an unchanged 1898 scene",
+          "evidence": {
+            "title": "File:AguinaldoShrinejf0944 13.JPG",
+            "source": "https://commons.wikimedia.org/wiki/File:AguinaldoShrinejf0944_13.JPG",
+            "originalURL": "https://upload.wikimedia.org/wikipedia/commons/b/b7/AguinaldoShrinejf0944_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+            "creator": "Ramon FVelasquez",
+            "license": "CC BY-SA 3.0",
+            "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+            "description": "Aguinaldo Shrine, [1] in Kawit, Cavite [2] is where independence from Spain was declared on June 12, 1898. [3] A House of History Architecture Construction of the Shrine in 1964 [4] Coordinates: 14°26'41\"N 120°54'24\"E [5] Gen. Emilio Aguinaldo Monument - Tirona Hiway monument Barangay Kaingen, Kawit, Cavite Coordinates: 14°26'44\"N 120°54'24\"E The secret passages of Aguinaldo Shrine Premier freedom shrine 2nd home to caretaker Why Kawit, Cavite is worth a visit [6] Geographical location: Cavite, Region 4, Philippines, Asia geographical coordinates: 14° 26' 44\" North, 120° 54' 18\" East [7] This place is situated in Cavite, Region 4, Philippines, its geographical coordinates are 14° 26' 44\" North, 120° 54' 18\" East and its original name (with diacritics) is Kawit. [8] Coordinates: 14°26'22\"N 120°54'28\"E History of Kawit Website of Kawit - New Town hall of Kawit [9] Antero Soriano Highway Coordinates: 14°25'54\"N 120°53'42\"E [10] Kawit Revolt [11] was a short skirmish in the beginning of the revolution in Cavite. Emilio Aguinaldo led some 400 men to the town hall of Kawit, guarded by a few Guardia Civil there. Shortly after the battle, Aguinaldo marched to Imus to meet the enemy in one of the largest battles of the revolution. --- [N.B May 15, 2013 Photography of Kawit, Cavite: cloudy and 80% sunny weather using my Nikon AW100 waterproof shockproof camera. From Bulacan about 11:00 a.m. I took photo of famous heritage and landmark Philippine cultural treasure Aguinaldo Shrine [12] , the1896 Old Town Hall of Kawit, Cavite and St. St. Mary Magdalene Church of Kawit [13] starting about 1 p.m. I am sharing Wikimedia Commons and Wikipedia these rare, original and sole photos of Kawit, Cavite, 98% never photographed since the Battle of Imus. I finished photography at 4:14 p.m. and started uploading via slow internet at 9:00 pm - I hereby certify that these photos are exclusive for Commons and Wikipedia never uploaded in any Internet or any site, and for the public domain without any condition. IN FINE, since 2010, I shared Commons more than 28,000 photos, large files of 6-8 MB each or 4,608 x 3456 each: today, at 3:33 p.m., DSCN 1329, File:Kawit,Cavitejf1448 03.JPG raw, unedited and Original is shared to all believers, photographers and infidels alike, a miracle Photo perfect of mysticism never magic, in the very Sanctuary and main Altar of the 1624 Church of Kawit - 6.42 MB 4,608 x 3456.]",
+            "credit": "Own work",
+            "restrictions": null
+          },
+          "depictionEvidence": "Current Commons file description/API and displayed local image reviewed",
+          "reviewedOn": "2026-11-21"
+        }
+      ],
+      "editorialRecommendations": "Observation exercises, sample booking briefs, comparison methods and suggested visit structures are original editorial recommendations.",
+      "unverifiedOptionalFields": [
+        "Current ticket prices",
+        "Live opening times",
+        "Future access decisions",
+        "Transport schedules and fares"
+      ],
+      "reviewDecision": "Published after editorial, license, duplication, regression, live HTTP/canonical/sitemap and responsive checks"
+    }
+  ],
+  "retrievalLimitations": [
+    {
+      "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/emilio-aguinaldo-shrine/",
+      "result": "Full page timed out; indexed official marker and existing recorded source evidence used"
+    },
+    {
+      "url": "https://blgf.gov.ph/regional-offices/region-6-2/",
+      "result": "Direct request returned 403; indexed primary food description used"
+    },
+    {
+      "url": "https://citytourism.puertoprincesa.ph/",
+      "result": "Browser-verification response; not used as a fresh body source in these articles"
+    },
+    {
+      "url": "https://www.fao.org/giahs/giahsaroundtheworld/philippines-ifugao-rice-terraces-system/en",
+      "result": "Obsolete guessed path failed; correct published giahs-around-the-world page read successfully"
+    }
+  ],
+  "imagePermissions": "Open Commons licenses only; no private permission invented. CC BY-SA 3.0 IGO image credits UNESCO/Ron Van Oers. Other image licenses retain versions and credit; new dish image CC BY 3.0 resized/WebP with changes disclosed."
+}

@@ -1,0 +1,7 @@
+{
+  "checked": "2026-11-07T01:48:08.007Z",
+  "scope": "All built HTML href/src first-party files, including credit pages; excludes external sources, CSS url(), runtime-only network requests and private API endpoints.",
+  "files": 367,
+  "uniqueInternalPaths": 947,
+  "broken": []
+}

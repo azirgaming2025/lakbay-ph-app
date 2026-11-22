@@ -1,0 +1,503 @@
+[
+  {
+    "id": "governors-rapids",
+    "name": "Governor’s Rapids",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://r2invest.rdc2.gov.ph/?page_id=120",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+      },
+      {
+        "query": "\"Governors Rapids\" \"Creative Commons\"",
+        "method": "Bounded web search",
+        "result": "No correct exact-destination image with a fully read open-reuse grant was established. The assigned regional investment page provides no explicit photo-reuse grant."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A correctly identified destination photograph with documented reuse permission is still required."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "cresta-de-gallo",
+    "name": "Cresta de Gallo",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Phase 7 core verification incomplete; editorial approval withheld",
+      "Core factual review: A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal.",
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+      },
+      {
+        "url": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+        "method": "Read actual public author page through HTTP200",
+        "result": "J. P. Leo Castillo identifies the southern rocky part of the island and second sandbar; license is All rights reserved."
+      },
+      {
+        "url": "https://romblonnews.net/2024/05/dpwh-project-to-boost-tourist-arrivals-in-cresta-de-gallo-island/",
+        "method": "Direct article read attempted",
+        "result": "HTTP200 anti-bot interstitial, not a readable article body. Not counted as verified current visitor guidance."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "The assigned exact-island photograph reserves all rights.",
+      "A current visitor route or sufficiently useful verified visitor description remains unresolved; a development proposal alone does not establish operation."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "lamanok-point",
+    "name": "Lamanok Point",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+      },
+      {
+        "query": "\"Lamanok Island\" Wikimedia Commons photo",
+        "method": "Bounded web search",
+        "result": "Found National Museum-attributed press photographs and commercial stock leads, but no exact photograph with a fully verified open-reuse license. Government attribution in a newspaper is not a reuse grant."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Image-specific open reuse permission or an authentic licensed replacement remains unverified."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "danjugan-island",
+    "name": "Danjugan Island",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://danjuganisland.ph/about-us/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+      },
+      {
+        "url": "https://www.flickr.com/photos/pacificklaus/sets/72177720324025041",
+        "method": "Read public photographer album HTTP200 and follow an actual file link",
+        "result": "Danjugan2025/2026 album is real. Its sample file54326960204 is a sea-cucumber image with CC BY-NC2.0, outside the existing open-photo gate; album visibility does not grant a different license."
+      },
+      {
+        "url": "https://www.flickr.com/photos/pacificklaus/54326960204/",
+        "method": "Actual file HTML license links read",
+        "result": "Creative Commons Attribution-NonCommercial2.0; not adopted as a destination hero or license-cleared image."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "No exact-destination landscape image satisfying the current open-license gate was verified; no operator photo permission obtained."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "balay-negrense",
+    "name": "Balay Negrense",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Phase 6 core verification incomplete; editorial approval withheld",
+      "Core factual review: Current museum reopening/access after reported restoration work requires operator or local-government confirmation.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "checks": [
+      {
+        "url": "https://www.negros-occ.gov.ph/news/ncfi-turns-over-balay-negrense-museum-to-pgno/",
+        "method": "Read current accessible government article body",
+        "result": "The provincial article confirms the transfer of maintenance and renovation responsibilities. It does not confirm current reopening."
+      },
+      {
+        "url": "https://www.tpb.gov.ph/wp-content/uploads/2026/03/Bid-Bulletin-PR-No.-2026.02.030_edu_dom_Redacted.pdf",
+        "method": "Search lead reviewed only; not counted as new verification",
+        "result": "A proposed2026 tour itinerary is labelled draft and cannot establish completed reopening. No dated operator reopening decision was found."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A dated operator/local-government reopening and interior-access decision after restoration remains unverified."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "cantabon-cave",
+    "name": "Cantabon Cave",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://siquijorprovince.com/siquijor-mountain-tour/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+      },
+      {
+        "url": "https://www.flickr.com/photos/storm-crypt/2467070734",
+        "method": "Actual photographer page HTTP200; description and license links read",
+        "result": "The photographer explicitly identifies Cantabon Cave, Siquijor, April26,2008. License CC BY-NC-ND2.0 does not satisfy the existing photo gate or permit the contemplated cropped adaptation; not adopted."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "The identified Flickr alternative is CC BY-NC-ND2.0 and does not pass the existing photo gate; assigned photo has no documented open grant."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "alubihod-beach",
+    "name": "Alubihod Beach",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.flickr.com/photos/gabzki/7295997350/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+      },
+      {
+        "url": "https://www.flickr.com/photos/gabzki/7295997350/",
+        "method": "Actual photographer page HTTP200, full relevant body read",
+        "result": "Pinoy Travel Freak identifies Alubihod Beach, Nueva Valencia, Guimaras. Its actual license says All rights reserved; no new permission inferred."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "The assigned exact-location Flickr image says All rights reserved."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "bugang-river",
+    "name": "Bugang River",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+      },
+      {
+        "url": "https://www.pandan.ph/copyright/",
+        "method": "Read actual rights and terms page",
+        "result": "Photos require prior written consent; adding attribution or a link is explicitly insufficient. No permission was obtained. Existing blocker is reconfirmed."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Assigned photographer/publisher explicitly requires written permission. Obtain it or replace/withhold the image."
+    ],
+    "recommendedAction": "Obtain written permission or replace/withhold inherited asset before publication."
+  },
+  {
+    "id": "panublion-museum",
+    "name": "Ang Panublion Museum",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+      },
+      {
+        "query": "site:commons.wikimedia.org \"Ang Panublion\" museum photo",
+        "method": "Bounded search and source-identity review",
+        "result": "Results are embroidery-object photographs with ambiguous setting and a Jaro Belfry image in a different city, not a verified exterior photo of this Roxas museum. Existing government page has both a public-domain boilerplate and an All rights reserved footer; no clear image-specific reuse grant was established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A clear image-specific reuse grant and an identity-safe museum photo remain unverified; unrelated Jaro Belfry and ambiguous exhibit photos were not substituted."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "napantao-dive-site",
+    "name": "Napantao Marine Sanctuary",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://coralnet.ucsd.edu/source/1768/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+      },
+      {
+        "url": "https://coralnet.ucsd.edu/source/1768/",
+        "method": "Read full public collection description and detail fields via HTTP200",
+        "result": "Visibility Public is not a photo license. The collection description says Padre Burgos while the verified destination is San Francisco; no replacement or geographic override is made."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Collection public visibility does not establish image reuse rights; exact site-identity/municipality inconsistency in that collection remains."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "lulugayan-falls",
+    "name": "Lulugayan Falls",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+      },
+      {
+        "url": "https://www.flickr.com/photos/151190150@N03/33677008255",
+        "method": "Actual photographer page HTTP200, caption and rights read",
+        "result": "pixeLwurx/Lloyd Lelina identifies Calbiga, Samar, March25,2017, but the image is All rights reserved. A separate Lulugayan result identifies Bobon, Northern Samar and is rejected as the wrong destination."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "The verified Calbiga photographer alternative reserves all rights; Bobon is a separate same-name location."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "tarangban-falls",
+    "name": "Tarangban Falls",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "No usable destination photograph",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.itravelrox.com/majestic-tarangban-falls-calbayog-city-samar/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Anti-bot interstitial, not a readable source."
+      },
+      {
+        "url": "https://www.flickr.com/photos/tags/tarangban",
+        "method": "Read public tag page, then five actual waterfall-file pages",
+        "result": "Correct waterfall photographs were distinguished from unrelated Hinilawod/theatre images. All five checked waterfall files reserve all rights; none was adopted. Exact checks are in a/tarangban-flickr-checks.json."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "No usable licensed exact-destination photograph; five correctly identified Flickr files reserve all rights. Existing tiny placeholder remains unusable."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "divinubo-island",
+    "name": "Divinubo Island",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://easternsamar.gov.ph/divinubo-island/",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+      },
+      {
+        "url": "https://easternsamar.gov.ph/divinubo-island/",
+        "method": "Read actual provincial page body/footer through HTTP200",
+        "result": "The article/photo context is from an externally credited photographer. Government boilerplate also conflicts with an All rights reserved footer; it does not establish rights in the external photo."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Permission from the external photo owner or an authentic open-licensed alternative remains unverified."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "pinipisakan-falls-las-navas",
+    "name": "Pinipisakan Falls, Las Navas",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Phase 9 core verification incomplete; editorial approval withheld",
+      "Core factual review: Destination-specific source access and identity-safe route guidance remain unverified. Obtain a readable Las Navas tourism or SINP source; do not substitute the separate San Jorge Pinipisakan Falls.",
+      "Core factual review: No accessible source was fully read to support a new destination overview.",
+      "Core factual review: Source-backed core planning content is insufficient.",
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+      },
+      {
+        "url": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+        "method": "Read actual complete article body via HTTP200, dated June3,2015",
+        "result": "The writer explicitly identifies Las Navas, Northern Samar, photographs the falls/river setting, and describes historic boat and motorcycle approaches via San Isidro. Old fares, durations, rentals, activities and safety assumptions are not treated as current."
+      },
+      {
+        "url": "https://ldr.senate.gov.ph/bills/house-bill-no-9007-19th-congress",
+        "method": "Direct source retrieval attempted",
+        "result": "HTTP403; search result corroboration only. Not used as a newly fully read source."
+      },
+      {
+        "url": "https://www.pna.gov.ph/articles/1220707",
+        "method": "Direct source retrieval attempted",
+        "result": "HTTP404; search result caption is not promoted as newly verified body content."
+      },
+      {
+        "url": "https://pia.gov.ph/news/sinp-nomination-to-unesco-enters-final-submission-stage/",
+        "method": "Direct source retrieval attempted",
+        "result": "HTTP403 challenge page; not counted as a read source."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Photo reuse permission remains unverified. Historical approach evidence has now been read, but current routes, transport and visitor rules still need local confirmation."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence.",
+    "contentEvidenceRecovered": true,
+    "editorialPatch": {
+      "id": "pinipisakan-falls-las-navas",
+      "sources": [
+        {
+          "url": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+          "title": "The Heart of Las Navas: Pinipisakan Falls",
+          "publisher": "Trails of Abigael",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the actual complete June 3, 2015 first-person article via public HTTP200; saved extracted body in a/pinipisakan-blog.txt. Used exact locality, photographed river/falls context and explicitly historical approach descriptions only. Old prices, journey times and water-safety claims are not presented as current.",
+          "verifiedClaims": [
+            "The writer explicitly identifies Pinipisakan Falls in Las Navas, Northern Samar, separately from San Jorge.",
+            "The 2015 account photographs a waterfall-and-river setting and discusses San Isidro as a nearby access community.",
+            "The dated account describes approaches from Las Navas town by boat or hired motorcycle, with return transport coordination important."
+          ]
+        }
+      ],
+      "overview": "Pinipisakan in Las Navas is a waterfall-and-river outing in Northern Samar, distinct from the same-name attraction in San Jorge. A dated 2015 account by Trails of Abigael records the falls, its river setting and approaches associated with San Isidro. That account is useful for identifying the destination, but its fares, journey times, rentals and activity arrangements are historical. Start with Las Navas tourism when planning a visit, asking which approach is operating, what local coordination is required and how the return journey will work. Do not assume that photographs of swimming establish present water-entry permission.",
+      "location": "Las Navas, Northern Samar; the historical approach account identifies nearby San Isidro",
+      "municipality": "Las Navas",
+      "transport": "A 2015 first-person account describes a boat approach from Las Navas town via San Isidro and a hired-motorcycle alternative. Confirm with Las Navas tourism which route is currently authorized and operating, including the return arrangement; no old timetable, fare or travel duration is adopted.",
+      "activities": [
+        "Viewing the waterfall and river landscape from locally permitted areas",
+        "Arranging a visit through Las Navas tourism with the exact destination name"
+      ],
+      "tips": [
+        "Specify Las Navas, Northern Samar rather than the separate San Jorge falls when making inquiries.",
+        "Confirm the departure point, route, guide and return transfer before setting out.",
+        "Ask about current water conditions and permitted activities; old swimming photographs are not safety clearance."
+      ],
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current road or boat operation, fares, journey times and guide arrangements were not verified.",
+        "Current visitor permission, water-entry rules, opening hours and fees remain unverified.",
+        "A usable exact-destination photograph with documented reuse permission remains required."
+      ],
+      "blockingIssues": [],
+      "approvedForIndexing": true,
+      "status": "source-checked",
+      "sourceReplacement": {
+        "previousURL": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+        "reason": "The existing destination-specific source is now fully readable and was actually read; replace the audit-only draft with clearly dated, attributable planning context. Media eligibility remains a separate unmet gate."
+      },
+      "sourcesToAdd": [
+        {
+          "url": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+          "title": "The Heart of Las Navas: Pinipisakan Falls",
+          "publisher": "Trails of Abigael",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the actual complete June 3, 2015 first-person article via public HTTP200; saved extracted body in a/pinipisakan-blog.txt. Used exact locality, photographed river/falls context and explicitly historical approach descriptions only. Old prices, journey times and water-safety claims are not presented as current.",
+          "verifiedClaims": [
+            "The writer explicitly identifies Pinipisakan Falls in Las Navas, Northern Samar, separately from San Jorge.",
+            "The 2015 account photographs a waterfall-and-river setting and discusses San Isidro as a nearby access community.",
+            "The dated account describes approaches from Las Navas town by boat or hired motorcycle, with return transport coordination important."
+          ]
+        }
+      ]
+    },
+    "eligibleForSitemap": false,
+    "resolvedCoreIssue": "The prior no-readable-source barrier is resolved by a fully read exact-location historical first-person article; image reuse permission remains a separate blocking gate."
+  },
+  {
+    "id": "maria-cristina-falls",
+    "name": "Maria Cristina Falls",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Phase 5 core verification incomplete; editorial approval withheld",
+      "Core factual review: Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "checks": [
+      {
+        "url": "https://www.napocor.gov.ph/%F0%9D%90%80%F0%9D%90%83%F0%9D%90%95%F0%9D%90%88%F0%9D%90%92%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%98-temporary-suspension-of-maria-cristina-falls-viewing-activities-and-plant-tours-at-agus-6-hydroelectr/",
+        "method": "Read operator advisory through web retrieval; normal fetch metadata attempt timed out",
+        "result": "Operator body still states viewing and plant visits are temporarily suspended; no visible effective date. Advisory image URL contains2025/08 but the image could not be retrieved, so a publication/effective date was not inferred."
+      },
+      {
+        "url": "https://newsinfo.inquirer.net/2099808/maria-cristina-falls-reopens-to-public",
+        "method": "Read complete dated article body returned in web search, August25,2025",
+        "result": "The report quotes the Agus plant manager and city tourism office on a restricted reopening. This is dated reporting, not a current operator decision; chronological conflict remains unresolved."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A dated operator/city-tourism access decision is still needed to reconcile the accessible suspension advisory with the August2025 restricted-reopening report."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  },
+  {
+    "id": "malagos-chocolate-museum",
+    "name": "Malagos Chocolate Museum",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.malagos.com/highlights/2020/9/25/malagos-chocolate-museum-of-what-once-was-and-what-it-will-be",
+        "method": "Direct public HTTP source-body and rights check",
+        "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+      },
+      {
+        "url": "https://www.flickr.com/photos/101561334%40N08/49482708078/",
+        "method": "Relevant complete indexed public author-page body read; direct web open cache miss",
+        "result": "Gary Todd labels a museum display-panel photograph Public domain. The underlying panel/display rights and image are not cleared by that statement alone; no museum-wide or destination-photo permission inferred."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "No fully cleared authentic museum-context photo; the public-domain photographer label does not by itself clear the underlying photographed display panel."
+    ],
+    "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+  }
+]

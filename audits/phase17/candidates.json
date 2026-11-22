@@ -1,0 +1,88 @@
+[
+  {
+    "id": "mount-pinatubo",
+    "name": "Mount Pinatubo Crater Lake",
+    "province": "Tarlac",
+    "provinces": [
+      "Tarlac",
+      "Zambales",
+      "Pampanga"
+    ],
+    "municipality": "Capas (trek gateway)",
+    "region": "Luzon",
+    "adminRegion": "Central Luzon",
+    "category": "Adventure",
+    "summary": "See Pinatubo’s crater lake on a locally approved trek from Capas.",
+    "description": "Mount Pinatubo lies where Tarlac, Zambales, and Pampanga meet. This guide covers the Capas approach, where the municipal tourism service describes a 4×4 ride and a walk to the crater lake.",
+    "access": "Contact Capas Tourism before traveling to the Santa Juliana registration point. Ask whether the route is operating on your date and what registration, guide, and transport arrangements apply.",
+    "tip": "Check PHIVOLCS bulletins and confirm the local route status before departure. Follow the guide’s instructions and any posted restrictions.",
+    "duration": "Day trip when authorized",
+    "highlights": [
+      "Crater lake viewpoint",
+      "Volcanic landscape along the approach",
+      "Guided Capas trekking route when available"
+    ],
+    "editorial": {
+      "overview": "The Capas approach combines a 4×4 ride and a walk through volcanic terrain. The municipality identifies Barangay Santa Juliana as its tourism service point for this route. Conditions and official advisories can affect whether trips operate, so confirm the itinerary with Capas Tourism before making travel arrangements.",
+      "location": "Mount Pinatubo, Central Luzon; Santa Juliana in Capas, Tarlac is the gateway covered here.",
+      "transport": "Ask Capas Tourism where to register and meet the authorized vehicle and guide. Confirm the walking distance and departure window for your date.",
+      "activities": [
+        "View the lake from permitted areas",
+        "Join an authorized trek when local conditions allow"
+      ],
+      "tips": [
+        "Check the latest volcano bulletin and local access clearance separately.",
+        "Confirm the current fee, registration cutoff and route with Capas Tourism."
+      ],
+      "verificationGaps": [
+        "Same-day access, fees, registration deadlines and restrictions require local confirmation."
+      ],
+      "heroAlt": "Mount Pinatubo’s crater lake surrounded by steep caldera walls",
+      "heroCaption": "Pinatubo crater lake photographed in January 2019.",
+      "sources": [
+        {
+          "url": "https://capas.gov.ph/",
+          "title": "Mount Pinatubo visitor overview",
+          "publisher": "Municipality of Capas",
+          "verifiedClaims": [
+            "Capas is a gateway for 4×4 trips and treks to Pinatubo’s crater lake."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the municipality’s official destination overview."
+        },
+        {
+          "url": "https://www.capastarlac.gov.ph/wp-content/uploads/Capas_CC_20240326-Citizens-Charter.pdf",
+          "title": "Citizen’s Charter: Mt. Pinatubo Trek and Environs Adventure",
+          "publisher": "Municipality of Capas",
+          "verifiedClaims": [
+            "The tourism service identifies its extension office in Santa Juliana.",
+            "Weather and official advisories affect trip operation and cutoff times."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read municipal tourism service information; historic hours and fees were not copied."
+        },
+        {
+          "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/list-of-bulletin",
+          "title": "Volcano bulletin and alert status",
+          "publisher": "DOST–PHIVOLCS",
+          "verifiedClaims": [
+            "PHIVOLCS publishes official volcano alerts and bulletins."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the current official bulletin listing; no alert level is embedded as a permanent fact."
+        }
+      ]
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/mount-pinatubo.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/23/Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines.jpg",
+      "title": "Crater Lake at the Mount Pinatubo Caldera in the Philippines.jpg",
+      "author": "Lance Vanlewen",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "rightsProof": "The Commons file page lists Lance Vanlewen as author, records own work, and provides a CC BY-SA 4.0 license.",
+      "visualReview": "Reviewed the downloaded image of the crater lake and its enclosing caldera walls against the Commons caption."
+    }
+  }
+]

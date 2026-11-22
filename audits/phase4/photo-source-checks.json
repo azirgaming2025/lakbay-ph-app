@@ -1,0 +1,8 @@
+{
+ "checkedDate":"2026-11-06",
+ "checks":[
+  {"id":"cuatro-islas","source":"https://commons.wikimedia.org/wiki/File:Sonnenuntergang_Panorama.jpg","result":"Confirmed relevant","evidence":"The photographer's description identifies a sunset from one of the four islands in the Cuatro Islas group. The page names Maximilian Felkel and CC BY-SA 3.0.","alt":"Sunset seen from an island in the Cuatro Islas group, Leyte"},
+  {"id":"lake-danao-ormoc","source":"https://commons.wikimedia.org/wiki/File:Lake_Danao.jpg","result":"Confirmed Leyte identity","evidence":"The current description says Ormoc, Leyte; its category identifies Lake Danao (Leyte), distinguishing it from the lake in Camotes. Author Brenda Bonjoc; CC BY-SA 2.0, Flickr license reviewed.","alt":"Lake Danao near Ormoc in Leyte"}
+ ],
+ "note":"Existing photos retained. These checks verify identity and recorded reuse terms, not present-day access or site condition."
+}

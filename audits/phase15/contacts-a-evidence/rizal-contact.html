@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rizal Provincial Government Official Website</title>
+    <link rel="SHORTCUT ICON" href="http://rizalprovince.ph/images/rizallogo.png" />
+    <link rel="shortcut icon" href="../images/rizallogo.png" type="image/x-icon"> 
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Titillium+Web:400,600,700">
+    <link rel="stylesheet"  href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.5.2/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.1.1/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.3.1/css/swiper.min.css">
+    <link rel="stylesheet" href="../assets/css/styles.min.css">
+    <!--announcements-->
+
+    <!-- Custom styles for this template -->
+    <link href="../css/style.css" rel="stylesheet">
+    <link rel="stylesheet" href="../css/lightbox.min.css">
+    <link href="../css/responsive.css" rel="stylesheet">
+  <!--end new-->
+      <!-- Core Stylesheets -->
+      <link rel="stylesheet" href="css/news.css"> 
+      <link rel="stylesheet" href="css/animate/animate.min.css">
+      
+      <link rel="stylesheet" href="css/careers.css"> 
+</head>
+<style>
+
+@media (max-width: 768px){
+li.nav-item, .dropdown {
+    font-size: 1rem;
+}
+#p{
+display: none; }
+#clockbox{
+display: none;
+}
+}
+#myBtn {
+display: none;
+position: fixed;
+bottom: 20px;
+right: 10px;
+z-index: 99;
+font-size: 20px;
+border: none; 
+outline: none;
+background-color:#183077;
+color: white;
+cursor: pointer;
+padding: 9px 10px;
+border-radius: 10px;
+}
+#myBtn:hover {
+background-color: rgb(35, 167, 255);
+}
+html {
+scroll-behavior: smooth;
+}
+.row img
+{
+width: 100%;
+}
+.features-blue a
+{
+color: #fff;
+}
+body
+{
+overflow-x: hidden;
+}
+.navbar-toggler {
+border-color: rgba(255,255,255,.8) !important;
+}
+
+/*navbar drop items*/
+ul.navbar-nav li a.dropdown-item:hover{
+background-color: #78f9f2;
+color: #000;
+}
+ul.navbar-nav li:hover a.nav-link{
+color: #78f9f2 !important;
+}
+ul.navbar-nav li .dropdown-menu{
+margin: 0;
+padding: 0;
+border-radius: 5px;
+}
+.dropdown-menu a{
+padding: 5px;
+}
+.navbar-light{
+background-color:rgb(24,48,119);
+}
+.navbar .nav-item .nav-link{
+color:rgb(251,249,249) !important;
+}
+nav span{
+color:rgb(251,249,249) !important;
+font-size: .8rem;
+}
+.dropdown{
+margin: auto 0px;
+}
+.navbar{
+padding: 20px;
+}
+@media (max-width: 768px) {
+#clockbox { 
+display: none;
+}
+#contact p{
+text-align: center;
+}
+}
+
+
+/*====================================================
+               OTHER HOME PAGE
+======================================================*/
+
+.home-p b{
+    color: #fff;
+}
+      .home-p {
+        z-index: 1;
+        padding: 100px 0;
+        position: relative;
+      }
+
+      .home-p.breadcrumbs-lg {
+        padding: 200px 0;
+      } 
+
+      .home-p.pages-head1 {
+        background: url(img/tourism.jpg) no-repeat;
+        background-size: cover;
+        background-position: center center;
+      }
+
+      .home-p.pages-head2 {
+        background: url(img/tourism.jpg) no-repeat;
+        background-size: cover;
+        background-position: center center;
+      } 
+
+      .home-p.pages-head3 {
+        background: url(img/tourism.jpg) no-repeat;
+        background-size: cover;
+        background-position: center center;
+      }  
+
+      .home-p.pages-head4 {
+        background: url(img/tourism.jpg) no-repeat;
+        background-size: cover;
+        background-position: center center;
+      }  
+
+      .home-p:after {
+        top: 0;
+        left: 0;
+        z-index: -1;
+        width: 100%;
+        height: 100%;
+        content: " ";
+        position: absolute;
+        background: rgba(0,0,0,0.2);
+      }
+
+      .home-p h1 {
+        color: #fff;
+        font-size: 3.5rem;
+        line-height: 50px;
+        text-transform: uppercase;
+      }
+
+      .home-p p {
+        color: #fff;
+        font-size: 24px;
+        font-weight: 200;
+        margin-bottom: 0;
+        text-transform: uppercase;
+      }
+
+      @media (max-width: 992px) {
+        .home-p.breadcrumbs-lg {
+          padding: 100px 0;
+        }
+      }
+
+      @media (max-width: 768px) {
+        .home-p,
+        .home-p.breadcrumbs-lg {
+          padding: 50px 0;
+        }
+
+        .home-p h1 {
+          font-size: 30px;
+          line-height: 40px;
+        }
+
+        .home-p p {
+          font-size: 18px;
+        }
+      }
+  
+  
+#project-p1 .project-p1-cont {
+    padding: 30px 20px;
+}
+
+#project-p1 .project-p1-cont p {
+    color: #000;
+    font-weight: 700;
+}
+
+#project-p1 .project-p1-cont i{
+    color:#000;
+    padding: 15px 0;
+}
+
+
+#project-p1 .bg-atlis {
+    background: #f16745;
+}
+#project-p1 .bg-chathams {
+    background: #7bc8a4;
+}
+
+#project-p1  .bg-starship {
+    background: #80d4e4;
+}
+#project-p1  .bg-matisse {
+    background: #ffc65d;
+}
+#project-p1  .bg-semana {
+    background: #a447e2;
+}
+.project-p2 {
+    padding: 0 0 15px 0;
+}
+
+.project-p2 .col-md-6:nth-child(1n) {
+    padding-right: 7.5px;
+}
+
+.project-p2 .col-md-6:nth-child(2n) {
+    padding-left: 7.5px;
+}
+
+.project-p2 .project-p2-cont {
+    margin-top: 15px;
+}
+
+.project-p2 .project-p2-cont {
+    overflow: hidden;
+}
+
+.project-p2 .project-p2-cont img {
+    width: 100%;
+    height: 300px;
+    transition: transform .5s ease;
+}
+
+.project-p2 .project-p2-cont .project-p2-desc {
+    position: absolute;
+    overflow: visible;
+    margin-top: 15%;
+    margin-left: 10%;
+    background: #f0f0f0;
+    padding: 20px;
+}
+
+@media (min-width: 768px) and (max-width: 1200px) {
+    .project-p2 .project-p2-cont .col-md-5 {
+        -ms-flex: 0 0 70%;
+        flex: 0 0 70%;
+        max-width: 70%;
+    }
+}
+
+@media(max-width: 767px) {
+    .project-p2 .project-p2-cont .project-p2-desc h4 {
+        font-size: 20px;
+    }
+    .project-p2 .project-p2-cont .project-p2-desc {
+        position: absolute;
+        overflow: visible;
+        margin-top: 20%;
+        margin-left: 10%;
+        background: #f0f0f0;
+        padding: 20px;
+    }
+}
+</style>
+
+<body >
+    <div class="container-fluids" >
+      <div class="row" >
+          <div class="col-lg-12 text-center">
+                  <h1><img src="../images/bannerrizal.jpg" class="center-block" alt="Responsive image" ></h1>
+          </div>
+      </div>
+  </div>
+  <!--back to top button-->
+  <button onclick="topFunction()" id="myBtn" class="myBtn" data-toggle="tooltip" data-placement="left" title="Back to top"><i class="fa fa-arrow-circle-up"></i></button>
+           
+  <!--navbar-->
+  <nav class="navbar navbar-expand-lg navbar-light"   id="nav" >
+      <div class="container">
+          <a class="navbar-brand" href="#"></a>
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarsExample07" aria-controls="navbarsExample07"  aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" > <i class="fa fa-navicon"></i></span>
+                </button>
+          <div class="collapse navbar-collapse" id="navbarsExample07">
+              <ul class="navbar-nav mr-auto">
+                  <li class="nav-item active">
+                      <a class="nav-link" href="../index.html">Home </a>
+                  </li>
+                  <li class="nav-item">
+                      <a class="nav-link" href="history.html">About The Province</a>
+                  </li>
+                  <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="" id="dropdowninvestment" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Investment</a>
+                  <div class="dropdown-menu" aria-labelledby="dropdowninvestment">
+                      <a class="dropdown-item" href="agriculture.html">Agriculture</a>
+                      <a class="dropdown-item" href="trade and commerce.html">Trade and Commerce</a>
+                      <a class="dropdown-item" href="other investments.html">Other Investments</a>
+                  </div>
+                  </li>
+                  <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="" id="dropdownprogram" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">Programs</a>
+                      <div class="dropdown-menu" aria-labelledby="dropdownprogram">
+                          <a class="dropdown-item" href="yestogreen.html">Yes to Green</a>
+                          <a class="dropdown-item" href="yestogreen-oplanbusilak.html">Oplan BUSILAK</a>
+                          <a class="dropdown-item" href="hinulugangtaktak.html">Save Hinulugan Taktak</a>
+                          <a class="dropdown-item" href="iskolarnigob-educationinrizal.html">Iskolar ni Gob</a>
+                      </div>
+                  </li>  
+                  <li class="nav-item dropdown">
+                      <a class="nav-link dropdown-toggle" href="" id="dropdowntpg" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">The Provincial Government</a>
+                      <div class="dropdown-menu" aria-labelledby="dropdowntpg">
+                          <a class="dropdown-item" href="mission and vision.html">Mission and Vision</a>
+                          <a class="dropdown-item" href="citizen's charter 2025.pdf" target="_blank">Citizen Charter</a>
+                          <a class="dropdown-item" href="directory.html">Provincial Government Directory</a>
+                          <a class="dropdown-item" href="board members.html">Sangguniang Panlalawigan Board Members</a>
+                          <a class="dropdown-item" href="disclosure report.html">Full Disclosure Report</a>
+                          <a class="dropdown-item" href="bids.html">Bid and Awards</a>
+                      </div>
+                  </li> 
+                  <li class="nav-item">
+                      <a class="nav-link" href="tourism.html">Tourism</a>
+                  </li>
+                  <li class="nav-item">
+                    <a class="nav-link" href="../hr-online-transactions/index.html">HR Transactions</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href=" RPHS-Binangonan.html">RPHS</a>
+                </li>
+                  <li class="nav-item">
+                      <a class="nav-link" data-toggle="modal" data-target="#ModalCenter"> <i class="fa fa-search"></i></a>
+                  </li>
+                   
+                      <!---->
+              </ul>
+            
+          </div>
+      </div>
+  </nav>
+       <!-- Modal -->
+                      <div class="modal fade" id="ModalCenter" tabindex="-1" role="dialog" aria-labelledby="ModalCenterTitle" aria-hidden="true">
+                      <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+                      <div class="modal-content">
+                      <div class="modal-header" style= "background:rgba(7, 73, 205, 0.2);">
+                      <h3 class="modal-title text-center" style=" font-size: 2rem; color: #000;" id="exampleModalCenterTitle">SEARCH HERE</h3>
+                      <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                      <span aria-hidden="true">&times;</span>
+                      </button>
+                      </div>
+                      <div class="modal-body" style=" background:rgba(23, 166, 255, 0.2);">
+                      <gcse:search></gcse:search>
+                      </div>
+  
+                      </div>
+                      </div>
+                      </div>
+                      <!--end modal-->
+  <!--date time-->
+  <script type="text/javascript">
+  var video = document.getElementById("myVideo");
+  var btn = document.getElementById("myBtn");
+  function myFunction() {
+      if (video.paused) {
+      video.play();
+      btn.innerHTML = "Pause";
+      } else {
+      video.pause();
+      btn.innerHTML = "Play";
+      }
+  }
+      tday=new Array("Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday");
+      tmonth=new Array("January","February","March","April","May","June","July","August","September","October","November","December");
+      function GetClock(){
+          var d=new Date();
+          var nday=d.getDay(),nmonth=d.getMonth(),ndate=d.getDate(),nyear=d.getFullYear();
+          var nhour=d.getHours(),nmin=d.getMinutes(),nsec=d.getSeconds(),nmm=d.getMilliseconds(),ap;
+          if(nhour==0){ap=" AM";nhour=12;}
+          else if(nhour<12){ap=" AM";}
+          else if(nhour==12){ap=" PM";}
+          else if(nhour>12){ap=" PM";nhour-=12;}
+          if(nmin<=9) nmin="0"+nmin;
+          if(nsec<=9) nsec="0"+nsec;
+          const clockbox = document.getElementById('clockbox');
+    if (clockbox) {
+        clockbox.innerHTML = `${tday[nday]}, ${tmonth[nmonth]} ${ndate}, ${nyear} | ${nhour}:${nmin}:${nsec} ${ap}`;
+    } else {
+        console.error("Element with ID 'clockbox' not found.");
+    }
+}
+  // When the user clicks on the button, scroll to the top of the document
+  function topFunction() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+  }
+  /*back to top*/
+  window.onscroll = function() {scrollFunction()};
+  function scrollFunction() {
+      if (document.body.scrollTop > 350 || document.documentElement.scrollTop > 350) {
+          document.getElementById("nav").classList.add("fixed-top"); 
+      }
+      else{
+          document.getElementById("nav").classList.remove("fixed-top"); 
+      }
+      
+      if (document.body.scrollTop > 1280 || document.documentElement.scrollTop > 1280) {
+          document.getElementById("myBtn").style.display = "block";
+      } else {
+          document.getElementById("myBtn").style.display = "none";
+      }
+  }
+  // When the user clicks on the button, scroll to the top of the document
+  function topFunction() {
+      document.body.scrollTop = 0;
+      document.documentElement.scrollTop = 0;
+  }
+  </script>
+         
+   
+      <!--***************** content here *****************-->
+      <style>
+      
+          /* Set height of the grid so .sidenav can be 100% (adjust as needed) */
+          .row.content {max-height: 100%;}
+          
+          /* Set gray background color and 100% height */
+          .sidenav {
+            padding-top: 20px;
+            background-color: #f1f1f1;
+            height: 100%;
+          }
+          
+       
+          
+          /* On small screens, set height to 'auto' for sidenav and grid */
+          @media screen and (max-width: 767px) {
+            .sidenav {
+              height: auto;
+              padding: 15px;
+            }
+            .row.content {height:auto;} 
+          
+          }
+          .photos{
+              
+              display: flex;
+              align-items: center;
+          justify-content: center;
+              
+          }
+          .photos img{
+              width: 100%;
+              height: 100%;
+              
+              
+              
+          }
+          .text-left h5{
+              text-align: justify;
+              text-indent: 3rem;
+          
+  
+              
+          }
+          .col-sm-7 h3, .col-sm-7 h5{
+              line-height: .5cm;
+          }
+  
+          /*news*/
+          .well .tab-content{
+              text-align: left;
+          }
+  
+           .side-con {
+        height: 100%;
+        padding: 15px;
+      }
+          
+      h5{
+  
+  line-height: 1.5;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: normal;
+  font-size: 1.1rem;
+  }
+    
+  
+  
+      </style>
+
+    
+    <!--hover images-->
+    
+    <style>
+        .container {
+            position: relative;
+            width: 100%;
+        }
+        /*
+        #image {
+          opacity: 1;
+          display: block;
+          width: 100%;
+          height: auto;
+          transition: .5s ease;
+          backface-visibility: hidden;
+        }
+        */
+    
+        
+        #image1:hover  {
+          opacity: .5;
+        }
+        #image2:hover  {
+          opacity: .5;
+        }
+        #image3:hover  {
+          opacity: .5;
+        }
+        #image4:hover  {
+          opacity: .5;
+        }
+        
+     
+        
+        .text {
+          background-color: #1effff;
+          color: #333;
+          font-size: 16px;
+          padding: 16px 32px 16px 16px;
+         
+        }
+
+        </style>
+        <!--end hover images-->
+         
+<!--====================================================
+                       HOME-P
+======================================================-->
+   
+<div id="home-p" class="home-p pages-head1 text-center">
+    <div class="container">
+      <h1 class="wow fadeInUp" data-wow-delay="0.1s">PASYAL SA RIZAL</h1>
+     
+    </div><!--/end container-->
+  </div>
+  <section id="project-p1" class="project-p1">
+    <div class="container-fluid">
+      <div class="row">
+          
+        <a href="tourism.html" >
+            <div class="col bg-matisse" id="image1">
+            <div class="project-p1-cont wow fadeInUp  text-center" data-wow-delay="0.3s">
+                <i class="fa fa-map-marker fa-2x"></i>
+              <p>Municipalities</p>
+            </div> </a>
+          </div>
+       
+          <a href="tourism-bytype.html">
+          <div class="col bg-chathams"  id="image2">
+            <div class="project-p1-cont wow fadeInUp  text-center" data-wow-delay="0.6s">
+              <i class="fa fa-th-list fa-2x"></i>
+              <p>By Type</p>
+            </div>
+        </a>
+          </div>
+          <a href="tourism-videos.html">
+          <div class="col bg-atlis" id="image3">
+            <div class="project-p1-cont wow fadeInUp  text-center" data-wow-delay="0.9s">
+              <i class="fa fa-video-camera fa-2x"></i>
+              <p>Videos</p>
+            </div>
+        </a>
+          </div>
+
+     <!--     <a href="tourism-semanasanta.html">
+                <div class="col bg-semana" id="image4">
+                  <div class="project-p1-cont wow fadeInUp  text-center" data-wow-delay="1.2s">
+                    <i class="fa fa-plus fa-2x"></i>
+                    <p>Semana Santa</p>
+                  </div>
+              </a>
+                </div> -->
+          <a href="tourism-contactus.html">
+          <div class="col bg-starship" id="image4">
+            <div class="project-p1-cont wow fadeInUp  text-center" data-wow-delay="1.2s">
+              <i class="fa fa-phone fa-2x"></i>
+              <p>Contact Us</p>
+            </div>
+        </a>
+          </div>
+      </div>
+    </div>
+  </section>
+   <!--====================================================
+                     contact us
+======================================================--> 
+
+    
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12 offset-md-1">
+                    <div class="intro">
+                        <h1 class="text-left">&nbsp;</h1>
+              
+                   <h5><b>PROVINCIAL TOURISM OFFICE</b></h5> 
+         
+                   <h3><br />
+                    
+                   Ms. Marielle R. Ludovico
+                   </h3>
+                   
+                    <h5><b>Contact number:</b>  8256-3000 local 4241/ 4242</h5>
+                    
+                    <h5><b>Email Address:</b> 	tourismoffice@rizalprovincialgov.ph</h5>
+                    
+                    
+                
+                    
+                    
+
+                  
+                    <br />   
+                     
+                    
+            </div>
+            </div>
+            
+    <iframe src="https://maps.google.com/maps?q=rizal%20provincial%20capitol&t=&z=15&ie=UTF8&iwloc=&output=embed" width="100%"height="450px"frameborder="0"></iframe>
+           
+            </div>
+        </div>
+
+
+<br><br>
+<div class="container">
+    
+      <ol class="breadcrumb" style="background-color:rgb(255,255,255);">
+          <li>You are here: &nbsp;&nbsp;</li>
+          <li class="breadcrumb-item"><a href="../index.html"><span>Home</span></a></li>
+          
+          <li class="breadcrumb-item"><a href="tourism-bytype.html" ><span>Tourism</span></a></li>
+          <li class="breadcrumb-item"><a ><span><b>Contact Us</b></span></a></li>
+      </ol>
+  </div>
+   <!---------------------features------------------------>
+<!---------------------features------------------------>
+<div class="features-blue" style="max-width: 100%;">
+    <div class="container">
+        <div class="intro">&nbsp;</div>
+        <div class="row features">
+            <div class="col-md-6 col-lg-4 item"> <a href="careers.html"><i class="fa fa-users icon" data-aos="zoom-out" style="color:rgb(30,255,255);"></i>
+                <h3 data-bs-hover-animate="bounce" class="name">Job Vacancies</h3>
+                <p class="description">View here the latest jobs thats suits for you. Be a part of Rizal Provincial Government Team.</p></a>
+            </div>
+            <div class="col-md-6 col-lg-4 item"> <a href="citizen's charter 2025.pdf" target="_blank"><i class="fa fa-list-alt icon" data-aos="zoom-out" style="color:rgb(30,255,255);"></i>
+                <h3 data-bs-hover-animate="bounce" class="name">Citizens Charter</h3>
+                <p class="description">Read first the Citizens Charter of Rizal Provincial Government.</p></a>
+            </div>
+            <div class="col-md-6 col-lg-4 item"> <a href="disclosure report.html"><i class="fa fa-files-o icon" data-aos="zoom-out" style="color:rgb(30,255,255);"></i>
+                <h3 data-bs-hover-animate="bounce" class="name">Full Disclosure Report</h3>
+                <p class="description">All relevant information about the RPG operations in the financial statements and footnotes. In compliance with DILG Memorandum Circular No. 2012-141</p></a>
+            </div>
+            <div class="col-md-6 col-lg-4 item"> <a href="tourism.html"><i class="fa fa-map-marker icon" data-aos="zoom-out" style="color:rgb(30,255,255);"></i>
+                <h3 data-bs-hover-animate="bounce" class="name">Tourism</h3>
+                <p class="description">Rizal&apos;s must visit destinations, culture-rich municipalities, artistic museums and amazing nature wonders themed &apos;Pasyal sa Rizal&apos;</p></a>
+            </div>
+            <div class="col-md-6 col-lg-4 item"> <a href="yestogreen.html"><i class="fa fa-star icon" data-aos="zoom-out" style="color:rgb(30,255,255);"></i>
+                <h3 data-bs-hover-animate="bounce" class="name">Programs</h3>
+                <p class="description">See here the latest programs of the Governor.</p> </a>
+            </div>
+            <div class="col-md-6 col-lg-4 item"> <a href="videos.html"><i class="fa fa-video-camera icon" data-aos="zoom-out" style="color:rgb(30,255,255);"></i>
+                <h3 data-bs-hover-animate="bounce" class="name">Videos</h3>
+                <p class="description">Watch the latest happenings in Rizal.</p></a>
+            </div>
+        </div>
+    </div>
+</div>
+<!-----------FOOTER---------->
+    <!-----------FOOTER---------->
+    <div class="footer-clean" style="background-color:rgb(255,255,255);">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-sm-4 col-md-3 item">
+                    <h3>Programs</h3>
+                    <ul>
+                        <li><a href="yestogreen.html">Environment</a></li>
+                        <li><a href="iskolarnigob.html">Education</a></li>
+                        <li><a href="health.html">Health</a></li>
+                        <li><a href="tourism.html">Tourism</a></li>
+                        <li><a href="agriculture.html">Investments</a></li>
+                   
+                    </ul>
+                </div>
+                <div class="col-sm-4 col-md-3 item">
+                        <h3>About</h3>
+                        <ul>
+                                <li><a href="mission and vision.html">Mission and Vision</a></li>
+                                <li><a href="citizen's charter 2025.pdf">Citizen Charter</a></li>
+                                <li><a href="otherlinks.html">Other Government Agencies</a></li>
+                            <li><a data-toggle="modal" data-target="#exampleModalCenter">Disclaimer</a></li>
+                            
+                        </ul>
+                      
+                            
+                    </div>
+        
+                    <div class="col-sm-4 col-md-3 item">
+                            <h3>Government Links</h3>
+                            <ul>
+                                <li><a href="http://www.gov.ph" target="_blank">Official Gazette</a></li>
+                                <li><a href="http://www.president.gov.ph" target="_blank">Office of the President</a></li>
+                                <li> <a href="http://www.ovp.gov.ph" target="_blank">Office of the Vice President</a></li>
+                                <li><a href="http://www.senate.gov.ph" target="_blank">Senate of the Philippines</a></li>
+                                <li><a href="http://www.congress.gov.ph" target="_blank">House of Representatives</a></li>
+                                <li><a href="https://sc.judiciary.gov.ph/" target="_blank">Supreme Court</a></li>
+                                <li><a href="https://ca2.judiciary.gov.ph/caws-war/" target="_blank">Court of Appeals</a></li>
+                                <li><a href="https://sb.judiciary.gov.ph/" target="_blank">Sandigan Bayan</a></li>
+                                
+                            </ul>
+                          
+                                
+                        </div>
+                    
+                    <div class="col-sm-4 col-md-3 item">
+                        <h3>Contact Us</h3>
+                        <ul id="contact">
+                            <li>
+                                <h6>
+                                    Rizal Provincial Capitol
+                                </h6>
+                                <p>
+                                        Circumferencial Road 
+                                        cor. P. Oliveros St.,Ynares Center Complex, Antipolo City, 1870.
+                                </p>
+                            </li>               
+                            <li>
+                                    <h6>
+                                                Telephone
+                                    </h6>
+                                    <p>
+                                            (8) 256-3000
+                                    </p>
+                                    
+                               
+        
+                                <div class="col-lg-12 item social"><a href="https://facebook.com/rizalprovincialgov" data-toggle="tooltip" title="Like us on Facebook!"target="_blank"><i class="icon ion-social-facebook"></i></a><a href="https://twitter.com/RizalGov" data-toggle="tooltip" title="Follow us on Twitter!" target="_blank"><i class="icon ion-social-twitter"></i></a><a href="mailto:provinceofrizal@yahoo.com" data-toggle="tooltip" title="Email Us" target="_blank"><i class="icon ion-email"></i></a>
+                                    <p class="copyright"><b>Rizal Provincial Government</b> &copy;
+                                     <span id="copyright-year">
+                                        <script>document.getElementById('copyright-year').appendChild(document.createTextNode(new Date().getFullYear()))</script>
+                                    </span>
+                                      
+                                    </p>
+                                    <p class="copyright">Manage by: <b>MISO | PIO</b> </p>
+                    
+                                    <br><br>
+                                    <p style="width:40%; margin: auto;  pointer-events: none; visibility: hidden;" id="counter">   <!-- Start of WebFreeCounter Code -->
+                                        <!---->
+                                        <!-- End of WebFreeCounter Code   <a href="http://www.webfreecounter.com/" target="_blank"><img src="http://www.webfreecounter.com/hit.php?id=yeevqpp&nd=7&style=5" border="0" alt="free counter"></a>--> </p>
+                    
+                                </div> </li>
+        
+                               
+                        </ul>
+                    </div>
+            </div>
+        </div>
+    </div>
+    <style>
+        modal .b{
+            font-size: 2rem;
+            
+        }
+        modal p{
+            text-indent: 20px;
+            text-align: justify;
+            font-size: 1.5rem;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        
+    </style>
+    <!-- Modal -->
+    <div class="modal fade" id="exampleModalCenter" tabindex="-1" role="dialog" aria-labelledby="exampleModalCenterTitle" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered" role="document">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title text-center" style=" font-size: 3rem; color: #183077;" id="exampleModalCenterTitle">DISCLAIMER</h3>
+                <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+                <span aria-hidden="true">&times;</span>
+                </button>
+            </div>
+            <div class="modal-body">
+                    <p >
+                            <b class="b">T</b>he Provincial Government of Rizal shall not be responsible for any errors or omissions contained in this site. It reserves the right to make changes without notice. Accordingly, all information is provided "as is”. It provides no warranty, either express or implied, as to the accuracy, reliability, or completeness of furnished data. If you find any errors or omissions, we encourage you to report them to the webmaster.
+                            </p><br>
+                            <p>
+                            <b class="b">T</b>he Provincial Government of Rizal makes no warranty, either express or implied, nor assume any liability or responsibility for the accuracy, completeness or usefulness of any information provided, nor that its use would not infringe copyrighted or privately owned rights. The Provincial Government of Rizal is not liable for the contents of any site linked to ours.
+                            </p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn- secondary" style="background: #e3e8e8; color: #000;" data-dismiss="modal">Close</button>
+                
+            </div>
+            </div>
+        </div>
+    </div>
+    <!--end modal-->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="../js/jquery.min.js" type="text/javascript"></script>
+    <!---->
+    <script src="../js/lightbox-plus-jquery.min.js" type="text/javascript"></script>
+    <script src="../js/instafeed.min.js" type="text/javascript"></script>
+    <script src="../js/custom.js" type="text/javascript"></script>
+    <!--others-->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.1.0/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.1.1/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/3.3.1/js/swiper.jquery.min.js"></script>
+    <script src="../assets/js/script.min.js"></script>
+  
+  <!--Global JavaScript -->
+  <script src="js/wow/wow.min.js"></script>
+  <script src="js/custom.js"></script> 
+  
+  <script type="text/javascript">
+  $(document).ready(function(){
+  $('[data-toggle="tooltip"]').tooltip();   
+  });
+  </script>
+</body>
+
+</html>

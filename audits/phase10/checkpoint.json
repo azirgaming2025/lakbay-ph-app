@@ -1,0 +1,102 @@
+{
+  "phase": 10,
+  "checked": "2026-11-06T16:08:55.951Z",
+  "reviewed": 2,
+  "improved": 1,
+  "newlyReady": 1,
+  "totalReady": 223,
+  "pending": 47,
+  "sitemapURLs": 315,
+  "categories": {
+    "homepage": 1,
+    "directory": 2,
+    "utility": 2,
+    "destination": 223,
+    "province-or-area-guide": 87
+  },
+  "tests": {
+    "passed": 55,
+    "failed": 0
+  },
+  "brokenInternalLinksOrAssets": 0,
+  "production": "Not deployed",
+  "rows": [
+    {
+      "id": "hinagdanan-cave",
+      "name": "Hinagdanan Cave",
+      "province": "Bohol",
+      "priorRank": 161,
+      "priorityScore": 10,
+      "issues": [],
+      "url": "https://lakbay.online/destinations/hinagdanan-cave/",
+      "status": "ready",
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current swimming permission, entry conditions, fees and hours were not verified."
+      ],
+      "sources": [
+        {
+          "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+          "title": "Bohol Island UNESCO Global Geopark — Hinagdanan Cave",
+          "publisher": "Bohol Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "Hinagdanan Cave is in Dauis.",
+            "The geosite description identifies natural lighting, stalactites, stalagmites and an underground lagoon."
+          ]
+        }
+      ],
+      "photoChanged": true,
+      "blockingIssues": []
+    },
+    {
+      "id": "balbalasang",
+      "name": "Balbalasang Eco-Village",
+      "province": "Kalinga",
+      "priorRank": 29,
+      "priorityScore": 25,
+      "issues": [
+        "Phase 3 core verification incomplete; editorial approval withheld",
+        "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "url": "https://lakbay.online/destinations/balbalasang/",
+      "status": "editorial-review",
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "verificationGaps": [
+        "Current road access, public-transfer services, community-guide availability and booking procedure were not verified.",
+        "Park permits, excursion charges, opening arrangements and trail conditions require local confirmation.",
+        "No flower-blooming calendar, wildlife-sighting promise or best visiting month is asserted.",
+        "Existing image is regional park context only, not a verified depiction of Balbalasang Eco-Village."
+      ],
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/balbalan-eco-village-named-best-tourism-community-in-cordillera/",
+          "title": "Balbalan Eco-Village named best tourism community in Cordillera",
+          "publisher": "Philippine Information Agency, reporting Balbalan LGU and DOT-CAR",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary government report read; published 2025-10-10",
+          "verifiedClaims": [
+            "Balbalasang Eco-Village is in Balbalan, Kalinga, within Balbalasang-Balbalan National Park.",
+            "The community was recognized in the 2025 Cordillera tourism-village awards.",
+            "The report identifies an Anglican church, Saltan River and community-based cultural experiences."
+          ]
+        }
+      ],
+      "photoChanged": false,
+      "blockingIssues": [
+        "The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed."
+      ]
+    }
+  ]
+}

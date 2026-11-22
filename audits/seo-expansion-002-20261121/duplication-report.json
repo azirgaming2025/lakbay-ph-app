@@ -1,0 +1,131 @@
+{
+  "checkedAt": "2026-11-21T14:44:42.560Z",
+  "totalArticles": 76,
+  "newArticles": 5,
+  "exactDuplicateParagraphs": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "nearestPairs": [
+    {
+      "page": "camiguin-inland-waterfalls-forest-landscape-guide",
+      "other": "aguinaldo-shrine-kawit-independence-house-museum-guide",
+      "sharedSevenWordSequences": 5,
+      "jaccard": 0.0009934432743890324
+    },
+    {
+      "page": "aguinaldo-shrine-kawit-independence-house-museum-guide",
+      "other": "camiguin-inland-waterfalls-forest-landscape-guide",
+      "sharedSevenWordSequences": 5,
+      "jaccard": 0.0009934432743890324
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "siargao-non-surfers-lagoons-tides-guide",
+      "sharedSevenWordSequences": 4,
+      "jaccard": 0.0007925500297206261
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "palawan-el-nido-coron-puerto-princesa-comparison",
+      "sharedSevenWordSequences": 3,
+      "jaccard": 0.0005977286312014345
+    },
+    {
+      "page": "aguinaldo-shrine-kawit-independence-house-museum-guide",
+      "other": "callao-cave-archaeology-homo-luzonensis-guide",
+      "sharedSevenWordSequences": 2,
+      "jaccard": 0.000397456279809221
+    },
+    {
+      "page": "camiguin-inland-waterfalls-forest-landscape-guide",
+      "other": "sagada-without-caving-town-landscape-guide",
+      "sharedSevenWordSequences": 2,
+      "jaccard": 0.00039690414764834294
+    },
+    {
+      "page": "camiguin-inland-waterfalls-forest-landscape-guide",
+      "other": "moalboal-sardine-run-snorkelling-diving-guide",
+      "sharedSevenWordSequences": 2,
+      "jaccard": 0.0003965107057890563
+    },
+    {
+      "page": "hungduan-rice-terraces-water-forest-living-heritage",
+      "other": "philippines-world-heritage-cultural-trip-planning",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019940179461615153
+    },
+    {
+      "page": "iloilo-food-heritage-batchoy-molo-kbl-guide",
+      "other": "batanes-ivatan-houses-landscape-travel-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019940179461615153
+    },
+    {
+      "page": "hungduan-rice-terraces-water-forest-living-heritage",
+      "other": "sagada-without-caving-town-landscape-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019868865487780648
+    },
+    {
+      "page": "aguinaldo-shrine-kawit-independence-house-museum-guide",
+      "other": "rizal-calamba-house-museum-history-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019837333862328903
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "fort-santiago-rizal-history",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "loboc-river-cruise-planning",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "bakhawan-ecopark-mangrove-walk",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "paoay-church-earthquake-baroque",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "miagao-church-facade-carvings",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "cagsawa-ruins-beyond-bell-tower",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "manila-spoliarium-hall-guide",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "capul-lighthouse-san-bernardino-strait",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "puerto-princesa-underground-river-karst-visitor-guide",
+      "other": "tubbataha-liveaboard-permit-planning",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    }
+  ],
+  "scope": "Exact normalized paragraphs of 12+ words plus seven-word sequence similarity against every existing article. Shared navigation, citations and common factual wording do not imply duplicate content. This check cannot guarantee search-engine classification."
+}

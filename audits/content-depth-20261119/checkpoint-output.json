@@ -1,0 +1,147 @@
+{
+  "totalHTML": 533,
+  "editorialPages": 521,
+  "targetedPages": 331,
+  "outOfScopeEditorialPages": 190,
+  "confirmedCategories": [
+    "destination",
+    "article"
+  ],
+  "expandedLocally": 11,
+  "expandedDestinations": 10,
+  "expandedArticles": 1,
+  "remainingBelowTarget": 320,
+  "eligibleDestinationsUnchanged": 281,
+  "existingAccessBlocks": [
+    {
+      "id": "balay-negrense",
+      "name": "Balay Negrense",
+      "issues": [
+        "Phase 6 core verification incomplete; editorial approval withheld",
+        "Core factual review: Current museum reopening/access after reported restoration work requires operator or local-government confirmation.",
+        "Brief introduction: human editorial expansion recommended"
+      ]
+    },
+    {
+      "id": "maria-cristina-falls",
+      "name": "Maria Cristina Falls",
+      "issues": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary.",
+        "Brief introduction: human editorial expansion recommended"
+      ]
+    },
+    {
+      "id": "lake-holon",
+      "name": "Lake Holon",
+      "issues": [
+        "Phase 11 core verification incomplete; editorial approval withheld",
+        "Core factual review: A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block."
+      ]
+    }
+  ],
+  "sitemapURLs": 524,
+  "liveSitemapURLs": 898,
+  "publishedPages": 11,
+  "tests": {
+    "passed": 106,
+    "failed": 0
+  },
+  "localLinks": {
+    "pagesChecked": 533,
+    "uniqueTargets": 1106,
+    "broken": []
+  },
+  "mobileChecksCompleted": 11,
+  "production": "11 existing destination/article pages published and live content verified; newer production content and sitemap preserved",
+  "expanded": [
+    {
+      "route": "/articles/loboc-river-cruise-planning.html",
+      "category": "article",
+      "priorMainWords": 332,
+      "mainWords": 1460,
+      "paragraphWords": 1317,
+      "publishedMainWords": 1520
+    },
+    {
+      "route": "/destinations/bohol/",
+      "category": "destination",
+      "priorMainWords": 840,
+      "mainWords": 1843,
+      "paragraphWords": 1247,
+      "publishedMainWords": 2027
+    },
+    {
+      "route": "/destinations/boracay/",
+      "category": "destination",
+      "priorMainWords": 799,
+      "mainWords": 1821,
+      "paragraphWords": 1284,
+      "publishedMainWords": 1987
+    },
+    {
+      "route": "/destinations/cantabon-cave/",
+      "category": "destination",
+      "priorMainWords": 929,
+      "mainWords": 1833,
+      "paragraphWords": 1195,
+      "publishedMainWords": 2010
+    },
+    {
+      "route": "/destinations/el-nido/",
+      "category": "destination",
+      "priorMainWords": 687,
+      "mainWords": 1724,
+      "paragraphWords": 1226,
+      "publishedMainWords": 1969
+    },
+    {
+      "route": "/destinations/intramuros/",
+      "category": "destination",
+      "priorMainWords": 800,
+      "mainWords": 1814,
+      "paragraphWords": 1225,
+      "publishedMainWords": 1980
+    },
+    {
+      "route": "/destinations/jawili-falls/",
+      "category": "destination",
+      "priorMainWords": 962,
+      "mainWords": 1850,
+      "paragraphWords": 1177,
+      "publishedMainWords": 2029
+    },
+    {
+      "route": "/destinations/kapurpurawan/",
+      "category": "destination",
+      "priorMainWords": 881,
+      "mainWords": 1813,
+      "paragraphWords": 1224,
+      "publishedMainWords": 1988
+    },
+    {
+      "route": "/destinations/pasonanca-natural-park/",
+      "category": "destination",
+      "priorMainWords": 946,
+      "mainWords": 1848,
+      "paragraphWords": 1219,
+      "publishedMainWords": 2027
+    },
+    {
+      "route": "/destinations/tukuran-falls/",
+      "category": "destination",
+      "priorMainWords": 878,
+      "mainWords": 1795,
+      "paragraphWords": 1196,
+      "publishedMainWords": 1969
+    },
+    {
+      "route": "/destinations/vigan/",
+      "category": "destination",
+      "priorMainWords": 670,
+      "mainWords": 1680,
+      "paragraphWords": 1193,
+      "publishedMainWords": 1839
+    }
+  ]
+}

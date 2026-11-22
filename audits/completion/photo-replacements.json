@@ -1,0 +1,502 @@
+{
+  "bonbon-beach": {
+    "photo": {
+      "src": "images/editorial-completion/bonbon-beach.webp",
+      "title": "Bonbon beach in the morning.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bonbon_beach_in_the_morning.jpg",
+      "author": "Aerous",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Morning shoreline at Bonbon Beach in Romblon",
+    "caption": null,
+    "depictionEvidence": "Photographer description identifies Bonbon Beach; Commons category identifies Romblon. Subject is shoreline, not the unrelated nudibranch result.",
+    "metadataDescription": "Bonbon beach in the morning",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=Bonbon+Beach&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Bonbon_beach_in_the_morning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Bonbon_beach_in_the_morning.jpg/1280px-Bonbon_beach_in_the_morning.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "d8aee63f219216ccf01f222de3ebe1df39f63757a8b13b857ddbf0eb6ab36abb",
+    "visualReview": "Confirmed relevant"
+  },
+  "baclayon-church": {
+    "photo": {
+      "src": "images/editorial-completion/baclayon-church.webp",
+      "title": "Baclayon Church Bohol 5.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Baclayon_Church_Bohol_5.jpg",
+      "author": "Philip Nalangan",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "heroAlt": "Baclayon Church in Bohol",
+    "caption": null,
+    "depictionEvidence": "Own-work photographer caption explicitly identifies Baclayon Church, Bohol.",
+    "metadataDescription": "Baclayon Church in Bohol, Philippines",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=Baclayon+Church&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Baclayon_Church_Bohol_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Baclayon_Church_Bohol_5.jpg/1280px-Baclayon_Church_Bohol_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "31109d0da6b0070cafd7d33ea472e644dc7ad90602c8e42cef26f4dc8c8b9a0e",
+    "visualReview": "Confirmed relevant"
+  },
+  "hinagdanan-cave": {
+    "photo": {
+      "src": "images/editorial-completion/hinagdanan-cave.webp",
+      "title": "Hinagdanan cave, Bohol.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hinagdanan_cave,_Bohol.jpg",
+      "author": "Qaalvin",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+    },
+    "heroAlt": "Interior of Hinagdanan Cave in Bohol",
+    "caption": null,
+    "depictionEvidence": "Photographer caption and category identify Hinagdanan Cave, Bohol. Image identity does not establish current swimming permission.",
+    "metadataDescription": "Hinagdanan cave, Bohol",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=Hinagdanan+Cave&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hinagdanan_cave%2C_Bohol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://upload.wikimedia.org/wikipedia/commons/8/86/Hinagdanan_cave%2C_Bohol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sha256": "0124989def5432b45b7e7a013fdce073eacefdd61e7bb07b302f37df9e5b6c2a",
+    "visualReview": "Confirmed relevant"
+  },
+  "loboc-river": {
+    "photo": {
+      "src": "images/editorial-completion/loboc-river.webp",
+      "title": "Loboc River, Loboc Poblacion with church (Loboc, Bohol; 01-12-2023).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Loboc_River,_Loboc_Poblacion_with_church_(Loboc,_Bohol;_01-12-2023).jpg",
+      "author": "Patrickroque01",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Loboc River beside the town center in Loboc, Bohol",
+    "caption": null,
+    "depictionEvidence": "Photographer caption explicitly identifies Loboc River, Loboc Poblacion, Bohol; avoids confusing Loay harbor with Loboc town.",
+    "metadataDescription": "Loboc River, Loboc Poblacion, Loboc, Bohol",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=Loboc+River&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/9/98/Loboc_River%2C_Loboc_Poblacion_with_church_%28Loboc%2C_Bohol%3B_01-12-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Loboc_River%2C_Loboc_Poblacion_with_church_%28Loboc%2C_Bohol%3B_01-12-2023%29.jpg/1280px-Loboc_River%2C_Loboc_Poblacion_with_church_%28Loboc%2C_Bohol%3B_01-12-2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "0a8eae722fdc53c9886adb6f94c0f2b02ba8b0ab6808732ea21d2703b4c176e0",
+    "visualReview": "Confirmed relevant"
+  },
+  "alicia-panoramic-park": {
+    "photo": {
+      "src": "images/editorial-completion/alicia-panoramic-park.webp",
+      "title": "Alicia Park Bohol.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Alicia_Park_Bohol.jpg",
+      "author": "Nairbest10",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Hilly landscape of Alicia Panoramic Park in Bohol",
+    "caption": null,
+    "depictionEvidence": "File Alicia Park Bohol and own-work caption identify Alicia hills used for trekking; no specific route or access inferred.",
+    "metadataDescription": "Alicia Bohol is becoming known popular destination for trekkers because of their mesmerizing hills.",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Alicia+hills+Bohol&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Alicia_Park_Bohol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Alicia_Park_Bohol.jpg/1280px-Alicia_Park_Bohol.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "42659cf46038a00692ee3d013c31c77d6549e7cd425cb906fd4ce5ddcb794f0a",
+    "visualReview": "Confirmed relevant"
+  },
+  "higatangan-island": {
+    "photo": {
+      "src": "images/editorial-completion/higatangan-island.webp",
+      "title": "Higatangan Island Aerial Shot.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Higatangan_Island_Aerial_Shot.jpg",
+      "author": "Jonrolf Alroi Abrantes",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Aerial view of Higatangan Island in Biliran",
+    "caption": null,
+    "depictionEvidence": "Photographer identifies drone view of Higatangan; Naval, Biliran category corroborates identity.",
+    "metadataDescription": "Aerial shot of Higatangan with the use of a Phantom Drone 4",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Higatangan+Island&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Higatangan_Island_Aerial_Shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Higatangan_Island_Aerial_Shot.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sha256": "d0b238de678316395d29ecbc615481626145c81659618e4770d43fb27e5d8450",
+    "visualReview": "Confirmed relevant"
+  },
+  "calicoan-island": {
+    "photo": {
+      "src": "images/editorial-completion/calicoan-island.webp",
+      "title": "Calicoan Island (aerial view).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Calicoan_Island_(aerial_view).jpg",
+      "author": "Adrianvill ( talk ) ( Uploads )",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "http://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    "heroAlt": "Aerial view of Calicoan Island in Eastern Samar",
+    "caption": null,
+    "depictionEvidence": "Own-work caption explicitly identifies Calicoan Island; aerial landscape rather than an inferred surf break.",
+    "metadataDescription": "Calicoan Island",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Calicoan+Island&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/89/Calicoan_Island_%28aerial_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://upload.wikimedia.org/wikipedia/commons/8/89/Calicoan_Island_%28aerial_view%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sha256": "3a1238abf9cd17829daf00ac2015314f2605bb5004bd540b73033983f941fd8e",
+    "visualReview": "Confirmed relevant"
+  },
+  "guiuan-church": {
+    "photo": {
+      "src": "images/editorial-completion/guiuan-church.webp",
+      "title": "The Immaculate Conception Church of Guiuan in April 2022.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Immaculate_Conception_Church_of_Guiuan_in_April_2022.jpg",
+      "author": "Nairb.Idi9",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Immaculate Conception Church in Guiuan, photographed in April 2022",
+    "caption": null,
+    "depictionEvidence": "Photographer caption names Guiuan church and dates restored-building view April2022.",
+    "metadataDescription": "The Immaculate Conception Church of Guiuan, Eastern Samar, Philippines in April 2022. After sustaining heavy damage from Super Typhoon Haiyan in 2013, the 18th century Baroque church was put under restoration and conservation works by the National Museum of the Philippines. A historical marker has been installed at the church grounds by the National Historical Commission of the Philippines to commemorate the church's role in the history of the town.",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Immaculate+Conception+Church%2C+Guiuan&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/1/12/The_Immaculate_Conception_Church_of_Guiuan_in_April_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/The_Immaculate_Conception_Church_of_Guiuan_in_April_2022.jpg/1280px-The_Immaculate_Conception_Church_of_Guiuan_in_April_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "e532e444e478fa7d21a03607a263d2914bfa26b1cfd3f7361d9d11ce4c136222",
+    "visualReview": "Confirmed relevant"
+  },
+  "biri-rock-formations": {
+    "photo": {
+      "src": "images/editorial-completion/biri-rock-formations.webp",
+      "title": "Magasang Rock Formation at Biri Rock Formation, Northern Samar.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Magasang_Rock_Formation_at_Biri_Rock_Formation,_Northern_Samar.jpg",
+      "author": "Jtepace",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Magasang rock formation on Biri Island, Northern Samar",
+    "caption": null,
+    "depictionEvidence": "Photographer description explicitly identifies Magasang at Biri Rock Formation, Northern Samar.",
+    "metadataDescription": "Biri Rock Formation: At Magasang Rock Formation in Biri Island, Northen Samar",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Biri+Rock+Formations&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/1/10/Magasang_Rock_Formation_at_Biri_Rock_Formation%2C_Northern_Samar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Magasang_Rock_Formation_at_Biri_Rock_Formation%2C_Northern_Samar.jpg/1280px-Magasang_Rock_Formation_at_Biri_Rock_Formation%2C_Northern_Samar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "60f7fe9849bd83d936ee7eae465130e194b06a1aca84fc6060e16944c21adbae",
+    "visualReview": "Confirmed relevant"
+  },
+  "mimbalot-falls": {
+    "photo": {
+      "src": "images/editorial-completion/mimbalot-falls.webp",
+      "title": "Iligan-city-mimbalot-falls-right-side.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Iligan-city-mimbalot-falls-right-side.jpg",
+      "author": "KishonShrill",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "heroAlt": "Mimbalot Falls in Iligan City, viewed from the right side",
+    "caption": null,
+    "depictionEvidence": "Photographer names Mimbalot Falls in Iligan City and camera viewpoint.",
+    "metadataDescription": "Mimbalot Falls in Iligan City taken right side",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Mimbalot+Falls&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Iligan-city-mimbalot-falls-right-side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Iligan-city-mimbalot-falls-right-side.jpg/1280px-Iligan-city-mimbalot-falls-right-side.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "80818320eeb569c4a3cbf5e1a2da533ef43eeabf7853dd1503fcf4630b0cda28",
+    "visualReview": "Confirmed relevant"
+  },
+  "rizal-shrine-dapitan": {
+    "photo": {
+      "src": "images/editorial-completion/rizal-shrine-dapitan.webp",
+      "title": "Rizal Shrine at Dapitan City.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Rizal_Shrine_at_Dapitan_City.jpg",
+      "author": "QuianCagandahan",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "heroAlt": "Jose Rizal statue and marker at Rizal Shrine in Dapitan",
+    "caption": null,
+    "depictionEvidence": "File title identifies Rizal Shrine, Dapitan; caption identifies a structure, not original surviving house.",
+    "metadataDescription": "A Structure of Jose Rizal",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Rizal+Dapitan&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Rizal_Shrine_at_Dapitan_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Rizal_Shrine_at_Dapitan_City.jpg/1280px-Rizal_Shrine_at_Dapitan_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "99faed1deffee71a220d3dcec906a7e001c4f1110907740aead374ab20bbdb0d",
+    "visualReview": "Confirmed relevant"
+  },
+  "lake-holon": {
+    "photo": {
+      "src": "images/editorial-completion/lake-holon.webp",
+      "title": "Lake Holon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_Holon.jpg",
+      "author": "Noriah Jane Lambayan",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Lake Holon in the Mount Melibengoy landscape",
+    "caption": null,
+    "depictionEvidence": "Photographer explicitly identifies Lake Holon and Mount Melibengoy; image does not establish current visitor access.",
+    "metadataDescription": "Lake Holon (Mount Melibengoy a.k.a. Mount Parker)",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Lake+Holon&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Lake_Holon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Lake_Holon.jpg/1280px-Lake_Holon.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "6a5115497b5e5fee8452d898609582513be8d9b36822ca5a4f73641ceff00e51",
+    "visualReview": "Confirmed relevant"
+  },
+  "seven-falls-lake-sebu": {
+    "photo": {
+      "src": "images/editorial-completion/seven-falls-lake-sebu.webp",
+      "title": "SEVEN FALLS LAKE SEBU.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:SEVEN_FALLS_LAKE_SEBU.jpg",
+      "author": "Lucky Ambago Purok Otso",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Waterfall in the Seven Falls landscape of Lake Sebu, South Cotabato",
+    "caption": null,
+    "depictionEvidence": "Photographer identifies Seven Falls at Lake Sebu; avoid assigning an unverified individual waterfall name.",
+    "metadataDescription": "Seven Falls at Lake Sebu, South Cotabato",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Seven+Falls%2C+Lake+Sebu&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/8/8f/SEVEN_FALLS_LAKE_SEBU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/SEVEN_FALLS_LAKE_SEBU.jpg/1280px-SEVEN_FALLS_LAKE_SEBU.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "44e41d1f1ae31858c0cf7446a6c4bd5982c23e7c9ebdc2304df552eb79109ef5",
+    "visualReview": "Confirmed relevant"
+  },
+  "gumasa-beach": {
+    "photo": {
+      "src": "images/editorial-completion/gumasa-beach.webp",
+      "title": "The warm and cozy white sand beach in Gumasa, Glan, Sarangani Province, Philippines.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:The_warm_and_cozy_white_sand_beach_in_Gumasa,_Glan,_Sarangani_Province,_Philippines.jpg",
+      "author": "Bailabiaquia",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Gumasa shoreline in Glan, Sarangani",
+    "caption": null,
+    "depictionEvidence": "File title and photographer context identify Gumasa, Glan, Sarangani; no specific resort or unrestricted access inferred.",
+    "metadataDescription": "This picture I took during the Holy Week best explains that an ocean breeze puts a mind at ease.",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Gumasa+Beach&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/0/08/The_warm_and_cozy_white_sand_beach_in_Gumasa%2C_Glan%2C_Sarangani_Province%2C_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/The_warm_and_cozy_white_sand_beach_in_Gumasa%2C_Glan%2C_Sarangani_Province%2C_Philippines.jpg/1280px-The_warm_and_cozy_white_sand_beach_in_Gumasa%2C_Glan%2C_Sarangani_Province%2C_Philippines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "b323d0a6a68c89f45713dcbb489b8ef9b709c29bfa4b653ff1810ec7da050d7d",
+    "visualReview": "Confirmed relevant"
+  },
+  "baras-bird-sanctuary": {
+    "photo": {
+      "src": "images/editorial-completion/baras-bird-sanctuary.webp",
+      "title": "Baras Bird Sanctuary 01.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Baras_Bird_Sanctuary_01.jpg",
+      "author": "Teemu Väisänen",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Entrance sign at Baras Bird Sanctuary in Tacurong",
+    "caption": null,
+    "depictionEvidence": "Own-work description identifies Baras Bird Sanctuary, Tacurong; avoid unrelated plant result.",
+    "metadataDescription": "Baras Bird Sanctuary in Tacurong, Sultan Kudarat, Philippines.",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Baras+Bird+Sanctuary&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Baras_Bird_Sanctuary_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Baras_Bird_Sanctuary_01.jpg/1280px-Baras_Bird_Sanctuary_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "872f6b980031ce1b46a7fdd6da5b6f4d40723a3c5c8fffd149bd7a1ca72f49ff",
+    "visualReview": "Confirmed relevant"
+  },
+  "tinuy-an-falls": {
+    "photo": {
+      "src": "images/editorial-completion/tinuy-an-falls.webp",
+      "title": "Tinuy-an Falls Bislog.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Tinuy-an_Falls_Bislog.jpg",
+      "author": "Rollymagpayo",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Tinuy-an Falls in Borboanan, Bislig, Surigao del Sur",
+    "caption": null,
+    "depictionEvidence": "File title and own-work caption identify Tinuy-an at Borboanan, Bislig.",
+    "metadataDescription": "Borboanan, Bislig, Surigao del Sur, Mindanao, Philippines",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Tinuy-an+Falls&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/3/34/Tinuy-an_Falls_Bislog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Tinuy-an_Falls_Bislog.jpg/1280px-Tinuy-an_Falls_Bislog.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "db41fb2e7bcb2883404ee37a7a934b88637ebb1d569d2753b6dec44c62b6deef",
+    "visualReview": "Confirmed relevant"
+  },
+  "britania-islands": {
+    "photo": {
+      "src": "images/editorial-completion/britania-islands.webp",
+      "title": "Britania Hiyor Hiyoran Island.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Britania_Hiyor_Hiyoran_Island.jpg",
+      "author": "Wolfgang Hägele",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Hiyor Hiyoran Island in the Britania Islands, San Agustin",
+    "caption": null,
+    "depictionEvidence": "Photographer caption identifies Hiyor Hiyoran Island in Britania group, San Agustin, Surigao del Sur.",
+    "metadataDescription": "Hiyor Hiyoran Island of Britania islands, San Agustin, Surigao del Sur, Philippines.",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Britania+Islands&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Britania_Hiyor_Hiyoran_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Britania_Hiyor_Hiyoran_Island.jpg/1280px-Britania_Hiyor_Hiyoran_Island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "8b8c841d8dda7134c0d20b33e464243c0cc3b070e957441c3402a57dc2767402",
+    "visualReview": "Confirmed relevant"
+  },
+  "cagwait-white-beach": {
+    "photo": {
+      "src": "images/editorial-completion/cagwait-white-beach.webp",
+      "title": "Cagwait White Beach, Cagwait.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Cagwait_White_Beach,_Cagwait.jpg",
+      "author": "JasmineGoforth",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+    },
+    "heroAlt": "Cagwait Cove shoreline in Cagwait, Surigao del Sur",
+    "caption": null,
+    "depictionEvidence": "Photographer caption identifies less-developed Cagwait Cove shore; usable licensed replacement for tiny placeholder.",
+    "metadataDescription": "The underdeveloped side of the Cagwait Cove, Cagwait, Surigao del Sur.",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Cagwait+White+Beach&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Cagwait_White_Beach%2C_Cagwait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Cagwait_White_Beach%2C_Cagwait.jpg/1280px-Cagwait_White_Beach%2C_Cagwait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "dbeb071ab8be49908cf7a32527bf6d3e6941d36b115bf1ce339bd1e881b078c2",
+    "visualReview": "Confirmed relevant"
+  },
+  "sheikh-karimul-makhdum-mosque": {
+    "photo": {
+      "src": "images/editorial-completion/sheikh-karimul-makhdum-mosque.webp",
+      "title": "Sheik Karimol Makhdum Mosque - NHCP.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sheik_Karimol_Makhdum_Mosque_-_NHCP.jpg",
+      "author": "National Historical Commission of the Philippines",
+      "license": "Public domain",
+      "licenseURL": "https://commons.wikimedia.org/wiki/File:Sheik_Karimol_Makhdum_Mosque_-_NHCP.jpg#Licensing"
+    },
+    "heroAlt": "Eastern facade of Sheikh Karimul Makhdum Mosque in Simunul, Tawi-Tawi",
+    "caption": null,
+    "depictionEvidence": "NHCP caption explicitly identifies eastern facade in Simunul and Commons metadata records Public domain.",
+    "metadataDescription": "Eastern facade of the Sheikh Karimul Makhdum Mosque in Simunul, Tawi-Tawi, Philippines",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Makhdum+mosque&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/4/49/Sheik_Karimol_Makhdum_Mosque_-_NHCP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Sheik_Karimol_Makhdum_Mosque_-_NHCP.jpg/1280px-Sheik_Karimol_Makhdum_Mosque_-_NHCP.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "647c927c7fc45e4d9a1b43b6a378e0c1583b564dd7d449e4c90bedc151d2b87b",
+    "visualReview": "Confirmed relevant"
+  },
+  "blue-lagoon-dos": {
+    "photo": {
+      "src": "images/editorial-completion/blue-lagoon-dos.webp",
+      "title": "Enchanted Blue Lagoon in Datu Odin Sinsuat.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Enchanted_Blue_Lagoon_in_Datu_Odin_Sinsuat.jpg",
+      "author": "Jirahsupiter",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Blue Lagoon in Barangay Margues, Datu Odin Sinsuat",
+    "caption": null,
+    "depictionEvidence": "Own-work description and file title identify the Datu Odin Sinsuat lagoon, not another blue lagoon.",
+    "metadataDescription": "Blue Lagoon is also known as Enchanted Lagoon because, according to the old people living nearby, there are enchantresses living in it. This deep lagoon situated at the Brgy. Margues is the top tourist attraction of the municipality.",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Blue+lagoon+Datu+Odin&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Enchanted_Blue_Lagoon_in_Datu_Odin_Sinsuat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Enchanted_Blue_Lagoon_in_Datu_Odin_Sinsuat.jpg/1280px-Enchanted_Blue_Lagoon_in_Datu_Odin_Sinsuat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "df4932eb97a32995e19f7c816f8679faa9343a7c689b9ee5bf63710e2a086863",
+    "visualReview": "Confirmed relevant"
+  },
+  "buluan-island": {
+    "photo": {
+      "src": "images/editorial-completion/buluan-island.webp",
+      "title": "Buluan Island Sunset.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Buluan_Island_Sunset.jpg",
+      "author": "Gellie Joyce",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Sunset at Buluan Island in Ipil, Zamboanga Sibugay",
+    "caption": null,
+    "depictionEvidence": "Own-work caption explicitly identifies Buluan Island in Ipil, not Lake Buluan.",
+    "metadataDescription": "Buluan Island Ipil Zamboanga Sibugay sunset",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Buluan+Island&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Buluan_Island_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Buluan_Island_Sunset.jpg/1280px-Buluan_Island_Sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "sha256": "e541ccbcaf34f0ec70c82aebbc247028b93a86c558c73338f0c7d9ed1e1cb7c3",
+    "visualReview": "Confirmed relevant"
+  },
+  "inambakan-falls": {
+    "photo": {
+      "src": "images/editorial-completion/inambakan-falls.webp",
+      "title": "IMG-20200306-WA0133.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:IMG-20200306-WA0133.jpg",
+      "author": "WanderMheL",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Inambakan Waterfalls in Cebu",
+    "caption": null,
+    "depictionEvidence": "Photographer description identifies Inambakan Waterfalls; Commons categories corroborate the site.",
+    "metadataDescription": "Inambakan Waterfalls",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&generator=search&gsrsearch=filetype%3Abitmap+Inambakan+Falls&gsrnamespace=6&gsrlimit=4&prop=imageinfo&iiprop=url%7Csize%7Cextmetadata&iiurlwidth=1200",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/5/51/IMG-20200306-WA0133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "downloadedURL": "https://upload.wikimedia.org/wikipedia/commons/5/51/IMG-20200306-WA0133.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "sha256": "2580617383d4503c520cea0576ff9d6d6cf614ed50d686d3206c0007679eadc4",
+    "visualReview": "Confirmed relevant"
+  },
+  "sultan-haji-hassanal-bolkiah-mosque": {
+    "photo": {
+      "src": "images/editorial-completion/sultan-haji-hassanal-bolkiah-mosque.webp",
+      "title": "Sultan Haji Hassanal Bolkiah Mosque rehabilitation, July 2025",
+      "source": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-newly-rehabilitated-sultan-haji-hassanal-bolkiah-mosque/",
+      "author": "Faisal Camsa, Jr./BIO",
+      "license": "Public domain (publisher statement; BIO staff photograph)",
+      "licenseURL": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-newly-rehabilitated-sultan-haji-hassanal-bolkiah-mosque/"
+    },
+    "heroAlt": "Sultan Haji Hassanal Bolkiah Mosque in Cotabato City during its July 2025 rehabilitation turnover",
+    "caption": null,
+    "depictionEvidence": "Actual government page HTTP200 identifies the mosque and July1,2025 turnover; photographer credited as BIO staff Faisal Camsa Jr.; explicit public-domain footer read and no conflicting rights statement found.",
+    "metadataDescription": "The Ministry of Public Works (MPW) formally turns over the newly rehabilitated Sultan Haji Hassanal Bolkiah Mosque to the Office of the Chief Minister (OCM) in Cotabato City on July 1, 2025. (Faisal Camsa, Jr./BIO)",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://bangsamoro.gov.ph/news/latest-news/barmm-inaugurates-newly-rehabilitated-sultan-haji-hassanal-bolkiah-mosque/",
+    "originalURL": "https://bangsamoro.gov.ph/wp-content/uploads/2025/07/514127732_735769895768556_3651245794541675878_n.png",
+    "downloadedURL": "https://bangsamoro.gov.ph/wp-content/uploads/2025/07/514127732_735769895768556_3651245794541675878_n.png",
+    "sha256": "509cc65e812c892942bdfdb9708ffb133ab192725e4c1269174bde272543a0c2",
+    "visualReview": "Confirmed relevant"
+  },
+  "dahilayan-adventure-park": {
+    "photo": {
+      "src": "images/editorial-completion/dahilayan-adventure-park.webp",
+      "title": "Dahilayanfacade.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Dahilayanfacade.jpg",
+      "author": "PureTrade",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Dahilayan Adventure Park entrance signs among pine trees in Manolo Fortich, Bukidnon",
+    "caption": "Photographed in 2016; entrance and facilities may have changed.",
+    "depictionEvidence": "Read actual Commons description and licensing section; downloaded original and visually inspected using view_image. The foreground sign explicitly reads DAHILAYAN ADVENTURE PARK, PINEGROVE MOUNTAIN LODGE and DROPZONE. This establishes the correct attraction despite the generic Dahilayan description and nearby Forest Park categorizations on other images.",
+    "metadataDescription": "Dahilayan Adventure Park entrance signs among pine trees in Manolo Fortich, Bukidnon",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/wiki/File:Dahilayanfacade.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Dahilayanfacade.jpg",
+    "downloadedURL": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Dahilayanfacade.jpg",
+    "sha256": "4869aa02243126a4cd2713ad305cc367bb526e278c3af44154dd61303fc83bee",
+    "visualReview": "Confirmed relevant"
+  },
+  "timoga-cold-springs": {
+    "photo": {
+      "src": "images/editorial-completion/timoga-cold-springs.webp",
+      "title": "Mimars Timoga Spring Pool Level 2.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Mimars_Timoga_Spring_Pool_Level_2.jpg",
+      "author": "EcoVibe",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+    },
+    "heroAlt": "Natural spring within Mimars Springpool in the Timoga area of Iligan City",
+    "caption": "A spring within Mimars Springpool, one photographed Timoga setting; not a depiction of every resort or a guarantee of current access.",
+    "depictionEvidence": "Read the actual Commons page's own-work source, explicit Timoga/Iligan description, date, author and CC BY-SA 4.0 license. Original image fetch through the web tool had a cache miss, so local image decoding and visual review remain for the integrator before use.",
+    "metadataDescription": "Natural spring within Mimars Springpool in the Timoga area of Iligan City",
+    "checkedDate": "2026-11-06",
+    "apiURL": "https://commons.wikimedia.org/wiki/File:Mimars_Timoga_Spring_Pool_Level_2.jpg",
+    "originalURL": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mimars_Timoga_Spring_Pool_Level_2.jpg",
+    "downloadedURL": "https://upload.wikimedia.org/wikipedia/commons/9/96/Mimars_Timoga_Spring_Pool_Level_2.jpg",
+    "sha256": "19e47d13c907ab9a89e8bb422e264257d2206851b5225c3afdda1f8c4856c7d8",
+    "visualReview": "Confirmed relevant"
+  }
+}

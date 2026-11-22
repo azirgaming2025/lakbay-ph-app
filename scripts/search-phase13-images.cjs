@@ -1,0 +1,10 @@
+const fs=require('node:fs');const dir='audits/phase13',baseline=JSON.parse(fs.readFileSync(dir+'/baseline.json')),out=dir+'/openverse-candidates.json',cache=fs.existsSync(out)?JSON.parse(fs.readFileSync(out)):{};
+const excluded=new Set(['lake-holon','maria-cristina-falls','balay-negrense']);
+const aliases={'governors-rapids':'Governor Rapids Quirino','panublion-museum':'Panublion','pinipisakan-falls-las-navas':'Pinipisakan Las Navas','suhot-cave-spring':'Suhot cave','blue-lagoon-dos':'Blue Lagoon Datu Odin','borobangcaso':'Borobangkaso','balbalasang':'Balbalasang village','napantao-dive-site':'Napantao','sheikh-karimul-makhdum-mosque':'Makhdum mosque'};
+(async()=>{for(const r of baseline.selected.filter(r=>!excluded.has(r.id))){if(cache[r.id]&&!cache[r.id].error)continue;const d=baseline.catalog.find(d=>d.id===r.id),q=aliases[r.id]||d.name;
+ const u=new URL('https://api.openverse.org/v1/images/');for(const [k,v]of Object.entries({q,page_size:'12',license:'by,by-sa,cc0,pdm'}))u.searchParams.set(k,v);
+ try{const response=await fetch(u,{signal:AbortSignal.timeout(25000)});if(!response.ok)throw Error('HTTP '+response.status);const data=await response.json();cache[r.id]={id:r.id,name:d.name,province:d.province,query:q,apiURL:u.href,retrievedAt:new Date().toISOString(),resultCount:data.result_count,pageCount:data.page_count,candidates:(data.results||[]).map(c=>({id:c.id,title:c.title,source:c.foreign_landing_url,imageURL:c.url,creator:c.creator,creatorURL:c.creator_url,license:c.license,licenseVersion:c.license_version,licenseURL:c.license_url,provider:c.provider,indexedOn:c.indexed_on,width:c.width,height:c.height,thumbnail:c.thumbnail,tags:(c.tags||[]).map(t=>t.name),attribution:c.attribution}))};}
+ catch(e){cache[r.id]={id:r.id,query:q,error:e.message,retrievedAt:new Date().toISOString()};}
+ fs.writeFileSync(out,JSON.stringify(cache,null,2));console.log(r.id+': '+(cache[r.id].error||cache[r.id].candidates.length+' candidate(s), original-source verification required'));
+ if(cache[r.id].error==='HTTP 429'){console.log('Stopped on rate limit; unsearched records remain pending.');break;}await new Promise(r=>setTimeout(r,1200));}
+})();

@@ -1,0 +1,13 @@
+.travel-guide>.longform-article{max-width:74ch;margin-inline:auto}
+.longform-article p{line-height:1.85}
+.longform-article h1{max-width:23ch}
+.longform-article h2{scroll-margin-top:2rem;line-height:1.25}
+.longform-article .article-contents{display:block;margin:2rem 0;padding:1.4rem 1.6rem;border:1px solid #d7e2dc;border-radius:16px;background:#edf3ec}
+.longform-article .article-contents h2{font-size:1.05rem;font-weight:700;line-height:1.4;margin:0 0 .8rem}
+.longform-article .article-contents ol{display:grid;grid-template-columns:1fr 1fr;gap:.55rem 1.5rem;margin:0;padding-left:1.35rem}
+.longform-article .article-contents a{line-height:1.5;text-underline-offset:3px}
+.longform-article .article-contents a:focus-visible{outline:3px solid #bf7b34;outline-offset:3px;border-radius:2px}
+.longform-article figure{max-width:100%;margin:2rem 0}
+.longform-article figure img{max-width:100%;height:auto}
+.longform-article figcaption{overflow-wrap:anywhere}
+@media(max-width:600px){.longform-article .article-contents{padding:1rem 1.15rem}.longform-article .article-contents ol{grid-template-columns:1fr;gap:.55rem}.longform-article p{line-height:1.8}}

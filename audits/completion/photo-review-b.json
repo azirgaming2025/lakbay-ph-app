@@ -1,0 +1,117 @@
+{
+  "checkedDate":"2026-11-06",
+  "scope":"Bounded follow-up on nine unresolved photo assignments; research only, no product image or registry edits",
+  "rows":[
+    {
+      "id":"dahilayan-adventure-park",
+      "result":"Verified relevant open-licensed replacement candidate",
+      "candidate":{
+        "title":"Dahilayanfacade.jpg",
+        "author":"PureTrade",
+        "source":"https://commons.wikimedia.org/wiki/File:Dahilayanfacade.jpg",
+        "imageURL":"https://upload.wikimedia.org/wikipedia/commons/7/7a/Dahilayanfacade.jpg",
+        "license":"CC BY-SA 4.0",
+        "licenseURL":"https://creativecommons.org/licenses/by-sa/4.0",
+        "width":960,
+        "height":720,
+        "dateTaken":"2016-12-16",
+        "alt":"Dahilayan Adventure Park entrance signs among pine trees in Manolo Fortich, Bukidnon",
+        "caption":"Photographed in 2016; entrance and facilities may have changed.",
+        "changes":"Original source photo; responsive display cropping if used."
+      },
+      "verificationMethod":"Read actual Commons description and licensing section; downloaded original and visually inspected using view_image. The foreground sign explicitly reads DAHILAYAN ADVENTURE PARK, PINEGROVE MOUNTAIN LODGE and DROPZONE. This establishes the correct attraction despite the generic Dahilayan description and nearby Forest Park categorizations on other images.",
+      "localReference":"C:/Users/natha/AppData/Local/Temp/lakbay-photo-research-b/dahilayan-facade.jpg",
+      "rejectedAlternatives":["Milionia Fulgida.jpg is a moth, not a useful destination hero.","Zorbing at Dahilayan Forest Park Resort depicts a separately named operator and is not substituted."]
+    },
+    {
+      "id":"timoga-cold-springs",
+      "result":"Verified relevant open-licensed replacement candidate",
+      "candidate":{
+        "title":"Mimars Timoga Spring Pool Level 2.jpg",
+        "author":"EcoVibe",
+        "source":"https://commons.wikimedia.org/wiki/File:Mimars_Timoga_Spring_Pool_Level_2.jpg",
+        "imageURL":"https://upload.wikimedia.org/wikipedia/commons/9/96/Mimars_Timoga_Spring_Pool_Level_2.jpg",
+        "license":"CC BY-SA 4.0",
+        "licenseURL":"https://creativecommons.org/licenses/by-sa/4.0",
+        "width":3072,
+        "height":3840,
+        "dateTaken":"2026-04-17",
+        "alt":"Natural spring within Mimars Springpool in the Timoga area of Iligan City",
+        "caption":"A spring within Mimars Springpool, one photographed Timoga setting; not a depiction of every resort or a guarantee of current access.",
+        "changes":"Source photo; responsive display cropping if used."
+      },
+      "verificationMethod":"Read the actual Commons page's own-work source, explicit Timoga/Iligan description, date, author and CC BY-SA 4.0 license. Original image fetch through the web tool had a cache miss, so local image decoding and visual review remain for the integrator before use.",
+      "depictionLimit":"Caption must identify Mimars; do not label the image as every Timoga resort or assert a current operating policy."
+    },
+    {
+      "id":"tarangban-falls",
+      "result":"No verified replacement found in this bounded follow-up",
+      "attempts":[{"source":"audits/completion/photo-candidates.json","finding":"Parent Commons query returned no candidates."},{"url":"https://www.flickr.com/photos/tags/tarangban","finding":"Search revealed Tarangban Falls photographs by Dennis Facun, Francis Serva and others, but no fully read exact photo page with an open license was established. Tag pages also contain unrelated Hinilawod/Tarangban theatrical images."}],
+      "blocker":"Need a usable exact-destination photograph with documented reuse permission; unrelated Tarangban story images are unsuitable."
+    },
+    {
+      "id":"laswitan-lagoon",
+      "result":"Exact-location photographs found but reuse permission not established",
+      "attempts":[{"url":"https://www.flickr.com/photos/frozenblizzard/43589133690/","finding":"Actual author page read. Mert Docdor identifies Laswitan Lagoon in Cortes, but page explicitly says All rights reserved."},{"url":"https://www.flickr.com/photos/131490746@N05/16037770424/","finding":"Actual author page read. Cathe' Duero identifies Laswitan Ocean Falls, Cortes, but page explicitly says All rights reserved."}],
+      "blocker":"Do not reuse these photographs without permission; correct identity does not establish an open license."
+    },
+    {
+      "id":"divinubo-island",
+      "result":"No verified open-licensed destination photograph found",
+      "attempts":[{"source":"audits/completion/photo-candidates.json","finding":"Parent Commons query returned no candidates."},{"url":"https://easternsamar.gov.ph/divinubo-island/","finding":"Provincial article credits an external Lakas.com.ph photographer; government publication alone does not transfer photo rights."},{"url":"https://www.raket.ph/sachikimchi/products/printable-sunset-art-isla-fuego","finding":"Search lead identifies a Divinubo sunset but explicitly limits purchase to personal enjoyment and prohibits commercial reuse; not adopted."}],
+      "blocker":"Need permission or a verified open-licensed photograph of the actual island; nearby generic sunsets and instructional community-map images are not substitutes."
+    },
+    {
+      "id":"lang-dulay-weaving-center",
+      "result":"No verified center-specific open-licensed photograph found",
+      "attempts":[{"source":"audits/completion/photo-candidates.json","finding":"Parent Commons query returned no center candidates."},{"url":"https://www.flickr.com/photos/tags/nalak/","finding":"Search lead lists a center photograph by Lester Lope, but exact photo rights could not be read; other images on this tag use restrictive NC-ND licenses."},{"url":"https://commons.wikimedia.org/wiki/File:T%27nalak_cloth_of_the_T%27boli_people_from_Lake_Sebu.jpg","finding":"Search identifies an openly licensed cloth photograph, but it does not establish the weaving-center building or current visitor setting; not substituted as a center image."}],
+      "blocker":"Need a photograph that actually depicts the center or a directly documented center activity, with appropriate reuse permission."
+    },
+    {
+      "id":"malagos-chocolate-museum",
+      "result":"Potential author-rights lead only; not cleared for use",
+      "attempts":[{"source":"audits/completion/photo-candidates.json","finding":"Parent Commons query returned no candidates."},{"url":"https://www.flickr.com/photos/101561334%40N08/49482708078/","finding":"Search identifies Gary Todd's History of Chocolate, 1865, The Broma Process photograph at Malagos Chocolate Museum and labels it Public domain. Exact page retrieval repeatedly had a cache miss. It appears to depict museum display content; underlying display rights and the actual image were not examined."}],
+      "blocker":"Do not use an unexamined museum-panel photograph solely from a search license label. Seek an exterior/interior contextual photograph with fully read author metadata or operator permission."
+    },
+    {
+      "id":"pinipisakan-falls-las-navas",
+      "result":"No identity-safe open-licensed photograph found",
+      "attempts":[{"source":"audits/completion/photo-candidates.json","finding":"Parent Commons query returned no candidate."},{"query":"Pinipisakan Creative Commons","finding":"Found geodata and irrigation papers, not a usable destination photograph. There is a separate Pinipisakan waterfall associated with San Jorge, Samar; its photographs must not be relabelled Las Navas."}],
+      "blocker":"Need both Las Navas waterfall identity evidence and reusable rights on an actual photograph."
+    },
+    {
+      "id":"napantao-dive-site",
+      "result":"Existing public image collection does not establish reuse rights",
+      "attempts":[{"source":"audits/completion/photo-candidates.json","finding":"Parent Commons query returned no candidate."},{"url":"https://coralnet.ucsd.edu/source/1768/","finding":"Actual collection page read: Visibility Public, affiliated with Coral Cay Conservation, three images. No open photo license appears. Its description says Padre Burgos, whereas the provincial destination listing places Barangay Napantao under San Francisco; that collection description is not used to override the destination municipality."}],
+      "blocker":"Public collection visibility is not photo-reuse permission. Need an explicit image license and confirmed site identity."
+    }
+  ],
+  "additionalResearch":[
+    {
+      "id":"timoga-cold-springs",
+      "recovery":"Previously blocked source access resolved for geographic and spring/resort identity; current operations remain unverified.",
+      "sources":[
+        {
+          "url":"https://docs.congress.hrep.online/legisdocs/basic_20/HB02936.pdf",
+          "title":"House Bill 2936, Twentieth Congress — proposed Timoga Ecotourism Site",
+          "publisher":"House of Representatives of the Philippines",
+          "checkedDate":"2026-11-06",
+          "verificationMethod":"Downloaded the original four-page PDF after web extraction returned no text. It is scanned: pypdf also yielded blank pages. Rendered page 1 using bundled Poppler and visually read the explanatory note and August 4, 2025 receipt stamp. Used geographic and spring-resort facts only; no claim of enactment or current operator availability.",
+          "verifiedClaims":["The explanatory note identifies Sitio Timoga in Barangay Buru-un, Iligan City.","It describes natural cold springs and several natural spring resorts in the area.","It proposes an ecotourism-site framework and raises environmental-management concerns; it is not evidence that the proposed designation became law."]
+        }
+      ],
+      "overview":"Timoga refers to a spring-resort area in Barangay Buru-un, Iligan City, rather than one attraction with a universal admission policy. A 2025 House bill's explanatory note identifies its natural cold springs and several resorts while raising the need for coordinated environmental management. Use that distinction when choosing a visit: confirm the particular pool or resort, its access rules and its facilities with the operator. The legislative proposal supplies location and context, but does not establish current opening hours, water-quality results or completion of a tourism-development plan.",
+      "location":"Sitio Timoga, Barangay Buru-un, Iligan City",
+      "municipality":"Iligan City",
+      "transport":null,
+      "activities":["Choosing a currently operating spring-pool facility after confirming its visitor rules","Observing the area's spring landscape from authorized visitor spaces"],
+      "tips":["Ask which resort or pool your transfer and ticket serve; Timoga is an area name.","Confirm current water conditions, supervision and pool rules directly with the chosen operator."],
+      "season":null,
+      "fees":null,
+      "hours":null,
+      "verificationGaps":["Current resort hours, charges, local transfers, pool supervision and water quality were not verified.","The proposed tourism designation and development framework are not represented as enacted law or completed works."],
+      "blockingIssues":[],
+      "localEvidence":["C:/Users/natha/AppData/Local/Temp/lakbay-photo-research-b/timoga-bill.pdf","C:/Users/natha/AppData/Local/Temp/lakbay-photo-research-b/timoga-bill-page1.png"]
+    }
+  ]
+}

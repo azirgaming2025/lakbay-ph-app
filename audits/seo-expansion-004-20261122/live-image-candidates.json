@@ -1,0 +1,29 @@
+[
+  {
+    "id": "sampaloc-lake",
+    "file": "audits/seo-expansion-004-20261122/live-sampaloc-lake.jpg",
+    "route": "/images/sampaloc-lake.jpg",
+    "localSHA256": "48a693ff567205cb78a7127d20a1015240c85a15a1b29da820b4a86fb269b70b",
+    "liveSHA256": "13c303ea82d6d8a0c5c020418c42cad164a7262242f1580eafc04647b0894107",
+    "identical": false,
+    "bytes": 108042
+  },
+  {
+    "id": "baclayon-church",
+    "file": "audits/seo-expansion-004-20261122/live-baclayon-church.webp",
+    "route": "/images/editorial-completion/baclayon-church.webp",
+    "localSHA256": "31109d0da6b0070cafd7d33ea472e644dc7ad90602c8e42cef26f4dc8c8b9a0e",
+    "liveSHA256": "31109d0da6b0070cafd7d33ea472e644dc7ad90602c8e42cef26f4dc8c8b9a0e",
+    "identical": true,
+    "bytes": 239208
+  },
+  {
+    "id": "museo-de-baler",
+    "file": "audits/seo-expansion-004-20261122/live-museo-de-baler.jpg",
+    "route": "/images/museo-de-baler.jpg",
+    "localSHA256": "fed32ef3a743e8dd7b8648bd85222dfd34f3e9dfc124735e79d8352093edb9c5",
+    "liveSHA256": "3f01ba6aa93d9fe4d38632dfe2c4edf7479c311012257a58b0d90a62adbf3182",
+    "identical": false,
+    "bytes": 168281
+  }
+]

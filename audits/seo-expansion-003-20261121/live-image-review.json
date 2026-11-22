@@ -1,0 +1,35 @@
+{
+  "checkedDate": "2026-11-22",
+  "records": [
+    {
+      "id": "basilica-santo-nino-cebu",
+      "route": "/images/basilica-santo-nino-cebu.jpg",
+      "checkedDate": "2026-11-22",
+      "localSHA256": "99a392449df8f8d37ecd5f0080d05eaa3f43f227e746a7702ef6b8acd82ec54a",
+      "liveSHA256": "1ec512bcd8f1d99338b882d1eed3ac4ead5564f08828b993ba4775fb51890fb0",
+      "width": 960,
+      "height": 720,
+      "meanAbsoluteChannelDifference": 1.5929258294753086,
+      "creator": "LMP 2001",
+      "source": "https://commons.wikimedia.org/wiki/File:Basilica_del_Santo_Ni%C3%B1o_2024-07-05.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "visualReview": "Both displayed local files inspected: the live JPEG depicts the same exact source photograph and subject as the reviewed catalogue image. Encoded bytes differ; no claim is made about who re-encoded it or why. Existing live image bytes will be preserved."
+    },
+    {
+      "id": "mount-samat-shrine",
+      "route": "/images/mount-samat-shrine.jpg",
+      "checkedDate": "2026-11-22",
+      "localSHA256": "4b0b484a48decfcfa65c09894b00e8897845458136ed5efcd3dd2a9eecc8d33b",
+      "liveSHA256": "29e9dce771fe6ea293b64c70e0c3b9036f6a219579f4f2b07bcad4de2c979261",
+      "width": 960,
+      "height": 720,
+      "meanAbsoluteChannelDifference": 1.442259837962963,
+      "creator": "Maningsambale",
+      "source": "https://commons.wikimedia.org/wiki/File:Colonnade_Mount_Samat_National_Shrine.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "visualReview": "Both displayed local files inspected: the live JPEG depicts the same exact source photograph and subject as the reviewed catalogue image. Encoded bytes differ; no claim is made about who re-encoded it or why. Existing live image bytes will be preserved."
+    }
+  ]
+}

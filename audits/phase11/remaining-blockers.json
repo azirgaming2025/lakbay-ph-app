@@ -1,0 +1,1836 @@
+{
+  "count": 46,
+  "rows": [
+    {
+      "id": "governors-rapids",
+      "name": "Governor’s Rapids",
+      "url": "https://lakbay.online/destinations/governors-rapids/",
+      "province": "Quirino",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://r2invest.rdc2.gov.ph/?page_id=120",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+        },
+        {
+          "query": "\"Governors Rapids\" \"Creative Commons\"",
+          "method": "Bounded web search",
+          "result": "No correct exact-destination image with a fully read open-reuse grant was established. The assigned regional investment page provides no explicit photo-reuse grant."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current package prices, visitor hours and exact operating activities were not verified.",
+        "Existing photo reuse permission remains a separate review item."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "cresta-de-gallo",
+      "name": "Cresta de Gallo",
+      "url": "https://lakbay.online/destinations/cresta-de-gallo/",
+      "province": "Romblon",
+      "priorBlockers": [
+        "Phase 7 core verification incomplete; editorial approval withheld",
+        "Core factual review: A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal.",
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Phase 7 core verification incomplete; editorial approval withheld",
+        "Core factual review: A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal.",
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": false,
+      "indexingHold": {
+        "reason": "A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal.",
+        "checkedDate": "2026-11-06",
+        "policy": "Required factual or depiction verification remains unresolved; do not invite indexing until resolved."
+      },
+      "changes": [
+        {
+          "id": "cresta-de-gallo",
+          "kind": "explicit-core-indexing-hold",
+          "reason": "A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal."
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+        },
+        {
+          "url": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+          "method": "Read actual public author page through HTTP200",
+          "result": "J. P. Leo Castillo identifies the southern rocky part of the island and second sandbar; license is All rights reserved."
+        },
+        {
+          "url": "https://romblonnews.net/2024/05/dpwh-project-to-boost-tourist-arrivals-in-cresta-de-gallo-island/",
+          "method": "Direct article read attempted",
+          "result": "HTTP200 anti-bot interstitial, not a readable article body. Not counted as verified current visitor guidance."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "The assigned exact-island photograph reserves all rights.",
+        "A current visitor route or sufficiently useful verified visitor description remains unresolved; a development proposal alone does not establish operation."
+      ],
+      "verificationGaps": [
+        "Current boat access, visitor permission, fees and operating facilities remain unverified.",
+        "Existing photograph reuse permission requires review."
+      ],
+      "sourceStatus": "source-checked-partial",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "lamanok-point",
+      "name": "Lamanok Point",
+      "url": "https://lakbay.online/destinations/lamanok-point/",
+      "province": "Bohol",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+        },
+        {
+          "query": "\"Lamanok Island\" Wikimedia Commons photo",
+          "method": "Bounded web search",
+          "result": "Found National Museum-attributed press photographs and commercial stock leads, but no exact photograph with a fully verified open-reuse license. Government attribution in a newspaper is not a reuse grant."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Image-specific open reuse permission or an authentic licensed replacement remains unverified."
+      ],
+      "verificationGaps": [
+        "Current boat or walking approach, permissions, fees and visitor hours were not verified."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "danjugan-island",
+      "name": "Danjugan Island",
+      "url": "https://lakbay.online/destinations/danjugan-island/",
+      "province": "Negros Occidental",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://danjuganisland.ph/about-us/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+        },
+        {
+          "url": "https://www.flickr.com/photos/pacificklaus/sets/72177720324025041",
+          "method": "Read public photographer album HTTP200 and follow an actual file link",
+          "result": "Danjugan2025/2026 album is real. Its sample file54326960204 is a sea-cucumber image with CC BY-NC2.0, outside the existing open-photo gate; album visibility does not grant a different license."
+        },
+        {
+          "url": "https://www.flickr.com/photos/pacificklaus/54326960204/",
+          "method": "Actual file HTML license links read",
+          "result": "Creative Commons Attribution-NonCommercial2.0; not adopted as a destination hero or license-cleared image."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "No exact-destination landscape image satisfying the current open-license gate was verified; no operator photo permission obtained."
+      ],
+      "verificationGaps": [
+        "Reconfirm current boat times, weather cancellations, program availability and individual activity suitability.",
+        "Existing photograph reuse permission requires separate review."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "balay-negrense",
+      "name": "Balay Negrense",
+      "url": "https://lakbay.online/destinations/balay-negrense/",
+      "province": "Negros Occidental",
+      "priorBlockers": [
+        "Phase 6 core verification incomplete; editorial approval withheld",
+        "Core factual review: Current museum reopening/access after reported restoration work requires operator or local-government confirmation.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Phase 6 core verification incomplete; editorial approval withheld",
+        "Core factual review: Current museum reopening/access after reported restoration work requires operator or local-government confirmation.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": false,
+      "indexingHold": {
+        "reason": "Current museum reopening/access after reported restoration work requires operator or local-government confirmation.",
+        "checkedDate": "2026-11-06",
+        "policy": "Required factual or depiction verification remains unresolved; do not invite indexing until resolved."
+      },
+      "changes": [
+        {
+          "id": "balay-negrense",
+          "kind": "explicit-core-indexing-hold",
+          "reason": "Current museum reopening/access after reported restoration work requires operator or local-government confirmation."
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://www.negros-occ.gov.ph/news/ncfi-turns-over-balay-negrense-museum-to-pgno/",
+          "method": "Read current accessible government article body",
+          "result": "The provincial article confirms the transfer of maintenance and renovation responsibilities. It does not confirm current reopening."
+        },
+        {
+          "url": "https://www.tpb.gov.ph/wp-content/uploads/2026/03/Bid-Bulletin-PR-No.-2026.02.030_edu_dom_Redacted.pdf",
+          "method": "Search lead reviewed only; not counted as new verification",
+          "result": "A proposed2026 tour itinerary is labelled draft and cannot establish completed reopening. No dated operator reopening decision was found."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A dated operator/local-government reopening and interior-access decision after restoration remains unverified."
+      ],
+      "verificationGaps": [
+        "Current restoration completion and interior reopening were not verified; current fees and visitor hours remain unknown."
+      ],
+      "sourceStatus": "source-checked-partial",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "cantabon-cave",
+      "name": "Cantabon Cave",
+      "url": "https://lakbay.online/destinations/cantabon-cave/",
+      "province": "Siquijor",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://siquijorprovince.com/siquijor-mountain-tour/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+        },
+        {
+          "url": "https://www.flickr.com/photos/storm-crypt/2467070734",
+          "method": "Actual photographer page HTTP200; description and license links read",
+          "result": "The photographer explicitly identifies Cantabon Cave, Siquijor, April26,2008. License CC BY-NC-ND2.0 does not satisfy the existing photo gate or permit the contemplated cropped adaptation; not adopted."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "The identified Flickr alternative is CC BY-NC-ND2.0 and does not pass the existing photo gate; assigned photo has no documented open grant."
+      ],
+      "verificationGaps": [
+        "Current guide requirements, permits, equipment provision, water conditions, fees and hours were not verified.",
+        "Existing photo reuse permission requires separate review."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "alubihod-beach",
+      "name": "Alubihod Beach",
+      "url": "https://lakbay.online/destinations/alubihod-beach/",
+      "province": "Guimaras",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/gabzki/7295997350/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+        },
+        {
+          "url": "https://www.flickr.com/photos/gabzki/7295997350/",
+          "method": "Actual photographer page HTTP200, full relevant body read",
+          "result": "Pinoy Travel Freak identifies Alubihod Beach, Nueva Valencia, Guimaras. Its actual license says All rights reserved; no new permission inferred."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "The assigned exact-location Flickr image says All rights reserved."
+      ],
+      "verificationGaps": [
+        "Shore-wide access rights, current property rates, operating hours and boat schedules were not verified.",
+        "Existing photograph reuse permission remains unresolved."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "bugang-river",
+      "name": "Bugang River",
+      "url": "https://lakbay.online/destinations/bugang-river/",
+      "province": "Antique",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+        },
+        {
+          "url": "https://www.pandan.ph/copyright/",
+          "method": "Read actual rights and terms page",
+          "result": "Photos require prior written consent; adding attribution or a link is explicitly insufficient. No permission was obtained. Existing blocker is reconfirmed."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Assigned photographer/publisher explicitly requires written permission. Obtain it or replace/withhold the image."
+      ],
+      "verificationGaps": [
+        "Current water-quality status, headspring access, operating activities, fees and visitor hours were not verified.",
+        "Existing photograph reuse permission remains unresolved."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain written permission or replace/withhold inherited asset before publication."
+    },
+    {
+      "id": "panublion-museum",
+      "name": "Ang Panublion Museum",
+      "url": "https://lakbay.online/destinations/panublion-museum/",
+      "province": "Capiz",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Ang Panublion\" museum photo",
+          "method": "Bounded search and source-identity review",
+          "result": "Results are embroidery-object photographs with ambiguous setting and a Jaro Belfry image in a different city, not a verified exterior photo of this Roxas museum. Existing government page has both a public-domain boilerplate and an All rights reserved footer; no clear image-specific reuse grant was established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A clear image-specific reuse grant and an identity-safe museum photo remain unverified; unrelated Jaro Belfry and ambiguous exhibit photos were not substituted."
+      ],
+      "verificationGaps": [
+        "Current admission charges, gallery hours and accessible entrances were not verified."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "napantao-dive-site",
+      "name": "Napantao Marine Sanctuary",
+      "url": "https://lakbay.online/destinations/napantao-dive-site/",
+      "province": "Southern Leyte",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://coralnet.ucsd.edu/source/1768/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+        },
+        {
+          "url": "https://coralnet.ucsd.edu/source/1768/",
+          "method": "Read full public collection description and detail fields via HTTP200",
+          "result": "Visibility Public is not a photo license. The collection description says Padre Burgos while the verified destination is San Francisco; no replacement or geographic override is made."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Collection public visibility does not establish image reuse rights; exact site-identity/municipality inconsistency in that collection remains."
+      ],
+      "verificationGaps": [
+        "Current sanctuary fees, permitted routes, transport arrangements and operating hours require local confirmation."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "lulugayan-falls",
+      "name": "Lulugayan Falls",
+      "url": "https://lakbay.online/destinations/lulugayan-falls/",
+      "province": "Samar",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+        },
+        {
+          "url": "https://www.flickr.com/photos/151190150@N03/33677008255",
+          "method": "Actual photographer page HTTP200, caption and rights read",
+          "result": "pixeLwurx/Lloyd Lelina identifies Calbiga, Samar, March25,2017, but the image is All rights reserved. A separate Lulugayan result identifies Bobon, Northern Samar and is rejected as the wrong destination."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "The verified Calbiga photographer alternative reserves all rights; Bobon is a separate same-name location."
+      ],
+      "verificationGaps": [
+        "Current access route, admission, opening hours and bathing permissions require local confirmation."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "tarangban-falls",
+      "name": "Tarangban Falls",
+      "url": "https://lakbay.online/destinations/tarangban-falls/",
+      "province": "Samar",
+      "priorBlockers": [
+        "No usable destination photograph",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "No usable destination photograph",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.itravelrox.com/majestic-tarangban-falls-calbayog-city-samar/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Anti-bot interstitial, not a readable source."
+        },
+        {
+          "url": "https://www.flickr.com/photos/tags/tarangban",
+          "method": "Read public tag page, then five actual waterfall-file pages",
+          "result": "Correct waterfall photographs were distinguished from unrelated Hinilawod/theatre images. All five checked waterfall files reserve all rights; none was adopted. Exact checks are in a/tarangban-flickr-checks.json."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "No usable licensed exact-destination photograph; five correctly identified Flickr files reserve all rights. Existing tiny placeholder remains unusable."
+      ],
+      "verificationGaps": [
+        "The city profile PDF and city attractions pages returned access errors; the fully read House bill is the source used here.",
+        "Current trail access, guide requirements, admission, transport and hours were not verified."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "divinubo-island",
+      "name": "Divinubo Island",
+      "url": "https://lakbay.online/destinations/divinubo-island/",
+      "province": "Eastern Samar",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://easternsamar.gov.ph/divinubo-island/",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  Rights wording inspected; see a/source-rights-checks.json."
+        },
+        {
+          "url": "https://easternsamar.gov.ph/divinubo-island/",
+          "method": "Read actual provincial page body/footer through HTTP200",
+          "result": "The article/photo context is from an externally credited photographer. Government boilerplate also conflicts with an All rights reserved footer; it does not establish rights in the external photo."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Permission from the external photo owner or an authentic open-licensed alternative remains unverified."
+      ],
+      "verificationGaps": [
+        "Current boat operations, fees, camping rules, lighthouse access and water activities have not been verified."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "name": "Pinipisakan Falls, Las Navas",
+      "url": "https://lakbay.online/destinations/pinipisakan-falls-las-navas/",
+      "province": "Northern Samar",
+      "priorBlockers": [
+        "Phase 9 core verification incomplete; editorial approval withheld",
+        "Core factual review: Destination-specific source access and identity-safe route guidance remain unverified. Obtain a readable Las Navas tourism or SINP source; do not substitute the separate San Jorge Pinipisakan Falls.",
+        "Core factual review: No accessible source was fully read to support a new destination overview.",
+        "Core factual review: Source-backed core planning content is insufficient.",
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [
+        {
+          "id": "pinipisakan-falls-las-navas",
+          "kind": "source-backed-content",
+          "fields": [
+            "overview",
+            "location",
+            "municipality",
+            "transport",
+            "activities",
+            "tips",
+            "fees",
+            "hours",
+            "season",
+            "verificationGaps",
+            "blockingIssues"
+          ],
+          "newSources": [
+            "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+        },
+        {
+          "url": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+          "method": "Read actual complete article body via HTTP200, dated June3,2015",
+          "result": "The writer explicitly identifies Las Navas, Northern Samar, photographs the falls/river setting, and describes historic boat and motorcycle approaches via San Isidro. Old fares, durations, rentals, activities and safety assumptions are not treated as current."
+        },
+        {
+          "url": "https://ldr.senate.gov.ph/bills/house-bill-no-9007-19th-congress",
+          "method": "Direct source retrieval attempted",
+          "result": "HTTP403; search result corroboration only. Not used as a newly fully read source."
+        },
+        {
+          "url": "https://www.pna.gov.ph/articles/1220707",
+          "method": "Direct source retrieval attempted",
+          "result": "HTTP404; search result caption is not promoted as newly verified body content."
+        },
+        {
+          "url": "https://pia.gov.ph/news/sinp-nomination-to-unesco-enters-final-submission-stage/",
+          "method": "Direct source retrieval attempted",
+          "result": "HTTP403 challenge page; not counted as a read source."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Photo reuse permission remains unverified. Historical approach evidence has now been read, but current routes, transport and visitor rules still need local confirmation."
+      ],
+      "verificationGaps": [
+        "Current road or boat operation, fares, journey times and guide arrangements were not verified.",
+        "Current visitor permission, water-entry rules, opening hours and fees remain unverified.",
+        "A usable exact-destination photograph with documented reuse permission remains required."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "maria-cristina-falls",
+      "name": "Maria Cristina Falls",
+      "url": "https://lakbay.online/destinations/maria-cristina-falls/",
+      "province": "Iligan City",
+      "priorBlockers": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": false,
+      "indexingHold": {
+        "reason": "Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary.",
+        "checkedDate": "2026-11-06",
+        "policy": "Required factual or depiction verification remains unresolved; do not invite indexing until resolved."
+      },
+      "changes": [
+        {
+          "id": "maria-cristina-falls",
+          "kind": "explicit-core-indexing-hold",
+          "reason": "Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary."
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://www.napocor.gov.ph/%F0%9D%90%80%F0%9D%90%83%F0%9D%90%95%F0%9D%90%88%F0%9D%90%92%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%98-temporary-suspension-of-maria-cristina-falls-viewing-activities-and-plant-tours-at-agus-6-hydroelectr/",
+          "method": "Read operator advisory through web retrieval; normal fetch metadata attempt timed out",
+          "result": "Operator body still states viewing and plant visits are temporarily suspended; no visible effective date. Advisory image URL contains2025/08 but the image could not be retrieved, so a publication/effective date was not inferred."
+        },
+        {
+          "url": "https://newsinfo.inquirer.net/2099808/maria-cristina-falls-reopens-to-public",
+          "method": "Read complete dated article body returned in web search, August25,2025",
+          "result": "The report quotes the Agus plant manager and city tourism office on a restricted reopening. This is dated reporting, not a current operator decision; chronological conflict remains unresolved."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A dated operator/city-tourism access decision is still needed to reconcile the accessible suspension advisory with the August2025 restricted-reopening report."
+      ],
+      "verificationGaps": [
+        "The NPC advisory's date and current reopening/closure chronology could not be reconciled.",
+        "Current permits, visiting hours, entry charges and approved vehicle arrangements were not verified."
+      ],
+      "sourceStatus": "source-checked-partial",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "malagos-chocolate-museum",
+      "name": "Malagos Chocolate Museum",
+      "url": "https://lakbay.online/destinations/malagos-chocolate-museum/",
+      "province": "Davao City",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.malagos.com/highlights/2020/9/25/malagos-chocolate-museum-of-what-once-was-and-what-it-will-be",
+          "method": "Direct public HTTP source-body and rights check",
+          "result": "HTTP200.  No explicit image-reuse grant was established from the readable source."
+        },
+        {
+          "url": "https://www.flickr.com/photos/101561334%40N08/49482708078/",
+          "method": "Relevant complete indexed public author-page body read; direct web open cache miss",
+          "result": "Gary Todd labels a museum display-panel photograph Public domain. The underlying panel/display rights and image are not cleared by that statement alone; no museum-wide or destination-photo permission inferred."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "No fully cleared authentic museum-context photo; the public-domain photographer label does not by itself clear the underlying photographed display panel."
+      ],
+      "verificationGaps": [
+        "Current package prices, chocolate-laboratory availability, transport arrangements and special-event closures were not verified."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Retain the page and audit flag; do not force sitemap inclusion without the unresolved evidence."
+    },
+    {
+      "id": "lake-holon",
+      "name": "Lake Holon",
+      "url": "https://lakbay.online/destinations/lake-holon/",
+      "province": "South Cotabato",
+      "priorBlockers": [
+        "Phase 8 core verification incomplete; editorial approval withheld",
+        "Core factual review: A current official reopening or access decision is needed after the documented April 2026 tourism suspension before a normal trekking visit can be recommended."
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Phase 11 core verification incomplete; editorial approval withheld",
+        "Core factual review: A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block."
+      ],
+      "indexable": false,
+      "indexingHold": {
+        "reason": "A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block.",
+        "checkedDate": "2026-11-06",
+        "policy": "Required factual or depiction verification remains unresolved; do not invite indexing until resolved."
+      },
+      "changes": [
+        {
+          "id": "lake-holon",
+          "kind": "source-backed-content",
+          "fields": [
+            "overview",
+            "blockingIssues"
+          ],
+          "newSources": [
+            "https://www.gmanetwork.com/regionaltv/news/114366/lake-holon-closed-temporarily-after-mindanao-quake-landslides/story/"
+          ]
+        },
+        {
+          "id": "lake-holon",
+          "kind": "explicit-core-indexing-hold",
+          "reason": "A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block."
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://www.gmanetwork.com/regionaltv/news/114366/lake-holon-closed-temporarily-after-mindanao-quake-landslides/story/",
+          "method": "Opened and read the complete54-line GMA Regional TV article, publishedJune9,2026",
+          "result": "GMA reports DENR-12 suspended visitor/trekking access afterJune8quake/landslides untilfurthernotice. This supersedes April-only chronology, but is not a personally retrieved DENR notice or a reopening."
+        },
+        {
+          "query": "site:r12.denr.gov.ph \"Holon\" \"2026\"",
+          "method": "Bounded primary-domain search",
+          "result": "No readable later official reopening decision found. April reopening leads precede the June closure and do not resolve it."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block."
+      ],
+      "verificationGaps": [
+        "A dated reopening decision after the April 2026 suspension was not verified.",
+        "Current trek routes, permits, fees, visitor capacity and guide arrangements remain unconfirmed.",
+        "The earlier April notice predates the June report; no later official reopening decision was verified."
+      ],
+      "sourceStatus": "source-checked-partial",
+      "recommendedAction": "Update the access chronology with the later attributed news report; retain the readiness block until a dated official reopening decision is verified."
+    },
+    {
+      "id": "lang-dulay-weaving-center",
+      "name": "Lang Dulay Weaving Center",
+      "url": "https://lakbay.online/destinations/lang-dulay-weaving-center/",
+      "province": "South Cotabato",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; source reserves rights and no explicit reusable photograph license was established."
+        },
+        {
+          "url": "https://www.flickr.com/photos/eazy360/6161954707/",
+          "method": "Exact-photo page request and bounded author search",
+          "result": "Correct center title found, but direct page cache miss; no admissible explicit photo license verified. Tag-page statements belong to mixed authors and cannot license this photograph."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current operating status, host availability, demonstration arrangements, fees and completion of the 2023 project were not verified."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "laswitan-lagoon",
+      "name": "Laswitan Lagoon",
+      "url": "https://lakbay.online/destinations/laswitan-lagoon/",
+      "province": "Surigao del Sur",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://surigaodelsur.gov.ph/tourism/spotlight",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "Source request failed; no new permission inferred."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Laswitan\"",
+          "method": "Bounded Commons-focused web search",
+          "result": "No correct openly licensed image established. Prior exact-location Flickr images remain all-rights-reserved."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current visitor hours, charges, access route, wave conditions and water-entry permission were not verified."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "sohoton-cove",
+      "name": "Sohoton Cove",
+      "url": "https://lakbay.online/destinations/sohoton-cove/",
+      "province": "Surigao del Norte",
+      "priorBlockers": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": false,
+      "indexingHold": {
+        "reason": "The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+        "checkedDate": "2026-11-06",
+        "policy": "Required factual or depiction verification remains unresolved; do not invite indexing until resolved."
+      },
+      "changes": [
+        {
+          "id": "sohoton-cove",
+          "kind": "explicit-core-indexing-hold",
+          "reason": "The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement."
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Middle_Bucas_Grande_in_Dapa,_Siargao.jpg",
+          "method": "Read actual photographer caption and license",
+          "result": "Own-work caption says scene en route to Sohoton Cove, not inside it. The previous image-identity blocker is confirmed."
+        },
+        {
+          "url": "https://www.flickr.com/photos/iwanttobeanomad/24841354455/",
+          "method": "Read actual photo page and followed its license link",
+          "result": "Yidian Cheow identifies Sohoton Cove, taken June23,2015, but its license is CC BY-NC-ND2.0, not an admissible open commercial/cropping license."
+        },
+        {
+          "url": "https://creativecommons.org/licenses/by-nc-nd/2.0/deed.en",
+          "method": "Opened exact license linked by the photograph",
+          "result": "License includes NonCommercial and NoDerivatives restrictions; not adopted."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Phase 5 core verification incomplete; editorial approval withheld",
+        "Core factual review: The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "verificationGaps": [
+        "Current public boat schedules, tariffs, permits and accessible cave sections were not independently verified.",
+        "The existing photograph is labelled Middle Bucas Grande; it should not be described as a verified photograph inside Sohoton Cove without additional depiction evidence."
+      ],
+      "sourceStatus": "source-checked-partial",
+      "recommendedAction": "Obtain a correctly identified depiction and admissible reuse rights; preserve existing qualified context image and block."
+    },
+    {
+      "id": "masjid-dimaukom",
+      "name": "Masjid Dimaukom",
+      "url": "https://lakbay.online/destinations/masjid-dimaukom/",
+      "province": "Maguindanao del Sur",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.rjdexplorer.com/pink-mosque-masjid-dimaukom/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Cotabato_City_Plaza_stage,_Sinsuat_Avenue_top_view_night_(Cotabato_City;_08-16-2023).jpg",
+          "method": "Read Commons caption/license, fetched exact-file API metadata, downloaded and visually inspected original thumbnail",
+          "result": "Rejected: description incorrectly names Masjid Dimaukom, while the actual photograph depicts a nighttime Cotabato street/plaza. Evidence image and metadata saved under b/evidence. CC BY-SA rights do not cure wrong depiction."
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/User_talk:Herbertkikoy",
+          "method": "Read photo-permission notices in returned source body",
+          "result": "Dimaukom Mosque photo leads have permission/deletion notices; not reuploaded or adopted."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "kaparkan-falls",
+      "name": "Kaparkan Falls",
+      "url": "https://lakbay.online/destinations/kaparkan-falls/",
+      "province": "Abra",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://abramazing.com/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; source reserves rights and no explicit reusable photograph license was established."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Kaparkan Falls\"",
+          "method": "Bounded web search",
+          "result": "No correct openly licensed image established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current opening season, access route, vehicle operation and visitor capacity were not verified.",
+        "The former PIA source could not be fully retrieved; source replacement uses the read Senate location record and primary visit account."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "dupag-rock-formation",
+      "name": "Dupag Rock Formation",
+      "url": "https://lakbay.online/destinations/dupag-rock-formation/",
+      "province": "Apayao",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Dupag\"",
+          "method": "Bounded web search",
+          "result": "No correct open-licensed destination image established. A Flickr DuPage ice-rescue result is unrelated and rejected."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "lussok-crystal-cave",
+      "name": "Lussok Crystal Cave",
+      "url": "https://lakbay.online/destinations/lussok-crystal-cave/",
+      "province": "Apayao",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Lussok\" \"Apayao\"",
+          "method": "Bounded search plus retained previous candidate identity audit",
+          "result": "No correct Luna/Apayao candidate established. Prior Lussok Cave and Subterranean Lagoon photograph is in Calayan, a different destination."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "balbalasang",
+      "name": "Balbalasang Eco-Village",
+      "url": "https://lakbay.online/destinations/balbalasang/",
+      "province": "Kalinga",
+      "priorBlockers": [
+        "Phase 3 core verification incomplete; editorial approval withheld",
+        "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Phase 3 core verification incomplete; editorial approval withheld",
+        "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": false,
+      "indexingHold": {
+        "reason": "The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+        "checkedDate": "2026-11-06",
+        "policy": "Required factual or depiction verification remains unresolved; do not invite indexing until resolved."
+      },
+      "changes": [
+        {
+          "id": "balbalasang",
+          "kind": "explicit-core-indexing-hold",
+          "reason": "The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed."
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://www.episcopalarchives.org/files/som/Spirit_of_Missions_19260901.pdf",
+          "method": "Read returned archive body and explicit reuse statement",
+          "result": "Caption identifies Balbalasang school plaza, but archive states copyright2022 Domestic and Foreign Missionary Society and permission required for reuse/publication. No inferred public-domain clearance."
+        },
+        {
+          "url": "https://thecordillerareview.upb.edu.ph/wp-content/uploads/2021/03/TCRIV2_2_griffiths.html",
+          "method": "Read returned article captions and photographer attribution",
+          "result": "Article identifies village homes, church and valley photographs by Al Griffiths, but no photograph reuse permission was established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Phase 3 core verification incomplete; editorial approval withheld",
+        "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "verificationGaps": [
+        "Current road access, public-transfer services, community-guide availability and booking procedure were not verified.",
+        "Park permits, excursion charges, opening arrangements and trail conditions require local confirmation.",
+        "No flower-blooming calendar, wildlife-sighting promise or best visiting month is asserted.",
+        "Existing image is regional park context only, not a verified depiction of Balbalasang Eco-Village."
+      ],
+      "sourceStatus": "source-checked-partial",
+      "recommendedAction": "Obtain a correctly identified depiction and admissible reuse rights; preserve existing qualified context image and block."
+    },
+    {
+      "id": "calinawan-cave",
+      "name": "Calinawan Cave",
+      "url": "https://lakbay.online/destinations/calinawan-cave/",
+      "province": "Rizal",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://rizalprovince.ph/pages/tourism.html",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Calinawan Cave\" \"Some rights reserved\"",
+          "method": "Bounded exact-place image-rights search",
+          "result": "No admissible correct-destination photo license established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current fees, hours and access conditions require local confirmation."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "catandayagan-falls",
+      "name": "Catandayagan Falls",
+      "url": "https://lakbay.online/destinations/catandayagan-falls/",
+      "province": "Masbate",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Catandayagan\" \"Creative Commons\"",
+          "method": "Bounded exact-place license search",
+          "result": "Video music licensing and an academic CC BY-NC article do not establish an admissible destination photograph license. Neither adopted."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current boat arrangements, tariffs, landing terms and water flow were not verified.",
+        "Precise municipal jurisdiction was not re-established by the newsletter; retain existing catalog pending local review."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "halea-nature-park",
+      "name": "Halea Nature Park",
+      "url": "https://lakbay.online/destinations/halea-nature-park/",
+      "province": "Masbate",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Halea\" \"Creative Commons\"",
+          "method": "Bounded exact-place license search",
+          "result": "Returned unrelated author-name results, not destination photographs; rejected."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current boat operations, entry charges and snorkeling permissions were not verified.",
+        "No shark-sighting guarantee or right to reproduce newsletter photographs is asserted."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "borobangcaso",
+      "name": "Borobangkaso Rock Formation",
+      "url": "https://lakbay.online/destinations/borobangcaso/",
+      "province": "Masbate",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Borobangkaso\" \"Flickr\"",
+          "method": "Bounded exact-place photo search",
+          "result": "No admissible correct-destination photo license established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current boat operation, landing permission, visitor limits and fees remain unverified.",
+        "No right to reuse the report's photographs is inferred from attribution."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "tukuran-falls",
+      "name": "Tukuran Falls",
+      "url": "https://lakbay.online/destinations/tukuran-falls/",
+      "province": "Oriental Mindoro",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Tukuran\"",
+          "method": "Bounded Commons-focused search and result identity review",
+          "result": "Results concern Tukuran municipality in Zamboanga del Sur, not Tukuran Falls in Oriental Mindoro; rejected."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "The portal displays free admission, but package inclusions and current cart, guide or access charges were not verified; no free-total-visit claim is made.",
+        "Current hours, route operation and swimming permission require local confirmation."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "aslom-island",
+      "name": "Aslom Island",
+      "url": "https://lakbay.online/destinations/aslom-island/",
+      "province": "Oriental Mindoro",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/aslom-island",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+        },
+        {
+          "query": "\"Aslom Island\" \"Creative Commons\"",
+          "method": "Bounded image-rights search and returned place/scope review",
+          "result": "An Aslom village/Biliran photograph and a habitat map are not an authentic Bulalacao island landscape replacement."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current boat arrangements, landing permission and charges were not verified.",
+        "The portal's free-admission label does not establish a free boat trip or waive local charges."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "suguicay-island",
+      "name": "Suguicay Island",
+      "url": "https://lakbay.online/destinations/suguicay-island/",
+      "province": "Oriental Mindoro",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+        },
+        {
+          "query": "\"Suguicay\" \"Some rights reserved\"",
+          "method": "Bounded exact-place photo-rights search",
+          "result": "No admissible correct-destination photograph license established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "verificationGaps": [
+        "Current boat fares, departure schedules, landing terms and visitor hours were not verified.",
+        "The directory's free-admission label does not establish a free total excursion."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+    },
+    {
+      "id": "hurom-hurom-spring",
+      "name": "Hurom-Hurom Cold Spring",
+      "url": "https://lakbay.online/destinations/hurom-hurom-spring/",
+      "province": "Aklan",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://warangngabinukot.wordpress.com/2016/03/22/taking-a-dip-at-the-hurom-hurom-cold-spring/",
+          "method": "Read actual travelogue body and image links",
+          "result": "Tetay Palma’s dated 2016 spring account identifies the correct place, but no explicit open license or reuse permission was found. Historic prices and bathing descriptions are not new current guidance."
+        },
+        {
+          "url": "https://warangngabinukot.wordpress.com/about/",
+          "method": "Public HTTP200 body read",
+          "result": "No explicit photo-reuse grant established. Bounded Flickr/Commons search returned juicer and neighborhood false positives, which were rejected."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "The old self-described resort blog is undated with a 2011 archive; its PHP20 price and cottage amounts are not treated as current.",
+        "Current admission, facilities, transport and operating hours require direct confirmation."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "suhot-cave-spring",
+      "name": "Suhot Cave and Spring",
+      "url": "https://lakbay.online/destinations/suhot-cave-spring/",
+      "province": "Capiz",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://thecapiztimes.com/articles/the-famous-suhot-cave-and-spring/",
+          "method": "Read actual article and rights footer",
+          "result": "The historical Suhot photo accompanies Ramon Atinon’s 2021 article; footer states All Rights Reserved. No independent reusable exact-location photo was established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "The municipal page is undated; current facilities, cave-entry permissions, guides, fees and hours were not verified.",
+        "Promotional medicinal-water statements are not used as verified health claims."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "cabagnow-cave-pool",
+      "name": "Cabagnow Cave Pool",
+      "url": "https://lakbay.online/destinations/cabagnow-cave-pool/",
+      "province": "Bohol",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/travelingmorion/40286528182",
+          "method": "Read actual photographer page",
+          "result": "Jeffrey Rilles identifies Cabagnow Cave Pool, Anda, Bohol; page states All rights reserved. Correct identity does not clear reuse."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "ulan-ulan-falls",
+      "name": "Ulan-Ulan Falls",
+      "url": "https://lakbay.online/destinations/ulan-ulan-falls/",
+      "province": "Biliran",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://biliran.gov.ph/2024/11/05/ulan-ulan-falls/",
+          "method": "Reconciled existing verified notes with a fresh bounded photo search",
+          "result": "Existing province-backed location and overview remain valid. No exact open-licensed photo was verified; Commons false positives concern fish called ulan-ulan and unrelated overseas waterfalls. No replacement adopted."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "bega-falls",
+      "name": "Bega Falls",
+      "url": "https://lakbay.online/destinations/bega-falls/",
+      "province": "Agusan del Sur",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+          "method": "Actual public HTTP200 body and footer read; evidence saved c/bega-source.html",
+          "result": "Correct official destination gallery is accessible, but footer states Copyright 2026 Provincial Tourism Office of Agusan del Sur, All rights reserved. Government hosting alone is not a reuse license."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "tugonan-falls",
+      "name": "Tugonan Falls",
+      "url": "https://lakbay.online/destinations/tugonan-falls/",
+      "province": "Agusan del Sur",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+          "method": "Read actual official visitor page and rights footer",
+          "result": "Substantive source-backed guidance already exists. Footer states All rights reserved; no image-specific license or staff-ownership clearance was established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "kopiat-island",
+      "name": "Kopiat Island",
+      "url": "https://lakbay.online/destinations/kopiat-island/",
+      "province": "Davao de Oro",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/louielapat/8874287731",
+          "method": "Read actual photographer page",
+          "result": "Louie Bryan Lapat identifies Kopiat Island, Mabini; page states All rights reserved."
+        },
+        {
+          "url": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+          "method": "Read actual operator page",
+          "result": "Operator materials support the island resort context but do not give this application an explicit reuse grant for its marketing photographs. No permission was inferred from booking availability."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current fees, hours, transport and visitor permissions require local confirmation."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "balut-island",
+      "name": "Balut Island",
+      "url": "https://lakbay.online/destinations/balut-island/",
+      "province": "Davao Occidental",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://gensantos.com/my-journey-to-balut-island-the-series-on-board-mv-song-of-dolly/",
+          "method": "Actual public HTTP200 body and footer read; evidence c/balut-source.html",
+          "result": "Footer states All Rights Reserved. The old story’s historical province/municipality labels and shipping details are not used to replace the newer verified records."
+        },
+        {
+          "url": "https://www.flickr.com/photos/eazy360/14853148788",
+          "method": "Read actual photographer page",
+          "result": "Exact Balut Island, Sarangani, Davao Occidental caption; All rights reserved. A separate Balut Island in Kalamansig was rejected."
+        },
+        {
+          "url": "https://www.flickr.com/photos/29421855@N07/4787976952",
+          "method": "Read actual photographer page",
+          "result": "Correct Sarangani island-group setting but All rights reserved. No reuse permission established."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current ferry routes, fares, landing permissions, visitor facilities and excursion operations were not verified.",
+        "No accommodation vacancy or public-property access is implied by the directory."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "bitaog-beach",
+      "name": "Bitaog Beach",
+      "url": "https://lakbay.online/destinations/bitaog-beach/",
+      "province": "Dinagat Islands",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/dotcaraga/3309816301/",
+          "method": "Read actual author account photo page",
+          "result": "DOT Caraga uploader and Bitaog Beach, Dinagat Islands title establish identity, but the specific photo page explicitly says All rights reserved. Government account status is not used to override that statement."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "pangabangan-tidal-pool",
+      "name": "Pangabangan Tidal Pool",
+      "url": "https://lakbay.online/destinations/pangabangan-tidal-pool/",
+      "province": "Dinagat Islands",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/31891584@N02/52463255342/",
+          "method": "Public HTTP200 full body read; evidence c/pangabangan.html",
+          "result": "J. P. Leo Castillo’s Pangabangan Island landscape page explicitly displays All rights reserved. Generic license options embedded in Flickr’s application bundle are not the photo’s license. Its broad karst-island caption also does not identify the tidal pool itself."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "sapang-dalaga-falls",
+      "name": "Sapang Dalaga Falls",
+      "url": "https://lakbay.online/destinations/sapang-dalaga-falls/",
+      "province": "Misamis Occidental",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://misamissociety.wordpress.com/msf-gallery/sapang-dalaga-falls-of-sapang-dalaga/",
+          "method": "Actual public HTTP200 body and image metadata read; evidence c/sapang-source.html",
+          "result": "The source identifies the falls and a 513×590 image, but no explicit photo-reuse permission was established. A Flickr album search alone does not verify exact photo rights."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "mount-minandar",
+      "name": "Mount Minandar",
+      "url": "https://lakbay.online/destinations/mount-minandar/",
+      "province": "Maguindanao del Norte",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://travel.betterbarmm.com/places/mount-minandar",
+          "method": "Read third-party attribution and followed its source link",
+          "result": "The independent guide labels the municipality photo a government work, but links only to the LGU homepage. Its own public-domain footer cannot establish another photographer’s rights."
+        },
+        {
+          "url": "https://datuodinsinsuat.gov.ph/",
+          "method": "Read actual LGU homepage",
+          "result": "Correct MINANDAR image labels exist; no explicit creator ownership or image-specific reuse grant was established in the retrieved body. Keep the rights blocker rather than inheriting a third-party assertion."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "Current trail opening, guide arrangements and safety status require authoritative confirmation.",
+        "The exact trailhead, recent boundary changes, fees and public transport were not re-verified; no new coordinates are assigned."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "mauboh-beach",
+      "name": "Mauboh Beach",
+      "url": "https://lakbay.online/destinations/mauboh-beach/",
+      "province": "Sulu",
+      "priorBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [],
+      "checks": [
+        {
+          "url": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+          "method": "Actual public HTTP200 source read; inspected image/caption markup; evidence c/mauboh-source.html",
+          "result": "The government article has an explicit public-domain footer and mentions Mauboh/Umangay Beach. Its accessible images concern infrastructure and lack a caption identifying a specific Mauboh beach view. Rights on a page do not resolve photographic identity; no image was relabelled as this beach."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "verificationGaps": [
+        "The exact present beach-access jurisdiction, road transfer, entry policy and fees require local verification.",
+        "No current safety or administrative-region claim is inferred from a 2024 report."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    },
+    {
+      "id": "bugtong-bato-falls",
+      "name": "Bugtong Bato Falls",
+      "url": "https://lakbay.online/destinations/bugtong-bato-falls/",
+      "province": "Antique",
+      "priorBlockers": [
+        "Phase 7 core verification incomplete; editorial approval withheld",
+        "Core factual review: The retrieved primary document identifies Bugtong Bato in Tibiao but does not provide sufficient destination-specific trail, waterfall or visitor-route detail. Obtain a substantive local tourism or guide source before treating the page as complete.",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "status": "editorial-review",
+      "blockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "indexingHold": null,
+      "changes": [
+        {
+          "id": "bugtong-bato-falls",
+          "kind": "source-backed-content",
+          "fields": [
+            "overview",
+            "location",
+            "municipality",
+            "transport",
+            "activities",
+            "tips",
+            "fees",
+            "hours",
+            "season",
+            "verificationGaps",
+            "blockingIssues"
+          ],
+          "newSources": [
+            "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times"
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "url": "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times",
+          "method": "Read actual dated field report, author/date, route description and footer",
+          "result": "Alex C. Delos Santos’s 29 December 2020 reporting supplies substantive Tuno approach and organized-guiding evidence. This resolves the previous lack of a meaningful destination description, not current access permission. The article’s photos remain All Rights Reserved."
+        },
+        {
+          "url": "https://experiencewesternvisayas.com/antique/",
+          "method": "Read actual page",
+          "result": "Page still says website is being tested; ownership was not established, so it is not treated as definitive DOT evidence. The 109MB Southwest operator PDF could not be fully retrieved by the web tool and is not counted as a read source."
+        }
+      ],
+      "researchRemainingBlockers": [
+        "Correct destination photograph with documented reuse permission remains missing."
+      ],
+      "verificationGaps": [
+        "Current trail conditions, authorized waterfall sections, public transport, charges and bathing permission remain unverified.",
+        "A correctly identified reusable photograph is still required."
+      ],
+      "sourceStatus": "source-checked",
+      "recommendedAction": "Obtain permission from the actual photographer or supply a verified open-licensed exact-destination photograph. Preserve existing source-backed content."
+    }
+  ]
+}

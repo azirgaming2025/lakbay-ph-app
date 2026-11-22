@@ -1,0 +1,58 @@
+{
+  "url": "https://www.flickr.com/photos/luko/52897468239/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:55:43.202Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/65535/52897468239_af034a9624_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/luko/52897468239",
+    "author": {
+      "@type": "Person",
+      "name": "Ludovic",
+      "url": "https://www.flickr.com/photos/luko",
+      "image": "https://live.staticflickr.com/4085/buddyicons/60375235@N00.jpg?1287437926#60375235@N00"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Ludovic",
+      "url": "https://www.flickr.com/photos/luko",
+      "image": "https://live.staticflickr.com/4085/buddyicons/60375235@N00.jpg?1287437926#60375235@N00"
+    }
+  },
+  "links": [
+    "https://www.flickr.com/photos/luko/52897468239",
+    "https://www.flickr.com/services/oembed?url&#x3D;https://www.flickr.com/photos/luko/52897468239&amp;format&#x3D;json",
+    "https://www.flickr.com/services/oembed?url&#x3D;https://www.flickr.com/photos/luko/52897468239&amp;format&#x3D;xml",
+    "//combo.staticflickr.com",
+    "//live.staticflickr.com",
+    "//api.flickr.com",
+    "https://combo.staticflickr.com/pw/favicon.ico",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-32.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-57.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-76.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-96.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-128.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-196.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-228.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-120.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-152.png",
+    "https://combo.staticflickr.com/pw/images/favicons/favicon-180.png",
+    "https://combo.staticflickr.com/ap/build/stylesheets/design-system-unlayered-reskin-bdac8bda.css",
+    "https://combo.staticflickr.com/ap/build/stylesheets/redesign-unlayered-reskin-2eb89c92.css",
+    "#icon-flickr_logo_dots",
+    "#icon-v2-flickr-dots",
+    "https://blog.flickr.net",
+    "//blog.flickr.net/en",
+    "//flickrads.com?utm_source&#x3D;flickr&amp;utm_campaign&#x3D;footer",
+    "//flickrhelp.com/",
+    "/help/terms",
+    "/account/upgrade/pro?utm_campaign&#x3D;web&amp;utm_source&#x3D;desktop&amp;utm_content&#x3D;badge&amp;utm_medium&#x3D;attribution-view",
+    "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "#icon-copyright",
+    "#icon-flickr-logo-simple",
+    "https://www.climateneutral.org/brand/flickr",
+    "https://combo.staticflickr.com/ap/build/stylesheets/rollup-unlayered-reskin-d7a1c608.css"
+  ]
+}

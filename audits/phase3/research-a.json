@@ -1,0 +1,120 @@
+[
+  {
+    "id":"lake-sebu",
+    "sources":[
+      {"url":"https://southcotabato.gov.ph/south-cotabato-presents-dream-escape-tour-circuits-to-boost-local-tourism/","title":"South Cotabato presents Dream Escape tour circuits","publisher":"Provincial Government of South Cotabato","checkedDate":"2026-11-05","verificationMethod":"Full primary page read; provincial release dated 2025-09-29","verifiedClaims":["The Lake Sebu Dream Valley circuit features Tboli tnalak weaving, chanting and brass casting.","The circuit includes Seven Falls and the Lotus Garden as distinct stops."]},
+      {"url":"https://southcotabato.gov.ph/south-cotabato-promotes-diverse-summer-destinations-for-tourists/","title":"South Cotabato promotes diverse summer destinations","publisher":"Provincial Government of South Cotabato","checkedDate":"2026-11-05","verificationMethod":"Full primary page read; provincial tourism guidance dated 2026-03-16","verifiedClaims":["Lake Sebu is a municipality in South Cotabato, Region 12.","Provincial tourism advises coordinating with municipal tourism offices because some destinations have visitor limits."]}
+    ],
+    "overview":"Lake Sebu is a municipal destination where a cultural visit can be planned alongside the lake and waterfall landscape. The provincial Dream Valley circuit distinguishes Tboli tnalak weaving, chanting and brass casting from stops such as Seven Falls and the Lotus Garden. Choose the experience and community arrangements first, rather than assuming one ticket or operator covers the whole area.",
+    "location":"Municipality of Lake Sebu, South Cotabato, Region XII. This guide covers a municipal travel area, not just the lake's shoreline or one resort.",
+    "municipality":"Lake Sebu",
+    "adminRegion":"Region XII",
+    "transport":null,
+    "activities":["Arrange a culturally appropriate visit focused on tnalak weaving, chanting or brass casting.","Research the Seven Falls or Lotus Garden stop separately through municipal tourism."],
+    "tips":["Editorial planning advice: ask which community and artisan visit a booking actually includes, and agree on permission for photographs before participating.","Follow the provincial tourism office's advice to coordinate locally about visitor limits."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current General Santos/Koronadal/Surallah transfer stages, services, fares and timetables were not independently verified.","Specific activity availability, community arrangements, fees and visiting hours require confirmation.","The provincial sources identify attractions; they do not guarantee that a zipline, waterfall route or resort is operating on the travel date."],
+    "blockingIssues":[]
+  },
+  {
+    "id":"enchanted-river",
+    "sources":[
+      {"url":"https://surigaodelsur.gov.ph/tourism/hinatuan","title":"Hinatuan — Provincial Tourism SurSur","publisher":"Provincial Government of Surigao del Sur","checkedDate":"2026-11-05","verificationMethod":"Full primary tourism directory read","verifiedClaims":["The provincial directory places Enchanted River in the Hinatuan collection.","It describes the blue river, forest setting and visible fish, and lists a Hinatuan tourist assistance center."]},
+      {"url":"https://www.philchm.ph/wp-content/uploads/2022/04/Success-Stories-LowRes.pdf","title":"The PAME Project Success Stories — Saving Hinatuan's Enchanted River Underwater Cave System","publisher":"DENR and GIZ PAME project; Philippine Clearing House Mechanism","checkedDate":"2026-11-05","verificationMethod":"Primary project report read, PDF page 28; historical management account, not live visitor permission","verifiedClaims":["Hinatuan's Enchanted River is in Surigao del Sur, Region XIII.","The documented management changes restricted lagoon swimming, limited diving to research and controlled visitor numbers.","These measures belong to a historical conservation/management account, not a current timetable."]}
+    ],
+    "overview":"Hinatuan's Enchanted River is a river-and-cave-system conservation attraction, not simply an unrestricted swimming pool. Its forest setting and blue water are highlighted by the provincial tourism office. A DENR/GIZ project account documents why lagoon swimming, research diving and visitor numbers were controlled, making a viewing-focused visit a more responsible starting point than assuming every part of the river is open for recreation.",
+    "location":"Hinatuan municipality, Surigao del Sur, Region XIII. The destination is the Enchanted River site within the municipality, not the whole Hinatuan coast.",
+    "municipality":"Hinatuan",
+    "adminRegion":"Region XIII",
+    "transport":null,
+    "activities":["View the river and its fish from the areas site staff currently permit.","Learn about the river's conservation measures before considering any water activity."],
+    "tips":["Editorial planning advice: ask staff which areas, if any, permit swimming that day; the main lagoon must not be treated as an unrestricted swimming or recreational-diving area.","Distinguish a historical management rule from current permission and follow the site's present briefing."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current road-transfer providers, admission charges, visitor cap, opening hours and fish-feeding times were not verified.","No current permission to swim in the lagoon or dive recreationally is asserted.","The EMB restoration article returned HTTP 403; its search excerpt was not counted as a read source. The readable primary project report provides historical restriction evidence instead."],
+    "blockingIssues":[]
+  },
+  {
+    "id":"zamboanga",
+    "sources":[
+      {"url":"https://destinozamboanga.com/wp-content/uploads/2024/05/Mucho-Vistas.pdf","title":"Mucho Vistas — List of Local Tourism Sites","publisher":"Zamboanga City Tourism Office, Oficina de Turismo de La Ciudad de Zamboanga","checkedDate":"2026-11-05","verificationMethod":"Full primary city tourism directory PDF read, pages 0–4","verifiedClaims":["The city directory identifies Fort Pilar and Paseo del Mar in Barangay Zone IV.","The Yakan Weaving Village is listed in Upper Calarian.","Once Islas has a Panubigan drop-off point; island visits are separate from the central-city stops."]},
+      {"url":"https://destinozamboanga.com/","title":"Destino Zamboanga — City Tourism Office","publisher":"Zamboanga City Tourism Office","checkedDate":"2026-11-05","verificationMethod":"Full primary tourism office homepage and island booking information read","verifiedClaims":["The tourism office provides a booking process for island visits.","The booking instructions distinguish tourism-office confirmation from payment arrangements."]},
+      {"url":"https://region9.dilg.gov.ph/zamboanga-peninsula/","title":"Zamboanga Peninsula","publisher":"Department of the Interior and Local Government Region IX","checkedDate":"2026-11-05","verificationMethod":"Full primary regional profile read; only stable city/region classification reused","verifiedClaims":["Zamboanga is a highly urbanized city in Zamboanga Peninsula, Region IX."]}
+    ],
+    "overview":"Zamboanga City's tourism directory separates central heritage stops from cultural neighborhoods and island excursions. Fort Pilar and Paseo del Mar are listed in Zone IV, while the Yakan Weaving Village is in Upper Calarian. An island visit such as Once Islas uses a different departure area and tourism arrangements, so it should not be folded into a city walk without checking the booking details.",
+    "location":"Zamboanga City is a highly urbanized city in Zamboanga Peninsula, Region IX. This city-wide guide is distinct from the province of Zamboanga del Sur.",
+    "municipality":"Zamboanga City",
+    "adminRegion":"Zamboanga Peninsula (Region IX)",
+    "transport":"The city tourism directory identifies Barangay Panubigan as the Once Islas drop-off point. That is an island-excursion meeting area, not a general city transport terminal; obtain the tourism office's current booking and onward-transfer instructions before travel.",
+    "activities":["Plan Fort Pilar and Paseo del Mar as central-city heritage/leisure stops.","Arrange a separate cultural visit to the Yakan Weaving Village in Upper Calarian.","Use the tourism office's process if adding an island excursion."],
+    "tips":["Editorial planning advice: agree on the exact island meeting point and confirmation process rather than treating a city hotel booking as an island reservation.","Ask permission before photographing worshippers or artisans at their work."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current flights, airport transfers, local fares, island departure schedules and admission amounts were not verified.","Individual site operating hours and present local travel/access instructions need confirmation."],
+    "blockingIssues":[]
+  },
+  {
+    "id":"dahican",
+    "sources":[
+      {"url":"https://www.davaoresearchjournal.ph/index.php/main/article/download/18/39/283","title":"Sustainable tourism in an ecologically critical area: Implications to Dahican and its threatened marine megafauna","publisher":"Davao Research Journal; Davao Oriental State College and Large Marine Vertebrates Research Institute researchers","checkedDate":"2026-11-05","verificationMethod":"Primary research PDF read, abstract and marine turtle discussion; research published December 2015","verifiedClaims":["Dahican is a Mati, Davao Oriental coastal habitat studied for marine wildlife and nesting turtles.","The study discusses ecological pressure from motorized recreation and the need to protect nesting habitat.","Historical ecological evidence is not a guarantee of present sightings or visitor-program availability."]},
+      {"url":"https://kubosadahican.shopfactory.com/contents/en-us/d5_kubosadahicanbeach_Activities.html","title":"Activities in Dahican Beach","publisher":"Kubo Sa Dahican Beach Resort","checkedDate":"2026-11-05","verificationMethod":"Full primary operator page read; old/undated activity offers treated as context, not current availability","verifiedClaims":["The operator describes surfing, skimboarding and shoreline strolling as Dahican activities.","The page places its Dahican location in Mati, Davao Oriental."]},
+      {"url":"https://www.dahicanbeachresortandspa.com/","title":"Dahican Beach Resort & Spa — How to get here","publisher":"Dahican Beach Resort & Spa","checkedDate":"2026-11-05","verificationMethod":"Full primary operator page and access section read; property is in Barangay Bobon, so final property leg is not generalized to the whole Dahican beach","verifiedClaims":["The operator describes a Davao City-to-Mati road approach via bus or van.","It names Ecoland Bus Terminal in Davao City; current departures/durations were not adopted."]}
+    ],
+    "overview":"Dahican's visitor appeal sits beside an ecologically sensitive coast: primary research in Mati documents marine wildlife and turtle-nesting habitat as well as pressure from recreation. A local operator describes surfing and skimboarding, but a shoreline visit does not need to depend on wildlife sightings or an organized hatchling release. Treat conservation areas and recreation areas as different spaces with local rules.",
+    "location":"Dahican coastal destination, City of Mati, Davao Oriental. A resort using Dahican in its name may list an address in a different barangay; check the exact property address rather than substituting it for the whole beach.",
+    "municipality":"Mati City",
+    "transport":"A local resort's access guide describes travelling by bus or van from Davao City to Mati, including a bus approach from Ecoland Bus Terminal. Confirm current services and the final transfer to your chosen beach access point; the operator's onward directions to its Bobon property are not a universal Dahican route.",
+    "activities":["Ask a local instructor about suitable surfing or skimboarding conditions and current access.","Take a shoreline walk outside marked conservation or private areas."],
+    "tips":["Editorial conservation advice: avoid nesting areas and follow local wildlife guidance; do not handle turtles, nests or hatchlings.","Ask a conservation group directly about any supervised activity instead of expecting a scheduled release or guaranteed wildlife encounter."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current conservation-zone boundaries, lifeguard arrangements, lesson availability, prices and operating hours were not verified.","No current turtle nesting calendar, hatchling release schedule or wildlife-sighting guarantee is supplied.","The TPB Expo page and an official administrative-region profile returned 403 and were not counted as fully read sources; the administrative-region label was not newly assigned from those blocked pages."],
+    "blockingIssues":[]
+  },
+  {
+    "id":"aguinaldo-shrine",
+    "sources":[
+      {"url":"https://philhistoricsites.nhcp.gov.ph/registry_database/emilio-aguinaldo-shrine/","title":"Emilio Aguinaldo Shrine — Registry","publisher":"National Historical Commission of the Philippines","checkedDate":"2026-11-05","verificationMethod":"Full primary NHCP registry and historical-marker text read","verifiedClaims":["The shrine is in Kawit, Cavite, Region IV-A.","NHCP identifies the building as a house museum and national shrine.","Its marker associates the house with the June 12, 1898 declaration of Philippine independence and Aguinaldo's life."]}
+    ],
+    "overview":"The Aguinaldo Shrine is a historic house and NHCP museum in Kawit, where the building itself forms part of the independence story. Its official marker connects the house with the declaration of Philippine independence on June 12, 1898, as well as Emilio Aguinaldo's life. A visit can focus on reading the site's interpretation and understanding the house's national-shrine role rather than treating it as an interchangeable heritage photo stop.",
+    "location":"Kawit municipality, Cavite, Region IV-A. Use the shrine's Kawit address rather than relying on the museum name alone.",
+    "municipality":"Kawit",
+    "adminRegion":"Region IV-A",
+    "transport":null,
+    "activities":["Read the official historical marker and the museum's available interpretation.","Explore the historic-house setting only in areas currently open to visitors."],
+    "tips":["Editorial planning advice: use the Kawit address when arranging transport so similarly named Aguinaldo museums are not confused.","Check access and photography rules with museum staff; a registry listing does not establish today's opening hours."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current museum admission policy, opening hours, tour arrangements and access restrictions were not verified.","No public-transport service, fare or departure timetable was verified."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://travelfair.cavite.gov.ph/offers/cavite-passport-tour-kdtd7e","reason":"Replace broad provincial tour-list reference with the fully read destination-specific NHCP registry."}
+  },
+  {
+    "id":"anawangin-cove",
+    "sources":[
+      {"url":"https://www.visitcentralluzon.com/place/anawangin-cove/","title":"Anawangin Cove","publisher":"Department of Tourism Region III — Visit Central Luzon","checkedDate":"2026-11-05","verificationMethod":"Full primary destination page read","verifiedClaims":["Anawangin is a Zambales cove with volcanic-ash sand and agoho trees.","DOT describes a boat approach from Pundaquit or a trekking approach.","The page lists camping and hiking as destination activities; no live operating permission was assumed."]}
+    ],
+    "overview":"Anawangin combines a coastal cove landscape with volcanic-ash sand and agoho trees. DOT's regional guide distinguishes reaching it by boat from Pundaquit from approaching it on foot, so access is part of the excursion rather than a simple roadside arrival. Decide on the approach and whether the trip is a day visit or a permitted camping stay before arranging supplies and return transport.",
+    "location":"Anawangin Cove on the Zambales coast. The existing San Antonio gateway remains introductory guidance; the newly read DOT page specifically names Pundaquit for the boat approach.",
+    "transport":"DOT Region III describes a boat approach from Pundaquit or a trekking approach. Confirm the selected route, appropriate local guidance and a return arrangement; the page does not verify a current public boat timetable, fare or safe trail condition.",
+    "activities":["View the cove's ash-sand shore and agoho-tree landscape.","Ask local management about currently permitted camping or guided walking."],
+    "tips":["Editorial planning advice: settle the return pickup and weather contingency before the boat leaves Pundaquit.","Check camping and fire rules locally; a tourism page mentioning camping does not authorize fires or unrestricted overnight use."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current access charges, camping rules, visitor hours, boat departures and sea/trail conditions remain unverified.","No new precise entrance coordinates or municipality field is assigned from a page that states only the coastal location and Pundaquit gateway."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://beta.tourism.gov.ph/wp-content/uploads/2022/05/On-The-DOT_The-Official-Newsletter-Of-The-Department-Of-Tourism-Mar2022-1.pdf","reason":"A fully read DOT Region III destination page provides a more specific reference than the older newsletter."}
+  },
+  {
+    "id":"bagasbas-beach",
+    "sources":[
+      {"url":"https://upsa.ph/event/2024-bagasbas/","title":"Bagasbas Safe Surf — Venue profile","publisher":"United Philippine Surfing Association; Municipality of Daet event listing","checkedDate":"2026-11-05","verificationMethod":"Full primary sports-association venue/event page read; 2024 event is cancelled, not advertised as upcoming","verifiedClaims":["UPSA identifies Bagasbas Beach as a surfing venue in Daet, Camarines Norte.","Its venue profile describes a local surfing community with schools and rental providers.","The listed 2024 event is cancelled; old event dates are not current travel dates."]},
+      {"url":"https://region5.dilg.gov.ph/attachments/article/85/Status_Report_MDG_CamNorte.pdf","title":"Camarines Norte MDG Status Report — Tourism section","publisher":"Provincial Government of Camarines Norte / DILG Region V repository","checkedDate":"2026-11-05","verificationMethod":"Primary provincial report read, PDF page 26; historical location fact only, not old transport claims","verifiedClaims":["The provincial tourism inventory locates Bagasbas Beach in Bagasbas, Daet."]}
+    ],
+    "overview":"Bagasbas is a Daet beach with a documented surfing community, rather than an island excursion or a resort with one admission package. The national surfing association's venue profile describes local schools and rental providers. Its old competition listing is marked cancelled, so a visitor seeking a lesson should arrange that directly rather than plan around a saved event calendar.",
+    "location":"Barangay Bagasbas, municipality of Daet, Camarines Norte. The provincial inventory and the surfing association agree on the Daet beach location.",
+    "municipality":"Daet",
+    "transport":null,
+    "activities":["Ask a local surfing school about instruction appropriate to current conditions and your ability.","Take a shore-based look at the local surfing scene without assuming an event is taking place."],
+    "tips":["Editorial planning advice: confirm the instructor, equipment, lesson scope and return arrangements directly before paying.","Treat a cancelled or historical competition page as context for the venue, not proof of an upcoming event or safe sea conditions."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current transport routes, lesson charges, public-beach access policy and facility hours were not independently verified.","The national DOT surfer guide returned 403; its search-indexed fares, season and fee statements were not adopted as verified facts.","The historical provincial report is used for location only, not its outdated journey estimates or airport-service information."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.tourism.gov.ph/article/a-surfer-s-guide-to-surfing-spots-in-bicol-0/","reason":"Direct DOT article access was restricted; use fully read primary venue and provincial location references, without importing blocked fare/season claims."}
+  }
+]

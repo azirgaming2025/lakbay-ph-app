@@ -1,0 +1,299 @@
+{
+  "checkedDate": "2026-11-19",
+  "ids": [
+    "kapurpurawan",
+    "tukuran-falls",
+    "pasonanca-natural-park",
+    "cantabon-cave",
+    "jawili-falls"
+  ],
+  "records": {
+    "kapurpurawan": {
+      "id": "kapurpurawan",
+      "phase": 36,
+      "status": "source-checked",
+      "approvedForIndexing": true,
+      "blockingIssues": [],
+      "municipality": "Burgos",
+      "adminRegion": "Ilocos Region",
+      "overview": "Kapurpurawan Rock Formation is a coastal landscape in Burgos, Ilocos Norte, where pale limestone shapes stand against views of the sea and windmills. The Department of Tourism describes an approach on foot through the surrounding landscape before reaching the formations. For a visit, make the walk and the permitted viewpoints the focus rather than treating the attraction as a roadside photograph. Ask about the available approach before setting your itinerary, especially if someone in your group needs a shorter walk or step-free access.",
+      "location": "Municipality of Burgos, Ilocos Norte, Ilocos Region (Region I), Luzon.",
+      "transport": "The Department of Tourism describes reaching the attraction by land from Laoag City. Arrange the Burgos destination and final drop-off with your transport provider, then confirm the walk and return pickup. A current public-transport timetable, fare or guaranteed travel time has not been verified.",
+      "activities": [
+        "View the pale limestone formations from permitted visitor areas.",
+        "Photograph the coastal setting while keeping to the available path."
+      ],
+      "tips": [
+        "Ask which walking route is open before starting; do not assume the short hike is step-free.",
+        "If combining lighthouse and wind-farm stops, agree which stops and waiting time your transport arrangement includes."
+      ],
+      "sources": [
+        {
+          "url": "https://app.philippines.travel/experiences/kapurpurawan-limestone-formation",
+          "title": "Kapurpurawan White Rock Formation",
+          "publisher": "Department of Tourism — Travel Philippines",
+          "checkedDate": "2026-11-19",
+          "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+          "verifiedClaims": [
+            "The destination is in Burgos, Ilocos Norte.",
+            "The page describes a short hike to white limestone formations with views of the sea and windmills.",
+            "The page describes land travel from Laoag City."
+          ]
+        }
+      ],
+      "sourceReplacement": {
+        "previousURL": "https://www.tourism.gov.ph/article/enjoy-the-island-life-in-these-award-winning-beaches-3/",
+        "reason": "The previous beach article does not substantiate this destination. Replaced with the fully read destination-specific Department of Tourism entry."
+      },
+      "heroAlt": "Pale coastal rocks at Kapurpurawan Rock Formation in Burgos, Ilocos Norte",
+      "verificationGaps": [
+        "Current entrance and activity charges, opening hours, route accessibility and transport fares remain unverified.",
+        "No seasonal opening or guaranteed weather window is inferred from the destination description."
+      ],
+      "searchReview": {
+        "reviewedOn": "2026-11-19",
+        "basis": "Observed Search Console exposure; source-backed content and traveler planning gaps.",
+        "optionalOperationalFieldsRemainUnverified": true
+      }
+    },
+    "tukuran-falls": {
+      "id": "tukuran-falls",
+      "overview": "Tukuran Falls is a Puerto Galera inland-water destination listed at Villaflor by the Travel Oriental Mindoro portal. Its description distinguishes a lower lagoon from cascades above a rock formation and mentions a carabao-drawn cart approach. Use that as an introduction to the style of outing, then confirm the actual access arrangement locally rather than assuming a cart is always available or required. A useful visit plan includes time to discuss which water areas are open and suitable in the day's conditions, along with the return journey.",
+      "location": "Villaflor, Puerto Galera, Oriental Mindoro",
+      "sources": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+          "title": "Tukuran Falls — Puerto Galera",
+          "publisher": "Travel Oriental Mindoro portal",
+          "checkedDate": "2026-11-19",
+          "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+          "verifiedClaims": [
+            "The listing places the falls in Villaflor, Puerto Galera.",
+            "It describes a carabao-drawn cart approach and water below and above a rock formation."
+          ]
+        },
+        {
+          "url": "https://www.travelorientalmindoro.ph/page/how-to-get-here",
+          "title": "How To Get Here — Oriental Mindoro",
+          "publisher": "Travel Oriental Mindoro portal",
+          "checkedDate": "2026-11-19",
+          "verificationMethod": "Read the province transport page through web retrieval on 2026-11-19. Used only for the gateway route, not its listed schedules, travel times or operator availability.",
+          "verifiedClaims": [
+            "The route guidance describes sea access from Batangas to Puerto Galera."
+          ]
+        }
+      ],
+      "activities": [
+        "Viewing the cascades and rock setting",
+        "Spending time beside locally permitted water areas"
+      ],
+      "tips": [
+        "Confirm the approach and return arrangement instead of relying on an assumed cart service.",
+        "Ask staff about current water conditions before entering."
+      ],
+      "transport": "The portal describes sea access from Batangas to Puerto Galera. From your confirmed arrival point, arrange the onward journey to Villaflor and ask how the final approach to Tukuran Falls is operating. Confirm separate transport or cart charges, the return pickup and the port required for your onward journey; current service times and fares have not been verified.",
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "The portal displays free admission, but package inclusions and current cart, guide or access charges were not verified; no free-total-visit claim is made.",
+        "Current hours, route operation and swimming permission require local confirmation."
+      ],
+      "blockingIssues": [],
+      "municipality": "Puerto Galera",
+      "phase": 9,
+      "heroAlt": "Rocky cascade at Tukuran Falls in Puerto Galera, Oriental Mindoro",
+      "approvedForIndexing": true,
+      "status": "source-checked",
+      "photoOverride": {
+        "src": "images/phase13/tukuran-falls.webp",
+        "title": "DSC_8256",
+        "author": "alex gallo",
+        "source": "https://www.flickr.com/photos/112270466@N07/12692292824",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "changes": "Resized and WebP optimized; responsive display cropping.",
+        "imageURL": "https://live.staticflickr.com/2806/12692292824_d892a54f22_b.jpg"
+      },
+      "heroCaption": "“DSC_8256” by alex gallo shows a rocky cascade at Tukuran Falls. This photograph does not establish current water-entry permission.",
+      "searchReview": {
+        "reviewedOn": "2026-11-19",
+        "basis": "Observed Search Console exposure; source-backed content and traveler planning gaps.",
+        "optionalOperationalFieldsRemainUnverified": true
+      }
+    },
+    "pasonanca-natural-park": {
+      "id": "pasonanca-natural-park",
+      "phase": 36,
+      "status": "source-checked",
+      "approvedForIndexing": true,
+      "blockingIssues": [],
+      "municipality": "Zamboanga City",
+      "adminRegion": "Zamboanga Peninsula",
+      "referencePointOnly": true,
+      "overview": "Pasonanca Natural Park protects a forest and watershed landscape in the northern part of Zamboanga City. The ASEAN Centre for Biodiversity identifies it as an Important Bird Area and records its ASEAN Heritage Park designation in 2022. Its visitor profile discusses environmental education, forest scenery and possible nature activities. Use that conservation context to decide what kind of visit to arrange: an authorized forest outing needs a defined route and meeting point, rather than just a driver destination named Pasonanca.",
+      "location": "Northern Zamboanga City, Zamboanga Peninsula (Region IX), Mindanao; this guide concerns the protected landscape, not only the city recreation park.",
+      "transport": "Start by identifying the specific authorized visitor area with park management. Ask for an agreed meeting point, the entry arrangement for your intended activity and a return pickup. The published biodiversity profile does not verify a current public-transport service, an open trail or operating hours.",
+      "activities": [
+        "Learn about the watershed and forest habitat through an authorized visitor or educational arrangement.",
+        "Discuss bird observation and nature interpretation with management before choosing a route; sightings are not guaranteed."
+      ],
+      "tips": [
+        "Give your contact the full name Pasonanca Natural Park and the intended visitor area.",
+        "Ask which activities are currently permitted, whether guidance is needed and what to do if conditions change."
+      ],
+      "sources": [
+        {
+          "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/pasonanca-natural-park/",
+          "title": "Pasonanca Natural Park — ASEAN Heritage Parks",
+          "publisher": "ASEAN Centre for Biodiversity",
+          "checkedDate": "2026-11-19",
+          "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+          "verifiedClaims": [
+            "The protected landscape is in northern Zamboanga City, Region IX.",
+            "The profile identifies Important Bird Area status and a 2022 ASEAN Heritage Park designation.",
+            "The page discusses forest habitat, watersheds and nature-based visitor possibilities."
+          ]
+        },
+        {
+          "url": "https://en.wikipedia.org/wiki/Pasonanca_Natural_Park",
+          "title": "Pasonanca Natural Park — destination distinction and reference coordinates",
+          "publisher": "Wikipedia contributors",
+          "checkedDate": "2026-11-19",
+          "verificationMethod": "Read the article body and coordinate reference on 2026-11-19. Used for identity distinction and the existing area reference, not current access rules.",
+          "verifiedClaims": [
+            "The conservation area is distinguished from Pasonanca Park, a public city eco-park.",
+            "The existing recorded coordinates match the article reference, not a verified visitor entrance."
+          ]
+        }
+      ],
+      "heroAlt": "Forested landscape of Pasonanca Natural Park in the Zamboanga Peninsula",
+      "verificationGaps": [
+        "Current permitted routes, visitor registration, guide arrangements, fees and opening hours require park-management confirmation.",
+        "The retained map coordinates are an approximate area reference, not a visitor entrance or transport drop-off."
+      ],
+      "searchReview": {
+        "reviewedOn": "2026-11-19",
+        "basis": "Observed Search Console exposure; source-backed content and traveler planning gaps.",
+        "optionalOperationalFieldsRemainUnverified": true
+      }
+    },
+    "cantabon-cave": {
+      "id": "cantabon-cave",
+      "sources": [
+        {
+          "url": "https://siquijorprovince.com/siquijor-mountain-tour/",
+          "title": "Siquijor Mountain Tour — Cantabon Cave",
+          "publisher": "Siquijor Provincial Tourism Office",
+          "checkedDate": "2026-11-19",
+          "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+          "verifiedClaims": [
+            "The provincial tourism page places Cantabon Cave in Cantabon, municipality of Siquijor, near Mt. Bandilaan.",
+            "It identifies crystal terraces and named formations including the King’s Bed and Shower Bell."
+          ]
+        },
+        {
+          "url": "https://siquijorprovince.com/how-to-get-there/",
+          "title": "How to get there — Siquijor",
+          "publisher": "Siquijor Provincial Tourism Office",
+          "checkedDate": "2026-11-19",
+          "verificationMethod": "Read the provincial transport page on 2026-11-19. Used only for the gateway connection; dated operator schedules and departure times are not republished.",
+          "verifiedClaims": [
+            "The provincial tourism page describes reaching Siquijor by ferry from Dumaguete."
+          ]
+        }
+      ],
+      "overview": "Cantabon Cave introduces the underground landscape of Siquijor municipality. The provincial tourism account places it near the northeastern side of Mt. Bandilaan and describes crystal terraces and locally named formations such as the King’s Bed and Shower Bell. Those names are interpretation points, not directions for an unguided route. Before booking, ask the local guide about the section currently open, equipment and the physical demands of the visit. Protect the formations by observing rather than touching or climbing them.",
+      "location": "Cantabon, municipality of Siquijor, Siquijor province",
+      "municipality": "Siquijor",
+      "transport": "The provincial tourism office describes Dumaguete as a ferry gateway to Siquijor. Confirm the actual sailing and arrival port with the operator, then arrange a separate transfer to Cantabon in Siquijor municipality. Discuss the cave route, equipment and local registration with the guide before departing for the site; the provincial gateway page does not confirm those arrangements.",
+      "activities": [
+        "Observing cave formations on an authorized guided route",
+        "Learning the local names used for underground features"
+      ],
+      "tips": [
+        "Ask what gear, wet passages and confined sections your route involves.",
+        "Avoid touching formations or entering without the required local arrangements."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current guide requirements, permits, equipment provision, water conditions, fees and hours were not verified.",
+        "No verified destination photograph is currently assigned. This page follows the existing approved no-photo publication policy; no generic image is presented as the cave."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "heroAlt": "Cantabon Cave in Siquijor",
+      "approvedForIndexing": true,
+      "status": "source-checked",
+      "publishWithoutPhoto": true,
+      "searchReview": {
+        "reviewedOn": "2026-11-19",
+        "basis": "Observed Search Console exposure; source-backed content and traveler planning gaps.",
+        "optionalOperationalFieldsRemainUnverified": true
+      }
+    },
+    "jawili-falls": {
+      "id": "jawili-falls",
+      "sources": [
+        {
+          "url": "https://rsc6.gov.ph/wp-content/uploads/2024/10/WV-RSET-Chapter-8-TOURISM.pdf",
+          "title": "Western Visayas Regional Social and Economic Trends, Chapter 8 Tourism, Table 8.6: Major Tourist Attractions by Province, 2022",
+          "publisher": "Regional Statistics Committee VI; table source: Department of Tourism",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the official PDF's Aklan entry on PDF page 12, including its municipality, description and DOT source attribution; use this dated inventory for identity and landscape, not current swimming conditions.",
+          "verifiedClaims": [
+            "Jawili Falls and Beach are listed under Aklan, at Barangay Jawili, Tangalan.",
+            "The falls have seven differently shaped rock basins.",
+            "Jawili Beach is identified as a nearby separate coastal attraction."
+          ]
+        }
+      ],
+      "overview": "Jawili Falls is an inland attraction in Barangay Jawili, Tangalan, Aklan, distinguished by seven differently shaped rock basins. The official Western Visayas tourism inventory lists the falls together with nearby Jawili Beach, making it useful to distinguish the freshwater stop from the coastal one when planning a Tangalan visit. The inventory describes the landscape rather than today's water conditions. Treat viewing the cascades as the core visit and ask locally which paths and basins are currently open.",
+      "location": "Barangay Jawili, Tangalan, Aklan",
+      "municipality": "Tangalan",
+      "adminRegion": "Western Visayas",
+      "transport": "Use the full destination name, Jawili Falls in Tangalan, Aklan, when arranging the local transfer. Confirm the final approach, the drop-off and the return pickup directly. The dated regional inventory verifies the attraction and location but does not establish an operating bus or tricycle route, fare or travel time.",
+      "activities": [
+        "View the cascades and sequence of rock basins from permitted paths.",
+        "Consider nearby Jawili Beach as a separate stop, subject to local access and conditions."
+      ],
+      "tips": [
+        "Confirm current water access with site staff rather than relying on the dated inventory's swimming description.",
+        "Avoid diving, climbing wet rock edges or assuming all seven basins are accessible.",
+        "Use the full Tangalan, Aklan location when arranging local travel so the falls are not confused with another province.",
+        "Ask about viewing access before including swimming in your plan, and keep any Jawili Beach stop separate from the waterfall transfer."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current transport service, admission price, opening hours, rainfall-related closures and swimming permissions remain unverified.",
+        "Retain the existing licensed destination image; no image reuse permission follows from the tourism inventory."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://aklan.gov.ph/tourism/tangalan/",
+        "reason": "The provincial page was inaccessible; the fully read official regional statistical inventory verifies the attraction, Tangalan location and rock basins."
+      },
+      "phase": 4,
+      "heroAlt": "Jawili Falls in Tangalan, Aklan",
+      "researchLimitations": [
+        "The Aklan provincial Tangalan page returned a WAF/403 response; its search snippet was not treated as a fully read source."
+      ],
+      "approvedForIndexing": true,
+      "status": "source-checked",
+      "searchReview": {
+        "reviewedOn": "2026-11-19",
+        "basis": "Observed Search Console exposure; source-backed content and traveler planning gaps.",
+        "optionalOperationalFieldsRemainUnverified": true
+      }
+    }
+  },
+  "limitations": [
+    "Aklan live provincial pages returned 403, so the earlier fully read regional inventory remains the factual source for Jawili. Its original verification date is preserved.",
+    "Ilocos Norte provincial HTML required CAPTCHA; no CAPTCHA was solved. Used the accessible destination-specific Department of Tourism page instead.",
+    "No new photographs, entrance prices, operating schedules or exact entrance coordinates were invented."
+  ]
+}

@@ -1,0 +1,10 @@
+const fs=require('node:fs');let s=fs.readFileSync('tests/phase2-editorial.test.mjs','utf8');
+if(!s.includes('const laterSelected='))s=s.replace('const read=id=>',"const laterSelected=fs.existsSync('audits/phase3/baseline.json')?JSON.parse(fs.readFileSync('audits/phase3/baseline.json')).selected.map(r=>r.id):[];\nconst read=id=>");
+s=s.replace("[...selected].sort());for(const row of baseline.pages)","[...selected,...laterSelected].sort());for(const row of baseline.pages)");
+s=s.replace("}else assert.equal(crypto.createHash", "}else if(!laterSelected.includes(row.id))assert.equal(crypto.createHash");
+s=s.replace("exactly the selected 20 pages receive sourced notes, while the other 250 HTML files remain byte-identical", "Phase 2 sourced notes remain intact and unchanged pages exclude only the separately tested later batch");
+s=s.replace("after=[...fs.readFileSync('dist/sitemap.xml','utf8').matchAll", "after=[...fs.readFileSync(fs.existsSync('audits/phase3/sitemap-before.xml')?'audits/phase3/sitemap-before.xml':'dist/sitemap.xml','utf8').matchAll");
+s=s.replace("assert.equal(manifest.readyForIndexing,129);assert.equal(manifest.editorialReview,141);", "const completed=fs.existsSync('audits/phase3/baseline.json')?JSON.parse(fs.readFileSync('audits/phase3/baseline.json')).manifest:manifest;assert.equal(completed.readyForIndexing,129);assert.equal(completed.editorialReview,141);assert(selected.every(id=>manifest.rows.find(r=>r.id===id)?.status==='ready')); ");
+s=s.replace('the sitemap grows only by the approved 20 completed destination pages and retains all original 201 URLs','the completed Phase 2 sitemap delta is preserved historically and its approved pages remain ready');
+fs.writeFileSync('tests/phase2-editorial.test.mjs',s);
+let base=fs.readFileSync('tests/destination-seo.test.mjs','utf8');base=base.replace('lakbay-hostinger-v6-editorial','lakbay-hostinger-v7-editorial');fs.writeFileSync('tests/destination-seo.test.mjs',base);

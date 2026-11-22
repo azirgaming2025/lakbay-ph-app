@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/37159929@N07/3465141034/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:49.398Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/3658/3465141034_051cf21d3a_z.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/37159929@N07/3465141034",
+    "author": {
+      "@type": "Person",
+      "name": "krisha vyn tinambunan",
+      "url": "https://www.flickr.com/photos/37159929@N07",
+      "image": "https://live.staticflickr.com/3915/buddyicons/37159929@N07.jpg?1407310481#37159929@N07"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "krisha vyn tinambunan",
+      "url": "https://www.flickr.com/photos/37159929@N07",
+      "image": "https://live.staticflickr.com/3915/buddyicons/37159929@N07.jpg?1407310481#37159929@N07"
+    }
+  },
+  "title": "HERITAGE MONTH 2008",
+  "description": "&quot;TARANGBAN&quot; HERITAGE MONTH 2008 JARO ",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

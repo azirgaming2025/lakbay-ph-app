@@ -1,0 +1,85 @@
+{
+  "phase": 13,
+  "checkedDate": "2026-11-06",
+  "scope": "All three official-access decisions and Cresta de Gallo core content; no production or product files edited.",
+  "summary": {"destinationsReviewed": 4, "officialAccessDecisionsResolved": 0, "coreContentBlockersResolved": 1, "destinationsFullyApproved": 0},
+  "records": [
+    {
+      "id": "lake-holon",
+      "approvedResolution": false,
+      "resolutionStatus": "Official reopening decision remains unavailable",
+      "checks": [
+        {"url": "https://southcotabato.gov.ph/tboli-suspends-tourism-activities-amid-security-concerns/", "method": "Read actual official HTML and stripped article body; inspect article:published_time and dateModified", "checkedDate": "2026-11-06", "result": "HTTP 200. Article publication 2026-04-14T00:00:32+00:00 and modification 2026-04-14T00:35:25+00:00. Describes temporary security closure under Municipal Executive Order 27. Header and related-post dates are not article dates.", "evidenceFile": "access-evidence/lake-holon.html"},
+        {"url": "https://www.gmanetwork.com/regionaltv/news/114366/lake-holon-closed-temporarily-after-mindanao-quake-landslides/story/", "method": "Preserved phase 11/12 dated secondary evidence; searched for later primary official decision", "checkedDate": "2026-11-06", "result": "June 9, 2026 report of DENR-12 closure following June 8 earthquake/landslides is later than April security notice. No later primary reopening decision verified in this pass."}
+      ],
+      "evidence": ["The provincial April notice cannot settle the later earthquake-related suspension.", "Searches for official 2026 reopening notices and July/October reopening produced no independently read later primary decision. Historical annual or April reopenings cannot supersede June closure."],
+      "remainingBlockers": ["Dated official visitor-access decision after the June 8, 2026 earthquake closure."],
+      "humanAction": "Obtain a dated public DENR Region XII/protected-area or Tboli municipal tourism notice explicitly confirming current visitor permission or continued closure, applicable trails and restrictions. A direct written authority response with its date and permission to cite is acceptable evidence for editorial review.",
+      "editorialPatch": null
+    },
+    {
+      "id": "maria-cristina-falls",
+      "approvedResolution": false,
+      "resolutionStatus": "Official current access chronology unresolved",
+      "checks": [
+        {"url": "https://www.napocor.gov.ph/%F0%9D%90%80%F0%9D%90%83%F0%9D%90%95%F0%9D%90%88%F0%9D%90%92%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%98-temporary-suspension-of-maria-cristina-falls-viewing-activities-and-plant-tours-at-agus-6-hydroelectr/", "method": "Reopened official page with web reader; attempted direct HTTP HTML retrieval", "checkedDate": "2026-11-06", "result": "Web reader returned official advisory title but 424-line navigation/footer representation without dated advisory body; direct HTTP fetch failed. Prior fully read suspension notice remains in phase 11/12 evidence. No reliable current date recovered; CMS date would not itself establish current access."},
+        {"url": "https://iligannews.com/new-visiting-schedule-set-for-maria-cristina-falls-advance-booking-now-required/", "method": "Read full actual article and saved HTML/body", "checkedDate": "2026-11-06", "result": "HTTP 200, redirects to www.iligannews.com. March 19, 2026 secondary local-news report says city tourism and NPC coordinated advance bookings and visits. Useful lead, not official clearance overriding unresolved NPC chronology.", "evidenceFile": "access-evidence/maria-lead.html"},
+        {"url": "https://forms.gle/LXUWVx5H6u3pAG4J6", "method": "Read public form link observed in article; no submission or personal data supplied", "checkedDate": "2026-11-06", "result": "Web reader inaccessible. Direct HTTP redirected to docs.google.com form and returned 401 sign-in/cookie page. Form ownership, dated rules and authority could not be inspected.", "evidenceFile": "access-evidence/maria-form.html"}
+      ],
+      "evidence": ["Secondary March 2026 booking report cannot establish whether an undated NPC suspension predates or follows it.", "Searches limited to NPC and Iligan official sources did not return a readable dated current reopening decision."],
+      "remainingBlockers": ["Dated NPC Agus 6/Mindanao Generation or Iligan tourism confirmation establishing current access and whether the suspension has been lifted."],
+      "humanAction": "Ask NPC Agus 6/Mindanao Generation for a dated advisory confirming current falls-viewing and plant-tour permission, booking channel and restrictions; reconcile against the undated suspension notice. Do not publish the secondary article's hours or booking lead times as verified current rules.",
+      "editorialPatch": null
+    },
+    {
+      "id": "balay-negrense",
+      "approvedResolution": false,
+      "resolutionStatus": "Current museum interior access remains unverified",
+      "checks": [
+        {"url": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/", "method": "Read actual official HTML/body; inspect visible time elements and metadata", "checkedDate": "2026-11-06", "result": "HTTP 200. Published October 5, 2023; modified October 7, 2023. Conservation/restoration agreement describes future repair/reconstruction; no current reopening decision.", "evidenceFile": "access-evidence/balay-negrense.html"},
+        {"url": "https://www.negros-occ.gov.ph/news/ncfi-turns-over-balay-negrense-museum-to-pgno/", "method": "Read actual government article returned by web search", "checkedDate": "2026-11-06", "result": "August 4, 2023 turnover of maintenance responsibility is historical administrative evidence, not current public interior access."}
+      ],
+      "evidence": ["Searches of provincial official sources for 2026 museum updates yielded no verified reopening announcement.", "Commercial listings offer conflicting opening information; neither aggregator opening labels nor restoration plans establish access."],
+      "remainingBlockers": ["Dated provincial government, Silay tourism or authorized museum operator confirmation of current public interior access or continued closure."],
+      "humanAction": "Obtain a dated official museum/province/Silay tourism announcement identifying whether interior visits are permitted after restoration and any visitor restrictions. Exterior visibility alone does not authorize promising museum admission.",
+      "editorialPatch": null
+    },
+    {
+      "id": "cresta-de-gallo",
+      "approvedResolution": false,
+      "partialResolutionApproved": true,
+      "resolvedBlockers": ["Insufficient verified core destination description and useful historical access context"],
+      "resolutionStatus": "Core content can be enriched with attributed source material; photo permission still required",
+      "checks": [
+        {"url": "https://pia.gov.ph/news/dot-cites-romblons-rich-marine-life-as-growing-draw-for-divers/", "method": "Read actual government article via web reader, lines 7–26", "checkedDate": "2026-11-06", "result": "Published January 16, 2026. Cresta de Gallo specifically named as a beach destination attracting visitors with white sand and island views. General provincial diving statements were not attributed specifically to this island. Separate direct HTTP retrieval returned 403; saved direct-response HTML is the error page."},
+        {"url": "https://www.escapemanila.com/cresta-de-gallo-travel-guide/", "method": "Read actual full travel article via web reader, including destination description and Azagra boat section", "checkedDate": "2026-11-06", "result": "Visible date November 10, 2024 despite [2023] title. Describes islet off Sibuyan, sandbar and beaches, San Fernando/Azagra boat route. Treated as dated historical travel account, not current transport service or access authorization. Direct HTTP retrieval returned 202/short response."},
+        {"url": "https://www.exprimefilipinas.com/isla-de-cresta-de-gallo-filipinas/", "method": "Read full first-person travel article via web reader", "checkedDate": "2026-11-06", "result": "Author identifies himself as Edgar Flin; discusses Azagra registration, connecting sand tongues, island shore walking, route and boat arrangements. No reliable article date verified, so not added as dated current service evidence. Prices, seasons, camping permission, safety claims and exact journey times not adopted."},
+        {"url": "https://pia.gov.ph/news/cruise-ship-with-205-tourists-arrived-in-cresta-de-gallo/", "method": "Read actual government article via web reader", "checkedDate": "2026-11-06", "result": "April 11, 2023 report documents an April 4 cruise call, municipal tourism welcome and island visit; historical visitor context only, not current public boat schedule."},
+        {"url": "https://mimaropa.emb.gov.ph/wp-content/uploads/2025/01/NOTICE-OF-PUBLIC-HEARING_CRESTA-DE-GALLO.pdf", "method": "Retain prior fully read cached official notice; re-read indexed full notice body", "checkedDate": "2026-11-06", "result": "Confirms Barangay Azagra, San Fernando, Romblon and February 27, 2025 environmental hearing. Proposed development does not prove infrastructure completed."},
+        {"url": "https://mimaropa.emb.gov.ph/wp-content/uploads/2025/01/EIS_Summary_English.pdf", "method": "Attempt full PDF retrieval via direct HTTP/web reader", "checkedDate": "2026-11-06", "result": "403 HTML, not a valid PDF. No claim of full PDF verification. Indexed excerpts are leads only.", "evidenceFile": "access-evidence/cresta-eis.pdf"},
+        {"url": "https://mimaropa.emb.gov.ph/wp-content/uploads/2024/08/Project-Description-Report_Cresta-De-Galio.pdf", "method": "Attempt full PDF retrieval via direct HTTP/web reader", "checkedDate": "2026-11-06", "result": "403 HTML, not a valid PDF. Do not portray development proposal or indexed facilities descriptions as completed visitor amenities.", "evidenceFile": "access-evidence/cresta-project.pdf"}
+      ],
+      "remainingBlockers": ["Existing photograph reuse permission remains unresolved; parent image audit may resolve separately."],
+      "humanAction": "Secure and document a licensed authentic photograph of Cresta de Gallo island in Romblon, not the namesake formation in Antique. Current boat availability, fees, camping permission and landing rules remain optional confirmation gaps; do not present historical details as guarantees.",
+      "editorialPatch": {
+        "overview": "Cresta de Gallo is a small island off Sibuyan in Romblon, associated with Barangay Azagra in San Fernando. Its shore and sandbar distinguish it from a town beach reached by road: the final approach described in travel accounts is by boat. A January 2026 Philippine Information Agency report identifies its white-sand scenery and island views among Romblon's visitor attractions. Escape Manila's November 2024 guide describes the sandbar and beach setting, making shoreline photography and a carefully arranged island excursion the focus of a visit. Treat the crossing as a separate part of the itinerary, with landing permission and a return plan confirmed before leaving Sibuyan. The 2025 environmental-development notice is a proposal, not evidence that new resort facilities have opened.",
+        "location": "Barangay Azagra, San Fernando, Romblon; offshore from Sibuyan Island",
+        "municipality": "San Fernando",
+        "transport": "Escape Manila's November 2024 guide describes traveling through San Fernando to Azagra Pier, followed by an outrigger boat to Cresta de Gallo. This is historical route context, not a verified current sailing service. Confirm the departure point, authorized landing, suitable sea conditions and return arrangements with San Fernando tourism and the boat operator before booking.",
+        "activities": ["Photograph the beach and sandbar scenery", "Arrange an island excursion from the Sibuyan side after checking local visitor rules"],
+        "tips": ["Do not assume proposed tourism buildings, docks or water facilities are already operational.", "Confirm the return crossing before departure and bring back all rubbish.", "Check what supplies and shelter are actually available before deciding what to bring."],
+        "season": null,
+        "fees": null,
+        "hours": null,
+        "verificationGaps": ["Current boat availability, landing conditions, visitor fees, camping permission and facilities require local confirmation.", "Authentic photograph reuse permission must be documented."],
+        "blockingIssues": [],
+        "heroAlt": "Cresta de Gallo island in Romblon",
+        "sourcesToAdd": [
+          {"url": "https://pia.gov.ph/news/dot-cites-romblons-rich-marine-life-as-growing-draw-for-divers/", "title": "DOT cites Romblon's rich marine life as growing draw for divers", "publisher": "Philippine Information Agency", "checkedDate": "2026-11-06", "verificationMethod": "Read actual government article body via web reader; visible publication January 16, 2026. Direct HTTP evidence download returned 403 and is not the article.", "verifiedClaims": ["The report specifically identifies Cresta de Gallo as a Romblon beach destination with white sand and island views."]},
+          {"url": "https://www.escapemanila.com/cresta-de-gallo-travel-guide/", "title": "Cresta de Gallo Travel Guide: How to Get There, Where to Stay [2023]", "publisher": "Escape Manila", "checkedDate": "2026-11-06", "verificationMethod": "Read actual article via web reader. Visible November 10, 2024 date retained despite title year. Dated secondary travel account supports descriptive/historical context only; no current fees, timetable, permissions or operator contacts adopted.", "verifiedClaims": ["Describes an islet off Sibuyan with a sandbar and beaches.", "Documents a historical approach through San Fernando to Azagra Pier and an outrigger-boat crossing."]}
+        ]
+      }
+    }
+  ],
+  "limitations": ["No source was treated as a photograph reuse grant.", "No CMS date alone establishes current visitor access.", "Blocked public PDF responses saved with .pdf suffix are HTML error responses, not verified documents.", "No permission requests, form submissions or account changes were made.", "Photo approval is outside this delegated access/core research scope."]
+}

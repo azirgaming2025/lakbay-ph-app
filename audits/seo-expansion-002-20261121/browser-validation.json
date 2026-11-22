@@ -1,0 +1,171 @@
+{
+  "checkedAt": "2026-11-21T14:54:21.406Z",
+  "localDesktop": [
+    {
+      "articleWidth": 810,
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/puerto-princesa-underground-river-karst-visitor-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/hungduan-rice-terraces-water-forest-living-heritage.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/camiguin-inland-waterfalls-forest-landscape-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/iloilo-food-heritage-batchoy-molo-kbl-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/aguinaldo-shrine-kawit-independence-house-museum-guide.html",
+      "width": 1920
+    }
+  ],
+  "localMobile": [
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/puerto-princesa-underground-river-karst-visitor-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/hungduan-rice-terraces-water-forest-living-heritage.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/camiguin-inland-waterfalls-forest-landscape-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/iloilo-food-heritage-batchoy-molo-kbl-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/aguinaldo-shrine-kawit-independence-house-museum-guide.html",
+      "width": 390
+    }
+  ],
+  "liveDesktop": [
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/puerto-princesa-underground-river-karst-visitor-guide.html",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/puerto-princesa-underground-river-karst-visitor-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/hungduan-rice-terraces-water-forest-living-heritage.html",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/hungduan-rice-terraces-water-forest-living-heritage.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/camiguin-inland-waterfalls-forest-landscape-guide.html",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/camiguin-inland-waterfalls-forest-landscape-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/iloilo-food-heritage-batchoy-molo-kbl-guide.html",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/iloilo-food-heritage-batchoy-molo-kbl-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/aguinaldo-shrine-kawit-independence-house-museum-guide.html",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/aguinaldo-shrine-kawit-independence-house-museum-guide.html",
+      "width": 1920
+    }
+  ],
+  "liveMobile": [
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/puerto-princesa-underground-river-karst-visitor-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/hungduan-rice-terraces-water-forest-living-heritage.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/camiguin-inland-waterfalls-forest-landscape-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/iloilo-food-heritage-batchoy-molo-kbl-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/aguinaldo-shrine-kawit-independence-house-museum-guide.html",
+      "width": 390
+    }
+  ],
+  "foodCheck": {
+    "photos": [
+      {
+        "alt": "Iloilo River and the Mandurriao urban landscape",
+        "loaded": true
+      },
+      {
+        "alt": "Bowl of La Paz batchoy with noodles, meat and toppings",
+        "loaded": true
+      }
+    ],
+    "targetTop": 2002,
+    "url": "https://lakbay.online/articles/iloilo-food-heritage-batchoy-molo-kbl-guide.html#article-section-2"
+  },
+  "viewportReset": true
+}

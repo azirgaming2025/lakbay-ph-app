@@ -1,0 +1,4783 @@
+{
+  "selected": [
+    {
+      "id": "kapurpurawan"
+    },
+    {
+      "id": "tukuran-falls"
+    },
+    {
+      "id": "pasonanca-natural-park"
+    },
+    {
+      "id": "cantabon-cave"
+    },
+    {
+      "id": "jawili-falls"
+    }
+  ],
+  "manifest": {
+    "generated": "2026-11-19T08:35:59.736Z",
+    "productionDeployment": "Not authorized; local implementation only",
+    "totalRecords": 284,
+    "existingPagesRetained": 270,
+    "newDestinationPages": 14,
+    "readyForIndexing": 281,
+    "editorialReview": 3,
+    "indexableDestinationPages": 281,
+    "retainedIndexability": 0,
+    "newProvinceAndAreaGuides": 87,
+    "sitemapURLs": 524,
+    "rows": [
+      {
+        "id": "el-nido",
+        "name": "El Nido",
+        "path": "/destinations/el-nido/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "administrative-region-not-recorded",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "coron",
+        "name": "Coron",
+        "path": "/destinations/coron/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "boracay",
+        "name": "Boracay",
+        "path": "/destinations/boracay/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "siargao",
+        "name": "Siargao",
+        "path": "/destinations/siargao/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "bohol",
+        "name": "Chocolate Hills & Bohol",
+        "path": "/destinations/bohol/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "batad",
+        "name": "Batad Rice Terraces",
+        "path": "/destinations/batad/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "administrative-region-not-recorded",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "vigan",
+        "name": "Vigan",
+        "path": "/destinations/vigan/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "intramuros",
+        "name": "Intramuros",
+        "path": "/destinations/intramuros/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "sagada",
+        "name": "Sagada",
+        "path": "/destinations/sagada/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "batanes",
+        "name": "Batanes",
+        "path": "/destinations/batanes/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "puerto-princesa",
+        "name": "Puerto Princesa",
+        "path": "/destinations/puerto-princesa/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "administrative-region-not-recorded",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "mayon",
+        "name": "Mayon & Legazpi",
+        "path": "/destinations/mayon/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "baguio",
+        "name": "Baguio",
+        "path": "/destinations/baguio/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "moalboal",
+        "name": "Moalboal",
+        "path": "/destinations/moalboal/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "siquijor",
+        "name": "Siquijor",
+        "path": "/destinations/siquijor/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "apo-island",
+        "name": "Apo Island",
+        "path": "/destinations/apo-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bantayan",
+        "name": "Bantayan Island",
+        "path": "/destinations/bantayan/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "iloilo",
+        "name": "Iloilo City",
+        "path": "/destinations/iloilo/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "camiguin",
+        "name": "Camiguin",
+        "path": "/destinations/camiguin/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "samal",
+        "name": "Samal Island",
+        "path": "/destinations/samal/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "administrative-region-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "lake-sebu",
+        "name": "Lake Sebu",
+        "path": "/destinations/lake-sebu/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "enchanted-river",
+        "name": "Hinatuan Enchanted River",
+        "path": "/destinations/enchanted-river/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "dahican",
+        "name": "Dahican Beach",
+        "path": "/destinations/dahican/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "zamboanga",
+        "name": "Zamboanga City",
+        "path": "/destinations/zamboanga/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "fort-santiago",
+        "name": "Fort Santiago",
+        "path": "/destinations/fort-santiago/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "casa-manila",
+        "name": "Casa Manila Museum",
+        "path": "/destinations/casa-manila/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "baluarte-san-diego",
+        "name": "Baluarte de San Diego",
+        "path": "/destinations/baluarte-san-diego/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "san-agustin-manila",
+        "name": "San Agustin Church, Manila",
+        "path": "/destinations/san-agustin-manila/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "national-museum-fine-arts",
+        "name": "National Museum of Fine Arts",
+        "path": "/destinations/national-museum-fine-arts/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "national-museum-anthropology",
+        "name": "National Museum of Anthropology",
+        "path": "/destinations/national-museum-anthropology/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "national-museum-natural-history",
+        "name": "National Museum of Natural History",
+        "path": "/destinations/national-museum-natural-history/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "paoay-church",
+        "name": "Paoay Church",
+        "path": "/destinations/paoay-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "santa-maria-church",
+        "name": "Santa Maria Church",
+        "path": "/destinations/santa-maria-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "saud-beach",
+        "name": "Saud Beach",
+        "path": "/destinations/saud-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "kapurpurawan",
+        "name": "Kapurpurawan Rock Formation",
+        "path": "/destinations/kapurpurawan/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bangui-wind-farm",
+        "name": "Bangui Wind Farm",
+        "path": "/destinations/bangui-wind-farm/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "tangadan-falls",
+        "name": "Tangadan Falls",
+        "path": "/destinations/tangadan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "hundred-islands",
+        "name": "Hundred Islands National Park",
+        "path": "/destinations/hundred-islands/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "patar-beach",
+        "name": "Patar Beach",
+        "path": "/destinations/patar-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-pulag",
+        "name": "Mount Pulag",
+        "path": "/destinations/mount-pulag/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-ulap",
+        "name": "Mount Ulap",
+        "path": "/destinations/mount-ulap/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "northern-blossom",
+        "name": "Northern Blossom Flower Farm",
+        "path": "/destinations/northern-blossom/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "la-trinidad-strawberry-farm",
+        "name": "La Trinidad Strawberry Farm",
+        "path": "/destinations/la-trinidad-strawberry-farm/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "stobosa",
+        "name": "Colors of StoBoSa",
+        "path": "/destinations/stobosa/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "hungduan-terraces",
+        "name": "Hungduan Rice Terraces",
+        "path": "/destinations/hungduan-terraces/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bangaan-terraces",
+        "name": "Bangaan Rice Terraces",
+        "path": "/destinations/bangaan-terraces/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "callao-cave",
+        "name": "Callao Cave",
+        "path": "/destinations/callao-cave/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "palaui-island",
+        "name": "Palaui Island",
+        "path": "/destinations/palaui-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "cape-engano-lighthouse",
+        "name": "Cape Engaño Lighthouse",
+        "path": "/destinations/cape-engano-lighthouse/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "ilagan-japanese-tunnel",
+        "name": "Ilagan Japanese Tunnel",
+        "path": "/destinations/ilagan-japanese-tunnel/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "balete-pass",
+        "name": "Balete Pass",
+        "path": "/destinations/balete-pass/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bayombong-cathedral",
+        "name": "Bayombong Cathedral",
+        "path": "/destinations/bayombong-cathedral/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "governors-rapids",
+        "name": "Governor’s Rapids",
+        "path": "/destinations/governors-rapids/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "anawangin-cove",
+        "name": "Anawangin Cove",
+        "path": "/destinations/anawangin-cove/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "nagsasa-cove",
+        "name": "Nagsasa Cove",
+        "path": "/destinations/nagsasa-cove/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "capones-island",
+        "name": "Capones Island",
+        "path": "/destinations/capones-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-samat-shrine",
+        "name": "Mount Samat National Shrine",
+        "path": "/destinations/mount-samat-shrine/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "biak-na-bato",
+        "name": "Biak-na-Bato National Park",
+        "path": "/destinations/biak-na-bato/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "barasoain-church",
+        "name": "Barasoain Church",
+        "path": "/destinations/barasoain-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "minalungao",
+        "name": "Minalungao National Park",
+        "path": "/destinations/minalungao/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "museo-de-baler",
+        "name": "Museo de Baler",
+        "path": "/destinations/museo-de-baler/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "sabang-beach-baler",
+        "name": "Sabang Beach, Baler",
+        "path": "/destinations/sabang-beach-baler/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "pagsanjan-falls",
+        "name": "Pagsanjan Falls",
+        "path": "/destinations/pagsanjan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "rizal-shrine-calamba",
+        "name": "Rizal Shrine, Calamba",
+        "path": "/destinations/rizal-shrine-calamba/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-makiling",
+        "name": "Mount Makiling",
+        "path": "/destinations/mount-makiling/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "taal-basilica",
+        "name": "Taal Basilica",
+        "path": "/destinations/taal-basilica/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "aguinaldo-shrine",
+        "name": "Aguinaldo Shrine",
+        "path": "/destinations/aguinaldo-shrine/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "kawit-mary-magdalene",
+        "name": "St. Mary Magdalene Church, Kawit",
+        "path": "/destinations/kawit-mary-magdalene/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bonifacio-trial-house",
+        "name": "Bonifacio Trial House",
+        "path": "/destinations/bonifacio-trial-house/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "maragondon-church",
+        "name": "Maragondon Church",
+        "path": "/destinations/maragondon-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "sampaloc-lake",
+        "name": "Sampaloc Lake",
+        "path": "/destinations/sampaloc-lake/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "cagbalete-island",
+        "name": "Cagbalete Island",
+        "path": "/destinations/cagbalete-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "apo-reef",
+        "name": "Apo Reef Natural Park",
+        "path": "/destinations/apo-reef/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "tabon-caves",
+        "name": "Tabon Cave Complex",
+        "path": "/destinations/tabon-caves/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "tubbataha-reefs",
+        "name": "Tubbataha Reefs Natural Park",
+        "path": "/destinations/tubbataha-reefs/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "kayangan-lake",
+        "name": "Kayangan Lake",
+        "path": "/destinations/kayangan-lake/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "barracuda-lake",
+        "name": "Barracuda Lake",
+        "path": "/destinations/barracuda-lake/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "maquinit-hot-spring",
+        "name": "Maquinit Hot Spring",
+        "path": "/destinations/maquinit-hot-spring/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "bonbon-beach",
+        "name": "Bonbon Beach",
+        "path": "/destinations/bonbon-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "cresta-de-gallo",
+        "name": "Cresta de Gallo",
+        "path": "/destinations/cresta-de-gallo/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "maniwaya-island",
+        "name": "Maniwaya Island",
+        "path": "/destinations/maniwaya-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "iglit-baco",
+        "name": "Mounts Iglit–Baco Natural Park",
+        "path": "/destinations/iglit-baco/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-malindig",
+        "name": "Mount Malindig",
+        "path": "/destinations/mount-malindig/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bagasbas-beach",
+        "name": "Bagasbas Beach",
+        "path": "/destinations/bagasbas-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "puraran-beach",
+        "name": "Puraran Beach",
+        "path": "/destinations/puraran-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "calaguas-islands",
+        "name": "Calaguas Islands",
+        "path": "/destinations/calaguas-islands/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "caramoan-islands",
+        "name": "Caramoan Islands",
+        "path": "/destinations/caramoan-islands/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "gota-beach",
+        "name": "Gota Beach",
+        "path": "/destinations/gota-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-isarog",
+        "name": "Mount Isarog Natural Park",
+        "path": "/destinations/mount-isarog/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bulusan-lake",
+        "name": "Bulusan Lake",
+        "path": "/destinations/bulusan-lake/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "donsol-whale-sharks",
+        "name": "Donsol Whale Shark Watching",
+        "path": "/destinations/donsol-whale-sharks/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "cagsawa-ruins",
+        "name": "Cagsawa Ruins",
+        "path": "/destinations/cagsawa-ruins/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "daraga-church",
+        "name": "Daraga Church",
+        "path": "/destinations/daraga-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "first-rizal-monument",
+        "name": "First Rizal Monument, Daet",
+        "path": "/destinations/first-rizal-monument/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "magellans-cross",
+        "name": "Magellan’s Cross",
+        "path": "/destinations/magellans-cross/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "basilica-santo-nino-cebu",
+        "name": "Basilica Minore del Santo Niño",
+        "path": "/destinations/basilica-santo-nino-cebu/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "fort-san-pedro-cebu",
+        "name": "Fort San Pedro",
+        "path": "/destinations/fort-san-pedro-cebu/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "osmena-peak",
+        "name": "Osmeña Peak",
+        "path": "/destinations/osmena-peak/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "kawasan-falls-badian",
+        "name": "Kawasan Falls",
+        "path": "/destinations/kawasan-falls-badian/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "malapascua-island",
+        "name": "Malapascua Island",
+        "path": "/destinations/malapascua-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "baclayon-church",
+        "name": "Baclayon Church and Museum",
+        "path": "/destinations/baclayon-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "loboc-river",
+        "name": "Loboc River",
+        "path": "/destinations/loboc-river/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "hinagdanan-cave",
+        "name": "Hinagdanan Cave",
+        "path": "/destinations/hinagdanan-cave/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "alicia-panoramic-park",
+        "name": "Alicia Panoramic Park",
+        "path": "/destinations/alicia-panoramic-park/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "lamanok-point",
+        "name": "Lamanok Point",
+        "path": "/destinations/lamanok-point/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "the-ruins-talisay",
+        "name": "The Ruins",
+        "path": "/destinations/the-ruins-talisay/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mambukal-resort-sanctuary",
+        "name": "Mambukal Resort and Wildlife Sanctuary",
+        "path": "/destinations/mambukal-resort-sanctuary/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "danjugan-island",
+        "name": "Danjugan Island",
+        "path": "/destinations/danjugan-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "balay-negrense",
+        "name": "Balay Negrense",
+        "path": "/destinations/balay-negrense/",
+        "existing": true,
+        "status": "editorial-review",
+        "issues": [
+          "Phase 6 core verification incomplete; editorial approval withheld",
+          "Core factual review: Current museum reopening/access after reported restoration work requires operator or local-government confirmation.",
+          "Brief introduction: human editorial expansion recommended"
+        ],
+        "indexable": false,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "balinsasayao-twin-lakes",
+        "name": "Balinsasayao Twin Lakes Natural Park",
+        "path": "/destinations/balinsasayao-twin-lakes/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "rizal-boulevard-dumaguete",
+        "name": "Rizal Boulevard",
+        "path": "/destinations/rizal-boulevard-dumaguete/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "casaroro-falls",
+        "name": "Casaroro Falls",
+        "path": "/destinations/casaroro-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "manjuyod-sandbar",
+        "name": "Manjuyod White Sandbar",
+        "path": "/destinations/manjuyod-sandbar/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "cambugahay-falls",
+        "name": "Cambugahay Falls",
+        "path": "/destinations/cambugahay-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "lazi-church-convent",
+        "name": "Lazi Church and Convent",
+        "path": "/destinations/lazi-church-convent/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "cantabon-cave",
+        "name": "Cantabon Cave",
+        "path": "/destinations/cantabon-cave/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "miagao-church",
+        "name": "Miagao Church",
+        "path": "/destinations/miagao-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "molo-church",
+        "name": "Molo Church",
+        "path": "/destinations/molo-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "islas-de-gigantes",
+        "name": "Islas de Gigantes",
+        "path": "/destinations/islas-de-gigantes/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bucari-leon",
+        "name": "Bucari",
+        "path": "/destinations/bucari-leon/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "alubihod-beach",
+        "name": "Alubihod Beach",
+        "path": "/destinations/alubihod-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "guisi-lighthouse",
+        "name": "Guisi Lighthouse",
+        "path": "/destinations/guisi-lighthouse/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "taklong-marine-reserve",
+        "name": "Taklong Island National Marine Reserve",
+        "path": "/destinations/taklong-marine-reserve/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "malalison-island",
+        "name": "Malalison Island",
+        "path": "/destinations/malalison-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "seco-island",
+        "name": "Seco Island",
+        "path": "/destinations/seco-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bugang-river",
+        "name": "Bugang River",
+        "path": "/destinations/bugang-river/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bakhawan-ecopark",
+        "name": "Bakhawan Ecopark",
+        "path": "/destinations/bakhawan-ecopark/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "jawili-falls",
+        "name": "Jawili Falls",
+        "path": "/destinations/jawili-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "panay-church",
+        "name": "Santa Monica Church, Panay",
+        "path": "/destinations/panay-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "baybay-beach-roxas",
+        "name": "Baybay Beach",
+        "path": "/destinations/baybay-beach-roxas/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "panublion-museum",
+        "name": "Ang Panublion Museum",
+        "path": "/destinations/panublion-museum/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "san-juanico-bridge",
+        "name": "San Juanico Bridge",
+        "path": "/destinations/san-juanico-bridge/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "macarthur-landing-park",
+        "name": "MacArthur Landing Memorial National Park",
+        "path": "/destinations/macarthur-landing-park/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "kalanggaman-island",
+        "name": "Kalanggaman Island",
+        "path": "/destinations/kalanggaman-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "lake-danao-ormoc",
+        "name": "Lake Danao Natural Park",
+        "path": "/destinations/lake-danao-ormoc/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "cuatro-islas",
+        "name": "Cuatro Islas",
+        "path": "/destinations/cuatro-islas/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "limasawa-island",
+        "name": "Limasawa Island",
+        "path": "/destinations/limasawa-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "napantao-dive-site",
+        "name": "Napantao Marine Sanctuary",
+        "path": "/destinations/napantao-dive-site/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "agas-agas-bridge",
+        "name": "Agas-Agas Bridge",
+        "path": "/destinations/agas-agas-bridge/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "sambawan-island",
+        "name": "Sambawan Island",
+        "path": "/destinations/sambawan-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "tinago-falls-biliran",
+        "name": "Tinago Falls Eco-Tourism Park",
+        "path": "/destinations/tinago-falls-biliran/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "higatangan-island",
+        "name": "Higatangan Island",
+        "path": "/destinations/higatangan-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "sohoton-caves-basey",
+        "name": "Sohoton Caves and Natural Bridge",
+        "path": "/destinations/sohoton-caves-basey/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "langun-gobingob-caves",
+        "name": "Langun-Gobingob Caves",
+        "path": "/destinations/langun-gobingob-caves/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "lulugayan-falls",
+        "name": "Lulugayan Falls",
+        "path": "/destinations/lulugayan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "tarangban-falls",
+        "name": "Tarangban Falls",
+        "path": "/destinations/tarangban-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "homonhon-island",
+        "name": "Homonhon Island Historical Site",
+        "path": "/destinations/homonhon-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "calicoan-island",
+        "name": "Calicoan Island",
+        "path": "/destinations/calicoan-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "divinubo-island",
+        "name": "Divinubo Island",
+        "path": "/destinations/divinubo-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "guiuan-church",
+        "name": "Immaculate Conception Church, Guiuan",
+        "path": "/destinations/guiuan-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "biri-rock-formations",
+        "name": "Biri Rock Formations",
+        "path": "/destinations/biri-rock-formations/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "capul-lighthouse",
+        "name": "Capul Lighthouse",
+        "path": "/destinations/capul-lighthouse/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "capul-church-fortress",
+        "name": "Capul Church and Fortress",
+        "path": "/destinations/capul-church-fortress/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "pinipisakan-falls-las-navas",
+        "name": "Pinipisakan Falls, Las Navas",
+        "path": "/destinations/pinipisakan-falls-las-navas/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "fort-pilar",
+        "name": "Fort Pilar",
+        "path": "/destinations/fort-pilar/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "great-santa-cruz-island",
+        "name": "Great Santa Cruz Island",
+        "path": "/destinations/great-santa-cruz-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "once-islas",
+        "name": "Once Islas",
+        "path": "/destinations/once-islas/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "merloquet-falls",
+        "name": "Merloquet Falls",
+        "path": "/destinations/merloquet-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "pasonanca-natural-park",
+        "name": "Pasonanca Natural Park",
+        "path": "/destinations/pasonanca-natural-park/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "rizal-shrine-dapitan",
+        "name": "Rizal Shrine, Dapitan",
+        "path": "/destinations/rizal-shrine-dapitan/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "aliguay-island",
+        "name": "Aliguay Island",
+        "path": "/destinations/aliguay-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "linabo-peak",
+        "name": "Linabo Peak",
+        "path": "/destinations/linabo-peak/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "maria-cristina-falls",
+        "name": "Maria Cristina Falls",
+        "path": "/destinations/maria-cristina-falls/",
+        "existing": true,
+        "status": "editorial-review",
+        "issues": [
+          "Phase 5 core verification incomplete; editorial approval withheld",
+          "Core factual review: Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary.",
+          "Brief introduction: human editorial expansion recommended"
+        ],
+        "indexable": false,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "tinago-falls",
+        "name": "Tinago Falls",
+        "path": "/destinations/tinago-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mimbalot-falls",
+        "name": "Mimbalot Falls",
+        "path": "/destinations/mimbalot-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "timoga-cold-springs",
+        "name": "Timoga Cold Springs",
+        "path": "/destinations/timoga-cold-springs/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "white-island-camiguin",
+        "name": "White Island",
+        "path": "/destinations/white-island-camiguin/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mantigue-island",
+        "name": "Mantigue Island",
+        "path": "/destinations/mantigue-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "sunken-cemetery",
+        "name": "Sunken Cemetery",
+        "path": "/destinations/sunken-cemetery/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "katibawasan-falls",
+        "name": "Katibawasan Falls",
+        "path": "/destinations/katibawasan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-kitanglad-range-natural-park",
+        "name": "Mount Kitanglad Range Natural Park",
+        "path": "/destinations/mount-kitanglad-range-natural-park/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "dahilayan-adventure-park",
+        "name": "Dahilayan Adventure Park",
+        "path": "/destinations/dahilayan-adventure-park/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-apo-natural-park",
+        "name": "Mount Apo Natural Park",
+        "path": "/destinations/mount-apo-natural-park/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "philippine-eagle-center",
+        "name": "Philippine Eagle Center",
+        "path": "/destinations/philippine-eagle-center/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "malagos-garden-resort",
+        "name": "Malagos Garden Resort",
+        "path": "/destinations/malagos-garden-resort/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "malagos-chocolate-museum",
+        "name": "Malagos Chocolate Museum",
+        "path": "/destinations/malagos-chocolate-museum/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "national-museum-davao",
+        "name": "National Museum of the Philippines – Davao",
+        "path": "/destinations/national-museum-davao/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "monfort-bat-sanctuary",
+        "name": "Monfort Bat Sanctuary",
+        "path": "/destinations/monfort-bat-sanctuary/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-hamiguitan-range-wildlife-sanctuary",
+        "name": "Mount Hamiguitan Range Wildlife Sanctuary",
+        "path": "/destinations/mount-hamiguitan-range-wildlife-sanctuary/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "aliwagwag-falls",
+        "name": "Aliwagwag Falls",
+        "path": "/destinations/aliwagwag-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "cape-san-agustin",
+        "name": "Cape San Agustin",
+        "path": "/destinations/cape-san-agustin/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "pujada-bay",
+        "name": "Pujada Bay",
+        "path": "/destinations/pujada-bay/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "lake-holon",
+        "name": "Lake Holon",
+        "path": "/destinations/lake-holon/",
+        "existing": true,
+        "status": "editorial-review",
+        "issues": [
+          "Phase 11 core verification incomplete; editorial approval withheld",
+          "Core factual review: A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block."
+        ],
+        "indexable": false,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "seven-falls-lake-sebu",
+        "name": "Seven Falls, Lake Sebu",
+        "path": "/destinations/seven-falls-lake-sebu/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "gumasa-beach",
+        "name": "Gumasa Beach",
+        "path": "/destinations/gumasa-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "baras-bird-sanctuary",
+        "name": "Baras Bird Sanctuary",
+        "path": "/destinations/baras-bird-sanctuary/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "asik-asik-falls",
+        "name": "Asik-Asik Falls",
+        "path": "/destinations/asik-asik-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "lang-dulay-weaving-center",
+        "name": "Lang Dulay Weaving Center",
+        "path": "/destinations/lang-dulay-weaving-center/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "mount-matutum-protected-landscape",
+        "name": "Mount Matutum Protected Landscape",
+        "path": "/destinations/mount-matutum-protected-landscape/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "tinuy-an-falls",
+        "name": "Tinuy-an Falls",
+        "path": "/destinations/tinuy-an-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "britania-islands",
+        "name": "Britania Islands",
+        "path": "/destinations/britania-islands/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "cagwait-white-beach",
+        "name": "Cagwait White Beach",
+        "path": "/destinations/cagwait-white-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "laswitan-lagoon",
+        "name": "Laswitan Lagoon",
+        "path": "/destinations/laswitan-lagoon/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "sohoton-cove",
+        "name": "Sohoton Cove",
+        "path": "/destinations/sohoton-cove/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "magpupungko-rock-pools",
+        "name": "Magpupungko Rock Pools",
+        "path": "/destinations/magpupungko-rock-pools/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "sugba-lagoon",
+        "name": "Sugba Lagoon",
+        "path": "/destinations/sugba-lagoon/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "cloud-nine-siargao",
+        "name": "Cloud 9",
+        "path": "/destinations/cloud-nine-siargao/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "balangay-dig-site",
+        "name": "Balangay Dig Site",
+        "path": "/destinations/balangay-dig-site/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "sultan-haji-hassanal-bolkiah-mosque",
+        "name": "Sultan Haji Hassanal Bolkiah Mosque",
+        "path": "/destinations/sultan-haji-hassanal-bolkiah-mosque/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "masjid-dimaukom",
+        "name": "Masjid Dimaukom",
+        "path": "/destinations/masjid-dimaukom/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "lake-lanao",
+        "name": "Lake Lanao",
+        "path": "/destinations/lake-lanao/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "bud-bongao",
+        "name": "Bud Bongao",
+        "path": "/destinations/bud-bongao/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "panampangan-island",
+        "name": "Panampangan Island",
+        "path": "/destinations/panampangan-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "municipality-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "sheikh-karimul-makhdum-mosque",
+        "name": "Sheikh Karimul Makhdum Mosque",
+        "path": "/destinations/sheikh-karimul-makhdum-mosque/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "tayum-church",
+        "name": "Tayum Church",
+        "path": "/destinations/tayum-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "kaparkan-falls",
+        "name": "Kaparkan Falls",
+        "path": "/destinations/kaparkan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "dupag-rock-formation",
+        "name": "Dupag Rock Formation",
+        "path": "/destinations/dupag-rock-formation/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "lussok-crystal-cave",
+        "name": "Lussok Crystal Cave",
+        "path": "/destinations/lussok-crystal-cave/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "balbalasang",
+        "name": "Balbalasang Eco-Village",
+        "path": "/destinations/balbalasang/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "chico-river-rafting",
+        "name": "Chico River Rafting",
+        "path": "/destinations/chico-river-rafting/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "betis-church",
+        "name": "Betis Church",
+        "path": "/destinations/betis-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "san-guillermo-bacolor",
+        "name": "San Guillermo Parish Church",
+        "path": "/destinations/san-guillermo-bacolor/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "santa-rita-church",
+        "name": "Santa Rita de Casia Parish Church",
+        "path": "/destinations/santa-rita-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "capas-national-shrine",
+        "name": "Capas National Shrine",
+        "path": "/destinations/capas-national-shrine/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "monasterio-de-tarlac",
+        "name": "Monasterio de Tarlac",
+        "path": "/destinations/monasterio-de-tarlac/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "daranak-falls",
+        "name": "Daranak Falls",
+        "path": "/destinations/daranak-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "calinawan-cave",
+        "name": "Calinawan Cave",
+        "path": "/destinations/calinawan-cave/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "pililla-wind-farm",
+        "name": "Pililla Wind Farm",
+        "path": "/destinations/pililla-wind-farm/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "catandayagan-falls",
+        "name": "Catandayagan Falls",
+        "path": "/destinations/catandayagan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "halea-nature-park",
+        "name": "Halea Nature Park",
+        "path": "/destinations/halea-nature-park/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "borobangcaso",
+        "name": "Borobangkaso Rock Formation",
+        "path": "/destinations/borobangcaso/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "tukuran-falls",
+        "name": "Tukuran Falls",
+        "path": "/destinations/tukuran-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "aslom-island",
+        "name": "Aslom Island",
+        "path": "/destinations/aslom-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "suguicay-island",
+        "name": "Suguicay Island",
+        "path": "/destinations/suguicay-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "hurom-hurom-spring",
+        "name": "Hurom-Hurom Cold Spring",
+        "path": "/destinations/hurom-hurom-spring/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "malumpati-cold-spring",
+        "name": "Malumpati Cold Spring",
+        "path": "/destinations/malumpati-cold-spring/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "suhot-cave-spring",
+        "name": "Suhot Cave and Spring",
+        "path": "/destinations/suhot-cave-spring/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "garin-farm-san-joaquin",
+        "name": "Garin Farm",
+        "path": "/destinations/garin-farm-san-joaquin/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "roca-encantada",
+        "name": "Roca Encantada",
+        "path": "/destinations/roca-encantada/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bojo-river-aloguinsan",
+        "name": "Bojo River",
+        "path": "/destinations/bojo-river-aloguinsan/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "cabagnow-cave-pool",
+        "name": "Cabagnow Cave Pool",
+        "path": "/destinations/cabagnow-cave-pool/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "punta-bulata-beach",
+        "name": "Punta Bulata Beach",
+        "path": "/destinations/punta-bulata-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "mabinay-caves",
+        "name": "Mabinay Caves",
+        "path": "/destinations/mabinay-caves/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "canigao-island",
+        "name": "Canigao Island",
+        "path": "/destinations/canigao-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "hinunangan-twin-islands",
+        "name": "San Pedro and San Pablo Islands",
+        "path": "/destinations/hinunangan-twin-islands/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "ulan-ulan-falls",
+        "name": "Ulan-Ulan Falls",
+        "path": "/destinations/ulan-ulan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "marabut-rock-formations",
+        "name": "Marabut Rock Formations",
+        "path": "/destinations/marabut-rock-formations/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "dalupiri-san-antonio",
+        "name": "Dalupiri Island, San Antonio",
+        "path": "/destinations/dalupiri-san-antonio/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "sulangan-church",
+        "name": "Saint Anthony of Padua Church, Sulangan",
+        "path": "/destinations/sulangan-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "salagdoong-beach",
+        "name": "Salagdoong Beach",
+        "path": "/destinations/salagdoong-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bega-falls",
+        "name": "Bega Falls",
+        "path": "/destinations/bega-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "tugonan-falls",
+        "name": "Tugonan Falls",
+        "path": "/destinations/tugonan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bulingan-falls",
+        "name": "Bulingan Falls",
+        "path": "/destinations/bulingan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "kopiat-island",
+        "name": "Kopiat Island",
+        "path": "/destinations/kopiat-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "landmark"
+      },
+      {
+        "id": "balut-island",
+        "name": "Balut Island",
+        "path": "/destinations/balut-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "bitaog-beach",
+        "name": "Bitaog Beach",
+        "path": "/destinations/bitaog-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "pangabangan-tidal-pool",
+        "name": "Pangabangan Tidal Pool",
+        "path": "/destinations/pangabangan-tidal-pool/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "sapang-dalaga-falls",
+        "name": "Sapang Dalaga Falls",
+        "path": "/destinations/sapang-dalaga-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "initao-lasang",
+        "name": "Lasang, Initao–Libertad Protected Landscape and Seascape",
+        "path": "/destinations/initao-lasang/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "mount-minandar",
+        "name": "Mount Minandar",
+        "path": "/destinations/mount-minandar/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "blue-lagoon-dos",
+        "name": "Blue Lagoon, Datu Odin Sinsuat",
+        "path": "/destinations/blue-lagoon-dos/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "mauboh-beach",
+        "name": "Mauboh Beach",
+        "path": "/destinations/mauboh-beach/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "buluan-island",
+        "name": "Buluan Island",
+        "path": "/destinations/buluan-island/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "lake-wood",
+        "name": "Lake Wood",
+        "path": "/destinations/lake-wood/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "cape-bolinao-lighthouse",
+        "name": "Cape Bolinao Lighthouse",
+        "path": "/destinations/cape-bolinao-lighthouse/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bolinao-falls",
+        "name": "Bolinao Falls",
+        "path": "/destinations/bolinao-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bacarra-church",
+        "name": "Bacarra Church",
+        "path": "/destinations/bacarra-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "ditumabo-falls",
+        "name": "Ditumabo Falls",
+        "path": "/destinations/ditumabo-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "nagacadan-terraces",
+        "name": "Nagacadan Rice Terraces",
+        "path": "/destinations/nagacadan-terraces/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "mayoyao-terraces",
+        "name": "Mayoyao Rice Terraces",
+        "path": "/destinations/mayoyao-terraces/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "sumaguing-cave",
+        "name": "Sumaguing Cave",
+        "path": "/destinations/sumaguing-cave/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "tumauini-church",
+        "name": "Tumauini Church",
+        "path": "/destinations/tumauini-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "lake-mainit",
+        "name": "Lake Mainit",
+        "path": "/destinations/lake-mainit/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "lake-balanan",
+        "name": "Lake Balanan",
+        "path": "/destinations/lake-balanan/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "area-center"
+      },
+      {
+        "id": "inambakan-falls",
+        "name": "Inambakan Falls",
+        "path": "/destinations/inambakan-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bugtong-bato-falls",
+        "name": "Bugtong Bato Falls",
+        "path": "/destinations/bugtong-bato-falls/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "image-unusable",
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "boljoon-church",
+        "name": "Boljoon Church",
+        "path": "/destinations/boljoon-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "argao-church",
+        "name": "Argao Church",
+        "path": "/destinations/argao-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "dauis-church",
+        "name": "Dauis Church Complex",
+        "path": "/destinations/dauis-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "san-joaquin-church",
+        "name": "San Joaquin Church",
+        "path": "/destinations/san-joaquin-church/",
+        "existing": true,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "las-pinas-bamboo-organ",
+        "name": "Las Piñas Bamboo Organ",
+        "path": "/destinations/las-pinas-bamboo-organ/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "san-sebastian-basilica-manila",
+        "name": "San Sebastian Basilica",
+        "path": "/destinations/san-sebastian-basilica-manila/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "mactan-shrine",
+        "name": "Mactan Shrine (Liberty Shrine)",
+        "path": "/destinations/mactan-shrine/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "buntod-reef",
+        "name": "Buntod Reef Marine Sanctuary & Sandbar",
+        "path": "/destinations/buntod-reef/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "national-museum-cebu",
+        "name": "National Museum of the Philippines – Cebu",
+        "path": "/destinations/national-museum-cebu/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "national-museum-iloilo",
+        "name": "National Museum Western Visayas – Iloilo",
+        "path": "/destinations/national-museum-iloilo/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "paco-park",
+        "name": "Paco Park",
+        "path": "/destinations/paco-park/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "rizal-park-luneta",
+        "name": "Rizal Park (Luneta)",
+        "path": "/destinations/rizal-park-luneta/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "capisaan-cave-system",
+        "name": "Capisaan Cave System",
+        "path": "/destinations/capisaan-cave-system/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "bessang-pass-memorial",
+        "name": "Bessang Pass Memorial",
+        "path": "/destinations/bessang-pass-memorial/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "cape-bojeador-lighthouse",
+        "name": "Cape Bojeador Lighthouse",
+        "path": "/destinations/cape-bojeador-lighthouse/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "mount-pinatubo",
+        "name": "Mount Pinatubo Crater Lake",
+        "path": "/destinations/mount-pinatubo/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "marinduque-national-museum",
+        "name": "National Museum of the Philippines – Marinduque",
+        "path": "/destinations/marinduque-national-museum/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      },
+      {
+        "id": "punta-cruz-watchtower",
+        "name": "Punta Cruz Watchtower",
+        "path": "/destinations/punta-cruz-watchtower/",
+        "existing": false,
+        "status": "ready",
+        "issues": [],
+        "indexable": true,
+        "retainedIndexability": false,
+        "missingFields": [
+          "sourced-coordinates-not-recorded",
+          "entranceFee-needs-confirmation",
+          "openingHours-needs-confirmation",
+          "bestMonths-needs-confirmation"
+        ],
+        "coordinateDisplay": "unconfirmed"
+      }
+    ]
+  }
+}

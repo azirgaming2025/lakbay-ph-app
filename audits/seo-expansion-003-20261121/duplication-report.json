@@ -1,0 +1,131 @@
+{
+  "checkedDate": "2026-11-21",
+  "totalArticles": 78,
+  "newArticles": 2,
+  "exactDuplicateParagraphs": [],
+  "duplicateTitles": [],
+  "duplicateDescriptions": [],
+  "nearestPairs": [
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "intramuros-walls-gates-heritage-walk",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019837333862328903
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "pinatubo-crater-lake-capas-landscape-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.00019821605550049553
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "siargao-non-surfers-lagoons-tides-guide",
+      "sharedSevenWordSequences": 1,
+      "jaccard": 0.0001973164956590371
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "fort-santiago-rizal-history",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "loboc-river-cruise-planning",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "bakhawan-ecopark-mangrove-walk",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "paoay-church-earthquake-baroque",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "miagao-church-facade-carvings",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "cagsawa-ruins-beyond-bell-tower",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "manila-spoliarium-hall-guide",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "capul-lighthouse-san-bernardino-strait",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "tubbataha-liveaboard-permit-planning",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "casa-manila-rooms-courtyard",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "butuan-balangay-boat-site-museum",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "national-museum-cebu-aduana-building",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "dapitan-rizal-shrine-plaza-history",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "lazi-church-convent-siquijor-history",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "white-island-camiguin-sandbar-visit",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "baybayin-gallery-manila-what-to-see",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    },
+    {
+      "page": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "other": "san-sebastian-basilica-steel-and-stained-glass",
+      "sharedSevenWordSequences": 0,
+      "jaccard": 0
+    }
+  ],
+  "limits": "Comparison against all local articles; not a guarantee of search-engine classification."
+}

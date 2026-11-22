@@ -1,0 +1,48 @@
+{
+  "status": "Published and verified",
+  "verificationDate": "2026-11-19T14:53:13.111Z",
+  "newPages": [
+    {
+      "url": "https://lakbay.online/articles/palawan-el-nido-coron-puerto-princesa-comparison.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 3,
+      "canonical": "https://lakbay.online/articles/palawan-el-nido-coron-puerto-princesa-comparison.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/philippines-world-heritage-cultural-trip-planning.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 3,
+      "canonical": "https://lakbay.online/articles/philippines-world-heritage-cultural-trip-planning.html"
+    }
+  ],
+  "originalProseWordsPerPage": 2500,
+  "primarySources": 8,
+  "creditedPhotographs": 6,
+  "automatedTests": {
+    "passed": 109,
+    "failed": 0
+  },
+  "internalResourcesChecked": 202,
+  "brokenLinkedResources": 0,
+  "mobilePagesChecked": 2,
+  "sitePreservation": "Existing live HTML retained; two hub entries and two destination backlinks appended; previous 898 sitemap entries retained with two new canonical article URLs.",
+  "sitemapEntriesAtPublication": 900,
+  "archive": "lakbay_quality_articles_20261119_144754.zip",
+  "rollbackArchive": "lakbay_quality_articles_rollback_20261119_144754.zip",
+  "stylesheetVerification": "Uses the exact versioned URL linked by both articles: https://lakbay.online/longform-articles.css?rev=1",
+  "indexing": "Eligible page directives checked; no Google indexing or ranking claim and no manual indexing request.",
+  "filesModified": [
+    "lib/destination-articles-longform.cjs",
+    "lib/destination-articles.cjs",
+    "public/longform-articles.css",
+    "scripts/audit-content-depth.cjs",
+    "tests/content-depth.test.mjs",
+    "tests/search-priority.test.mjs",
+    "tests/quality-longform.test.mjs"
+  ],
+  "notes": [
+    "An initial request to the unversioned new stylesheet URL returned 404. The versioned URL used by the pages returned the expected CSS; both live browser layouts and all linked resources were subsequently verified. No hosting cache settings were changed."
+  ]
+}

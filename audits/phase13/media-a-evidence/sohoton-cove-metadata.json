@@ -1,0 +1,242 @@
+{
+  "url": "https://www.flickr.com/photos/93788068@N02/51959825160",
+  "status": 200,
+  "metadata": [
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "url": "http://www.flickr.com",
+          "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+        },
+        {
+          "@type": "Person",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "sameAs": [
+            "https://www.facebook.com/flickr",
+            "https://instagram.com/flickr",
+            "https://flickr.tumblr.com",
+            "https://twitter.com/flickr",
+            "https://www.youtube.com/user/smugmug",
+            "https://www.pinterest.com/flickr"
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@id": "https://www.flickr.com/photos/93788068@N02",
+                "name": "WayPH.com",
+                "image": "https://live.staticflickr.com/8404/buddyicons/93788068@N02.jpg?1364996068#93788068@N02"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@id": "https://www.flickr.com/photos/93788068@N02/51959825160",
+                "name": "Sohoton Cove",
+                "image": "https://live.staticflickr.com/65535/51959825160_bb27185988_b.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "ImageObject",
+          "contentUrl": "https://live.staticflickr.com/65535/51959825160_bb27185988_b.jpg",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "acquireLicensePage": "https://www.flickr.com/photos/93788068@N02/51959825160",
+          "author": {
+            "@type": "Person",
+            "name": "WayPH.com",
+            "url": "https://www.flickr.com/photos/93788068@N02",
+            "image": "https://live.staticflickr.com/8404/buddyicons/93788068@N02.jpg?1364996068#93788068@N02"
+          },
+          "creator": {
+            "@type": "Person",
+            "name": "WayPH.com",
+            "url": "https://www.flickr.com/photos/93788068@N02",
+            "image": "https://live.staticflickr.com/8404/buddyicons/93788068@N02.jpg?1364996068#93788068@N02"
+          }
+        }
+      ]
+    }
+  ],
+  "photoModel": {
+    "title": "Sohoton Cove",
+    "description": "Feel free to use our photos but please add link going to our website <a href=\"https://wayph.com/\" rel=\"noreferrer nofollow\">wayph.com/</a>",
+    "license": 4,
+    "sizes": {
+      "sq": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_s.jpg",
+        "width": 75,
+        "height": 75,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_s.jpg",
+        "key": "sq",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_s.jpg"
+      },
+      "q": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_q.jpg",
+        "width": 150,
+        "height": 150,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_q.jpg",
+        "key": "q",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_q.jpg"
+      },
+      "t": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_t.jpg",
+        "width": 100,
+        "height": 66,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_t.jpg",
+        "key": "t",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_t.jpg"
+      },
+      "s": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_m.jpg",
+        "width": 240,
+        "height": 159,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_m.jpg",
+        "key": "s",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_m.jpg"
+      },
+      "n": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_n.jpg",
+        "width": 320,
+        "height": 212,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_n.jpg",
+        "key": "n",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_n.jpg"
+      },
+      "w": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_w.jpg",
+        "width": 400,
+        "height": 265,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_w.jpg",
+        "key": "w",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_w.jpg"
+      },
+      "m": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988.jpg",
+        "width": 500,
+        "height": 331,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988.jpg",
+        "key": "m",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988.jpg"
+      },
+      "z": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_z.jpg",
+        "width": 640,
+        "height": 424,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_z.jpg",
+        "key": "z",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_z.jpg"
+      },
+      "c": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_c.jpg",
+        "width": 800,
+        "height": 530,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_c.jpg",
+        "key": "c",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_c.jpg"
+      },
+      "l": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_bb27185988_b.jpg",
+        "width": 1024,
+        "height": 678,
+        "url": "//live.staticflickr.com/65535/51959825160_bb27185988_b.jpg",
+        "key": "l",
+        "src": "//live.staticflickr.com/65535/51959825160_bb27185988_b.jpg"
+      },
+      "h": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_df365ca642_h.jpg",
+        "width": 1600,
+        "height": 1060,
+        "url": "//live.staticflickr.com/65535/51959825160_df365ca642_h.jpg",
+        "key": "h",
+        "src": "//live.staticflickr.com/65535/51959825160_df365ca642_h.jpg"
+      },
+      "k": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_f0c7c32694_k.jpg",
+        "width": 2024,
+        "height": 1341,
+        "url": "//live.staticflickr.com/65535/51959825160_f0c7c32694_k.jpg",
+        "key": "k",
+        "src": "//live.staticflickr.com/65535/51959825160_f0c7c32694_k.jpg"
+      },
+      "o": {
+        "displayUrl": "//live.staticflickr.com/65535/51959825160_b10cabe137_o.jpg",
+        "width": 2024,
+        "height": 1341,
+        "url": "//live.staticflickr.com/65535/51959825160_b10cabe137_o.jpg",
+        "key": "o",
+        "src": "//live.staticflickr.com/65535/51959825160_b10cabe137_o.jpg"
+      }
+    },
+    "owner": {
+      "pathAlias": "93788068@N02",
+      "username": "WayPH.com",
+      "realname": "WayPH.com",
+      "displayname": "WayPH.com",
+      "nsid": "93788068@N02",
+      "url": "/photos/93788068@N02/",
+      "isMe": false,
+      "buddyicon": {
+        "retina": "//live.staticflickr.com/8404/buddyicons/93788068@N02_r.jpg?1364996068#93788068@N02",
+        "large": "//live.staticflickr.com/8404/buddyicons/93788068@N02_l.jpg?1364996068#93788068@N02",
+        "medium": "//live.staticflickr.com/8404/buddyicons/93788068@N02_m.jpg?1364996068#93788068@N02",
+        "small": "//live.staticflickr.com/8404/buddyicons/93788068@N02_s.jpg?1364996068#93788068@N02",
+        "default": "//live.staticflickr.com/8404/buddyicons/93788068@N02.jpg?1364996068#93788068@N02"
+      },
+      "isPro": false,
+      "isAdFree": false,
+      "isNoAds": false,
+      "dateCreated": "2013-03-05T06:46:58.000Z",
+      "location": "",
+      "expiringPartner": false,
+      "uploadCount": null,
+      "uploadLimit": null,
+      "uploadLimitStatus": null,
+      "isCognitoUser": null,
+      "hasAuthorizedMobile": null,
+      "hasInvalidEmail": false,
+      "subscription": {
+        "isPastDue": false,
+        "isPro": false,
+        "isClosed": false
+      },
+      "contactsCacheUrl": false,
+      "segments": [],
+      "isEligibleForGifts": true,
+      "eligibleGifts": [
+        "year",
+        "month",
+        "week"
+      ],
+      "newFlow": true,
+      "marketingPrefsLink": "",
+      "contentRestrictions": null,
+      "id": "93788068@N02"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "anda": {
+    "width": 1280,
+    "height": 960
+  },
+  "agusan-del-sur": {
+    "width": 1440,
+    "height": 956
+  },
+  "apayao": {
+    "width": 1440,
+    "height": 1069
+  },
+  "davao-de-oro": {
+    "width": 560,
+    "height": 830
+  },
+  "dinagat-islands": {
+    "width": 1440,
+    "height": 720
+  },
+  "misamis-occidental": {
+    "width": 1440,
+    "height": 1090
+  },
+  "quirino": {
+    "width": 1440,
+    "height": 957
+  },
+  "sulu": {
+    "width": 1440,
+    "height": 1080
+  }
+}

@@ -1,0 +1,108 @@
+[
+  {
+    "id": "vigan",
+    "sources": [{"url":"https://whc.unesco.org/en/list/502/","title":"Historic City of Vigan","publisher":"UNESCO World Heritage Centre","checkedDate":"2026-11-05","verifiedClaims":["Ilocos Sur location; World Heritage inscription in 1999","Historic street grid, Plaza Salcedo and Plaza Burgos","Architecture combines Philippine, Chinese and European influences"]}],
+    "overview":"Vigan's heritage value extends beyond a single photogenic street: UNESCO recognizes the historic town's street grid, plazas and buildings as a connected urban landscape. Houses and public buildings show the interaction of Philippine, Chinese and European traditions, making architectural details part of the visit rather than just a backdrop.",
+    "location":"Vigan City is in Ilocos Sur on northwestern Luzon. The UNESCO property is the historic core, not every attraction or business across the wider city.",
+    "transport":null,
+    "activities":["Explore the street grid connecting Plaza Salcedo and Plaza Burgos.","Look for the historic houses' capiz-window panels and mixed architectural influences."],
+    "tips":["Editorial planning advice: use the two plazas to organize a heritage walk, and check access separately before entering any building; heritage status does not establish visitor opening hours."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current intercity transport routes and fares have not been checked.","Individual museum access, fees, restoration-related closures and opening hours require operator confirmation.","No destination-specific best season was verified."],
+    "municipality":"Vigan City"
+  },
+  {
+    "id":"intramuros",
+    "sources":[
+      {"url":"https://intramuros.gov.ph/faq/","title":"Frequently Asked Questions","publisher":"Intramuros Administration","checkedDate":"2026-11-05","verifiedClaims":["Intramuros is the historic walled district in Manila","Fort Santiago, Casa Manila, Baluarte de San Diego and museums are separate attractions","Accredited guides may be booked at the Fort Santiago booth"]},
+      {"url":"https://intramuros.gov.ph/hours/","title":"Intramuros Sites Operating Hours and Fees","publisher":"Intramuros Administration","checkedDate":"2026-11-05","verifiedClaims":["Fort Santiago regular admission PHP75, discounted admission PHP50","Fort Santiago weekday/weekend opening and last-entry distinctions","Casa Manila is closed Monday and opens Tuesday-Sunday"]}
+    ],
+    "overview":"Intramuros is a district of Manila containing several separately managed heritage attractions, rather than a single museum with one ticket. Fort Santiago, Casa Manila, Baluarte de San Diego and the Intramuros museums provide different ways to explore the walled city's history; Manila Cathedral and San Agustin Church are also inside the district.",
+    "location":"Intramuros is in the City of Manila, Metro Manila. Visitor information is available inside Fort Santiago, at Centro de Turismo and at Luna Gap.",
+    "transport":null,
+    "activities":["Visit Fort Santiago and the district's museums as separate stops.","Arrange interpretation with an accredited guide through the Fort Santiago guide booth."],
+    "tips":["Editorial planning advice: choose the individual sites first, then check each last-entry time. Do not apply Fort Santiago's ticket price or late opening to the whole district."],
+    "season":null,
+    "fees":{"text":"The Intramuros Administration lists Fort Santiago admission at PHP75 regular and PHP50 for students, senior citizens and PWDs. This is a Fort Santiago rate, not an all-Intramuros pass.","sourceURL":"https://intramuros.gov.ph/hours/","checkedDate":"2026-11-05","caveat":"Published rates may change; confirm current eligibility and payment details before visiting."},
+    "hours":{"text":"Fort Santiago is listed as 8am-10pm Monday-Friday (ordinary last entry 8pm) and 6am-10pm Saturday-Sunday (ordinary last entry 8:30pm). Casa Manila is closed Monday and listed as 9am-6pm Tuesday-Sunday, with last entry 5pm.","sourceURL":"https://intramuros.gov.ph/hours/","checkedDate":"2026-11-05","caveat":"These are individual-site schedules; later Fort Santiago entry may be restricted to certain bookings. Recheck the official page for changes."},
+    "verificationGaps":["Public-transport access routes and fares were not verified in this research.","Other site fees and special-event closures should be checked individually.","No destination-specific best season was verified."],
+    "municipality":"City of Manila"
+  },
+  {
+    "id":"sagada",
+    "sources":[
+      {"url":"https://tourism.sagada.gov.ph/","title":"Sagada Tourism: Official Municipal Tourism Office","publisher":"Municipal Local Government Unit of Sagada","checkedDate":"2026-11-05","verifiedClaims":["Mountain-town setting","Official guide/provider directories","Daylight driving and limited town parking advice"]},
+      {"url":"https://tourism.sagada.gov.ph/getting-here/","title":"Getting to Sagada","publisher":"Sagada Tourism Office","checkedDate":"2026-11-05","verifiedClaims":["Sagada is reached by land","Official guidance identifies Cubao-Sagada buses and the Baguio-Halsema approach","Mountain roads involve winding terrain and weather-dependent conditions"]}
+    ],
+    "overview":"Sagada is a mountain-town destination whose access needs as much planning as its excursions. The municipal tourism office provides accredited-provider contacts and separate guidance for commuting and driving, so a trip can be organized around confirmed local services rather than assuming every trail or activity is open.",
+    "location":"Sagada is a municipality in Mountain Province in the Cordillera Administrative Region. This guide concerns the town and its local excursions, not all attractions across the Cordillera.",
+    "transport":"The municipal tourism office identifies a direct Cubao-to-Sagada bus option and a route through Baguio along Halsema Highway. Drivers can also approach via the Nueva Vizcaya-Ifugao-Mountain Province road. Confirm the chosen operator's current service and road conditions; no departure schedule or travel duration is guaranteed here.",
+    "activities":["Consult the official accredited-guide directory to arrange local excursions.","Use the municipal tourism office's destination and provider information to select activities appropriate to current access."],
+    "tips":["Editorial planning advice based on municipal guidance: plan mountain driving for daylight, check the vehicle's brakes and tires, and ask your accommodation about parking before departure."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current registration charges, excursion fees, cave/trail opening status and guide availability remain unverified.","Operator timetables must be checked directly.","Road warnings are not a forecast or proof that a particular road is currently open."],
+    "municipality":"Sagada","adminRegion":"Cordillera Administrative Region"
+  },
+  {
+    "id":"batanes",
+    "sources":[
+      {"url":"https://www.untourism.int/observatories/batanes","title":"Batanes Tourism and Hospitality Monitoring Center","publisher":"UN Tourism","checkedDate":"2026-11-05","verifiedClaims":["Northernmost Philippine province; Basco is the capital","Ivatan cultural landscape and wind-responsive stone-house architecture"]},
+      {"url":"https://www.region2fun.ph/official/batanes-2/","title":"Batanes","publisher":"Department of Tourism Region II","checkedDate":"2026-11-05","verifiedClaims":["Batan Island includes Basco, Mahatao, Ivana and Uyugan","Sabtang access from Ivana by falowa boat","Naidi Hills, Valugan Bay and traditional stone architecture"]},
+      {"url":"https://visitors.breathtakingbatanes.com/","title":"Official Batanes visitor-registration platform relocation notice","publisher":"Provincial Government of Batanes, Provincial Heritage and Tourism Office","checkedDate":"2026-11-05","verifiedClaims":["Official visitor registration has moved to bookings.breathtakingbatanes.com"]}
+    ],
+    "overview":"Batanes is an island province and an Ivatan cultural landscape, not a single-island resort destination. Basco is the provincial capital, while traditional stone houses and cogon roofs illustrate how local architecture responds to wind and monsoon conditions. A Batan Island itinerary and a Sabtang excursion therefore involve different places and travel arrangements.",
+    "location":"Batanes belongs to Cagayan Valley. Batan Island contains Basco, Mahatao, Ivana and Uyugan; the province-wide page should not be assigned to Basco alone.",
+    "transport":"The DOT Region II guide identifies Ivana's seaport on Batan Island as a departure point for falowa boats to Sabtang. Treat an inter-island visit as a separate transfer, and confirm current sailings and conditions locally. Current flight routes and schedules were not verified in this research.",
+    "activities":["Explore Batan Island's Naidi Hills and Valugan Bay.","Learn about Ivatan stone-house architecture and organize any Sabtang excursion separately."],
+    "tips":["Editorial planning advice: follow the provincial tourism office's link to its current booking/registration portal before relying on an older saved registration link; leave flexibility around inter-island arrangements."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current registration fee and requirements were not confirmed from the new portal.","Flight services, boat departures, fares and site-specific access must be reconfirmed.","No province-wide attraction schedule or site-specific best season was verified."],
+    "adminRegion":"Cagayan Valley"
+  },
+  {
+    "id":"mayon",
+    "sources":[
+      {"url":"https://hazardhunter.georisk.gov.ph/monitoring/volcano","title":"Volcano Alert Status","publisher":"DOST-PHIVOLCS / GeoRiskPH","checkedDate":"2026-11-05","verifiedClaims":["Official monitoring page publishes Mayon alert status and links to bulletins","Volcanic restrictions require current official checks; no alert number copied into evergreen page"]},
+      {"url":"https://legazpi.gov.ph/travel-2/","title":"Travel","publisher":"City Government of Legazpi","checkedDate":"2026-11-05","verifiedClaims":["Sawangan Park is on Legazpi Boulevard in Barangay Dap-Dap","Legazpi Boulevard and Embarcadero are city tourism stops in Albay"]}
+    ],
+    "overview":"This page combines Mayon sightseeing with a Legazpi city visit; it is not a permit or route guide for entering the volcano. Legazpi's official tourism listings include Sawangan Park and the boulevard area, giving visitors city-based options to consider while checking the current PHIVOLCS bulletin and local access instructions.",
+    "location":"The city portion of this guide is Legazpi City, Albay. Mayon sightseeing spans a wider area, so a city-center map point must not be treated as the volcano's entrance or an approved viewing location.",
+    "transport":null,
+    "activities":["Consider the Legazpi Boulevard/Sawangan Park area for a city visit, subject to current local instructions.","Review the official PHIVOLCS/GeoRiskPH monitoring link before selecting any volcano-related excursion."],
+    "tips":["Editorial safety planning advice: do not treat a tour advertisement or a scenic map pin as authorization to enter a restricted area. Check the latest official bulletin and local restrictions before paying for a volcano-related activity."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["No evergreen statement of the current alert level, danger-zone boundary extension or site opening status is made.","Airport transfers, current local transport, attraction fees and hours remain unverified.","No hiking, summit or lava-trail recommendation is supplied."],
+    "municipality":"Legazpi City (city base; wider Mayon area also covered)"
+  },
+  {
+    "id":"baguio",
+    "sources":[
+      {"url":"https://visita.baguio.gov.ph/","title":"Baguio VISITA: Official Tourism Portal","publisher":"City Government of Baguio","checkedDate":"2026-11-05","verifiedClaims":["Official city portal lists registered accommodation and attractions","Portal offers number-coding zone information","City tourism highlights nature, Cordilleran culture and creative arts"]},
+      {"url":"https://rssocar.psa.gov.ph/system/files/attachment-dir/PPA_CityofBaguio.pdf","title":"Baguio City Posts 5.8 Percent Growth in 2024","publisher":"Philippine Statistics Authority, Cordillera Administrative Region","checkedDate":"2026-11-05","verifiedClaims":["Baguio is a highly urbanized city in the Cordillera Administrative Region, distinct from the region's provinces"]},
+      {"url":"https://www.cdrrmo.baguio.gov.ph/about-us/overview","title":"Overview","publisher":"Baguio City Disaster Risk Reduction and Management Office","checkedDate":"2026-11-05","verifiedClaims":["Highland city setting in northern Luzon","City-level jurisdiction and urban tourism/cultural setting"]}
+    ],
+    "overview":"Baguio combines a highland urban setting with parks, Cordilleran cultural experiences and a strong creative-arts identity. The city's VISITA service lets travelers check registered stays and attractions together, which is useful when choosing a city base rather than treating every nearby Benguet attraction as part of Baguio itself.",
+    "location":"Baguio City is a highly urbanized city in the Cordillera Administrative Region, not a municipality of Benguet. Lakbay's existing Benguet grouping is a regional browsing aid; visitors should check the actual city or municipality on each attraction's address.",
+    "transport":null,
+    "activities":["Use the official city attraction directory to plan parks and cultural stops.","Explore the city's creative-arts and Cordilleran cultural offerings through registered local establishments."],
+    "tips":["Editorial planning advice: consult VISITA's number-coding information before bringing a vehicle and check a property's registered address to distinguish a Baguio stay from an out-of-city Benguet base."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current bus services, terminal locations and fares were not verified.","Individual attraction prices and opening hours need separate confirmation.","No best-month claim or current weather forecast is supplied."],
+    "municipality":"Baguio City","adminRegion":"Cordillera Administrative Region"
+  },
+  {
+    "id":"moalboal",
+    "sources":[
+      {"url":"https://visitcentralvisayas.ph/destinations/sardine-run-panagsama-beach/","title":"Sardine Run at Panagsama Beach","publisher":"Department of Tourism Regional Office VII","checkedDate":"2026-11-05","verifiedClaims":["Sardine run is off Panagsama Beach in Moalboal, southern Cebu","Bus approach from Cebu South Bus Terminal to Moalboal town, then local transfer to Panagsama","Snorkeling and diving are listed activities"]},
+      {"url":"https://moalboalcebu.gov.ph/what-to-do/","title":"Top Things to Do in Moalboal, Cebu","publisher":"Municipality of Moalboal","checkedDate":"2026-11-05","verifiedClaims":["Panagsama sardine-run and Basdaku beach are distinct stops","Municipal site lists Pescador Island excursions","LGU advises checking sea/weather conditions for island hopping"]}
+    ],
+    "overview":"Moalboal's main marine attraction is the sardine school off Panagsama Beach, where the coastal setting supports both snorkeling and diving. Panagsama is distinct from the sandy Basdaku beach area, while a Pescador Island outing is a separate excursion; choosing the activity first helps travelers pick the right base and operator.",
+    "location":"Moalboal is a municipality in southern Cebu. The sardine-run activity described here is at Panagsama Beach, rather than every beach in the municipality.",
+    "transport":"The DOT regional guide describes taking a southbound bus from Cebu South Bus Terminal to Moalboal town proper, followed by a local tricycle transfer to Panagsama. Confirm current departures, drop-off arrangements and the onward fare directly; published journey estimates are not guaranteed here.",
+    "activities":["Arrange snorkeling or diving at Panagsama with an appropriate local operator.","Choose separately between a Basdaku beach visit and an operator-arranged Pescador Island excursion."],
+    "tips":["Editorial planning advice based on the municipal guidance: check sea and weather conditions before an island outing, and make clear whether an operator's meeting point is in town, Panagsama or another beach area."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current municipal water-use fees, snorkeling-guide charges and tour inclusions were not independently checked.","The regional page publishes a Panagsama visitor-hour window, but it is not treated as a municipality-wide opening schedule.","No daily wildlife sighting or sea-condition guarantee is made."],
+    "municipality":"Moalboal"
+  }
+]

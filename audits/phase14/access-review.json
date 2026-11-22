@@ -1,0 +1,142 @@
+{
+  "checked": "2026-11-07T06:53:56.831Z",
+  "officialAccessDecisionsResolved": 0,
+  "records": [
+    {
+      "id": "lake-holon",
+      "approvedResolution": false,
+      "resolutionStatus": "Official reopening decision remains unavailable",
+      "checks": [
+        {
+          "url": "https://southcotabato.gov.ph/tboli-suspends-tourism-activities-amid-security-concerns/",
+          "method": "Read actual official HTML and stripped article body; inspect article:published_time and dateModified",
+          "checkedDate": "2026-11-06",
+          "result": "HTTP 200. Article publication 2026-04-14T00:00:32+00:00 and modification 2026-04-14T00:35:25+00:00. Describes temporary security closure under Municipal Executive Order 27. Header and related-post dates are not article dates.",
+          "evidenceFile": "access-evidence/lake-holon.html"
+        },
+        {
+          "url": "https://www.gmanetwork.com/regionaltv/news/114366/lake-holon-closed-temporarily-after-mindanao-quake-landslides/story/",
+          "method": "Preserved phase 11/12 dated secondary evidence; searched for later primary official decision",
+          "checkedDate": "2026-11-06",
+          "result": "June 9, 2026 report of DENR-12 closure following June 8 earthquake/landslides is later than April security notice. No later primary reopening decision verified in this pass."
+        }
+      ],
+      "evidence": [
+        "The provincial April notice cannot settle the later earthquake-related suspension.",
+        "Searches for official 2026 reopening notices and July/October reopening produced no independently read later primary decision. Historical annual or April reopenings cannot supersede June closure."
+      ],
+      "remainingBlockers": [
+        "Dated official visitor-access decision after the June 8, 2026 earthquake closure."
+      ],
+      "humanAction": "Obtain a dated public DENR Region XII/protected-area or Tboli municipal tourism notice explicitly confirming current visitor permission or continued closure, applicable trails and restrictions. A direct written authority response with its date and permission to cite is acceptable evidence for editorial review.",
+      "editorialPatch": null,
+      "previousPhase": 13,
+      "checkedDate": "2026-11-06",
+      "phase14AdditionalChecks": [
+        {
+          "url": "https://www.gmanetwork.com/regionaltv/news/114366/lake-holon-closed-temporarily-after-mindanao-quake-landslides/story/",
+          "method": "Fresh search returned full dated June9,2026 secondary closure report; primary-site targeted search conducted",
+          "result": "No later issuing-authority decision found. Earlier April2026 reopening articles predate the reported June closure and cannot resolve it. Commercial current guides are not authority notices.",
+          "checkedDate": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "id": "maria-cristina-falls",
+      "approvedResolution": false,
+      "resolutionStatus": "Official current access chronology unresolved",
+      "checks": [
+        {
+          "url": "https://www.napocor.gov.ph/%F0%9D%90%80%F0%9D%90%83%F0%9D%90%95%F0%9D%90%88%F0%9D%90%92%F0%9D%90%8E%F0%9D%90%91%F0%9D%90%98-temporary-suspension-of-maria-cristina-falls-viewing-activities-and-plant-tours-at-agus-6-hydroelectr/",
+          "method": "Reopened official page with web reader; attempted direct HTTP HTML retrieval",
+          "checkedDate": "2026-11-06",
+          "result": "Web reader returned official advisory title but 424-line navigation/footer representation without dated advisory body; direct HTTP fetch failed. Prior fully read suspension notice remains in phase 11/12 evidence. No reliable current date recovered; CMS date would not itself establish current access."
+        },
+        {
+          "url": "https://iligannews.com/new-visiting-schedule-set-for-maria-cristina-falls-advance-booking-now-required/",
+          "method": "Read full actual article and saved HTML/body",
+          "checkedDate": "2026-11-06",
+          "result": "HTTP 200, redirects to www.iligannews.com. March 19, 2026 secondary local-news report says city tourism and NPC coordinated advance bookings and visits. Useful lead, not official clearance overriding unresolved NPC chronology.",
+          "evidenceFile": "access-evidence/maria-lead.html"
+        },
+        {
+          "url": "https://forms.gle/LXUWVx5H6u3pAG4J6",
+          "method": "Read public form link observed in article; no submission or personal data supplied",
+          "checkedDate": "2026-11-06",
+          "result": "Web reader inaccessible. Direct HTTP redirected to docs.google.com form and returned 401 sign-in/cookie page. Form ownership, dated rules and authority could not be inspected.",
+          "evidenceFile": "access-evidence/maria-form.html"
+        }
+      ],
+      "evidence": [
+        "Secondary March 2026 booking report cannot establish whether an undated NPC suspension predates or follows it.",
+        "Searches limited to NPC and Iligan official sources did not return a readable dated current reopening decision."
+      ],
+      "remainingBlockers": [
+        "Dated NPC Agus 6/Mindanao Generation or Iligan tourism confirmation establishing current access and whether the suspension has been lifted."
+      ],
+      "humanAction": "Ask NPC Agus 6/Mindanao Generation for a dated advisory confirming current falls-viewing and plant-tour permission, booking channel and restrictions; reconcile against the undated suspension notice. Do not publish the secondary article's hours or booking lead times as verified current rules.",
+      "editorialPatch": null,
+      "previousPhase": 13,
+      "checkedDate": "2026-11-06",
+      "phase14AdditionalChecks": [
+        {
+          "url": "https://philippines.travel/spots/maria-cristina-iligan/index",
+          "method": "Read actual destination guide via web reader, lines19–44 and81–105",
+          "result": "Undated page labels an Important2026 advisory and says advance approval/no walk-ins, but its opening-hours/private-vehicle guidance conflicts internally and with the dated secondary report. No dated NPC/city access decision or site-publisher authority was established; fees, slots, hours and schedules not adopted.",
+          "checkedDate": "2026-11-06"
+        },
+        {
+          "url": "https://www.iligannews.com/new-visiting-schedule-set-for-maria-cristina-falls-advance-booking-now-required/",
+          "method": "Read actual article, visibleMarch19,2026 andbodylines23–40",
+          "result": "Dated secondary report supports the existence of a claimed advance-request process, not an issuing-authority decision. Prior phase13 form401 means ownership and current rules remain unverified. No form submitted.",
+          "checkedDate": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "id": "balay-negrense",
+      "approvedResolution": false,
+      "resolutionStatus": "Current museum interior access remains unverified",
+      "checks": [
+        {
+          "url": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/",
+          "method": "Read actual official HTML/body; inspect visible time elements and metadata",
+          "checkedDate": "2026-11-06",
+          "result": "HTTP 200. Published October 5, 2023; modified October 7, 2023. Conservation/restoration agreement describes future repair/reconstruction; no current reopening decision.",
+          "evidenceFile": "access-evidence/balay-negrense.html"
+        },
+        {
+          "url": "https://www.negros-occ.gov.ph/news/ncfi-turns-over-balay-negrense-museum-to-pgno/",
+          "method": "Read actual government article returned by web search",
+          "checkedDate": "2026-11-06",
+          "result": "August 4, 2023 turnover of maintenance responsibility is historical administrative evidence, not current public interior access."
+        }
+      ],
+      "evidence": [
+        "Searches of provincial official sources for 2026 museum updates yielded no verified reopening announcement.",
+        "Commercial listings offer conflicting opening information; neither aggregator opening labels nor restoration plans establish access."
+      ],
+      "remainingBlockers": [
+        "Dated provincial government, Silay tourism or authorized museum operator confirmation of current public interior access or continued closure."
+      ],
+      "humanAction": "Obtain a dated official museum/province/Silay tourism announcement identifying whether interior visits are permitted after restoration and any visitor restrictions. Exterior visibility alone does not authorize promising museum admission.",
+      "editorialPatch": null,
+      "previousPhase": 13,
+      "checkedDate": "2026-11-06",
+      "phase14AdditionalChecks": [
+        {
+          "url": "https://www.ncfiph.org/",
+          "method": "Read current foundation homepage body, lines29–39",
+          "result": "Historical claim that the foundation opened both museums; only Negros Museum explicitly described as continuing operation. Undated general invitation is not a Balay Negrense interior reopening decision.",
+          "checkedDate": "2026-11-06"
+        },
+        {
+          "url": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/",
+          "method": "Fresh web read attempt and prior fully-read official October2023 evidence retained",
+          "result": "Fresh reader returned403. Previously verified restoration agreement does not establish completed restoration or current entry permission.",
+          "checkedDate": "2026-11-06"
+        }
+      ]
+    }
+  ]
+}

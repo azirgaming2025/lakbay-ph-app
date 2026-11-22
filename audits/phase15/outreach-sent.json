@@ -1,0 +1,350 @@
+{
+  "recordedAt": "2026-11-14T10:50:58.834Z",
+  "emailMessagesSent": 26,
+  "websiteFormsSubmitted": 2,
+  "destinationsContacted": 35,
+  "emails": [
+    {
+      "to": "info@southcotabato.gov.ph",
+      "ids": [
+        "lake-holon",
+        "lang-dulay-weaving-center"
+      ],
+      "subject": "Lakbay.online editorial request — Lake Holon, Lang Dulay Weaving Center",
+      "ok": true,
+      "id": "1a1d9a871dc415d0",
+      "thread_id": "1a1d9a871dc415d0",
+      "detail": null
+    },
+    {
+      "to": "cioiligan2022@gmail.com",
+      "ids": [
+        "maria-cristina-falls"
+      ],
+      "subject": "Lakbay.online editorial request — Maria Cristina Falls",
+      "ok": true,
+      "id": "1a1d9a88631069a7",
+      "thread_id": "1a1d9a88631069a7",
+      "detail": null
+    },
+    {
+      "to": "govnegocc@gmail.com",
+      "ids": [
+        "balay-negrense"
+      ],
+      "subject": "Lakbay.online editorial request — Balay Negrense",
+      "ok": true,
+      "id": "1a1d9a89ca130e61",
+      "thread_id": "1a1d9a89ca130e61",
+      "detail": null
+    },
+    {
+      "to": "patrons@danjuganisland.ph",
+      "ids": [
+        "danjugan-island"
+      ],
+      "subject": "Lakbay.online editorial request — Danjugan Island",
+      "ok": true,
+      "id": "1a1d9a8b70ab9ef0",
+      "thread_id": "1a1d9a8b70ab9ef0",
+      "detail": null
+    },
+    {
+      "to": "tourismoffice@bohol.gov.ph",
+      "ids": [
+        "lamanok-point",
+        "cabagnow-cave-pool"
+      ],
+      "subject": "Lakbay.online editorial request — Lamanok Point, Cabagnow Cave Pool",
+      "ok": true,
+      "id": "1a1d9a8cb334a5e3",
+      "thread_id": "1a1d9a8cb334a5e3",
+      "detail": null
+    },
+    {
+      "to": "cityad19@gmail.com",
+      "ids": [
+        "panublion-museum"
+      ],
+      "subject": "Lakbay.online editorial request — Ang Panublion Museum",
+      "ok": true,
+      "id": "1a1d9a8df2c5ce98",
+      "thread_id": "1a1d9a8df2c5ce98",
+      "detail": null
+    },
+    {
+      "to": "team@mcp.email",
+      "ids": [
+        "napantao-dive-site"
+      ],
+      "subject": "Lakbay.online editorial request — Napantao Marine Sanctuary",
+      "ok": true,
+      "id": "1a1d9a8f65e29b6a",
+      "thread_id": "1a1d9a8f65e29b6a",
+      "detail": null
+    },
+    {
+      "to": "pgo.esamar@gmail.com",
+      "ids": [
+        "divinubo-island"
+      ],
+      "subject": "Lakbay.online editorial request — Divinubo Island",
+      "ok": true,
+      "id": "1a1d9a91a51d6eeb",
+      "thread_id": "1a1d9a91a51d6eeb",
+      "detail": null
+    },
+    {
+      "to": "tourism@surigaodelsur.gov.ph",
+      "ids": [
+        "laswitan-lagoon"
+      ],
+      "subject": "Lakbay.online editorial request — Laswitan Lagoon",
+      "ok": true,
+      "id": "1a1d9a935aff40ef",
+      "thread_id": "1a1d9a935aff40ef",
+      "detail": null
+    },
+    {
+      "to": "lguluna.apayao@gmail.com",
+      "ids": [
+        "dupag-rock-formation",
+        "lussok-crystal-cave"
+      ],
+      "subject": "Lakbay.online editorial request — Dupag Rock Formation, Lussok Crystal Cave",
+      "ok": true,
+      "id": "1a1d9a94ad0d55a6",
+      "thread_id": "1a1d9a94ad0d55a6",
+      "detail": null
+    },
+    {
+      "to": "provinceofrizal@yahoo.com",
+      "ids": [
+        "calinawan-cave"
+      ],
+      "subject": "Lakbay.online editorial request — Calinawan Cave",
+      "ok": true,
+      "id": "1a1d9a95e3824d36",
+      "thread_id": "1a1d9a95e3824d36",
+      "detail": null
+    },
+    {
+      "to": "taraletsanywhere@gmail.com",
+      "ids": [
+        "catandayagan-falls",
+        "borobangcaso",
+        "mauboh-beach"
+      ],
+      "subject": "Lakbay.online editorial request — Catandayagan Falls, Borobangkaso Rock Formation, Mauboh Beach",
+      "ok": true,
+      "id": "1a1d9a97fca70b72",
+      "thread_id": "1a1d9a97fca70b72",
+      "detail": null
+    },
+    {
+      "to": "capiztimespublishing2019@gmail.com",
+      "ids": [
+        "suhot-cave-spring"
+      ],
+      "subject": "Lakbay.online editorial request — Suhot Cave and Spring",
+      "ok": true,
+      "id": "1a1d9a99490c25be",
+      "thread_id": "1a1d9a99490c25be",
+      "detail": null
+    },
+    {
+      "to": "tourism@pgas.ph",
+      "ids": [
+        "bega-falls",
+        "tugonan-falls"
+      ],
+      "subject": "Lakbay.online editorial request — Bega Falls, Tugonan Falls",
+      "ok": true,
+      "id": "1a1d9a9af7eab6d1",
+      "thread_id": "1a1d9a9af7eab6d1",
+      "detail": null
+    },
+    {
+      "to": "pgo@dinagatislands.gov.ph",
+      "ids": [
+        "bitaog-beach",
+        "pangabangan-tidal-pool"
+      ],
+      "subject": "Lakbay.online editorial request — Bitaog Beach, Pangabangan Tidal Pool",
+      "ok": true,
+      "id": "1a1d9a9c36cc2049",
+      "thread_id": "1a1d9a9c36cc2049",
+      "detail": null
+    },
+    {
+      "to": "zhorzhe0824@gmail.com",
+      "ids": [
+        "sapang-dalaga-falls"
+      ],
+      "subject": "Lakbay.online editorial request — Sapang Dalaga Falls",
+      "ok": true,
+      "id": "1a1d9a9d7d24b970",
+      "thread_id": "1a1d9a9d7d24b970",
+      "detail": null
+    },
+    {
+      "to": "yoshke@thepoortraveler.net",
+      "ids": [
+        "bugtong-bato-falls"
+      ],
+      "subject": "Lakbay.online editorial request — Bugtong Bato Falls",
+      "ok": true,
+      "id": "1a1d9a9e87c3d4a7",
+      "thread_id": "1a1d9a9e87c3d4a7",
+      "detail": null
+    },
+    {
+      "to": "r02@dti.gov.ph",
+      "ids": [
+        "governors-rapids"
+      ],
+      "subject": "Lakbay.online editorial request — Governor’s Rapids",
+      "ok": true,
+      "id": "1a1d9aab2b83ae26",
+      "thread_id": "1a1d9aab2b83ae26",
+      "detail": null
+    },
+    {
+      "to": "tsiq.assist2020@gmail.com",
+      "ids": [
+        "cantabon-cave"
+      ],
+      "subject": "Lakbay.online editorial request — Cantabon Cave",
+      "ok": true,
+      "id": "1a1d9aac74e04f10",
+      "thread_id": "1a1d9aac74e04f10",
+      "detail": null
+    },
+    {
+      "to": "hi@travelorientalmindoro.ph",
+      "ids": [
+        "aslom-island",
+        "suguicay-island"
+      ],
+      "subject": "Lakbay.online editorial request — Aslom Island, Suguicay Island",
+      "ok": true,
+      "id": "1a1d9aadc767de8c",
+      "thread_id": "1a1d9aadc767de8c",
+      "detail": null
+    },
+    {
+      "to": "melovillareal@gmail.com",
+      "ids": [
+        "halea-nature-park"
+      ],
+      "subject": "Lakbay.online editorial request — Halea Nature Park",
+      "ok": true,
+      "id": "1a1d9aaf8d43df97",
+      "thread_id": "1a1d9aaf8d43df97",
+      "detail": null
+    },
+    {
+      "to": "dtli.villahost@dusit.com",
+      "ids": [
+        "kopiat-island"
+      ],
+      "subject": "Lakbay.online editorial request — Kopiat Island",
+      "ok": true,
+      "id": "1a1d9ab0d467351d",
+      "thread_id": "1a1d9ab0d467351d",
+      "detail": null
+    },
+    {
+      "to": "tourism@calbayog.gov.ph",
+      "ids": [
+        "tarangban-falls"
+      ],
+      "subject": "Lakbay.online editorial request — Tarangban Falls",
+      "ok": true,
+      "id": "1a1d9ab2556a9b75",
+      "thread_id": "1a1d9ab2556a9b75",
+      "detail": null
+    },
+    {
+      "to": "ptio.biliran@gmail.com",
+      "ids": [
+        "ulan-ulan-falls"
+      ],
+      "subject": "Lakbay.online editorial request — Ulan-Ulan Falls",
+      "ok": true,
+      "id": "1a1d9abbfa7c4666",
+      "thread_id": "1a1d9abbfa7c4666",
+      "detail": null
+    },
+    {
+      "to": "pinoytravelfreak@gmail.com",
+      "ids": [
+        "alubihod-beach"
+      ],
+      "subject": "Lakbay.online editorial request — Alubihod Beach",
+      "ok": true,
+      "id": "1a1d9ac783013be9",
+      "thread_id": "1a1d9ac783013be9",
+      "detail": null
+    },
+    {
+      "to": "provinceofsiquitour@gmail.com",
+      "cc": "tsiq.mail@gmail.com",
+      "ids": [
+        "cantabon-cave"
+      ],
+      "subject": "Lakbay.online editorial request — Cantabon Cave",
+      "ok": true,
+      "id": "1a1d9acc142f0b62",
+      "thread_id": "1a1d9acc142f0b62",
+      "detail": null,
+      "note": "Resent to updated addresses supplied by the Siquijor Tourism Office automatic reply"
+    }
+  ],
+  "forms": [
+    {
+      "id": "lulugayan-falls",
+      "url": "https://www.rjdexplorer.com/contact/",
+      "confirmation": "Your message has been submitted successfully.",
+      "proof": "lulugayan-inquiry-confirmation.jpg"
+    },
+    {
+      "id": "mount-minandar",
+      "url": "https://datuodinsinsuat.gov.ph/contact-us/",
+      "confirmation": "Thanks for contacting us! We will be in touch with you shortly.",
+      "proof": "mount-minandar-inquiry-confirmation.jpg"
+    }
+  ],
+  "remaining": [
+    {
+      "id": "cresta-de-gallo",
+      "destination": "Cresta de Gallo",
+      "contactRoute": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+      "status": "No verified private email or usable private form established in this pass."
+    },
+    {
+      "id": "bugang-river",
+      "destination": "Bugang River",
+      "contactRoute": "https://www.pandan.ph/contact/",
+      "status": "No verified private email or usable private form established in this pass."
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "destination": "Pinipisakan Falls, Las Navas",
+      "contactRoute": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+      "status": "No verified private email or usable private form established in this pass."
+    },
+    {
+      "id": "balbalasang",
+      "destination": "Balbalasang Eco-Village",
+      "contactRoute": "https://commons.wikimedia.org/wiki/User_talk:Jsinglador",
+      "status": "No verified private email or usable private form established in this pass."
+    },
+    {
+      "id": "hurom-hurom-spring",
+      "destination": "Hurom-Hurom Cold Spring",
+      "contactRoute": "https://warangngabinukot.wordpress.com/about/",
+      "status": "No verified private email or usable private form established in this pass."
+    }
+  ]
+}

@@ -1,0 +1,1740 @@
+[
+  {
+    "id": "national-museum-fine-arts",
+    "name": "National Museum of Fine Arts",
+    "path": "/destinations/national-museum-fine-arts/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 1,
+    "record": {
+      "id": "national-museum-fine-arts",
+      "name": "National Museum of Fine Arts",
+      "province": "Metro Manila",
+      "region": "Luzon",
+      "adminRegion": "National Capital Region",
+      "category": "Culture & heritage",
+      "summary": "Philippine art invites a slower day of looking.",
+      "description": "Browse artworks within the National Museum’s central Manila complex.",
+      "access": "Use Ermita, Manila as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Respect worshippers and exhibits; ask before photographing people or interiors.",
+      "duration": "Half day",
+      "highlights": [
+        "Philippine art",
+        "Museum galleries"
+      ],
+      "source": "https://www.nationalmuseum.gov.ph/",
+      "sourceLabel": "National Museum of the Philippines",
+      "wikiTitle": "National Museum of Fine Arts (Manila)",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/national-museum-fine-arts.jpg",
+      "title": "National Museum of Fine Arts 2026.jpg",
+      "author": "Tagaaplaya",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_Fine_Arts_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "National Museum of Fine Arts (Manila)"
+    }
+  },
+  {
+    "id": "paoay-church",
+    "name": "Paoay Church",
+    "path": "/destinations/paoay-church/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 2,
+    "record": {
+      "id": "paoay-church",
+      "name": "Paoay Church",
+      "province": "Ilocos Norte",
+      "region": "Luzon",
+      "adminRegion": "Ilocos Region",
+      "category": "Culture & heritage",
+      "summary": "Powerful buttresses frame an enduring Ilocos landmark.",
+      "description": "Appreciate the architecture of the Church of San Agustin in Paoay.",
+      "access": "Use Paoay, Ilocos Norte as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Respect worshippers and exhibits; ask before photographing people or interiors.",
+      "duration": "Half day",
+      "highlights": [
+        "Church architecture",
+        "Ilocos heritage"
+      ],
+      "source": "https://whc.unesco.org/en/list/677/",
+      "sourceLabel": "UNESCO World Heritage Centre",
+      "wikiTitle": "Paoay Church",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/paoay-church.jpg",
+      "title": "Paoay Church and Bell Tower.jpg",
+      "author": "Luzviminda7641",
+      "source": "https://commons.wikimedia.org/wiki/File:Paoay_Church_and_Bell_Tower.jpg",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Paoay Church"
+    }
+  },
+  {
+    "id": "saud-beach",
+    "name": "Saud Beach",
+    "path": "/destinations/saud-beach/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 3,
+    "record": {
+      "id": "saud-beach",
+      "name": "Saud Beach",
+      "province": "Ilocos Norte",
+      "region": "Luzon",
+      "adminRegion": "Ilocos Region",
+      "category": "Beaches & islands",
+      "summary": "A broad northern shoreline invites an unhurried coastal day.",
+      "description": "Spend time on Pagudpud’s coast with space for shoreline walks and sea views.",
+      "access": "Use Pagudpud, Ilocos Norte as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Check sea conditions, use local operators, and take all rubbish back.",
+      "duration": "1 day",
+      "highlights": [
+        "Beach walks",
+        "Northern coastline"
+      ],
+      "source": "https://www.tourism.gov.ph/article/enjoy-the-island-life-in-these-award-winning-beaches-3/",
+      "sourceLabel": "Department of Tourism",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/saud-beach-luzon.jpg",
+      "title": "Saud Beach - panoramio.jpg",
+      "author": "Sindre Helvik",
+      "source": "https://commons.wikimedia.org/wiki/File:Saud_Beach_-_panoramio.jpg",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  },
+  {
+    "id": "governors-rapids",
+    "name": "Governor’s Rapids",
+    "path": "/destinations/governors-rapids/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 4,
+    "record": {
+      "id": "governors-rapids",
+      "name": "Governor’s Rapids",
+      "province": "Quirino",
+      "region": "Luzon",
+      "adminRegion": "Cagayan Valley",
+      "category": "Adventure",
+      "summary": "A river landscape offers another side of inland Luzon.",
+      "description": "Plan a local guided visit to the Maddela river attraction and check current permitted activities.",
+      "access": "Use Maddela, Quirino as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Confirm permits, guides, weather, and route suitability before setting out.",
+      "duration": "1–2 days",
+      "highlights": [
+        "River scenery",
+        "Local guiding"
+      ],
+      "source": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "sourceLabel": "Cagayan Valley Regional Development Council",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/governors-rapids-backup.png",
+      "title": "Governor’s Rapids",
+      "author": "r2invest.rdc2.gov.ph",
+      "source": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://r2invest.rdc2.gov.ph/wp-content/uploads/2024/04/governors-rapids-300x300.png"
+    }
+  },
+  {
+    "id": "museo-de-baler",
+    "name": "Museo de Baler",
+    "path": "/destinations/museo-de-baler/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 5,
+    "record": {
+      "id": "museo-de-baler",
+      "name": "Museo de Baler",
+      "province": "Aurora",
+      "region": "Luzon",
+      "adminRegion": "Central Luzon",
+      "category": "Culture & heritage",
+      "summary": "A town museum adds cultural context to a coastal holiday.",
+      "description": "Include a museum stop while exploring Baler’s historic town centre.",
+      "access": "Use Baler, Aurora as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Respect worshippers and exhibits; ask before photographing people or interiors.",
+      "duration": "Half day",
+      "highlights": [
+        "Local museum",
+        "Town heritage"
+      ],
+      "source": "https://old.visitcentralluzon.com/provinces/aurora/",
+      "sourceLabel": "Department of Tourism Central Luzon",
+      "wikiTitle": "Museo de Baler",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/museo-de-baler.jpg",
+      "title": "Museo De Baler.JPG",
+      "author": "Devinceoy",
+      "source": "https://commons.wikimedia.org/wiki/File:Museo_De_Baler.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Museo de Baler"
+    }
+  },
+  {
+    "id": "rizal-shrine-calamba",
+    "name": "Rizal Shrine, Calamba",
+    "path": "/destinations/rizal-shrine-calamba/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 6,
+    "record": {
+      "id": "rizal-shrine-calamba",
+      "name": "Rizal Shrine, Calamba",
+      "province": "Laguna",
+      "region": "Luzon",
+      "adminRegion": "CALABARZON",
+      "category": "Culture & heritage",
+      "summary": "A commemorative home brings José Rizal’s early life into focus.",
+      "description": "Visit the museum and shrine in Calamba for a closer look at national history.",
+      "access": "Use Calamba City, Laguna as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Respect worshippers and exhibits; ask before photographing people or interiors.",
+      "duration": "Half day",
+      "highlights": [
+        "Rizal history",
+        "House museum"
+      ],
+      "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-calamba/",
+      "sourceLabel": "National Historical Commission of the Philippines",
+      "wikiTitle": "Rizal Shrine (Calamba)",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/rizal-shrine-calamba.jpg",
+      "title": "Rizal Shrine Calamba 2023.jpg",
+      "author": "Tagaaplaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Rizal_Shrine_Calamba_2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Rizal Shrine (Calamba)"
+    }
+  },
+  {
+    "id": "sampaloc-lake",
+    "name": "Sampaloc Lake",
+    "path": "/destinations/sampaloc-lake/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 7,
+    "record": {
+      "id": "sampaloc-lake",
+      "name": "Sampaloc Lake",
+      "province": "Laguna",
+      "region": "Luzon",
+      "adminRegion": "CALABARZON",
+      "category": "Nature",
+      "summary": "A lakeside setting brings a different rhythm to San Pablo.",
+      "description": "Take a shoreline walk and learn how small lakes support local livelihoods.",
+      "access": "Use San Pablo City, Laguna as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Follow designated paths and leave plants, rocks, and wildlife undisturbed.",
+      "duration": "1 day",
+      "highlights": [
+        "Lakeside walk",
+        "Crater-lake scenery"
+      ],
+      "source": "https://sites.google.com/up.edu.ph/smalllakegovernance/lake-resource-utilization/historical-lake-use-lgu-data/tourism-data",
+      "sourceLabel": "University of the Philippines Small Lake Governance project",
+      "wikiTitle": "Lake Sampaloc",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/sampaloc-lake.jpg",
+      "title": "Sampaloc Lake, Mount Banahaw with balls (San Pablo, Laguna; 10-08-2022).jpg",
+      "author": "Patrickroque01",
+      "source": "https://commons.wikimedia.org/wiki/File:Sampaloc_Lake%2C_Mount_Banahaw_with_balls_(San_Pablo%2C_Laguna%3B_10-08-2022).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Lake Sampaloc"
+    }
+  },
+  {
+    "id": "tabon-caves",
+    "name": "Tabon Cave Complex",
+    "path": "/destinations/tabon-caves/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 8,
+    "record": {
+      "id": "tabon-caves",
+      "name": "Tabon Cave Complex",
+      "province": "Palawan",
+      "region": "Luzon",
+      "adminRegion": "MIMAROPA",
+      "category": "Culture & heritage",
+      "summary": "Caves at Lipuun Point preserve important traces of Philippine prehistory.",
+      "description": "Arrange a guided visit through the relevant museum or local tourism office.",
+      "access": "Use Quezon, Palawan as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Respect worshippers and exhibits; ask before photographing people or interiors.",
+      "duration": "Half day",
+      "highlights": [
+        "Archaeology",
+        "Limestone caves"
+      ],
+      "source": "https://whc.unesco.org/en/tentativelists/1860/",
+      "sourceLabel": "UNESCO tentative-list submission by NCCA",
+      "wikiTitle": "Tabon Caves",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/tabon-caves.jpg",
+      "title": "TabonCaves.JPG",
+      "author": "Alexcooper1 ( talk · contribs )",
+      "source": "https://commons.wikimedia.org/wiki/File:TabonCaves.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Tabon caves in Quezon , Palawan , Philippines"
+    }
+  },
+  {
+    "id": "bonbon-beach",
+    "name": "Bonbon Beach",
+    "path": "/destinations/bonbon-beach/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Recorded destination source returned HTTP 404/410; replacement needs verification",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 9,
+    "record": {
+      "id": "bonbon-beach",
+      "name": "Bonbon Beach",
+      "province": "Romblon",
+      "region": "Luzon",
+      "adminRegion": "MIMAROPA",
+      "category": "Beaches & islands",
+      "summary": "A Romblon shoreline makes a gentle island-day destination.",
+      "description": "Explore through locally permitted access and ask about tides before approaching exposed sand.",
+      "access": "Use Romblon town, Romblon as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Check sea conditions, use local operators, and take all rubbish back.",
+      "duration": "1 day",
+      "highlights": [
+        "Beach scenery",
+        "Island coastline"
+      ],
+      "source": "https://mirror.pia.gov.ph/news/2023/03/23/dot-mimaropa-target-na-pausbungin-ang-cruise-at-diving-industry-ng-romblon",
+      "sourceLabel": "Philippine Information Agency",
+      "wikiTitle": "Bonbon Beach",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/bonbon-beach-luzon.jpg",
+      "title": "Bonbon Sandbar, Romblon",
+      "author": "J. P. Leo Castillo (engrjpleo)",
+      "source": "https://www.flickr.com/photos/jpleo/34594959731/",
+      "license": "© J. P. Leo Castillo · rights retained by photographer",
+      "licenseURL": "https://www.flickr.com/photos/jpleo/34594959731/",
+      "changes": "Source photograph; responsive display cropping."
+    }
+  },
+  {
+    "id": "cresta-de-gallo",
+    "name": "Cresta de Gallo",
+    "path": "/destinations/cresta-de-gallo/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Recorded destination source returned HTTP 404/410; replacement needs verification",
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 10,
+    "record": {
+      "id": "cresta-de-gallo",
+      "name": "Cresta de Gallo",
+      "province": "Romblon",
+      "region": "Luzon",
+      "adminRegion": "MIMAROPA",
+      "category": "Beaches & islands",
+      "summary": "A small offshore escape rewards a weather-aware island excursion.",
+      "description": "Arrange a local boat trip from Sibuyan and confirm landing conditions.",
+      "access": "Use San Fernando, Sibuyan Island, Romblon as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Check sea conditions, use local operators, and take all rubbish back.",
+      "duration": "1 day",
+      "highlights": [
+        "Island excursion",
+        "Sea views"
+      ],
+      "source": "https://mirror.pia.gov.ph/news/2023/03/23/dot-mimaropa-target-na-pausbungin-ang-cruise-at-diving-industry-ng-romblon",
+      "sourceLabel": "Philippine Information Agency",
+      "wikiTitle": "Cresta de Gallo",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/cresta-de-gallo-luzon.jpg",
+      "title": "Cresta de Gallo South, Sibuyan",
+      "author": "J. P. Leo Castillo (engrjpleo)",
+      "source": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+      "license": "© J. P. Leo Castillo · rights retained by photographer",
+      "licenseURL": "https://www.flickr.com/photos/31891584@N02/53808388359/",
+      "changes": "Source photograph; responsive display cropping."
+    }
+  },
+  {
+    "id": "maniwaya-island",
+    "name": "Maniwaya Island",
+    "path": "/destinations/maniwaya-island/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Recorded destination source returned HTTP 404/410; replacement needs verification",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 11,
+    "record": {
+      "id": "maniwaya-island",
+      "name": "Maniwaya Island",
+      "province": "Marinduque",
+      "region": "Luzon",
+      "adminRegion": "MIMAROPA",
+      "category": "Beaches & islands",
+      "summary": "A Marinduque island pairs coastal scenery with community life.",
+      "description": "Travel through Santa Cruz and arrange a local boat transfer to the island.",
+      "access": "Use Santa Cruz, Marinduque as your gateway; confirm local transfers with the tourism office.",
+      "tip": "Check sea conditions, use local operators, and take all rubbish back.",
+      "duration": "1 day",
+      "highlights": [
+        "Island stay",
+        "Beach walks"
+      ],
+      "source": "https://mirror.pia.gov.ph/press-releases/2021/07/22/dost-mimaropa-installs-a-solar-powered-water-pumping-station-on-maniwaya-island-in-sta-cruz-marinduque",
+      "sourceLabel": "DOST Mimaropa via Philippine Information Agency",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/maniwaya-island.jpg",
+      "title": "Maniwaya Island Shore.jpg",
+      "author": "Totoyba2",
+      "source": "https://commons.wikimedia.org/wiki/File:Maniwaya_Island_Shore.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "A tourist spot island of Marinduque at the town Sta. Cruz"
+    }
+  },
+  {
+    "id": "osmena-peak",
+    "name": "Osmeña Peak",
+    "path": "/destinations/osmena-peak/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 12,
+    "record": {
+      "id": "osmena-peak",
+      "name": "Osmeña Peak",
+      "province": "Cebu",
+      "region": "Visayas",
+      "adminRegion": "Central Visayas",
+      "category": "Adventure",
+      "summary": "Jagged limestone hills frame a highland walk in southern Cebu.",
+      "description": "Hike toward the summit for views across Dalaguete’s distinctive landscape.",
+      "access": "Travel through Dalaguete to the Mantalongon trailhead area.",
+      "tip": "Ask local guides about conditions and stay out of crop fields.",
+      "duration": "1 day",
+      "highlights": [
+        "Summit hike",
+        "Limestone hills"
+      ],
+      "source": "https://tpb.gov.ph/wp-content/uploads/2023/10/R7-Central-Visayas_map.pdf",
+      "sourceLabel": "Tourism Promotions Board · regional map",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/osmena-peak.jpg",
+      "title": "Osmena Peak - Cebu.jpg",
+      "author": "Doyyyyyj",
+      "source": "https://commons.wikimedia.org/wiki/File:Osmena_Peak_-_Cebu.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "This famous tourist destination in Cebu is a testament of Cebu's artistic geography and breathtaking scenery. The Osmena Peak in Dalaguete is one of the sophisticated tourist spots in the Province of Cebu."
+    }
+  },
+  {
+    "id": "baclayon-church",
+    "name": "Baclayon Church and Museum",
+    "path": "/destinations/baclayon-church/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 13,
+    "record": {
+      "id": "baclayon-church",
+      "name": "Baclayon Church and Museum",
+      "province": "Bohol",
+      "region": "Visayas",
+      "adminRegion": "Central Visayas",
+      "category": "Culture & heritage",
+      "summary": "Religious art and coral-stone heritage anchor a historic Bohol town.",
+      "description": "Visit the church and adjoining museum to explore Baclayon’s cultural story.",
+      "access": "Travel east from Tagbilaran toward Baclayon town.",
+      "tip": "Dress appropriately and follow church and museum photography rules.",
+      "duration": "Half day",
+      "highlights": [
+        "Church heritage",
+        "Religious museum"
+      ],
+      "source": "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
+      "sourceLabel": "Bohol Provincial Tourism Office",
+      "wikiTitle": "Baclayon Church",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/baclayon-church-visayas.webp",
+      "title": "Baclayon Church",
+      "author": "Bohol Provincial Tourism Office",
+      "source": "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://tourism.bohol.gov.ph/visitbohol-baclayon/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://tourism.bohol.gov.ph/wp-content/uploads/2023/03/Baclayon-Church.webp"
+    }
+  },
+  {
+    "id": "loboc-river",
+    "name": "Loboc River",
+    "path": "/destinations/loboc-river/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 14,
+    "record": {
+      "id": "loboc-river",
+      "name": "Loboc River",
+      "province": "Bohol",
+      "region": "Visayas",
+      "adminRegion": "Central Visayas",
+      "category": "Nature",
+      "summary": "Green riverbanks provide a gentle change from Bohol’s coastal scenery.",
+      "description": "Explore the river with local operators and enjoy Loboc’s cultural setting.",
+      "access": "Travel inland from Tagbilaran or your Bohol accommodation to Loboc.",
+      "tip": "Choose responsible operators and keep all litter out of the river.",
+      "duration": "1 day",
+      "highlights": [
+        "River scenery",
+        "Local culture"
+      ],
+      "source": "https://tourism.bohol.gov.ph/visitbohol-loboc/",
+      "sourceLabel": "Bohol Provincial Tourism Office",
+      "wikiTitle": "Loboc River",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/loboc-river-visayas.webp",
+      "title": "Loboc River",
+      "author": "Bohol Provincial Tourism Office",
+      "source": "https://tourism.bohol.gov.ph/visitbohol-loboc/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://tourism.bohol.gov.ph/visitbohol-loboc/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://tourism.bohol.gov.ph/wp-content/uploads/2026/04/Loboc-River-view-400x284.webp"
+    }
+  },
+  {
+    "id": "hinagdanan-cave",
+    "name": "Hinagdanan Cave",
+    "path": "/destinations/hinagdanan-cave/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 15,
+    "record": {
+      "id": "hinagdanan-cave",
+      "name": "Hinagdanan Cave",
+      "province": "Bohol",
+      "region": "Visayas",
+      "adminRegion": "Central Visayas",
+      "category": "Nature",
+      "summary": "Light filtering underground reveals limestone formations and a cave lagoon.",
+      "description": "Explore this Dauis cave and its naturally illuminated interior.",
+      "access": "Travel through Panglao Island to Dauis.",
+      "tip": "Follow guide instructions and avoid touching cave formations.",
+      "duration": "Half day",
+      "highlights": [
+        "Limestone cave",
+        "Underground lagoon"
+      ],
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "sourceLabel": "Bohol Provincial Tourism Office · geopark",
+      "wikiTitle": "Hinagdanan Cave",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/hinagdanan-cave-visayas.webp",
+      "title": "Hinagdanan Cave",
+      "author": "Bohol Provincial Tourism Office",
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://tourism.bohol.gov.ph/wp-content/uploads/2026/09/hinagdanan_cave.webp"
+    }
+  },
+  {
+    "id": "alicia-panoramic-park",
+    "name": "Alicia Panoramic Park",
+    "path": "/destinations/alicia-panoramic-park/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 16,
+    "record": {
+      "id": "alicia-panoramic-park",
+      "name": "Alicia Panoramic Park",
+      "province": "Bohol",
+      "region": "Visayas",
+      "adminRegion": "Central Visayas",
+      "category": "Adventure",
+      "summary": "Grass-covered ridges reveal another side of Bohol’s geological landscape.",
+      "description": "Walk ridge trails with local guidance through Alicia’s rolling hills.",
+      "access": "Travel to Alicia and coordinate with local tourism guides.",
+      "tip": "Confirm trail conditions and carry water without leaving waste.",
+      "duration": "1 day",
+      "highlights": [
+        "Ridge trails",
+        "Geopark scenery"
+      ],
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "sourceLabel": "Bohol Provincial Tourism Office · geopark",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/alicia-panoramic-park-backup.webp",
+      "title": "Alicia Panoramic Park",
+      "author": "tourism.bohol.gov.ph",
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://tourism.bohol.gov.ph/wp-content/uploads/2026/09/alicia_panoramic_park.webp"
+    }
+  },
+  {
+    "id": "lamanok-point",
+    "name": "Lamanok Point",
+    "path": "/destinations/lamanok-point/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 17,
+    "record": {
+      "id": "lamanok-point",
+      "name": "Lamanok Point",
+      "province": "Bohol",
+      "region": "Visayas",
+      "adminRegion": "Central Visayas",
+      "category": "Culture & heritage",
+      "summary": "Coastal limestone and archaeological traces meet along Anda’s shoreline.",
+      "description": "Discover Lamanok’s cultural and geological landscape through a locally guided visit.",
+      "access": "Travel to Anda and arrange access with local tourism operators.",
+      "tip": "Respect burial sites and never remove shells, artifacts, or rock material.",
+      "duration": "1 day",
+      "highlights": [
+        "Archaeological landscape",
+        "Coastal limestone"
+      ],
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "sourceLabel": "Bohol Provincial Tourism Office · geopark",
+      "wikiTitle": "Lamanok Island",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/lamanok-point-visayas.webp",
+      "title": "Lamanok Point",
+      "author": "Bohol Provincial Tourism Office",
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://tourism.bohol.gov.ph/wp-content/uploads/2026/09/lamanok_point.webp"
+    }
+  },
+  {
+    "id": "the-ruins-talisay",
+    "name": "The Ruins",
+    "path": "/destinations/the-ruins-talisay/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 18,
+    "record": {
+      "id": "the-ruins-talisay",
+      "name": "The Ruins",
+      "province": "Negros Occidental",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Culture & heritage",
+      "summary": "A prominent heritage landmark adds a cultural stop in Talisay.",
+      "description": "Explore the heritage destination and learn about its place in local history.",
+      "access": "Travel from Bacolod to Talisay City.",
+      "tip": "Use visitor paths and follow preservation rules.",
+      "duration": "Half day",
+      "highlights": [
+        "Heritage landmark",
+        "Talisay visit"
+      ],
+      "source": "https://www.talisaycity.gov.ph/talisaycity-news/pagdayaw-2023-department-tourism-region-vi-appreciation-night?page=2",
+      "sourceLabel": "Talisay City Government",
+      "wikiTitle": "The Ruins (mansion)",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/the-ruins-talisay.jpg",
+      "title": "The Ruins (Talisay, Negros Occidental) 2023-08-06.jpg",
+      "author": "LMP 2001",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Ruins_(Talisay,_Negros_Occidental)_2023-08-06.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "The Ruins Mansion in Talisay, Negros Occidental."
+    }
+  },
+  {
+    "id": "mambukal-resort-sanctuary",
+    "name": "Mambukal Resort and Wildlife Sanctuary",
+    "path": "/destinations/mambukal-resort-sanctuary/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 19,
+    "record": {
+      "id": "mambukal-resort-sanctuary",
+      "name": "Mambukal Resort and Wildlife Sanctuary",
+      "province": "Negros Occidental",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Nature",
+      "summary": "Forest landscapes and waterfall trails invite a slower day in Murcia.",
+      "description": "Explore the sanctuary’s natural setting using designated visitor areas.",
+      "access": "Travel from Bacolod toward Murcia and Mambukal.",
+      "tip": "Respect wildlife and verify trail access with the sanctuary.",
+      "duration": "1 day",
+      "highlights": [
+        "Forest setting",
+        "Waterfall trails"
+      ],
+      "source": "https://www.negros-occ.gov.ph/news/new-facilities-at-mambukal/",
+      "sourceLabel": "Negros Occidental Provincial Government",
+      "wikiTitle": "Mambukal",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/mambukal-resort-sanctuary.jpg",
+      "title": "Lake in Mambukal.jpg",
+      "author": "Choi2451",
+      "source": "https://commons.wikimedia.org/wiki/File:Lake_in_Mambukal.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "This picture was taken on March 15th, 2014 in a Mambukal resort."
+    }
+  },
+  {
+    "id": "danjugan-island",
+    "name": "Danjugan Island",
+    "path": "/destinations/danjugan-island/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 20,
+    "record": {
+      "id": "danjugan-island",
+      "name": "Danjugan Island",
+      "province": "Negros Occidental",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Nature",
+      "summary": "Conservation shapes an island landscape of reefs, lagoons, and forest.",
+      "description": "Join an arranged nature visit that supports the island’s conservation work.",
+      "access": "Travel to Bulata in Cauayan and coordinate the reserve boat transfer.",
+      "tip": "Book through the conservation team and never disturb coral or wildlife.",
+      "duration": "1–2 days",
+      "highlights": [
+        "Marine sanctuary",
+        "Forest lagoons"
+      ],
+      "source": "https://prrcf.org/about-us/",
+      "sourceLabel": "Philippine Reef and Rainforest Conservation Foundation",
+      "wikiTitle": "Danjugan Island",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/danjugan-island-final.jpg",
+      "title": "Danjugan Island sanctuary",
+      "author": "Danjugan Island Sanctuary / PRRCFI",
+      "source": "https://danjuganisland.ph/about-us/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://danjuganisland.ph/about-us/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://danjuganisland.ph/wp-content/uploads/2022/07/Cover-eagletree3-2.jpg"
+    }
+  },
+  {
+    "id": "balay-negrense",
+    "name": "Balay Negrense",
+    "path": "/destinations/balay-negrense/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 21,
+    "record": {
+      "id": "balay-negrense",
+      "name": "Balay Negrense",
+      "province": "Negros Occidental",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Culture & heritage",
+      "summary": "A Silay heritage house preserves memories of Negrense domestic life.",
+      "description": "Learn about this historic house and the efforts to conserve it.",
+      "access": "Travel from Bacolod to central Silay City.",
+      "tip": "Confirm restoration access before visiting; respect closed sections.",
+      "duration": "Half day",
+      "highlights": [
+        "Heritage house",
+        "Silay history"
+      ],
+      "source": "https://www.negros-occ.gov.ph/news/deed-of-usufruct/",
+      "sourceLabel": "Negros Occidental Provincial Government",
+      "wikiTitle": "Balay Negrense",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/balay-negrense.jpg",
+      "title": "Balay Negrense.JPG",
+      "author": "Elmer B. Domingo",
+      "source": "https://commons.wikimedia.org/wiki/File:Balay_Negrense.JPG",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "An ancestral house in Silay City."
+    }
+  },
+  {
+    "id": "balinsasayao-twin-lakes",
+    "name": "Balinsasayao Twin Lakes Natural Park",
+    "path": "/destinations/balinsasayao-twin-lakes/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 22,
+    "record": {
+      "id": "balinsasayao-twin-lakes",
+      "name": "Balinsasayao Twin Lakes Natural Park",
+      "province": "Negros Oriental",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Nature",
+      "summary": "Forest-fringed upland lakes reward an escape from the coast.",
+      "description": "Explore the lakeside landscape through permitted trails and local activities.",
+      "access": "Travel from Dumaguete toward the Sibulan uplands.",
+      "tip": "Follow protected-area rules and avoid disturbing lakeside wildlife.",
+      "duration": "1 day",
+      "highlights": [
+        "Upland lakes",
+        "Forest trails"
+      ],
+      "source": "https://www.negor.gov.ph/tourist-destination/",
+      "sourceLabel": "Negros Oriental Provincial Government",
+      "wikiTitle": "Balinsasayao Twin Lakes Natural Park",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/balinsasayao-twin-lakes.jpg",
+      "title": "LakeDanaoNearBais.jpg",
+      "author": "Singapore.Alice",
+      "source": "https://commons.wikimedia.org/wiki/File:LakeDanaoNearBais.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Lake Danao is the second and smaller of the two lakes in the eponymous Twin Lakes National Park near Bais City in the Philippines"
+    }
+  },
+  {
+    "id": "rizal-boulevard-dumaguete",
+    "name": "Rizal Boulevard",
+    "path": "/destinations/rizal-boulevard-dumaguete/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 23,
+    "record": {
+      "id": "rizal-boulevard-dumaguete",
+      "name": "Rizal Boulevard",
+      "province": "Negros Oriental",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Culture & heritage",
+      "summary": "A seafront promenade links Dumaguete’s everyday life and historic streets.",
+      "description": "Take a relaxed waterfront walk and explore the surrounding city.",
+      "access": "Travel to Dumaguete city centre and the waterfront.",
+      "tip": "Keep the promenade clean and respect shared pedestrian space.",
+      "duration": "Half day",
+      "highlights": [
+        "Waterfront walk",
+        "City heritage"
+      ],
+      "source": "https://www.negor.gov.ph/tourist-destination/",
+      "sourceLabel": "Negros Oriental Provincial Government",
+      "wikiTitle": "Rizal Boulevard",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/rizal-boulevard-dumaguete.jpg",
+      "title": "Siliman University Siliman Hall (Rizal Boulevard, Dumaguete, Negros Oriental; 01-19-2023).jpg",
+      "author": "Patrickroque01",
+      "source": "https://commons.wikimedia.org/wiki/File:Siliman_University_Siliman_Hall_(Rizal_Boulevard,_Dumaguete,_Negros_Oriental;_01-19-2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Siliman Univerity Siliman Hall, Rizal Boulevard, Dumaguete City, Negros Oriental"
+    }
+  },
+  {
+    "id": "manjuyod-sandbar",
+    "name": "Manjuyod White Sandbar",
+    "path": "/destinations/manjuyod-sandbar/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "sourced-coordinates-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "unconfirmed",
+    "completionRank": 24,
+    "record": {
+      "id": "manjuyod-sandbar",
+      "name": "Manjuyod White Sandbar",
+      "province": "Negros Oriental",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Beaches & islands",
+      "summary": "Tides transform a pale sandbar off the Negros coast.",
+      "description": "Arrange a local boat excursion to view the sandbar under suitable conditions.",
+      "access": "Coordinate a boat trip from Manjuyod or nearby Bais.",
+      "tip": "Check tides, water-quality advisories, and authorized boat operations.",
+      "duration": "1 day",
+      "highlights": [
+        "Tidal sandbar",
+        "Boat excursion"
+      ],
+      "source": "https://pia.gov.ph/features/dole-grants-p9m-livelihood-aid-to-9-youth-groups-in-negros-oriental/",
+      "sourceLabel": "Philippine Information Agency · local tourism",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/manjuyod-sandbar.jpg",
+      "title": "Manjuyod Sandbar boat (Bais, Negros Oriental; 01-19-2023).jpg",
+      "author": "Patrickroque01",
+      "source": "https://commons.wikimedia.org/wiki/File:Manjuyod_Sandbar_boat_(Bais,_Negros_Oriental;_01-19-2023).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Manjuyod Sandbar, Bais City, Negros Oriental"
+    }
+  },
+  {
+    "id": "cambugahay-falls",
+    "name": "Cambugahay Falls",
+    "path": "/destinations/cambugahay-falls/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 25,
+    "record": {
+      "id": "cambugahay-falls",
+      "name": "Cambugahay Falls",
+      "province": "Siquijor",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Nature",
+      "summary": "Tiered cascades and leafy pools form a familiar Lazi escape.",
+      "description": "Visit the waterfall area and enjoy the surrounding natural setting.",
+      "access": "Travel around Siquijor Island to Lazi.",
+      "tip": "Check water conditions and use designated access paths.",
+      "duration": "Half day",
+      "highlights": [
+        "Tiered waterfall",
+        "Natural pools"
+      ],
+      "source": "https://siquijorprovince.com/siquijor-coastal-tour/",
+      "sourceLabel": "Siquijor Provincial Tourism Office",
+      "wikiTitle": "Cambugahay Falls",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/cambugahay-falls.jpg",
+      "title": "Cambugahay Falls 01.JPG",
+      "author": "Lawrence Ruiz",
+      "source": "https://commons.wikimedia.org/wiki/File:Cambugahay_Falls_01.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Cambugahay Falls in Lazi, Siquijor, one of the town's idyllic tourist attractions."
+    }
+  },
+  {
+    "id": "lazi-church-convent",
+    "name": "Lazi Church and Convent",
+    "path": "/destinations/lazi-church-convent/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 26,
+    "record": {
+      "id": "lazi-church-convent",
+      "name": "Lazi Church and Convent",
+      "province": "Siquijor",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Culture & heritage",
+      "summary": "A church-and-convent complex anchors Lazi’s historic centre.",
+      "description": "Explore the preserved religious complex and its setting in town.",
+      "access": "Travel to central Lazi on Siquijor Island.",
+      "tip": "Dress modestly and observe museum and worship-area restrictions.",
+      "duration": "Half day",
+      "highlights": [
+        "Church complex",
+        "Convent heritage"
+      ],
+      "source": "https://whc.unesco.org/en/tentativelists/3860/",
+      "sourceLabel": "UNESCO · tentative church-complex listing",
+      "wikiTitle": "Lazi Church",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/lazi-church-convent-remaining.jpg",
+      "title": "The Majestic Lazi Church.jpg",
+      "author": "JeanneKikoy",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Majestic_Lazi_Church.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  },
+  {
+    "id": "cantabon-cave",
+    "name": "Cantabon Cave",
+    "path": "/destinations/cantabon-cave/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 27,
+    "record": {
+      "id": "cantabon-cave",
+      "name": "Cantabon Cave",
+      "province": "Siquijor",
+      "region": "Visayas",
+      "adminRegion": "Negros Island Region",
+      "category": "Adventure",
+      "summary": "Underground formations reveal a different landscape beneath Siquijor’s hills.",
+      "description": "Join a guided cave exploration through its limestone passages.",
+      "access": "Travel to Cantabon and coordinate with registered local guides.",
+      "tip": "Wear appropriate gear and avoid touching cave formations.",
+      "duration": "Half day",
+      "highlights": [
+        "Cave exploration",
+        "Limestone formations"
+      ],
+      "source": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "sourceLabel": "Siquijor Provincial Tourism Office",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/cantabon-cave-backup.jpg",
+      "title": "Cantabon Cave",
+      "author": "Siquijor Provincial Tourism Office",
+      "source": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://siquijorprovince.com/wp-content/uploads/2021/03/DSC01137-3-1536x864.jpg"
+    }
+  },
+  {
+    "id": "molo-church",
+    "name": "Molo Church",
+    "path": "/destinations/molo-church/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 28,
+    "record": {
+      "id": "molo-church",
+      "name": "Molo Church",
+      "province": "Iloilo",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Culture & heritage",
+      "summary": "Twin spires and religious art mark a beloved Iloilo landmark.",
+      "description": "Explore the church precinct and its connection with Molo’s heritage district.",
+      "access": "Travel from central Iloilo City to Molo Plaza.",
+      "tip": "Visit quietly and dress appropriately for an active place of worship.",
+      "duration": "Half day",
+      "highlights": [
+        "Church architecture",
+        "Molo heritage"
+      ],
+      "source": "https://iloilocity.gov.ph/discover-iloilo-city/",
+      "sourceLabel": "Iloilo City Government",
+      "wikiTitle": "Molo Church",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/molo-church-remaining.jpg",
+      "title": "Molo Church view (with the Plaza Molo fountain).jpg",
+      "author": "Johngaje92",
+      "source": "https://commons.wikimedia.org/wiki/File:Molo_Church_view_(with_the_Plaza_Molo_fountain).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  },
+  {
+    "id": "alubihod-beach",
+    "name": "Alubihod Beach",
+    "path": "/destinations/alubihod-beach/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 29,
+    "record": {
+      "id": "alubihod-beach",
+      "name": "Alubihod Beach",
+      "province": "Guimaras",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Beaches & islands",
+      "summary": "A Guimaras beach stop pairs coastal scenery with nearby island excursions.",
+      "description": "Spend time on the coast and arrange authorized local activities.",
+      "access": "Reach Guimaras through its passenger ports, then continue to Nueva Valencia.",
+      "tip": "Respect local beach access rules and protect marine life.",
+      "duration": "1 day",
+      "highlights": [
+        "Beach scenery",
+        "Island gateway"
+      ],
+      "source": "https://guimaras.gov.ph/wp-content/uploads/2019/01/2016-Butlak-2nd-Qrarter.pdf",
+      "sourceLabel": "Guimaras Provincial Government · tourism circuits",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/alubihod-beach.jpg",
+      "title": "Alubihod Beach, Guimaras",
+      "author": "PinoyTravelFreak",
+      "source": "https://www.flickr.com/photos/gabzki/7295997350/",
+      "license": "© PinoyTravelFreak · rights retained by photographer",
+      "licenseURL": "https://www.flickr.com/photos/gabzki/7295997350/",
+      "changes": "Source photograph; responsive display cropping."
+    }
+  },
+  {
+    "id": "guisi-lighthouse",
+    "name": "Guisi Lighthouse",
+    "path": "/destinations/guisi-lighthouse/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 30,
+    "record": {
+      "id": "guisi-lighthouse",
+      "name": "Guisi Lighthouse",
+      "province": "Guimaras",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Culture & heritage",
+      "summary": "A coastal lighthouse landmark adds heritage to Guimaras sightseeing.",
+      "description": "Visit the lighthouse area and appreciate its coastal setting.",
+      "access": "Travel through Nueva Valencia toward Guisi.",
+      "tip": "Respect structural barriers and avoid climbing restricted ruins.",
+      "duration": "Half day",
+      "highlights": [
+        "Lighthouse heritage",
+        "Coastal viewpoint"
+      ],
+      "source": "https://guimaras.gov.ph/wp-content/uploads/2019/01/2016-Butlak-2nd-Qrarter.pdf",
+      "sourceLabel": "Guimaras Provincial Government · tourism circuits",
+      "wikiTitle": "Guisi Lighthouse",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/guisi-lighthouse.jpg",
+      "title": "Guisi Lighthouse 2.jpg",
+      "author": "Iloilo Wanderer",
+      "source": "https://commons.wikimedia.org/wiki/File:Guisi_Lighthouse_2.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  },
+  {
+    "id": "taklong-marine-reserve",
+    "name": "Taklong Island National Marine Reserve",
+    "path": "/destinations/taklong-marine-reserve/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 31,
+    "record": {
+      "id": "taklong-marine-reserve",
+      "name": "Taklong Island National Marine Reserve",
+      "province": "Guimaras",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Nature",
+      "summary": "Protected waters frame a community-minded island exploration in Guimaras.",
+      "description": "Arrange a permitted visit to the reserve’s coastal and island landscape.",
+      "access": "Travel to Nueva Valencia and coordinate with local reserve operators.",
+      "tip": "Observe sanctuary boundaries and do not collect shells or coral.",
+      "duration": "1 day",
+      "highlights": [
+        "Marine reserve",
+        "Island scenery"
+      ],
+      "source": "https://guimaras.gov.ph/news-and-updates/dot-6-guimras-lgus-successfully-conclude-advocacy-swim-race/",
+      "sourceLabel": "Guimaras Provincial Government",
+      "wikiTitle": "Taklong Island National Marine Reserve",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/taklong-marine-reserve.jpg",
+      "title": "Beach and islands of Taklong Island Guimaras.jpg",
+      "author": "Iloilo Wanderer",
+      "source": "https://commons.wikimedia.org/wiki/File:Beach_and_islands_of_Taklong_Island_Guimaras.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  },
+  {
+    "id": "seco-island",
+    "name": "Seco Island",
+    "path": "/destinations/seco-island/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Recorded destination source returned HTTP 404/410; replacement needs verification",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 32,
+    "record": {
+      "id": "seco-island",
+      "name": "Seco Island",
+      "province": "Antique",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Beaches & islands",
+      "summary": "A remote island outing reveals another stretch of Antique’s coastline.",
+      "description": "Arrange an authorized boat excursion suited to weather and sea conditions.",
+      "access": "Coordinate island access through Tibiao’s local tourism office.",
+      "tip": "Verify sea conditions and bring back everything you carry.",
+      "duration": "1 day",
+      "highlights": [
+        "Island excursion",
+        "Coastal scenery"
+      ],
+      "source": "https://www.pna.gov.ph/articles/1176554",
+      "sourceLabel": "Philippine News Agency · Antique tourism",
+      "wikiTitle": "Seco Island",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/seco-island-final.jpg",
+      "title": "Seco Island, Antique.jpg",
+      "author": "Aleah Phils",
+      "source": "https://commons.wikimedia.org/wiki/File:Seco_Island%2C_Antique.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/12/Seco_Island%2C_Antique.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail_unscaled"
+    }
+  },
+  {
+    "id": "bugang-river",
+    "name": "Bugang River",
+    "path": "/destinations/bugang-river/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 33,
+    "record": {
+      "id": "bugang-river",
+      "name": "Bugang River",
+      "province": "Antique",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Nature",
+      "summary": "Community conservation protects a river flowing through Pandan.",
+      "description": "Enjoy authorized river activities and learn about local environmental efforts.",
+      "access": "Travel to Pandan and coordinate visits through local tourism groups.",
+      "tip": "Respect protected spring areas and keep all waste out of the river.",
+      "duration": "1 day",
+      "highlights": [
+        "River scenery",
+        "Community conservation"
+      ],
+      "source": "https://pandan-antique.gov.ph/bugang-river/",
+      "sourceLabel": "Municipality of Pandan",
+      "wikiTitle": "Bugang River",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/bugang-river-final.jpg",
+      "title": "Bugang River, Pandan, Antique",
+      "author": "Sofie Hofmann",
+      "source": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.pandan.ph/home/wp-content/files/photos/2009-11-24-pandan-bugang-river-01.jpg"
+    }
+  },
+  {
+    "id": "panay-church",
+    "name": "Santa Monica Church, Panay",
+    "path": "/destinations/panay-church/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 34,
+    "record": {
+      "id": "panay-church",
+      "name": "Santa Monica Church, Panay",
+      "province": "Capiz",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Culture & heritage",
+      "summary": "A historic church and imposing bell anchor the town of Panay.",
+      "description": "Visit the church precinct and learn about the community’s religious heritage.",
+      "access": "Travel from Roxas City to Panay town.",
+      "tip": "Observe worship schedules and follow belfry access rules.",
+      "duration": "Half day",
+      "highlights": [
+        "Historic church",
+        "Panay bell"
+      ],
+      "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/church-of-pan-ay/",
+      "sourceLabel": "National Historical Commission of the Philippines",
+      "wikiTitle": "Panay Church",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/panay-church.jpg",
+      "title": "Pan-ay Church Roxas 3.jpg",
+      "author": "Philip Nalangan",
+      "source": "https://commons.wikimedia.org/wiki/File:Pan-ay_Church_Roxas_3.jpg",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "The Pan-ay Church in Roxas, Philippines, was built in 1774. It houses the biggest and most likely the heaviest Christian bell in Asia, which was cast in 1878 using 70 sacks of coins."
+    }
+  }
+]

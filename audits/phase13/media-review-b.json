@@ -1,0 +1,1268 @@
+[
+  {
+    "id": "calinawan-cave",
+    "name": "Calinawan Cave",
+    "slug": "calinawan-cave",
+    "province": "Rizal",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Calinawan+Cave&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Calinawan",
+        "url": "https://api.openverse.org/v1/images/?q=Calinawan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-b.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "checks": [
+        {
+          "url": "https://rizalprovince.ph/pages/tourism.html",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Calinawan Cave\" \"Some rights reserved\"",
+          "method": "Bounded exact-place image-rights search",
+          "result": "No admissible correct-destination photo license established."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "catandayagan-falls",
+    "name": "Catandayagan Falls",
+    "slug": "catandayagan-falls",
+    "province": "Masbate",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Catandayagan+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Catandayagan",
+        "url": "https://api.openverse.org/v1/images/?q=Catandayagan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-b.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "checks": [
+        {
+          "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Catandayagan\" \"Creative Commons\"",
+          "method": "Bounded exact-place license search",
+          "result": "Video music licensing and an academic CC BY-NC article do not establish an admissible destination photograph license. Neither adopted."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "halea-nature-park",
+    "name": "Halea Nature Park",
+    "slug": "halea-nature-park",
+    "province": "Masbate",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Halea+Nature+Park&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Halea",
+        "url": "https://api.openverse.org/v1/images/?q=Halea&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 2,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "Both alias hits depict unrelated subjects: a Hawaii observatory landscape and a Serbian sculpture. Neither depicts Halea Nature Park."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-b.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "checks": [
+        {
+          "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Halea\" \"Creative Commons\"",
+          "method": "Bounded exact-place license search",
+          "result": "Returned unrelated author-name results, not destination photographs; rejected."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "borobangcaso",
+    "name": "Borobangkaso Rock Formation",
+    "slug": "borobangcaso",
+    "province": "Masbate",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Borobangkaso&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Borobangcaso",
+        "url": "https://api.openverse.org/v1/images/?q=Borobangcaso&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-b.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "checks": [
+        {
+          "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+        },
+        {
+          "query": "\"Borobangkaso\" \"Flickr\"",
+          "method": "Bounded exact-place photo search",
+          "result": "No admissible correct-destination photo license established."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "tukuran-falls",
+    "name": "Tukuran Falls",
+    "slug": "tukuran-falls",
+    "province": "Oriental Mindoro",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Resolved: authentic replacement with current original-source CC BY 2.0 grant",
+    "approvedResolution": true,
+    "remainingBlockers": [],
+    "evidenceRequired": null,
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Tukuran+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      }
+    ],
+    "photoCandidate": {
+      "title": "DSC_8256",
+      "source": "https://www.flickr.com/photos/112270466@N07/12692292824",
+      "imageURL": "https://live.staticflickr.com/2806/12692292824_d892a54f22_b.jpg",
+      "creator": "alex gallo",
+      "author": "alex gallo",
+      "creatorURL": "https://www.flickr.com/photos/112270466@N07",
+      "license": "CC BY 2.0",
+      "licenseVersion": "2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "attribution": "“DSC_8256” by alex gallo, CC BY 2.0, via Flickr. Resized and may be cropped to fit.",
+      "alt": "Rocky cascade at Tukuran Falls in Puerto Galera, Oriental Mindoro",
+      "caption": "“DSC_8256” by alex gallo shows a rocky cascade at Tukuran Falls. This photograph does not establish current water-entry permission.",
+      "checkedDate": "2026-11-06",
+      "retrievalDate": "2026-11-07",
+      "localPreview": "audits/phase13/media-b-evidence/tukuran-original.jpg",
+      "width": 680,
+      "height": 1024,
+      "depictionEvidence": "Original photo-specific description: Tukuran Falls in Puerto Galera, Mindoro, Philippines. Downloaded image visually shows forest, rocky cascade and pool consistent with that exact caption.",
+      "licenseEvidence": [
+        "Current original Flickr ImageObject declares https://creativecommons.org/licenses/by/2.0/ and creator alex gallo.",
+        "Current photo-specific visible license anchor has rel=license, title=CC BY 2.0, and Some rights reserved.",
+        "Photo model for this exact image declares license 4."
+      ],
+      "proofFiles": [
+        "audits/phase13/media-b-evidence/tukuran-flickr.html",
+        "audits/phase13/media-b-evidence/tukuran-flickr-jsonld.json"
+      ],
+      "visualStatus": "Downloaded and visually inspected; usable destination photograph",
+      "obligations": [
+        "Credit title and creator; link original photo and CC BY 2.0 license.",
+        "Indicate resizing/cropping when applied; do not imply photographer endorsement."
+      ],
+      "provenanceNote": "Openverse indexed creator koy_gallo; current original photo identifies creator as alex gallo, used for credit."
+    },
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-b.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "checks": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+        },
+        {
+          "query": "site:commons.wikimedia.org \"Tukuran\"",
+          "method": "Bounded Commons-focused search and result identity review",
+          "result": "Results concern Tukuran municipality in Zamboanga del Sur, not Tukuran Falls in Oriental Mindoro; rejected."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "resolved",
+    "automaticallyResolvable": true,
+    "noProductChanges": true
+  },
+  {
+    "id": "aslom-island",
+    "name": "Aslom Island",
+    "slug": "aslom-island",
+    "province": "Oriental Mindoro",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Aslom+Island&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Aslom",
+        "url": "https://api.openverse.org/v1/images/?q=Aslom&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-b.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "checks": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/aslom-island",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+        },
+        {
+          "query": "\"Aslom Island\" \"Creative Commons\"",
+          "method": "Bounded image-rights search and returned place/scope review",
+          "result": "An Aslom village/Biliran photograph and a habitat map are not an authentic Bulalacao island landscape replacement."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "suguicay-island",
+    "name": "Suguicay Island",
+    "slug": "suguicay-island",
+    "province": "Oriental Mindoro",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Suguicay+Island&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Suguicay",
+        "url": "https://api.openverse.org/v1/images/?q=Suguicay&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-b.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "checks": [
+        {
+          "url": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+          "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+          "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+        },
+        {
+          "query": "\"Suguicay\" \"Some rights reserved\"",
+          "method": "Bounded exact-place photo-rights search",
+          "result": "No admissible correct-destination photograph license established."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "hurom-hurom-spring",
+    "name": "Hurom-Hurom Cold Spring",
+    "slug": "hurom-hurom-spring",
+    "province": "Aklan",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Hurom-Hurom+Cold+Spring&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Hurom",
+        "url": "https://api.openverse.org/v1/images/?q=Hurom&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 14,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "The complete 13-result alias search concerns juicers, juice and food, not Hurom-Hurom Spring."
+      },
+      {
+        "method": "Completed anonymous API pagination at 20 results per page; rejected earlier page_size 50/100 attempts are not counted as zero results",
+        "pages": [
+          {
+            "url": "https://api.openverse.org/v1/images/?q=Hurom&page_size=20&page=1&license=by%2Cby-sa%2Ccc0%2Cpdm",
+            "status": 200,
+            "resultCount": 13
+          }
+        ],
+        "candidateCount": 13,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-expanded.json",
+        "result": "The complete 13-result alias search concerns juicers, juice and food, not Hurom-Hurom Spring."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://warangngabinukot.wordpress.com/2016/03/22/taking-a-dip-at-the-hurom-hurom-cold-spring/",
+          "method": "Read actual travelogue body and image links",
+          "result": "Tetay Palma’s dated 2016 spring account identifies the correct place, but no explicit open license or reuse permission was found. Historic prices and bathing descriptions are not new current guidance."
+        },
+        {
+          "url": "https://warangngabinukot.wordpress.com/about/",
+          "method": "Public HTTP200 body read",
+          "result": "No explicit photo-reuse grant established. Bounded Flickr/Commons search returned juicer and neighborhood false positives, which were rejected."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "suhot-cave-spring",
+    "name": "Suhot Cave and Spring",
+    "slug": "suhot-cave-spring",
+    "province": "Capiz",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Suhot+cave&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Suhot",
+        "url": "https://api.openverse.org/v1/images/?q=Suhot&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "The only alias result is Kota Tua Padang in Indonesia, not Suhot Cave and Spring."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://thecapiztimes.com/articles/the-famous-suhot-cave-and-spring/",
+          "method": "Read actual article and rights footer",
+          "result": "The historical Suhot photo accompanies Ramon Atinon’s 2021 article; footer states All Rights Reserved. No independent reusable exact-location photo was established."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "cabagnow-cave-pool",
+    "name": "Cabagnow Cave Pool",
+    "slug": "cabagnow-cave-pool",
+    "province": "Bohol",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Cabagnow+Cave+Pool&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Cabagnow",
+        "url": "https://api.openverse.org/v1/images/?q=Cabagnow&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/travelingmorion/40286528182",
+          "method": "Read actual photographer page",
+          "result": "Jeffrey Rilles identifies Cabagnow Cave Pool, Anda, Bohol; page states All rights reserved. Correct identity does not clear reuse."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "ulan-ulan-falls",
+    "name": "Ulan-Ulan Falls",
+    "slug": "ulan-ulan-falls",
+    "province": "Biliran",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "A reusable waterfall candidate exists but no exact Ulan-Ulan identity is established."
+    ],
+    "evidenceRequired": "Original photographer identification tying an exact image to Ulan-Ulan Falls, plus preserved current reusable license; alternatively another authentic photo with valid grant.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Ulan-Ulan+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 31,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Ulanulan",
+        "url": "https://api.openverse.org/v1/images/?q=Ulanulan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 12,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "Complete primary search returned 29 candidates; unrelated paintings, Russia/Mongolia landscapes and non-Philippine subjects rejected. All 12 Biliran jopetsy originals were retrieved: titles now Biliran Island, Biliran; descriptions are generic copyright/purchasing text; same tags name Ulan-Ulan, Tinago and Bagongbong together. Visually inspected three images: two are coastal sunsets, one is a waterfall without exact site identification. Current CC BY 2.0 license is present on those originals, but exact Ulan-Ulan depiction cannot be established. A photographer-confirmed caption identifying the specific waterfall is needed; do not use broad Biliran tags as proof."
+      },
+      {
+        "method": "Completed anonymous API pagination at 20 results per page; rejected earlier page_size 50/100 attempts are not counted as zero results",
+        "pages": [
+          {
+            "url": "https://api.openverse.org/v1/images/?q=Ulan-Ulan+Falls&page_size=20&page=1&license=by%2Cby-sa%2Ccc0%2Cpdm",
+            "status": 200,
+            "resultCount": 31
+          },
+          {
+            "url": "https://api.openverse.org/v1/images/?q=Ulan-Ulan+Falls&page_size=20&page=2&license=by%2Cby-sa%2Ccc0%2Cpdm",
+            "status": 200,
+            "resultCount": 31
+          }
+        ],
+        "candidateCount": 29,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-expanded.json",
+        "result": "Complete primary search returned 29 candidates; unrelated paintings, Russia/Mongolia landscapes and non-Philippine subjects rejected. All 12 Biliran jopetsy originals were retrieved: titles now Biliran Island, Biliran; descriptions are generic copyright/purchasing text; same tags name Ulan-Ulan, Tinago and Bagongbong together. Visually inspected three images: two are coastal sunsets, one is a waterfall without exact site identification. Current CC BY 2.0 license is present on those originals, but exact Ulan-Ulan depiction cannot be established. A photographer-confirmed caption identifying the specific waterfall is needed; do not use broad Biliran tags as proof."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://biliran.gov.ph/2024/11/05/ulan-ulan-falls/",
+          "method": "Reconciled existing verified notes with a fresh bounded photo search",
+          "result": "Existing province-backed location and overview remain valid. No exact open-licensed photo was verified; Commons false positives concern fish called ulan-ulan and unrelated overseas waterfalls. No replacement adopted."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "bega-falls",
+    "name": "Bega Falls",
+    "slug": "bega-falls",
+    "province": "Agusan del Sur",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Bega+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Bega Agusan",
+        "url": "https://api.openverse.org/v1/images/?q=Bega+Agusan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "Primary search returned only a Themeda triandra plant photograph; alternative Bega Agusan returned zero. The plant cannot illustrate Bega Falls."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+          "method": "Actual public HTTP200 body and footer read; evidence saved c/bega-source.html",
+          "result": "Correct official destination gallery is accessible, but footer states Copyright 2026 Provincial Tourism Office of Agusan del Sur, All rights reserved. Government hosting alone is not a reuse license."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "tugonan-falls",
+    "name": "Tugonan Falls",
+    "slug": "tugonan-falls",
+    "province": "Agusan del Sur",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Tugonan+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Tugonan",
+        "url": "https://api.openverse.org/v1/images/?q=Tugonan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 16,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "All 16 complete alias results concern fashion models, Chromat runway photographs and the name Tugonon. No Tugonan Falls photograph."
+      },
+      {
+        "method": "Completed anonymous API pagination at 20 results per page; rejected earlier page_size 50/100 attempts are not counted as zero results",
+        "pages": [
+          {
+            "url": "https://api.openverse.org/v1/images/?q=Tugonan&page_size=20&page=1&license=by%2Cby-sa%2Ccc0%2Cpdm",
+            "status": 200,
+            "resultCount": 16
+          }
+        ],
+        "candidateCount": 16,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-expanded.json",
+        "result": "All 16 complete alias results concern fashion models, Chromat runway photographs and the name Tugonon. No Tugonan Falls photograph."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+          "method": "Read actual official visitor page and rights footer",
+          "result": "Substantive source-backed guidance already exists. Footer states All rights reserved; no image-specific license or staff-ownership clearance was established."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "kopiat-island",
+    "name": "Kopiat Island",
+    "slug": "kopiat-island",
+    "province": "Davao de Oro",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Kopiat+Island&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Kopiat",
+        "url": "https://api.openverse.org/v1/images/?q=Kopiat&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 18,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "All 16 complete alias results concern photocopiers/printers (kopiator) or unrelated Swedish interiors. No Kopiat Island photograph."
+      },
+      {
+        "method": "Completed anonymous API pagination at 20 results per page; rejected earlier page_size 50/100 attempts are not counted as zero results",
+        "pages": [
+          {
+            "url": "https://api.openverse.org/v1/images/?q=Kopiat&page_size=20&page=1&license=by%2Cby-sa%2Ccc0%2Cpdm",
+            "status": 200,
+            "resultCount": 16
+          }
+        ],
+        "candidateCount": 16,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-expanded.json",
+        "result": "All 16 complete alias results concern photocopiers/printers (kopiator) or unrelated Swedish interiors. No Kopiat Island photograph."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/louielapat/8874287731",
+          "method": "Read actual photographer page",
+          "result": "Louie Bryan Lapat identifies Kopiat Island, Mabini; page states All rights reserved."
+        },
+        {
+          "url": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+          "method": "Read actual operator page",
+          "result": "Operator materials support the island resort context but do not give this application an explicit reuse grant for its marketing photographs. No permission was inferred from booking availability."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "balut-island",
+    "name": "Balut Island",
+    "slug": "balut-island",
+    "province": "Davao Occidental",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Resolved: authentic replacement with current Commons own-work CC BY-SA 4.0 grant",
+    "approvedResolution": true,
+    "remainingBlockers": [],
+    "evidenceRequired": null,
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Balut+Island&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 34,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Balut Sarangani",
+        "url": "https://api.openverse.org/v1/images/?q=Balut+Sarangani&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 1,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "Search reviewed; no admissible exact-destination photo established."
+      },
+      {
+        "method": "Completed anonymous API pagination at 20 results per page; rejected earlier page_size 50/100 attempts are not counted as zero results",
+        "pages": [
+          {
+            "url": "https://api.openverse.org/v1/images/?q=Balut+Island&page_size=20&page=1&license=by%2Cby-sa%2Ccc0%2Cpdm",
+            "status": 200,
+            "resultCount": 34
+          },
+          {
+            "url": "https://api.openverse.org/v1/images/?q=Balut+Island&page_size=20&page=2&license=by%2Cby-sa%2Ccc0%2Cpdm",
+            "status": 200,
+            "resultCount": 34
+          }
+        ],
+        "candidateCount": 34,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-expanded.json",
+        "result": "Additional results reviewed; final decision recorded separately."
+      }
+    ],
+    "photoCandidate": {
+      "title": "The Blue Sea",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Blue_Sea.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Blue_Sea.jpg",
+      "author": "Bongtok",
+      "creator": "Bongtok",
+      "creatorURL": "https://commons.wikimedia.org/wiki/User:Bongtok",
+      "license": "CC BY-SA 4.0",
+      "licenseVersion": "4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "attribution": "“The Blue Sea” by Bongtok, CC BY-SA 4.0, via Wikimedia Commons. Resized and may be cropped to fit.",
+      "alt": "Turquoise sea and a forested coastline at Balut Island, Sarangani, Davao Occidental",
+      "caption": "“The Blue Sea” by Bongtok depicts the coast at Balut Island. Current visitor access must be confirmed separately.",
+      "checkedDate": "2026-11-06",
+      "retrievalDate": "2026-11-07",
+      "localPreview": "audits/phase13/media-b-evidence/commons-135582456.jpg",
+      "width": 1280,
+      "height": 720,
+      "depictionEvidence": "Photo-specific Commons description explicitly identifies Municipality of Sarangani, Province of Davao Occidental, particularly Balut Island. Downloaded photograph visually shows forested coastal slope, shore and sea consistent with this description.",
+      "licenseEvidence": [
+        "Current file description identifies Own work and author Bongtok.",
+        "Photo-specific Licensing section states: I, the copyright holder of this work, hereby publish it under Creative Commons Attribution-Share Alike 4.0 International.",
+        "Current structured data independently records author Bongtok and CC BY-SA 4.0."
+      ],
+      "proofFiles": [
+        "audits/phase13/media-b-evidence/commons-135582456.html"
+      ],
+      "visualStatus": "Downloaded and visually inspected; usable authentic destination coast photograph",
+      "obligations": [
+        "Credit title and creator; link original file and CC BY-SA 4.0 license.",
+        "Indicate resizing/cropping; distribute any adaptation under CC BY-SA 4.0.",
+        "Do not imply photographer endorsement."
+      ]
+    },
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://gensantos.com/my-journey-to-balut-island-the-series-on-board-mv-song-of-dolly/",
+          "method": "Actual public HTTP200 body and footer read; evidence c/balut-source.html",
+          "result": "Footer states All Rights Reserved. The old story’s historical province/municipality labels and shipping details are not used to replace the newer verified records."
+        },
+        {
+          "url": "https://www.flickr.com/photos/eazy360/14853148788",
+          "method": "Read actual photographer page",
+          "result": "Exact Balut Island, Sarangani, Davao Occidental caption; All rights reserved. A separate Balut Island in Kalamansig was rejected."
+        },
+        {
+          "url": "https://www.flickr.com/photos/29421855@N07/4787976952",
+          "method": "Read actual photographer page",
+          "result": "Correct Sarangani island-group setting but All rights reserved. No reuse permission established."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "resolved",
+    "automaticallyResolvable": true,
+    "noProductChanges": true
+  },
+  {
+    "id": "bitaog-beach",
+    "name": "Bitaog Beach",
+    "slug": "bitaog-beach",
+    "province": "Dinagat Islands",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Bitaog+Beach&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Bitaog Dinagat",
+        "url": "https://api.openverse.org/v1/images/?q=Bitaog+Dinagat&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/dotcaraga/3309816301/",
+          "method": "Read actual author account photo page",
+          "result": "DOT Caraga uploader and Bitaog Beach, Dinagat Islands title establish identity, but the specific photo page explicitly says All rights reserved. Government account status is not used to override that statement."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "pangabangan-tidal-pool",
+    "name": "Pangabangan Tidal Pool",
+    "slug": "pangabangan-tidal-pool",
+    "province": "Dinagat Islands",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "Reusable Pangabangan island photographs exist but none establishes the specific tidal pool."
+    ],
+    "evidenceRequired": "A correctly captioned authentic photograph of the specific Pangabangan tidal pool, with source, photographer and reusable license or written grant.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Pangabangan+Tidal+Pool&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Pangabangan",
+        "url": "https://api.openverse.org/v1/images/?q=Pangabangan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 5,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "Five current Commons file pages retrieved; all have valid photo-specific CC BY 3.0 declarations, author Mestiso, and Panoramio license review from 1 August 2016. Captions identify Pangabangan generally, not the specific tidal pool. Three images downloaded and visually inspected show island coast, rock islets, beach and open water; none establishes the enclosed tidal pool. Two remaining originals returned HTTP 429 during download. Retain exact pool-depiction blocker rather than substituting an island photograph."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://www.flickr.com/photos/31891584@N02/52463255342/",
+          "method": "Public HTTP200 full body read; evidence c/pangabangan.html",
+          "result": "J. P. Leo Castillo’s Pangabangan Island landscape page explicitly displays All rights reserved. Generic license options embedded in Flickr’s application bundle are not the photo’s license. Its broad karst-island caption also does not identify the tidal pool itself."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "sapang-dalaga-falls",
+    "name": "Sapang Dalaga Falls",
+    "slug": "sapang-dalaga-falls",
+    "province": "Misamis Occidental",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Sapang+Dalaga+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Sapang Dalaga",
+        "url": "https://api.openverse.org/v1/images/?q=Sapang+Dalaga&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 2,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "Two alias hits are a municipality locator map and a Dinalupihan Bataan image. Neither depicts Sapang Dalaga Falls."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://misamissociety.wordpress.com/msf-gallery/sapang-dalaga-falls-of-sapang-dalaga/",
+          "method": "Actual public HTTP200 body and image metadata read; evidence c/sapang-source.html",
+          "result": "The source identifies the falls and a 513×590 image, but no explicit photo-reuse permission was established. A Flickr album search alone does not verify exact photo rights."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "mount-minandar",
+    "name": "Mount Minandar",
+    "slug": "mount-minandar",
+    "province": "Maguindanao del Norte",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Mount+Minandar&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Minandar",
+        "url": "https://api.openverse.org/v1/images/?q=Minandar&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://travel.betterbarmm.com/places/mount-minandar",
+          "method": "Read third-party attribution and followed its source link",
+          "result": "The independent guide labels the municipality photo a government work, but links only to the LGU homepage. Its own public-domain footer cannot establish another photographer’s rights."
+        },
+        {
+          "url": "https://datuodinsinsuat.gov.ph/",
+          "method": "Read actual LGU homepage",
+          "result": "Correct MINANDAR image labels exist; no explicit creator ownership or image-specific reuse grant was established in the retrieved body. Keep the rights blocker rather than inheriting a third-party assertion."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "mauboh-beach",
+    "name": "Mauboh Beach",
+    "slug": "mauboh-beach",
+    "province": "Sulu",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Mauboh+Beach&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Mauboh",
+        "url": "https://api.openverse.org/v1/images/?q=Mauboh&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "A correctly identified destination photograph with documented commercial website reuse permission is still required."
+      ],
+      "checks": [
+        {
+          "url": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+          "method": "Actual public HTTP200 source read; inspected image/caption markup; evidence c/mauboh-source.html",
+          "result": "The government article has an explicit public-domain footer and mentions Mauboh/Umangay Beach. Its accessible images concern infrastructure and lack a caption identifying a specific Mauboh beach view. Rights on a page do not resolve photographic identity; no image was relabelled as this beach."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  },
+  {
+    "id": "bugtong-bato-falls",
+    "name": "Bugtong Bato Falls",
+    "slug": "bugtong-bato-falls",
+    "province": "Antique",
+    "checkedDate": "2026-11-06",
+    "resolutionStatus": "Reviewed; blocked by authentic-photo publication evidence",
+    "approvedResolution": false,
+    "remainingBlockers": [
+      "No usable photograph of this exact destination with verified publication permission was established."
+    ],
+    "evidenceRequired": "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient.",
+    "checks": [
+      {
+        "method": "Openverse indexed discovery; not itself proof of publication permission",
+        "url": "https://api.openverse.org/v1/images/?q=Bugtong+Bato+Falls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/openverse-candidates.json"
+      },
+      {
+        "method": "Distinctive-name Openverse alias query; candidate subjects examined, not an authorization grant",
+        "query": "Bugtong Bato",
+        "url": "https://api.openverse.org/v1/images/?q=Bugtong+Bato&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+        "resultCount": 0,
+        "evidenceFile": "audits/phase13/media-b-evidence/openverse-aliases.json",
+        "result": "No results returned for this distinctive-name alias."
+      }
+    ],
+    "currentPhoto": "nature",
+    "currentPhotoDetails": null,
+    "reviewCompleted": true,
+    "priorEvidence": {
+      "file": "audits/phase11/research-c.json",
+      "decision": "unresolved",
+      "remainingBlockers": [
+        "Correct destination photograph with documented reuse permission remains missing."
+      ],
+      "checks": [
+        {
+          "url": "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times",
+          "method": "Read actual dated field report, author/date, route description and footer",
+          "result": "Alex C. Delos Santos’s 29 December 2020 reporting supplies substantive Tuno approach and organized-guiding evidence. This resolves the previous lack of a meaningful destination description, not current access permission. The article’s photos remain All Rights Reserved."
+        },
+        {
+          "url": "https://experiencewesternvisayas.com/antique/",
+          "method": "Read actual page",
+          "result": "Page still says website is being tested; ownership was not established, so it is not treated as definitive DOT evidence. The 109MB Southwest operator PDF could not be fully retrieved by the web tool and is not counted as a read source."
+        }
+      ],
+      "note": "Inherited prior-round owner/permission checks; not represented as fresh source retrieval."
+    },
+    "decision": "unresolved",
+    "automaticallyResolvable": false,
+    "humanAction": "Obtain the stated photo identity/rights evidence; keep this page outside the sitemap until existing quality gates pass.",
+    "noProductChanges": true
+  }
+]

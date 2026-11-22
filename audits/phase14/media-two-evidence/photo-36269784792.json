@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/157470866@N05/36269784792/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:49.859Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/4333/36269784792_ec56be1857_b.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/157470866@N05/36269784792",
+    "author": {
+      "@type": "Person",
+      "name": "matthew cyprian estolano",
+      "url": "https://www.flickr.com/photos/157470866@N05",
+      "image": "https://live.staticflickr.com/4380/buddyicons/157470866@N05.jpg?1502169548#157470866@N05"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "matthew cyprian estolano",
+      "url": "https://www.flickr.com/photos/157470866@N05",
+      "image": "https://live.staticflickr.com/4380/buddyicons/157470866@N05.jpg?1502169548#157470866@N05"
+    }
+  },
+  "title": "Tarangban Falls",
+  "description": "",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

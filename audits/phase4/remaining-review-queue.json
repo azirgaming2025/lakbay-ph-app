@@ -1,0 +1,1985 @@
+{
+  "count": 102,
+  "searchConsoleMetrics": "Unknown",
+  "rows": [
+    {
+      "id": "national-museum-fine-arts",
+      "name": "National Museum of Fine Arts",
+      "path": "/destinations/national-museum-fine-arts/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "paoay-church",
+      "name": "Paoay Church",
+      "path": "/destinations/paoay-church/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "saud-beach",
+      "name": "Saud Beach",
+      "path": "/destinations/saud-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "governors-rapids",
+      "name": "Governor’s Rapids",
+      "path": "/destinations/governors-rapids/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "museo-de-baler",
+      "name": "Museo de Baler",
+      "path": "/destinations/museo-de-baler/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "rizal-shrine-calamba",
+      "name": "Rizal Shrine, Calamba",
+      "path": "/destinations/rizal-shrine-calamba/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "sampaloc-lake",
+      "name": "Sampaloc Lake",
+      "path": "/destinations/sampaloc-lake/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "tabon-caves",
+      "name": "Tabon Cave Complex",
+      "path": "/destinations/tabon-caves/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "bonbon-beach",
+      "name": "Bonbon Beach",
+      "path": "/destinations/bonbon-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "cresta-de-gallo",
+      "name": "Cresta de Gallo",
+      "path": "/destinations/cresta-de-gallo/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "maniwaya-island",
+      "name": "Maniwaya Island",
+      "path": "/destinations/maniwaya-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "osmena-peak",
+      "name": "Osmeña Peak",
+      "path": "/destinations/osmena-peak/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "baclayon-church",
+      "name": "Baclayon Church and Museum",
+      "path": "/destinations/baclayon-church/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "loboc-river",
+      "name": "Loboc River",
+      "path": "/destinations/loboc-river/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "hinagdanan-cave",
+      "name": "Hinagdanan Cave",
+      "path": "/destinations/hinagdanan-cave/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "alicia-panoramic-park",
+      "name": "Alicia Panoramic Park",
+      "path": "/destinations/alicia-panoramic-park/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "lamanok-point",
+      "name": "Lamanok Point",
+      "path": "/destinations/lamanok-point/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "the-ruins-talisay",
+      "name": "The Ruins",
+      "path": "/destinations/the-ruins-talisay/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "mambukal-resort-sanctuary",
+      "name": "Mambukal Resort and Wildlife Sanctuary",
+      "path": "/destinations/mambukal-resort-sanctuary/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "danjugan-island",
+      "name": "Danjugan Island",
+      "path": "/destinations/danjugan-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "balay-negrense",
+      "name": "Balay Negrense",
+      "path": "/destinations/balay-negrense/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "balinsasayao-twin-lakes",
+      "name": "Balinsasayao Twin Lakes Natural Park",
+      "path": "/destinations/balinsasayao-twin-lakes/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "rizal-boulevard-dumaguete",
+      "name": "Rizal Boulevard",
+      "path": "/destinations/rizal-boulevard-dumaguete/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "manjuyod-sandbar",
+      "name": "Manjuyod White Sandbar",
+      "path": "/destinations/manjuyod-sandbar/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "cambugahay-falls",
+      "name": "Cambugahay Falls",
+      "path": "/destinations/cambugahay-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "lazi-church-convent",
+      "name": "Lazi Church and Convent",
+      "path": "/destinations/lazi-church-convent/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "cantabon-cave",
+      "name": "Cantabon Cave",
+      "path": "/destinations/cantabon-cave/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "molo-church",
+      "name": "Molo Church",
+      "path": "/destinations/molo-church/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "alubihod-beach",
+      "name": "Alubihod Beach",
+      "path": "/destinations/alubihod-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "guisi-lighthouse",
+      "name": "Guisi Lighthouse",
+      "path": "/destinations/guisi-lighthouse/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "taklong-marine-reserve",
+      "name": "Taklong Island National Marine Reserve",
+      "path": "/destinations/taklong-marine-reserve/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "seco-island",
+      "name": "Seco Island",
+      "path": "/destinations/seco-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "bugang-river",
+      "name": "Bugang River",
+      "path": "/destinations/bugang-river/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "panay-church",
+      "name": "Santa Monica Church, Panay",
+      "path": "/destinations/panay-church/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "baybay-beach-roxas",
+      "name": "Baybay Beach",
+      "path": "/destinations/baybay-beach-roxas/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "panublion-museum",
+      "name": "Ang Panublion Museum",
+      "path": "/destinations/panublion-museum/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "napantao-dive-site",
+      "name": "Napantao Marine Sanctuary",
+      "path": "/destinations/napantao-dive-site/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "agas-agas-bridge",
+      "name": "Agas-Agas Bridge",
+      "path": "/destinations/agas-agas-bridge/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "sambawan-island",
+      "name": "Sambawan Island",
+      "path": "/destinations/sambawan-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "tinago-falls-biliran",
+      "name": "Tinago Falls Eco-Tourism Park",
+      "path": "/destinations/tinago-falls-biliran/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "higatangan-island",
+      "name": "Higatangan Island",
+      "path": "/destinations/higatangan-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "sohoton-caves-basey",
+      "name": "Sohoton Caves and Natural Bridge",
+      "path": "/destinations/sohoton-caves-basey/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "lulugayan-falls",
+      "name": "Lulugayan Falls",
+      "path": "/destinations/lulugayan-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "tarangban-falls",
+      "name": "Tarangban Falls",
+      "path": "/destinations/tarangban-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "No usable destination photograph",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "image-unusable",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "calicoan-island",
+      "name": "Calicoan Island",
+      "path": "/destinations/calicoan-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "divinubo-island",
+      "name": "Divinubo Island",
+      "path": "/destinations/divinubo-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "guiuan-church",
+      "name": "Immaculate Conception Church, Guiuan",
+      "path": "/destinations/guiuan-church/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "biri-rock-formations",
+      "name": "Biri Rock Formations",
+      "path": "/destinations/biri-rock-formations/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "name": "Pinipisakan Falls, Las Navas",
+      "path": "/destinations/pinipisakan-falls-las-navas/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "rizal-shrine-dapitan",
+      "name": "Rizal Shrine, Dapitan",
+      "path": "/destinations/rizal-shrine-dapitan/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "maria-cristina-falls",
+      "name": "Maria Cristina Falls",
+      "path": "/destinations/maria-cristina-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "tinago-falls",
+      "name": "Tinago Falls",
+      "path": "/destinations/tinago-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "mimbalot-falls",
+      "name": "Mimbalot Falls",
+      "path": "/destinations/mimbalot-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "timoga-cold-springs",
+      "name": "Timoga Cold Springs",
+      "path": "/destinations/timoga-cold-springs/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "white-island-camiguin",
+      "name": "White Island",
+      "path": "/destinations/white-island-camiguin/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "dahilayan-adventure-park",
+      "name": "Dahilayan Adventure Park",
+      "path": "/destinations/dahilayan-adventure-park/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "No usable destination photograph",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "image-unusable",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "malagos-chocolate-museum",
+      "name": "Malagos Chocolate Museum",
+      "path": "/destinations/malagos-chocolate-museum/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "national-museum-davao",
+      "name": "National Museum of the Philippines – Davao",
+      "path": "/destinations/national-museum-davao/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "monfort-bat-sanctuary",
+      "name": "Monfort Bat Sanctuary",
+      "path": "/destinations/monfort-bat-sanctuary/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "lake-holon",
+      "name": "Lake Holon",
+      "path": "/destinations/lake-holon/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "seven-falls-lake-sebu",
+      "name": "Seven Falls, Lake Sebu",
+      "path": "/destinations/seven-falls-lake-sebu/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "gumasa-beach",
+      "name": "Gumasa Beach",
+      "path": "/destinations/gumasa-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "baras-bird-sanctuary",
+      "name": "Baras Bird Sanctuary",
+      "path": "/destinations/baras-bird-sanctuary/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "lang-dulay-weaving-center",
+      "name": "Lang Dulay Weaving Center",
+      "path": "/destinations/lang-dulay-weaving-center/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "tinuy-an-falls",
+      "name": "Tinuy-an Falls",
+      "path": "/destinations/tinuy-an-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "britania-islands",
+      "name": "Britania Islands",
+      "path": "/destinations/britania-islands/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "cagwait-white-beach",
+      "name": "Cagwait White Beach",
+      "path": "/destinations/cagwait-white-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "No usable destination photograph",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "image-unusable",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "laswitan-lagoon",
+      "name": "Laswitan Lagoon",
+      "path": "/destinations/laswitan-lagoon/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "sohoton-cove",
+      "name": "Sohoton Cove",
+      "path": "/destinations/sohoton-cove/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "sultan-haji-hassanal-bolkiah-mosque",
+      "name": "Sultan Haji Hassanal Bolkiah Mosque",
+      "path": "/destinations/sultan-haji-hassanal-bolkiah-mosque/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "masjid-dimaukom",
+      "name": "Masjid Dimaukom",
+      "path": "/destinations/masjid-dimaukom/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "sheikh-karimul-makhdum-mosque",
+      "name": "Sheikh Karimul Makhdum Mosque",
+      "path": "/destinations/sheikh-karimul-makhdum-mosque/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "municipality-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "kaparkan-falls",
+      "name": "Kaparkan Falls",
+      "path": "/destinations/kaparkan-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "dupag-rock-formation",
+      "name": "Dupag Rock Formation",
+      "path": "/destinations/dupag-rock-formation/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "lussok-crystal-cave",
+      "name": "Lussok Crystal Cave",
+      "path": "/destinations/lussok-crystal-cave/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "balbalasang",
+      "name": "Balbalasang Eco-Village",
+      "path": "/destinations/balbalasang/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Phase 3 core verification incomplete; editorial approval withheld",
+        "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+        "Brief introduction: human editorial expansion recommended"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "calinawan-cave",
+      "name": "Calinawan Cave",
+      "path": "/destinations/calinawan-cave/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "catandayagan-falls",
+      "name": "Catandayagan Falls",
+      "path": "/destinations/catandayagan-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "halea-nature-park",
+      "name": "Halea Nature Park",
+      "path": "/destinations/halea-nature-park/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "borobangcaso",
+      "name": "Borobangkaso Rock Formation",
+      "path": "/destinations/borobangcaso/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "tukuran-falls",
+      "name": "Tukuran Falls",
+      "path": "/destinations/tukuran-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "aslom-island",
+      "name": "Aslom Island",
+      "path": "/destinations/aslom-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "suguicay-island",
+      "name": "Suguicay Island",
+      "path": "/destinations/suguicay-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Brief introduction: human editorial expansion recommended",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "hurom-hurom-spring",
+      "name": "Hurom-Hurom Cold Spring",
+      "path": "/destinations/hurom-hurom-spring/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "suhot-cave-spring",
+      "name": "Suhot Cave and Spring",
+      "path": "/destinations/suhot-cave-spring/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "garin-farm-san-joaquin",
+      "name": "Garin Farm",
+      "path": "/destinations/garin-farm-san-joaquin/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "cabagnow-cave-pool",
+      "name": "Cabagnow Cave Pool",
+      "path": "/destinations/cabagnow-cave-pool/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "ulan-ulan-falls",
+      "name": "Ulan-Ulan Falls",
+      "path": "/destinations/ulan-ulan-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "salagdoong-beach",
+      "name": "Salagdoong Beach",
+      "path": "/destinations/salagdoong-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "bega-falls",
+      "name": "Bega Falls",
+      "path": "/destinations/bega-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "tugonan-falls",
+      "name": "Tugonan Falls",
+      "path": "/destinations/tugonan-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "kopiat-island",
+      "name": "Kopiat Island",
+      "path": "/destinations/kopiat-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "landmark"
+    },
+    {
+      "id": "balut-island",
+      "name": "Balut Island",
+      "path": "/destinations/balut-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "area-center"
+    },
+    {
+      "id": "bitaog-beach",
+      "name": "Bitaog Beach",
+      "path": "/destinations/bitaog-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "pangabangan-tidal-pool",
+      "name": "Pangabangan Tidal Pool",
+      "path": "/destinations/pangabangan-tidal-pool/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "sapang-dalaga-falls",
+      "name": "Sapang Dalaga Falls",
+      "path": "/destinations/sapang-dalaga-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Recorded destination source returned HTTP 404/410; replacement needs verification",
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "mount-minandar",
+      "name": "Mount Minandar",
+      "path": "/destinations/mount-minandar/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "blue-lagoon-dos",
+      "name": "Blue Lagoon, Datu Odin Sinsuat",
+      "path": "/destinations/blue-lagoon-dos/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "mauboh-beach",
+      "name": "Mauboh Beach",
+      "path": "/destinations/mauboh-beach/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "buluan-island",
+      "name": "Buluan Island",
+      "path": "/destinations/buluan-island/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "inambakan-falls",
+      "name": "Inambakan Falls",
+      "path": "/destinations/inambakan-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    },
+    {
+      "id": "bugtong-bato-falls",
+      "name": "Bugtong Bato Falls",
+      "path": "/destinations/bugtong-bato-falls/",
+      "existing": true,
+      "status": "editorial-review",
+      "issues": [
+        "Existing photograph reuse permission needs editorial review"
+      ],
+      "indexable": true,
+      "retainedIndexability": true,
+      "missingFields": [
+        "sourced-coordinates-not-recorded",
+        "entranceFee-needs-confirmation",
+        "openingHours-needs-confirmation",
+        "bestMonths-needs-confirmation"
+      ],
+      "coordinateDisplay": "unconfirmed"
+    }
+  ]
+}

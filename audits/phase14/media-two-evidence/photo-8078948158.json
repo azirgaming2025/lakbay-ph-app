@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos/8078948158",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:53.459Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/8468/8078948158_f9ba427111_m.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos/8078948158",
+    "author": {
+      "@type": "Person",
+      "name": "FLICKERJOE2010",
+      "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos",
+      "image": "https://live.staticflickr.com/5006/buddyicons/57890760@N08.jpg?1294067656#57890760@N08"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "FLICKERJOE2010",
+      "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos",
+      "image": "https://live.staticflickr.com/5006/buddyicons/57890760@N08.jpg?1294067656#57890760@N08"
+    }
+  },
+  "title": "SAPANG DALAGA WATERFALLS,. A WELCOME SIGN TO SAPANG DALAGA FALLS OF MISAMIS OCC,..(SUROY2 PROBINSYA)",
+  "description": "",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "url": "https://www.flickr.com/photos/mmarcelino/16969633067/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:53:16.942Z",
+  "ld": [
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "url": "http://www.flickr.com",
+          "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+        },
+        {
+          "@type": "Person",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "sameAs": [
+            "https://www.facebook.com/flickr",
+            "https://instagram.com/flickr",
+            "https://flickr.tumblr.com",
+            "https://twitter.com/flickr",
+            "https://www.youtube.com/user/smugmug",
+            "https://www.pinterest.com/flickr"
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@id": "https://www.flickr.com/photos/mmarcelino",
+                "name": "kyno.ph",
+                "image": "https://live.staticflickr.com/2885/buddyicons/22003563@N06.jpg?1369153975#22003563@N06"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@id": "https://www.flickr.com/photos/mmarcelino/16969633067",
+                "name": "Bugtong Bato Falls - Antique",
+                "image": "https://live.staticflickr.com/7599/16969633067_c03590a270_b.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "ImageObject",
+          "contentUrl": "https://live.staticflickr.com/7599/16969633067_c03590a270_b.jpg",
+          "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+          "acquireLicensePage": "https://www.flickr.com/photos/mmarcelino/16969633067",
+          "author": {
+            "@type": "Person",
+            "name": "kyno.ph",
+            "url": "https://www.flickr.com/photos/mmarcelino",
+            "image": "https://live.staticflickr.com/2885/buddyicons/22003563@N06.jpg?1369153975#22003563@N06"
+          },
+          "creator": {
+            "@type": "Person",
+            "name": "kyno.ph",
+            "url": "https://www.flickr.com/photos/mmarcelino",
+            "image": "https://live.staticflickr.com/2885/buddyicons/22003563@N06.jpg?1369153975#22003563@N06"
+          }
+        }
+      ]
+    }
+  ]
+}

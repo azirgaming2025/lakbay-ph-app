@@ -1,0 +1,206 @@
+[
+  {
+    "id": "siquijor",
+    "sources": [
+      {
+        "url": "https://siquijorprovince.com/siquijor-coastal-tour/",
+        "title": "Siquijor Coastal Tour",
+        "publisher": "Provincial Tourism Office of Siquijor",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["Cambugahay Falls is in Canclaran, Lazi.", "The provincial coastal itinerary includes Cambugahay Falls and the balete tree at Campalanas, Lazi."]
+      },
+      {
+        "url": "https://siquijorprovince.com/how-to-get-there/",
+        "title": "How to get there",
+        "publisher": "Provincial Tourism Office of Siquijor",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["An airport-to-port transfer in Dumaguete precedes a ferry crossing to Siquijor.", "Published timetable details are not adopted as current service guarantees."]
+      },
+      {
+        "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+        "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+        "publisher": "Philippine Statistics Authority",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["Siquijor and Negros Oriental are in the Negros Island Region under Republic Act 12000; older Central Visayas labels are outdated."]
+      }
+    ],
+    "overview": "Siquijor is an island-province whose coastal itinerary links seaside stops with inland attractions in Lazi. The provincial tourism office identifies Cambugahay Falls in Canclaran and the balete tree at Campalanas as separate stops, so a visit can combine different parts of the island rather than treating one beach as the entire destination.",
+    "location": "This guide covers the island-province of Siquijor, not just the municipality of the same name. Its current administrative region is the Negros Island Region.",
+    "transport": "One route described by the provincial tourism office is to arrive at Dumaguete Airport, transfer by road to Dumaguete Port, then take a ferry to Siquijor. Confirm the actual arrival port and sailing with your chosen operator; the tourism page's dated timetable is not a current schedule.",
+    "activities": ["Visit the Cambugahay Falls area in Lazi, subject to current local access and water conditions.", "Include Campalanas' balete-tree stop in a locally planned coastal excursion."],
+    "tips": ["Planning advice: check the ferry's arrival port before arranging your accommodation pickup.", "Planning advice: ask the local operator about water conditions and permitted swimming areas before entering the falls."],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "adminRegion": "Negros Island Region",
+    "verificationGaps": ["Current ferry timetables and fares require operator confirmation.", "Individual attraction fees, hours, accessibility and swimming permissions were not verified.", "The provincial tourism homepage contains old pandemic-entry rules and an outdated Central Visayas label; those statements were not reused.", "No single municipality is assigned to this province-wide guide."]
+  },
+  {
+    "id": "apo-island",
+    "sources": [
+      {
+        "url": "https://faspselib.denr.gov.ph/uploads/materials/3776a7f3-f9c1-47cd-b45b-cda524e5761d/fb544f9e-4181-414f-9ba2-8771d1aefd27.pdf",
+        "title": "Philippine Coastal Management Guidebook No. 5: Managing Coastal Habitats and Marine Protected Areas",
+        "publisher": "DENR, DA-BFAR and DILG",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["The guide reproduces the Apo Island protected-area management resolution identifying Dauin, Negros Oriental (printed pages 87–88).", "Apo Island has a marine-reserve and fish-sanctuary conservation history; historical fee tables are not current visitor prices."]
+      },
+      {
+        "url": "https://www.apoislandresort.com/gettingthere",
+        "title": "Apo Island Beach Resort — Getting There",
+        "publisher": "Apo Island Beach Resort",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["The operator describes a road transfer from Dumaguete to Malatapay, followed by a boat to Apo Island."]
+      },
+      {
+        "url": "https://www.apoislandresort.com/theresort",
+        "title": "Apo Island Beach Resort — The Resort",
+        "publisher": "Apo Island Beach Resort",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["The operator lists diving, snorkeling and village walks among its activities."]
+      },
+      {
+        "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+        "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+        "publisher": "Philippine Statistics Authority",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["Negros Oriental belongs to the Negros Island Region."]
+      }
+    ],
+    "overview": "Apo Island in Dauin, Negros Oriental, combines a resident island community with a long-established marine-conservation area. Snorkeling and diving are offered by island operators, while a village walk provides a land-based option; access to the water should be arranged around the protected area's current rules.",
+    "location": "The destination is Apo Island in the municipality of Dauin, Negros Oriental, in the Negros Island Region. Do not confuse the island's administrative address with the mainland departure point at Malatapay.",
+    "transport": "Apo Island Beach Resort describes the journey as a road transfer from Dumaguete to Malatapay, followed by a boat crossing to the island. Arrange and confirm both stages with your operator; this description does not establish public boat departure times or fares.",
+    "activities": ["Ask an island operator about snorkeling or diving under the current protected-area rules.", "Walk through the island village where access is permitted."],
+    "tips": ["Planning advice: confirm the boat's return arrangement before leaving the mainland.", "Planning advice: distinguish the island address from the boat departure point when arranging a transfer."],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "municipality": "Dauin",
+    "adminRegion": "Negros Island Region",
+    "verificationGaps": ["Current protected-area fees, guide requirements, permitted marine zones and visiting hours remain unverified.", "The resort calls Malatapay 'Dauin', whereas other references place Malatapay in Zamboanguita. This research does not adopt the resort's mainland municipal label; independently verify that address before adding it.", "No current boat timetable, crossing duration or sea-safety guarantee is asserted.", "Historical DENR conservation rules establish context, not a complete current visitor rulebook."]
+  },
+  {
+    "id": "bantayan",
+    "sources": [
+      {
+        "url": "https://tourism.cebu.gov.ph/explore/santa-fe/",
+        "title": "Santa Fe — Explore Cebu",
+        "publisher": "Cebu Provincial Tourism",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["Santa Fe lies on the southeastern part of Bantayan Island and is a ferry gateway from Hagnaya in San Remigio.", "The provincial guide names Kota Sand Bar and Ogtong Cave among local attractions.", "The guide describes a bus transfer from Cebu North Bus Terminal to Hagnaya, followed by a ferry to Santa Fe."]
+      },
+      {
+        "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+        "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+        "publisher": "Philippine Statistics Authority",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["Cebu remains part of Central Visayas after the regional reorganization."]
+      }
+    ],
+    "overview": "Santa Fe, on Bantayan Island's southeastern coast, is the arrival point for the ferry route from Hagnaya. The Cebu provincial tourism guide pairs its beach setting with attractions such as Kota Sand Bar and Ogtong Cave, giving visitors options beyond staying at a single resort.",
+    "location": "This page covers Bantayan Island in Cebu; Santa Fe is a gateway and beach base, not a synonym for the entire island. Cebu is in Central Visayas.",
+    "transport": "The provincial tourism guide describes taking a bus from Cebu North Bus Terminal to Hagnaya Port in San Remigio, then a ferry to Santa Fe Port. Check the operator's current departures and onward transfer arrangements before travel.",
+    "activities": ["Explore the Santa Fe beach area and Kota Sand Bar where access is permitted.", "Check current visitor access before adding Ogtong Cave to the itinerary."],
+    "tips": ["Planning advice: confirm your accommodation's distance from Santa Fe Port before booking a transfer.", "Planning advice: check attraction-specific access separately from the ferry ticket; the island does not have one universal admission ticket."],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "adminRegion": "Central Visayas",
+    "verificationGaps": ["No single municipality is assigned to the whole-island guide.", "Current ferry fares, schedules, attraction entrance prices and opening hours remain unverified.", "The provincial site's March–April suggestion is not treated as a weather forecast or a guarantee of sea conditions."]
+  },
+  {
+    "id": "iloilo",
+    "sources": [
+      {
+        "url": "https://invest.iloilocity.app/?page_id=1224",
+        "title": "Iloilo City Tourism",
+        "publisher": "Iloilo City Local Economic Development and Investment Promotion Office",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["The city's tourism directory lists Iloilo River Esplanade, Molo Church, Jaro Metropolitan Cathedral and Calle Real.", "It places Molo Church in Molo, Jaro Cathedral in Jaro and Calle Real on J.M. Basa Street in City Proper.", "The directory identifies La Paz batchoy and pancit Molo as local dishes."]
+      },
+      {
+        "url": "https://iloilocity.gov.ph/about-us/",
+        "title": "Iloilo City Government — About Us",
+        "publisher": "Iloilo City Government",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["The city profile locates Iloilo City at the southeastern tip of Panay in Western Visayas."]
+      },
+      {
+        "url": "https://psa.gov.ph/content/second-quarter-2024-psgc-updates-creation-negros-island-region-and-correction-names-two",
+        "title": "Second Quarter 2024 PSGC Updates: Creation of the Negros Island Region",
+        "publisher": "Philippine Statistics Authority",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["PSA lists the City of Iloilo as Western Visayas' highly urbanized city, separately from Iloilo province."]
+      }
+    ],
+    "overview": "Iloilo City's heritage stops are spread across districts: the official city directory places Molo Church in Molo, Jaro Metropolitan Cathedral in Jaro and Calle Real in City Proper. The Iloilo River Esplanade adds a riverside option, while the same directory highlights dishes including La Paz batchoy and pancit Molo.",
+    "location": "Iloilo City is a highly urbanized city at the southeastern tip of Panay in Western Visayas. Lakbay's Iloilo province link is a travel-browsing grouping; this destination guide covers the city rather than all attractions in the province.",
+    "transport": null,
+    "activities": ["Plan a district-based heritage visit around Molo, Jaro or City Proper.", "Include a walk on the Iloilo River Esplanade.", "Seek local dishes such as La Paz batchoy or pancit Molo."],
+    "tips": ["Planning advice: group heritage stops by district instead of assuming that all city attractions are on one short walk.", "Planning advice: confirm each museum or church's visitor hours separately before setting the day's route."],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "municipality": "Iloilo City",
+    "adminRegion": "Western Visayas",
+    "verificationGaps": ["Airport-to-city transfers, current public-transport routes and fares were not verified in these sources.", "Museum admission fees, opening hours and accessibility details remain unverified.", "City scope is clarified without creating a duplicate city route or changing the existing provincial navigation grouping."]
+  },
+  {
+    "id": "camiguin",
+    "sources": [
+      {
+        "url": "https://camiguin.gov.ph/where-to-go/",
+        "title": "Camiguin — Where To Go",
+        "publisher": "Provincial Government of Camiguin",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["Camiguin is an island-province in Northern Mindanao.", "White Island is a sandbar; Mantigue Island Nature Park is a protected marine sanctuary.", "The Sunken Cemetery memorial is in Catarman."]
+      },
+      {
+        "url": "https://marina.gov.ph/wp-content/uploads/2026/04/Philippine-Nautical-Highway-Matrix-MAR-2026.pdf",
+        "title": "Philippine Nautical Highway Matrix — March 2026",
+        "publisher": "Maritime Industry Authority",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["The March 2026 route matrix lists the Benoni, Mahinog, Camiguin–Balingoan, Misamis Oriental sea route (PDF pages 19–20, zero-based).", "Documented timetables and fares are not reused as current booking guarantees."]
+      }
+    ],
+    "overview": "Camiguin is an island-province in Northern Mindanao with distinct coastal and offshore stops. Its provincial guide distinguishes White Island's sandbar from Mantigue Island Nature Park's protected marine setting, while Catarman's Sunken Cemetery offers a separate memorial and landscape visit.",
+    "location": "This is a province-wide Camiguin guide, not a page for one municipality. The Sunken Cemetery is in Catarman, while the Benoni ferry gateway is in Mahinog.",
+    "transport": "MARINA's March 2026 route matrix records a sea connection between Balingoan in Misamis Oriental and Benoni in Mahinog, Camiguin. Confirm current sailings and arrange your onward island transfer separately; the matrix is not a live reservation system.",
+    "activities": ["Ask local operators about permitted visits to White Island's sandbar and Mantigue Island Nature Park.", "Include the Sunken Cemetery memorial in Catarman as a separate land-based stop."],
+    "tips": ["Planning advice: distinguish offshore excursions from land-based stops when arranging transport and backup activities.", "Planning advice: check each attraction's current access arrangements rather than assuming that a ferry arrival includes tourist-site entry."],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "adminRegion": "Northern Mindanao",
+    "verificationGaps": ["Current attraction fees, opening hours and boat operating conditions remain unverified.", "No claim is made about today's flight availability, ferry departure times or travel duration.", "No single municipality is assigned to this province-wide destination."]
+  },
+  {
+    "id": "samal",
+    "sources": [
+      {
+        "url": "https://www.samalcity.gov.ph/our-city/profile",
+        "title": "Island Garden City of Samal — City Profile",
+        "publisher": "Island Garden City of Samal Local Government",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["Samal is a component city of Davao del Norte in Davao Gulf.", "It has two main islands, Samal and Talicud, and smaller islands; Babak, Samal and Kaputian are three city districts.", "The city describes Sasa–Babak and Santa Ana–Kaputian boat access and Sasa–Babak RoRo service."]
+      },
+      {
+        "url": "https://turismo.samalcity.gov.ph/",
+        "title": "Samal Turismo",
+        "publisher": "Island Garden City of Samal Tourism Office",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": ["The tourism office groups visits into Sun and Beach Leisure, Central Adventure, North Eco Park and South Gardens circuits.", "Its directory separates beach resorts, inland resorts, attractions, operators, dive shops and guides."]
+      }
+    ],
+    "overview": "Samal is more than a single beachfront: the Island Garden City of Samal includes the main islands of Samal and Talicud, along with smaller islands in Davao Gulf. The tourism office organizes attractions into named circuits, which can help distinguish a beach-resort stay from an inland or island excursion.",
+    "location": "The Island Garden City of Samal is a component city of Davao del Norte. Babak, Samal and Kaputian are districts, not three separate islands.",
+    "transport": "The city profile describes boat access from Sasa in Davao City to Babak and from Santa Ana Wharf to Kaputian, with vehicle-carrying RoRo service between Sasa and Babak. Match the arrival point to your accommodation and confirm current operator availability before departure.",
+    "activities": ["Use the tourism office's Sun and Beach Leisure circuit to research a beach-focused visit.", "Compare Central Adventure, North Eco Park or South Gardens options before adding inland stops."],
+    "tips": ["Planning advice: verify whether your booking is on Samal Island or Talicud before arranging boat transfers.", "Planning advice: confirm property day-use access directly; a city destination listing is not a resort admission ticket."],
+    "season": null,
+    "fees": null,
+    "hours": null,
+    "municipality": "Island Garden City of Samal",
+    "verificationGaps": ["Current ferry schedules, fares, resort prices and activity opening hours remain unverified.", "No boat crossing duration or same-day connection is guaranteed.", "The primary city source describes two main islands, not three; district names must not be mistaken for island names."]
+  }
+]

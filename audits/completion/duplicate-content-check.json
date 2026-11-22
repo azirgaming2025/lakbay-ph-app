@@ -1,0 +1,12 @@
+{
+  "method": "Exact normalized overview matching and pairwise five-word-shingle Jaccard overlap; review threshold 0.6. This detects overlap, not factual correctness or editorial excellence.",
+  "exactDuplicates": 0,
+  "nearDuplicatePairs": [],
+  "highestOverlap": {
+    "ids": [
+      "panay-church",
+      "napantao-dive-site"
+    ],
+    "score": 0.018292682926829267
+  }
+}

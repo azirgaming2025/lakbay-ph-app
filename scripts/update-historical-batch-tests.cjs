@@ -1,0 +1,13 @@
+const fs=require('node:fs');
+let p2=fs.readFileSync('tests/phase2-editorial.test.mjs','utf8');
+p2=p2.replace("const laterSelected=fs.existsSync('audits/phase3/baseline.json')?JSON.parse(fs.readFileSync('audits/phase3/baseline.json')).selected.map(r=>r.id):[];","const laterSelected=require('../lib/editorial-test-history.cjs').laterIDs(2);");
+fs.writeFileSync('tests/phase2-editorial.test.mjs',p2);
+let p3=fs.readFileSync('tests/phase3-editorial.test.mjs','utf8');
+if(!p3.includes('const laterSelected='))p3=p3.replace("test('Phase 3 selects", "const laterSelected=require('../lib/editorial-test-history.cjs').laterIDs(3),history=require('../lib/editorial-test-history.cjs');\ntest('Phase 3 selects");
+p3=p3.replace("if(!selected.includes(row.id))assert.equal", "if(!selected.includes(row.id)&&!laterSelected.includes(row.id))assert.equal");
+p3=p3.replace("after=urls('dist/sitemap.xml'),approved=", "after=urls(history.completedSitemap(3)),approved=");
+p3=p3.replace("assert.equal(manifest.readyForIndexing,129+approved.length);assert.equal(manifest.editorialReview,141-approved.length);", "const completed=history.completedManifest(3,manifest);assert.equal(completed.readyForIndexing,129+approved.length);assert.equal(completed.editorialReview,141-approved.length);");
+p3=p3.replaceAll('lakbay-hostinger-v7-editorial','lakbay-hostinger-v8-editorial');
+fs.writeFileSync('tests/phase3-editorial.test.mjs',p3);
+let base=fs.readFileSync('tests/destination-seo.test.mjs','utf8');base=base.replaceAll('lakbay-hostinger-v7-editorial','lakbay-hostinger-v8-editorial');fs.writeFileSync('tests/destination-seo.test.mjs',base);
+console.log('Retained historical batch invariants while allowing separately tested later batches.');

@@ -1,0 +1,155 @@
+[
+  {
+    "id": "bonbon-beach",
+    "candidate": 0,
+    "alt": "Morning shoreline at Bonbon Beach in Romblon",
+    "reason": "Photographer description identifies Bonbon Beach; Commons category identifies Romblon. Subject is shoreline, not the unrelated nudibranch result."
+  },
+  {
+    "id": "baclayon-church",
+    "candidate": 0,
+    "alt": "Baclayon Church in Bohol",
+    "reason": "Own-work photographer caption explicitly identifies Baclayon Church, Bohol."
+  },
+  {
+    "id": "hinagdanan-cave",
+    "candidate": 1,
+    "alt": "Interior of Hinagdanan Cave in Bohol",
+    "reason": "Photographer caption and category identify Hinagdanan Cave, Bohol. Image identity does not establish current swimming permission."
+  },
+  {
+    "id": "loboc-river",
+    "candidate": 3,
+    "alt": "Loboc River beside the town center in Loboc, Bohol",
+    "reason": "Photographer caption explicitly identifies Loboc River, Loboc Poblacion, Bohol; avoids confusing Loay harbor with Loboc town."
+  },
+  {
+    "id": "alicia-panoramic-park",
+    "candidate": 1,
+    "alt": "Hilly landscape of Alicia Panoramic Park in Bohol",
+    "reason": "File Alicia Park Bohol and own-work caption identify Alicia hills used for trekking; no specific route or access inferred."
+  },
+  {
+    "id": "higatangan-island",
+    "candidate": 0,
+    "alt": "Aerial view of Higatangan Island in Biliran",
+    "reason": "Photographer identifies drone view of Higatangan; Naval, Biliran category corroborates identity."
+  },
+  {
+    "id": "calicoan-island",
+    "candidate": 0,
+    "alt": "Aerial view of Calicoan Island in Eastern Samar",
+    "reason": "Own-work caption explicitly identifies Calicoan Island; aerial landscape rather than an inferred surf break."
+  },
+  {
+    "id": "guiuan-church",
+    "candidate": 2,
+    "alt": "Immaculate Conception Church in Guiuan, photographed in April 2022",
+    "reason": "Photographer caption names Guiuan church and dates restored-building view April2022."
+  },
+  {
+    "id": "biri-rock-formations",
+    "candidate": 1,
+    "alt": "Magasang rock formation on Biri Island, Northern Samar",
+    "reason": "Photographer description explicitly identifies Magasang at Biri Rock Formation, Northern Samar."
+  },
+  {
+    "id": "mimbalot-falls",
+    "candidate": 0,
+    "alt": "Mimbalot Falls in Iligan City, viewed from the right side",
+    "reason": "Photographer names Mimbalot Falls in Iligan City and camera viewpoint."
+  },
+  {
+    "id": "rizal-shrine-dapitan",
+    "candidate": 3,
+    "alt": "Reconstructed historic structure at Rizal Shrine in Dapitan",
+    "reason": "File title identifies Rizal Shrine, Dapitan; caption identifies a structure, not original surviving house."
+  },
+  {
+    "id": "lake-holon",
+    "candidate": 0,
+    "alt": "Lake Holon in the Mount Melibengoy landscape",
+    "reason": "Photographer explicitly identifies Lake Holon and Mount Melibengoy; image does not establish current visitor access."
+  },
+  {
+    "id": "seven-falls-lake-sebu",
+    "candidate": 1,
+    "alt": "Waterfall in the Seven Falls landscape of Lake Sebu, South Cotabato",
+    "reason": "Photographer identifies Seven Falls at Lake Sebu; avoid assigning an unverified individual waterfall name."
+  },
+  {
+    "id": "gumasa-beach",
+    "candidate": 0,
+    "alt": "Gumasa shoreline in Glan, Sarangani",
+    "reason": "File title and photographer context identify Gumasa, Glan, Sarangani; no specific resort or unrestricted access inferred."
+  },
+  {
+    "id": "baras-bird-sanctuary",
+    "candidate": 0,
+    "alt": "Trees at Baras Bird Sanctuary in Tacurong, Sultan Kudarat",
+    "reason": "Own-work description identifies Baras Bird Sanctuary, Tacurong; avoid unrelated plant result."
+  },
+  {
+    "id": "tinuy-an-falls",
+    "candidate": 1,
+    "alt": "Tinuy-an Falls in Borboanan, Bislig, Surigao del Sur",
+    "reason": "File title and own-work caption identify Tinuy-an at Borboanan, Bislig."
+  },
+  {
+    "id": "britania-islands",
+    "candidate": 1,
+    "alt": "Hiyor Hiyoran Island in the Britania Islands, San Agustin",
+    "reason": "Photographer caption identifies Hiyor Hiyoran Island in Britania group, San Agustin, Surigao del Sur."
+  },
+  {
+    "id": "cagwait-white-beach",
+    "candidate": 0,
+    "alt": "Cagwait Cove shoreline in Cagwait, Surigao del Sur",
+    "reason": "Photographer caption identifies less-developed Cagwait Cove shore; usable licensed replacement for tiny placeholder."
+  },
+  {
+    "id": "sheikh-karimul-makhdum-mosque",
+    "candidate": 2,
+    "alt": "Eastern facade of Sheikh Karimul Makhdum Mosque in Simunul, Tawi-Tawi",
+    "reason": "NHCP caption explicitly identifies eastern facade in Simunul and Commons metadata records Public domain.",
+    "licenseURL": "https://commons.wikimedia.org/wiki/File:Sheik_Karimol_Makhdum_Mosque_-_NHCP.jpg#Licensing"
+  },
+  {
+    "id": "blue-lagoon-dos",
+    "candidate": 0,
+    "alt": "Blue Lagoon in Barangay Margues, Datu Odin Sinsuat",
+    "reason": "Own-work description and file title identify the Datu Odin Sinsuat lagoon, not another blue lagoon."
+  },
+  {
+    "id": "buluan-island",
+    "candidate": 0,
+    "alt": "Sunset at Buluan Island in Ipil, Zamboanga Sibugay",
+    "reason": "Own-work caption explicitly identifies Buluan Island in Ipil, not Lake Buluan."
+  },
+  {
+    "id": "inambakan-falls",
+    "candidate": 0,
+    "alt": "Inambakan Waterfalls in Cebu",
+    "reason": "Photographer description identifies Inambakan Waterfalls; Commons categories corroborate the site."
+  },
+  {
+    "id": "sultan-haji-hassanal-bolkiah-mosque",
+    "candidate": 0,
+    "alt": "Sultan Haji Hassanal Bolkiah Mosque in Cotabato City during its July 2025 rehabilitation turnover",
+    "reason": "Actual government page HTTP200 identifies the mosque and July1,2025 turnover; photographer credited as BIO staff Faisal Camsa Jr.; explicit public-domain footer read and no conflicting rights statement found."
+  },
+  {
+    "id": "dahilayan-adventure-park",
+    "candidate": 0,
+    "alt": "Dahilayan Adventure Park entrance signs among pine trees in Manolo Fortich, Bukidnon",
+    "caption": "Photographed in 2016; entrance and facilities may have changed.",
+    "reason": "Read actual Commons description and licensing section; downloaded original and visually inspected using view_image. The foreground sign explicitly reads DAHILAYAN ADVENTURE PARK, PINEGROVE MOUNTAIN LODGE and DROPZONE. This establishes the correct attraction despite the generic Dahilayan description and nearby Forest Park categorizations on other images."
+  },
+  {
+    "id": "timoga-cold-springs",
+    "candidate": 0,
+    "alt": "Natural spring within Mimars Springpool in the Timoga area of Iligan City",
+    "caption": "A spring within Mimars Springpool, one photographed Timoga setting; not a depiction of every resort or a guarantee of current access.",
+    "reason": "Read the actual Commons page's own-work source, explicit Timoga/Iligan description, date, author and CC BY-SA 4.0 license. Original image fetch through the web tool had a cache miss, so local image decoding and visual review remain for the integrator before use."
+  }
+]

@@ -1,0 +1,1988 @@
+[
+  {
+    "id": "alubihod-beach",
+    "name": "Alubihod Beach",
+    "slug": "alubihod-beach",
+    "province": "Guimaras",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/alubihod-beach.jpg",
+      "title": "Alubihod Beach, Guimaras",
+      "author": "PinoyTravelFreak",
+      "source": "https://www.flickr.com/photos/gabzki/7295997350/",
+      "license": "© PinoyTravelFreak · rights retained by photographer",
+      "licenseURL": "https://www.flickr.com/photos/gabzki/7295997350/",
+      "changes": "Source photograph; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Alubihod Beach\" Flickr; \"Alubihod\" Commons/Unsplash/Pexels/WordPress Photos",
+        "result": "Two exact-destination Flickr photos identify Nueva Valencia but their actual current photoModel grant is0/all rights reserved. Reusable-filter Flickr results are the prior Buenavista cave/cow/coast false matches, not the exact Alubihod beach.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/gabzki/7295957768/",
+          "https://www.flickr.com/photos/iloilocity/104590801/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "alubihod-beach",
+        "url": "https://www.flickr.com/photos/gabzki/7295957768/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:50.838Z",
+        "proofFile": "audits/phase14/media-one-evidence/7295957768.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/gabzki",
+                      "name": "Pinoy Travel Freak",
+                      "image": "https://live.staticflickr.com/7062/buddyicons/75428303@N04.jpg?1330073519#75428303@N04"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/gabzki/7295957768",
+                      "name": "Alubihod Beach, Guimaras",
+                      "image": "https://live.staticflickr.com/8021/7295957768_00a7784d21_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/8021/7295957768_00a7784d21_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/gabzki/7295957768",
+                "author": {
+                  "@type": "Person",
+                  "name": "Pinoy Travel Freak",
+                  "url": "https://www.flickr.com/photos/gabzki",
+                  "image": "https://live.staticflickr.com/7062/buddyicons/75428303@N04.jpg?1330073519#75428303@N04"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Pinoy Travel Freak",
+                  "url": "https://www.flickr.com/photos/gabzki",
+                  "image": "https://live.staticflickr.com/7062/buddyicons/75428303@N04.jpg?1330073519#75428303@N04"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "id": "alubihod-beach",
+        "url": "https://www.flickr.com/photos/iloilocity/104590801/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:51.347Z",
+        "proofFile": "audits/phase14/media-one-evidence/104590801.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/iloilocity",
+                      "name": "Marcos Detourist",
+                      "image": "https://live.staticflickr.com/1052/buddyicons/14036343@N00.jpg?1191074243#14036343@N00"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/iloilocity/104590801",
+                      "name": "Raymen Beach Resort",
+                      "image": "https://live.staticflickr.com/40/104590801_80ca5755a7.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/40/104590801_80ca5755a7.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/iloilocity/104590801",
+                "author": {
+                  "@type": "Person",
+                  "name": "Marcos Detourist",
+                  "url": "https://www.flickr.com/photos/iloilocity",
+                  "image": "https://live.staticflickr.com/1052/buddyicons/14036343@N00.jpg?1191074243#14036343@N00"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Marcos Detourist",
+                  "url": "https://www.flickr.com/photos/iloilocity",
+                  "image": "https://live.staticflickr.com/1052/buddyicons/14036343@N00.jpg?1191074243#14036343@N00"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Alubihod%20Beach&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/alubihod-beach-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 5,
+        "result": "Buenavista cave/cow/coast results rejected as wrong exactbeach"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.691Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "bugang-river",
+    "name": "Bugang River",
+    "slug": "bugang-river",
+    "province": "Antique",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/bugang-river-final.jpg",
+      "title": "Bugang River, Pandan, Antique",
+      "author": "Sofie Hofmann",
+      "source": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.pandan.ph/photos/2009/11/24/bugang-river-pandan-antique-photos/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.pandan.ph/home/wp-content/files/photos/2009-11-24-pandan-bugang-river-01.jpg"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Bugang River\" \"creative commons\"; \"Bugang River\" Flickr; \"Bugang\" Commons",
+        "result": "A full2022 SCIRP article was read: its five figures are species/height/volume/strata/canopy charts, not an authentic river photograph. The2014Bioflux paper retrieval was inaccessible in web reader, so no photo verification claimed. Commons searches surface Korean Bugang station and plant names, not river. A historical upload copyright-warning discussion is not a valid grant.",
+        "sourceURLs": [
+          "https://www.scirp.org/journal/paperinformation?paperid=117969",
+          "https://www.bioflux.com.ro/docs/2014.396-404.pdf",
+          "https://commons.wikimedia.org/wiki/User_talk:Brencarpio"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Bugang%20River&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/bugang-river-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "lang-dulay-weaving-center",
+    "name": "Lang Dulay Weaving Center",
+    "slug": "lang-dulay-weaving-center",
+    "province": "South Cotabato",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/lang-dulay-weaving-center-backup.jpg",
+      "title": "Lang Dulay Weaving Center",
+      "author": "Provincial Government of South Cotabato",
+      "source": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://southcotabato.gov.ph/wp-content/uploads/2023/02/A-lang-dulay.jpg"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Lang Dulay\" Flickr; \"Lang Dulay\" weaving creative commons; Flickr nalak tag result",
+        "result": "Government Flickr portrait is photoModel0 and separately credits RenatoS.Rastrollo/NCCA; government hosting is not permission. New exact center photo by LesterLope/BLUEPEAK19 (24890235037) was discovered in actual current nalak tag HTML, but its exactphoto lite model explicitly license0. General LakeSebu cloth, ILO images or portraits do not establish center depiction and unconstrained rights.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/govph/16385951462/",
+          "https://www.flickr.com/photos/negrosanon/24890235037/",
+          "https://www.flickr.com/photos/tags/nalak/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "lang-dulay-weaving-center",
+        "url": "https://www.flickr.com/photos/govph/16385951462/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:51.806Z",
+        "proofFile": "audits/phase14/media-one-evidence/16385951462.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/govph",
+                      "name": "Presidential Museum and Library PH  (2010-2016)",
+                      "image": "https://live.staticflickr.com/7383/buddyicons/78470270@N08.jpg?1378869482#78470270@N08"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/govph/16385951462",
+                      "name": "Lang Dulay",
+                      "image": "https://live.staticflickr.com/7308/16385951462_17bed56a64_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/7308/16385951462_17bed56a64_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/govph/16385951462",
+                "author": {
+                  "@type": "Person",
+                  "name": "Presidential Museum and Library PH  (2010-2016)",
+                  "url": "https://www.flickr.com/photos/govph",
+                  "image": "https://live.staticflickr.com/7383/buddyicons/78470270@N08.jpg?1378869482#78470270@N08"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Presidential Museum and Library PH  (2010-2016)",
+                  "url": "https://www.flickr.com/photos/govph",
+                  "image": "https://live.staticflickr.com/7383/buddyicons/78470270@N08.jpg?1378869482#78470270@N08"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Lang%20Dulay%20Weaving%20Center&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/lang-dulay-weaving-center-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "laswitan-lagoon",
+    "name": "Laswitan Lagoon",
+    "slug": "laswitan-lagoon",
+    "province": "Surigao del Sur",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/laswitan-lagoon-backup.webp",
+      "title": "Laswitan Lagoon",
+      "author": "Provincial Government of Surigao del Sur",
+      "source": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://surigaodelsur.gov.ph/tourism//img/spotlights-page/CORTES/LASWITAN.webp"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Laswitan\" Flickr; \"Laswitan\" Commons",
+        "result": "Two exact Cortes/Surigao delSur original photo captions found; both current source photoModels explicitly license0. No current open-licensed exact-lagoon replacement surfaced in reusable-filter search.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/frozenblizzard/43589133690/",
+          "https://www.flickr.com/photos/131490746@N05/16037770424/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "laswitan-lagoon",
+        "url": "https://www.flickr.com/photos/frozenblizzard/43589133690/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:52.578Z",
+        "proofFile": "audits/phase14/media-one-evidence/43589133690.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/frozenblizzard",
+                      "name": "Mert Docdor",
+                      "image": "https://farm66.staticflickr.com/65535/buddyicons/32668685@N03.jpg?1699060527#32668685@N03"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/frozenblizzard/43589133690",
+                      "name": "Laswitan Lagoon",
+                      "image": "https://live.staticflickr.com/1949/43589133690_bd36e398e8_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/1949/43589133690_bd36e398e8_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/frozenblizzard/43589133690",
+                "author": {
+                  "@type": "Person",
+                  "name": "Mert Docdor",
+                  "url": "https://www.flickr.com/photos/frozenblizzard",
+                  "image": "https://farm66.staticflickr.com/65535/buddyicons/32668685@N03.jpg?1699060527#32668685@N03"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Mert Docdor",
+                  "url": "https://www.flickr.com/photos/frozenblizzard",
+                  "image": "https://farm66.staticflickr.com/65535/buddyicons/32668685@N03.jpg?1699060527#32668685@N03"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "id": "laswitan-lagoon",
+        "url": "https://www.flickr.com/photos/131490746@N05/16037770424/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:53.302Z",
+        "proofFile": "audits/phase14/media-one-evidence/16037770424.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/131490746@N05",
+                      "name": "Cathe&#x27; Duero",
+                      "image": "https://live.staticflickr.com/8571/buddyicons/131490746@N05.jpg?1425007717#131490746@N05"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/131490746@N05/16037770424",
+                      "name": "Laswitan Ocean Falls",
+                      "image": "https://live.staticflickr.com/8636/16037770424_52b91920f0_c.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/8636/16037770424_52b91920f0_c.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/131490746@N05/16037770424",
+                "author": {
+                  "@type": "Person",
+                  "name": "Cathe&#x27; Duero",
+                  "url": "https://www.flickr.com/photos/131490746@N05",
+                  "image": "https://live.staticflickr.com/8571/buddyicons/131490746@N05.jpg?1425007717#131490746@N05"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Cathe&#x27; Duero",
+                  "url": "https://www.flickr.com/photos/131490746@N05",
+                  "image": "https://live.staticflickr.com/8571/buddyicons/131490746@N05.jpg?1425007717#131490746@N05"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Laswitan%20Lagoon&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/laswitan-lagoon-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An explicit admissible reuse license on the exact assigned photograph, or written permission from the actual photographer/rightsholder covering website publication and responsive cropping.",
+      "Alternatively, a correctly identified authentic replacement with its own author, source, explicit admissible license/permission, usable file and visual identity evidence.",
+      "Retain source, author, license/permission reference, verification date and descriptive alt text; general website or map-data licenses do not license destination photographs."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "lulugayan-falls",
+    "name": "Lulugayan Falls",
+    "slug": "lulugayan-falls",
+    "province": "Samar",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/lulugayan-falls-final.jpg",
+      "title": "Lulugayan Falls, Calbiga",
+      "author": "RJ Abellera / RJdEXPLORER",
+      "source": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.rjdexplorer.com/wp-content/uploads/2026/07/batch_6-3-1024x709.jpg"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Lulugayan Falls\" Flickr Commons; Unsplash/Pexels/WordPress Photos",
+        "result": "Exact Calbiga/Samar original LloydLelina Flickr picture found, but current source grant is0. PNA explicitly describes its image as courtesy of LulugayanFallsandEcovillage; that attribution does not grant reproduction. NorthernSamar/Bobon same-nameTripadvisor result rejected.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/151190150@N03/32818211384/",
+          "https://www.pna.gov.ph/articles/1158758"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "lulugayan-falls",
+        "url": "https://www.flickr.com/photos/151190150@N03/32818211384/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:54.035Z",
+        "proofFile": "audits/phase14/media-one-evidence/32818211384.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/151190150@N03",
+                      "name": "Lloyd Lelina",
+                      "image": "https://live.staticflickr.com/4251/buddyicons/151190150@N03.jpg?1496134792#151190150@N03"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/151190150@N03/32818211384",
+                      "name": "Lulugayan Falls h (HDR)",
+                      "image": "https://live.staticflickr.com/2876/32818211384_1c845d65c8_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/2876/32818211384_1c845d65c8_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/151190150@N03/32818211384",
+                "author": {
+                  "@type": "Person",
+                  "name": "Lloyd Lelina",
+                  "url": "https://www.flickr.com/photos/151190150@N03",
+                  "image": "https://live.staticflickr.com/4251/buddyicons/151190150@N03.jpg?1496134792#151190150@N03"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Lloyd Lelina",
+                  "url": "https://www.flickr.com/photos/151190150@N03",
+                  "image": "https://live.staticflickr.com/4251/buddyicons/151190150@N03.jpg?1496134792#151190150@N03"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Lulugayan%20Falls&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/lulugayan-falls-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "cantabon-cave",
+    "name": "Cantabon Cave",
+    "slug": "cantabon-cave",
+    "province": "Siquijor",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/cantabon-cave-backup.jpg",
+      "title": "Cantabon Cave",
+      "author": "Siquijor Provincial Tourism Office",
+      "source": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://siquijorprovince.com/siquijor-mountain-tour/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://siquijorprovince.com/wp-content/uploads/2021/03/DSC01137-3-1536x864.jpg"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Cantabon Cave\" Flickr Commons; \"Cantabon Cave\" \"CC BY\"",
+        "result": "Original StormCrypt caption establishes exact Cantabon/Siquijor cave but license3 means CC BY-NC-ND2.0, inadmissible under existing commercial/adaptation gate. Mapcarta CC-BY-SA photo credits belong to nearby towns, not cave.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/storm-crypt/2467070734/",
+          "https://mapcarta.com/N2828248073"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "cantabon-cave",
+        "url": "https://www.flickr.com/photos/storm-crypt/2467070734/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:54.740Z",
+        "proofFile": "audits/phase14/media-one-evidence/2467070734.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/storm-crypt",
+                      "name": "Storm Crypt",
+                      "image": "https://live.staticflickr.com/7366/buddyicons/21366409@N00.jpg?1394544223#21366409@N00"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/storm-crypt/2467070734",
+                      "name": "Stalactites",
+                      "image": "https://live.staticflickr.com/2324/2467070734_bc1d580aa0_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/2324/2467070734_bc1d580aa0_b.jpg",
+                "license": "https://creativecommons.org/licenses/by-nc-nd/2.0/",
+                "acquireLicensePage": "https://www.flickr.com/photos/storm-crypt/2467070734",
+                "author": {
+                  "@type": "Person",
+                  "name": "Storm Crypt",
+                  "url": "https://www.flickr.com/photos/storm-crypt",
+                  "image": "https://live.staticflickr.com/7366/buddyicons/21366409@N00.jpg?1394544223#21366409@N00"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Storm Crypt",
+                  "url": "https://www.flickr.com/photos/storm-crypt",
+                  "image": "https://live.staticflickr.com/7366/buddyicons/21366409@N00.jpg?1394544223#21366409@N00"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "3"
+        ],
+        "decision": "Rejected under existing open-photo gate: current Flickr license3 is CC BY-NC-ND2.0, not unrestricted website/adaptation permission"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Cantabon%20Cave&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/cantabon-cave-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "divinubo-island",
+    "name": "Divinubo Island",
+    "slug": "divinubo-island",
+    "province": "Eastern Samar",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/divinubo-island-visayas.jpg",
+      "title": "Divinubo Island",
+      "author": "Eastern Samar Provincial Government",
+      "source": "https://easternsamar.gov.ph/divinubo-island/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://easternsamar.gov.ph/divinubo-island/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://easternsamar.gov.ph/wp-content/uploads/2017/11/Divinubo-Island.jpg"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Divinubo Island\" Flickr Commons; \"Divinubo\" \"CC BY\"",
+        "result": "PNA exact island image traces to BoronganCityTourismOfficeFacebook but contains no image-specific reusable grant. Photographylocationaggregator says ownersretaincopyright. GeographicdataCClicenses are not photograph licenses.",
+        "sourceURLs": [
+          "https://www.pna.gov.ph/articles/1165679",
+          "https://www.shothotspot.com/browse/philippines/eastern-visayas/eastern-samar/hotspots/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Divinubo%20Island&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/divinubo-island-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "kopiat-island",
+    "name": "Kopiat Island",
+    "slug": "kopiat-island",
+    "province": "Davao de Oro",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/kopiat-island.jpg",
+      "title": "kopiat island",
+      "author": "Dusit Thani Lubi Plantation Resort",
+      "source": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+      "imageURL": "https://www.dusit.com/dusitthani-lubiplantationresort/wp-content/uploads/sites/17/2023/03/DJI_0466-3-1920.jpg",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Kopiat Island\" Flickr; \"Kopiat\" \"CC BY\"",
+        "result": "Exact LouieBryanLapat Flickr caption describes KopiatMabini/CompostelaValley; actual photoModel license0. OtherCCresults concern unrelated same-namedgamingplayer, rejected.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/louielapat/8874287731/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "kopiat-island",
+        "url": "https://www.flickr.com/photos/louielapat/8874287731/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:56.401Z",
+        "proofFile": "audits/phase14/media-one-evidence/8874287731.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/louielapat",
+                      "name": "Louie Bryan Lapat",
+                      "image": "https://live.staticflickr.com/5452/buddyicons/19051500@N04.jpg?1369372047#19051500@N04"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/louielapat/8874287731",
+                      "name": "Kopiat Island",
+                      "image": "https://live.staticflickr.com/5337/8874287731_4b1f2fc79b_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/5337/8874287731_4b1f2fc79b_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/louielapat/8874287731",
+                "author": {
+                  "@type": "Person",
+                  "name": "Louie Bryan Lapat",
+                  "url": "https://www.flickr.com/photos/louielapat",
+                  "image": "https://live.staticflickr.com/5452/buddyicons/19051500@N04.jpg?1369372047#19051500@N04"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "Louie Bryan Lapat",
+                  "url": "https://www.flickr.com/photos/louielapat",
+                  "image": "https://live.staticflickr.com/5452/buddyicons/19051500@N04.jpg?1369372047#19051500@N04"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Kopiat%20Island&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/kopiat-island-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "governors-rapids",
+    "name": "Governor’s Rapids",
+    "slug": "governors-rapids",
+    "province": "Quirino",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/governors-rapids-backup.png",
+      "title": "Governor’s Rapids",
+      "author": "r2invest.rdc2.gov.ph",
+      "source": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://r2invest.rdc2.gov.ph/?page_id=120",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://r2invest.rdc2.gov.ph/wp-content/uploads/2024/04/governors-rapids-300x300.png"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Governors Rapids\" Flickr Commons; \"Governor's Rapids\" creative commons",
+        "result": "Reusable-filter currentFlickr hits describe GovernorDayton at GrandRapidsMinnesota; noQuirinoattraction depicted. A destinationmanagementresearcharticle is not a grant for touristphotographs.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/governordayton/5723360298/",
+          "https://www.researchgate.net/publication/404656217_Evaluation_of_Destination_Management_at_Governor%27s_Rapid_Quirino_Province_Philippines_A_Basis_for_Marketing_Development"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Governor's%20Rapids&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/governors-rapids-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 5,
+        "result": "Minnesota fishing photographs rejected as wrongcountry"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "lamanok-point",
+    "name": "Lamanok Point",
+    "slug": "lamanok-point",
+    "province": "Bohol",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/lamanok-point-visayas.webp",
+      "title": "Lamanok Point",
+      "author": "Bohol Provincial Tourism Office",
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://tourism.bohol.gov.ph/wp-content/uploads/2026/09/lamanok_point.webp"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Lamanok\" Flickr Commons; \"Lamanok\" creative commons",
+        "result": "New Hebrew photographer article was fully read viawebreader and names LamanokAndaBohol. Several imagecaptions only say CreativeCommonslicenses without author/version/licenseURL; directHTTP domain lookup failsENOTFOUND, so original-grant tracing incomplete. Creatorcreditedotherimages show attributiondoesnotlicenseallimages. No acceptance of vagueCCor Malapascua same-nameislet.",
+        "sourceURLs": [
+          "https://www.bgoren.co.il/הפיליפינים/הפיליפינים-מערות-קבורה-שמאנים-ושלדים/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Lamanok%20Point&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/lamanok-point-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "An exact-destination authentic photograph with identifiable author, original file/source, explicit admissible CC/PD grant or written permission covering intended site use and display cropping, and descriptive caption/alt. Attribution alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "aslom-island",
+    "name": "Aslom Island",
+    "slug": "aslom-island",
+    "province": "Oriental Mindoro",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/aslom-island.jpg",
+      "title": "Aslom Island",
+      "author": "Oriental Mindoro Provincial Tourism Office (publisher; individual photographer not stated)",
+      "source": "https://www.travelorientalmindoro.ph/place/aslom-island",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://www.travelorientalmindoro.ph/place/aslom-island",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Aslom Island\" Flickr photo",
+        "result": "J.P.LeoCastillo exact Bulalacao/MindoroOriental sandbar photo identified; original currentphotoModellicense0. iStock exactimage availableonlyforpurchase, noexistinglicenseacquired orpurchaseauthorized.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/jpleo/43023314802/",
+          "https://www.istockphoto.com/photo/aslom-island-bulalacao-oriental-mindoro-philippines-gm1004107846-271231160"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "aslom-island",
+        "url": "https://www.flickr.com/photos/jpleo/43023314802/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:57.611Z",
+        "proofFile": "audits/phase14/media-one-evidence/43023314802.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/jpleo",
+                      "name": "J. P. Leo Castillo",
+                      "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/jpleo/43023314802",
+                      "name": "Aslom&#x27;s Curves",
+                      "image": "https://live.staticflickr.com/1807/43023314802_d0ef630aaa_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/1807/43023314802_d0ef630aaa_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/jpleo/43023314802",
+                "author": {
+                  "@type": "Person",
+                  "name": "J. P. Leo Castillo",
+                  "url": "https://www.flickr.com/photos/jpleo",
+                  "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "J. P. Leo Castillo",
+                  "url": "https://www.flickr.com/photos/jpleo",
+                  "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Aslom%20Island&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/aslom-island-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "borobangcaso",
+    "name": "Borobangkaso Rock Formation",
+    "slug": "borobangcaso",
+    "province": "Masbate",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/borobangcaso.jpg",
+      "title": "Borobongkaso Rock Formation",
+      "author": "Tara Lets Anywhere (publisher; individual photographer not separately named)",
+      "source": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Borobangkaso\" Flickr; \"Borobangkaso\" OR \"Burubangkaso\" Commons; creative commons",
+        "result": "No exact reusable photograph surfaced. A CC BY-NC4research table mention is not an exact destinationphoto grant; video backgroundmusicCClicenses do not license touristvideo frames. Existing TaraLetsAnywhere photo still needs actualrightsholderpermission.",
+        "sourceURLs": [
+          "https://www.researchgate.net/figure/Top-15-Natural-and-Cultural-Tourism-Attractions-of-the-Ticao-Island_tbl4_384623316",
+          "https://www.taraletsanywhere.com/ticao-island-hopping-tour/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Borobangkaso%20Rock%20Formation&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/borobangcaso-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "calinawan-cave",
+    "name": "Calinawan Cave",
+    "slug": "calinawan-cave",
+    "province": "Rizal",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/calinawan-cave.jpg",
+      "title": "Calinawan Cave",
+      "author": "Rizal Provincial Government (publisher; photographer not stated)",
+      "source": "https://rizalprovince.ph/pages/tourism.html",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://rizalprovince.ph/pages/tourism.html",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Calinawan Cave\" Flickr; \"Calinawan\" Commons",
+        "result": "Exact daneliaDaniPonciano originalFlickrphoto grants license0. Commons deletiondiscussion reveals disputedformeruploads; exactfileURLs were inaccessible viawebreader and not assumed reusable merely becausehistoricaltalkmentionsownership.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/dhainel/6073266149/",
+          "https://commons.wikimedia.org/wiki/User_talk:Edbon3000",
+          "https://commons.wikimedia.org/wiki/File:Calinawan_Cave_in_Tanay_Rizal.jpg"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "calinawan-cave",
+        "url": "https://www.flickr.com/photos/dhainel/6073266149/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:58.087Z",
+        "proofFile": "audits/phase14/media-one-evidence/6073266149.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/dhainel",
+                      "name": "danelia dani ponciano",
+                      "image": "https://live.staticflickr.com/3260/buddyicons/34547821@N06.jpg?1243823540#34547821@N06"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/dhainel/6073266149",
+                      "name": "Calinawan Cave",
+                      "image": "https://live.staticflickr.com/6070/6073266149_71ac8406a5_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/6070/6073266149_71ac8406a5_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/dhainel/6073266149",
+                "author": {
+                  "@type": "Person",
+                  "name": "danelia dani ponciano",
+                  "url": "https://www.flickr.com/photos/dhainel",
+                  "image": "https://live.staticflickr.com/3260/buddyicons/34547821@N06.jpg?1243823540#34547821@N06"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "danelia dani ponciano",
+                  "url": "https://www.flickr.com/photos/dhainel",
+                  "image": "https://live.staticflickr.com/3260/buddyicons/34547821@N06.jpg?1243823540#34547821@N06"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Calinawan%20Cave&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/calinawan-cave-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "catandayagan-falls",
+    "name": "Catandayagan Falls",
+    "slug": "catandayagan-falls",
+    "province": "Masbate",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/catandayagan-falls.jpg",
+      "title": "Catandayagan Falls",
+      "author": "Tara Lets Anywhere (publisher; individual photographer not separately named)",
+      "source": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Catandayagan Falls\" Flickr; \"Catandayagan\" Commons",
+        "result": "Travelaggregator credits DaveDeluria/Flickr but no traceablephoto-specific originalgrant was supplied by result. Exact Shutterstock stock image is paid, not acquired. No CC exactphoto surfaced.",
+        "sourceURLs": [
+          "https://triptheislands.com/off-the-beaten-path/discover-esperanza-and-nearby-attractions-in-the-beautiful-province-of-masbate/",
+          "https://www.shutterstock.com/image-photo/catandayagan-falls-seawater-ticao-island-2039734364"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Catandayagan%20Falls&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/catandayagan-falls-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "halea-nature-park",
+    "name": "Halea Nature Park",
+    "slug": "halea-nature-park",
+    "province": "Masbate",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/halea-nature-park.jpg",
+      "title": "Halea Nature Park",
+      "author": "Melo Villareal / Out of Town Blog; published by Tara Lets Anywhere",
+      "source": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Halea\" Flickr; \"Halea\" Commons; \"Halea Nature Park\" creative commons",
+        "result": "No reusable exactdestination photograph surfaced. Researchtable and geographicdescriptions do not license travelphotoassets; CCbackgroundmusic creditsinvideos rejected as unrelatedrights. Commons matcheswords notPhilippinesattraction.",
+        "sourceURLs": [
+          "https://www.researchgate.net/publication/384623316_An_Emerging_New_Tourism_Destination_Geographic_Resources_and_Tourism_Potential_of_the_Province_of_Masbate_Republic_of_the_Philippines"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Halea%20Nature%20Park&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/halea-nature-park-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "suguicay-island",
+    "name": "Suguicay Island",
+    "slug": "suguicay-island",
+    "province": "Oriental Mindoro",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/suguicay-island.jpg",
+      "title": "Suguicay Island",
+      "author": "Oriental Mindoro Provincial Tourism Office (publisher; individual photographer not stated)",
+      "source": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+      "license": "Rights retained by source owner",
+      "licenseURL": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Suguicay Island\" Flickr",
+        "result": "Exact beachrocks photo by J.P.LeoCastillo identified, but actual currentFlickrphotoModellicense0. ProvincialFacebookarticle establishesplacebutdoesnotgrantphoto reuse.",
+        "sourceURLs": [
+          "https://www.flickr.com/photos/jpleo/41301345185/",
+          "https://ormindoro.gov.ph/2025/10/30/halinat-tuklasin-ang-suguicay-island/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "id": "suguicay-island",
+        "url": "https://www.flickr.com/photos/jpleo/41301345185/",
+        "status": 200,
+        "retrievedAt": "2026-11-07T06:53:58.808Z",
+        "proofFile": "audits/phase14/media-one-evidence/41301345185.html",
+        "jsonLD": [
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "WebSite",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "potentialAction": {
+                  "@type": "SearchAction",
+                  "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+                  "query-input": "required name=search_term_string"
+                }
+              },
+              {
+                "@type": "Organization",
+                "url": "http://www.flickr.com",
+                "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+              },
+              {
+                "@type": "Person",
+                "name": "Flickr",
+                "url": "https://www.flickr.com",
+                "sameAs": [
+                  "https://www.facebook.com/flickr",
+                  "https://instagram.com/flickr",
+                  "https://flickr.tumblr.com",
+                  "https://twitter.com/flickr",
+                  "https://www.youtube.com/user/smugmug",
+                  "https://www.pinterest.com/flickr"
+                ]
+              }
+            ]
+          },
+          {
+            "@context": "http://schema.org",
+            "@graph": [
+              {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                  {
+                    "@type": "ListItem",
+                    "position": 1,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/jpleo",
+                      "name": "J. P. Leo Castillo",
+                      "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                    }
+                  },
+                  {
+                    "@type": "ListItem",
+                    "position": 2,
+                    "item": {
+                      "@id": "https://www.flickr.com/photos/jpleo/41301345185",
+                      "name": "Tres Rocas",
+                      "image": "https://live.staticflickr.com/966/41301345185_7339342126_b.jpg"
+                    }
+                  }
+                ]
+              },
+              {
+                "@context": "https://schema.org/",
+                "@type": "ImageObject",
+                "contentUrl": "https://live.staticflickr.com/966/41301345185_7339342126_b.jpg",
+                "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+                "acquireLicensePage": "https://www.flickr.com/photos/jpleo/41301345185",
+                "author": {
+                  "@type": "Person",
+                  "name": "J. P. Leo Castillo",
+                  "url": "https://www.flickr.com/photos/jpleo",
+                  "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                },
+                "creator": {
+                  "@type": "Person",
+                  "name": "J. P. Leo Castillo",
+                  "url": "https://www.flickr.com/photos/jpleo",
+                  "image": "https://live.staticflickr.com/5584/buddyicons/31891584@N02.jpg?1434458272#31891584@N02"
+                }
+              }
+            ]
+          }
+        ],
+        "licenseIDs": [
+          "0"
+        ],
+        "decision": "Not reusable: exact current Flickr photoModel license0/all rights reserved"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Suguicay%20Island&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/suguicay-island-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "balbalasang",
+    "name": "Balbalasang Eco-Village",
+    "slug": "balbalasang",
+    "province": "Kalinga",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/balbalasang.jpg",
+      "title": "Balbalasang-Balbalan National Park.jpg",
+      "author": "Jsinglador",
+      "source": "https://commons.wikimedia.org/wiki/File:Balbalasang-Balbalan_National_Park.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and JPEG optimized; responsive display cropping."
+    },
+    "remainingBlockers": [
+      "Phase 3 core verification incomplete; editorial approval withheld",
+      "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "evidenceRequired": [
+      "A village-specific photograph, or direct primary depiction evidence establishing that the selected image actually represents the eco-village rather than only its wider national park.",
+      "The actual photographer/rightsholder identity and an admissible explicit reuse license or written grant covering website publication and responsive cropping, with source URL and license terms.",
+      "A usable original or high-resolution file for visual review and decoding; retain a precise, qualified alt text and credit."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Balbalasang village\" photo Commons Flickr",
+        "result": "ExistingCommonsnationalparkimage remains regionalcontext. New village-specific EAZYTravelerphotographs, PIAawardphotosandfolkmusicfilmidentified but noexact villagephoto with attributable currentgrant found. PIAawardceremony is not villageview; scholarlyfilmrightsnotassumed.",
+        "sourceURLs": [
+          "https://eazytraveler.net/2023/06/banao-protected-landscape-balbalasang-balbalan-kalinga/",
+          "https://pia.gov.ph/news/dot-promotes-community-based-tourism-with-best-tourism-village/",
+          "https://musicmuseumnepal.org/wp-content/uploads/2023/12/13th-International-Folk-Music-Film-Festival-2023.pdf"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Balbalasang&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/balbalasang-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 0,
+        "result": "No exactdestination reusablephotograph returned in this bounded search"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "A village-specific photograph, or direct primary depiction evidence establishing that the selected image actually represents the eco-village rather than only its wider national park.",
+      "The actual photographer/rightsholder identity and an admissible explicit reuse license or written grant covering website publication and responsive cropping, with source URL and license terms.",
+      "A usable original or high-resolution file for visual review and decoding; retain a precise, qualified alt text and credit."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  },
+  {
+    "id": "bega-falls",
+    "name": "Bega Falls",
+    "slug": "bega-falls",
+    "province": "Agusan del Sur",
+    "checkedDate": "2026-11-06",
+    "researchStatus": "Completed focused web, currentFlickr reusablefilter and originalsourcegrant review; unresolved",
+    "approvedResolution": false,
+    "currentPhoto": {
+      "src": "images/provinces/bega-falls.jpg",
+      "title": "bega falls",
+      "author": "Provincial Tourism Office, Agusan del Sur",
+      "source": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+      "imageURL": "https://tourism.agusandelsur.gov.ph/wp-content/uploads/2026/02/Bega-Falls-768x512.jpg",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    },
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "evidenceRequired": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "checks": [
+      {
+        "method": "New focused web discovery, with original-source follow-up when retrievable; search snippets only used as leads",
+        "query": "\"Bega Falls\" Flickr Commons; Unsplash/Pexels/WordPress Photos",
+        "result": "Reusable-filterFlickr results are BegaNSWAustralia/MumbullaFalls and Monaro scenes, rejected wrongcountry. Inquirer exactfallsphoto credits AgusanDelSurTourismOffice but contains noimage-specific reusegrant. Touristblogoriginalphotos remainpermissionneeded.",
+        "sourceURLs": [
+          "https://newsinfo.inquirer.net/984225/3-tiered-waterfalls-in-the-wild-forest/amp",
+          "https://kotheexplorer.net/2022/09/29/exploring-prosperidad-home-of-agusan-del-surs-beautiful-waterfalls/"
+        ],
+        "checkedDate": "2026-11-06"
+      },
+      {
+        "method": "Current Flickr public search with reusablephoto licensefilter; allreturned exactsubject identities reviewed",
+        "url": "https://www.flickr.com/search/?text=Bega%20Falls&license=4%2C5%2C6%2C9%2C10",
+        "status": 200,
+        "proofFile": "audits/phase14/media-one-evidence/bega-falls-flickr-search.html",
+        "metadataFile": "audits/phase14/media-one-evidence/flickr-searches.json",
+        "returnedPhotoModels": 9,
+        "result": "Australia Bega/Monaro photographs rejected as wrongcountry"
+      }
+    ],
+    "searchCompleted": true,
+    "checkedAt": "2026-11-07T06:58:21.692Z",
+    "automaticResolutionAvailable": false,
+    "manualAction": [
+      "Owner/photographer authorization for the current exact-destination photograph, or an authentic replacement with source, creator and a reusable license; an official webpage credit alone is insufficient."
+    ],
+    "researchLimit": "A bounded search is not proof no suitablephoto exists anywhere. No ownercontact, purchase, originalphoto authorization orsyntheticphoto was fabricated."
+  }
+]

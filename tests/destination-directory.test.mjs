@@ -1,0 +1,52 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const {loadCatalog}=require('../lib/destination-catalog.cjs');
+const browserScriptContext=vm.createContext({module:{exports:{}}});
+vm.runInContext(fs.readFileSync('public/destination-directory.js','utf8'),browserScriptContext);
+const {matches,sortCards}=browserScriptContext.module.exports;
+const data=loadCatalog(),html=fs.readFileSync('dist/destinations/index.html','utf8');
+const {experienceKey}=require('../lib/destination-directory.cjs');
+const records=Array.from(data.places,(d,rank)=>({name:d.name,rank,region:d.region,provinces:(d.provinces||d.province.split(/\s*\/\s*/)).join('|'),category:experienceKey(d.category),search:[d.name,d.province,d.municipality,d.summary,d.category].join(' ')}));
+const state={q:'',province:'all',region:'all',category:'all',sort:'picks'};
+test('redesigned directory retains all unique canonical destination links and collection schema',()=>{
+ const links=[...html.matchAll(/class="destination-index-link directory-card-link" href="([^"]+)"/g)].map(m=>m[1]);
+ assert.equal(links.length,284);assert.equal(new Set(links).size,284);
+ for(const d of data.places)assert(links.includes('/destinations/'+d.id+'/'));
+ assert.equal((html.match(/<h1\b/g)||[]).length,1);
+ assert(html.includes('rel="canonical" href="https://lakbay.online/destinations/"'));
+ assert(!html.includes('noindex'));assert(html.includes('"numberOfItems":284'));
+ assert(html.includes('destination-directory.css?rev=directory1'));
+ assert(html.includes('destination-directory.js?rev=directory1'));
+ assert(!html.includes('src="/directory-filters.js'));
+});
+test('combined directory filters distinguish island groups, provinces and experiences with accent-insensitive search',()=>{
+ assert.equal(records.filter(c=>matches(c,state)).length,284);
+ assert.equal(records.filter(c=>matches(c,{...state,region:'Luzon'})).length,118);
+ const aklan=records.filter(c=>matches(c,{...state,province:'Aklan',region:'Visayas'}));
+ assert(aklan.length>0);assert(aklan.every(c=>c.provinces.split('|').includes('Aklan')));
+ assert.equal(records.filter(c=>matches(c,{...state,province:'Aklan',region:'Mindanao'})).length,0);
+ assert.equal(records.filter(c=>matches(c,{...state,q:'not-a-real-destination-99999'})).length,0);
+ const nido=records.filter(c=>matches(c,{...state,q:'el nido palawan',category:'beaches-islands'}));assert.equal(nido.length,1);assert.equal(nido[0].name,'El Nido');
+ assert(records.some(c=>matches(c,{...state,q:'osmena'})));
+ assert(matches(records.find(c=>c.name==='Jawili Falls'),{...state,q:'waterfalls'}));
+ assert(records.filter(c=>matches(c,{...state,category:'culture-heritage'})).length>40);
+});
+test('directory sorting does not mutate the curated catalog and is reversible',()=>{
+ const original=records.map(c=>c.name),az=sortCards(records,'az'),za=sortCards(records,'za');
+ assert.deepEqual(records.map(c=>c.name),original);
+ assert.deepEqual(Array.from(az,c=>c.name),original.slice().sort((a,b)=>a.localeCompare(b)));
+ assert.deepEqual(Array.from(za,c=>c.name),Array.from(az,c=>c.name).reverse());
+ assert.deepEqual(Array.from(sortCards(az,'picks'),c=>c.name),original);
+});
+test('directory preserves attribution and honest missing-photo treatment with accessible controls',()=>{
+ assert(html.includes('Photo not yet available'));
+ for(const marker of ['aria-label="Island group"','aria-label="Experience type"','aria-live="polite"','aria-label="Clear destination search"','id="directory-empty-reset"','id="directory-more"','<noscript>'])assert(html.includes(marker),marker);
+ assert(html.includes('Kalithecat00'));assert(html.includes('creativecommons.org/licenses/by-sa/4.0'));
+ assert(html.includes('Marine Conservation Philippines'));assert(html.includes('Image by: Marine Conservation Philippines'));
+ const css=fs.readFileSync('public/destination-directory.css','utf8');
+ assert(css.includes('[hidden]{display:none!important}'));assert(css.includes('prefers-reduced-motion'));assert(css.includes(':focus-visible'));
+});

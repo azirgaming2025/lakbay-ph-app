@@ -1,0 +1,590 @@
+[
+  {
+    "id": "hurom-hurom-spring",
+    "slug": "hurom-hurom-spring",
+    "name": "Hurom-Hurom Cold Spring",
+    "province": "Aklan",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Assigned 2016 travelogue image has no established open reuse grant."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Exact Hurom-Hurom/Laserna,Nabas image identity and original file.",
+      "Image-specific permission from the actual photographer for commercial website display and resize/crop, or an admissible open license with author/source."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Ask Tetay Palma/the photo owner for image-specific reuse permission or obtain a correctly identified licensed replacement.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://warangngabinukot.wordpress.com/2016/03/22/taking-a-dip-at-the-hurom-hurom-cold-spring/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Tetay Palma’s dated 2016 spring account identifies the correct place, but no explicit open license or reuse permission was found. Historic prices and bathing descriptions are not new current guidance."
+      },
+      {
+        "url": "https://warangngabinukot.wordpress.com/about/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "No explicit photo-reuse grant established. Bounded Flickr/Commons search returned juicer and neighborhood false positives, which were rejected."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "suhot-cave-spring",
+    "slug": "suhot-cave-spring",
+    "name": "Suhot Cave and Spring",
+    "province": "Capiz",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Capiz Times source reserves rights; no licensed exact-location substitute is verified."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "A Suhot,Dolores,Dumalag image whose scene is independently identified.",
+      "Actual photographer identification and written reuse grant or a compatible open license; authoring an article alone is not proof of photo ownership."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Ask the Capiz Times to identify the photograph owner and obtain permission covering Lakbay use and display cropping.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://thecapiztimes.com/articles/the-famous-suhot-cave-and-spring/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "The historical Suhot photo accompanies Ramon Atinon’s 2021 article; footer states All Rights Reserved. No independent reusable exact-location photo was established."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "cabagnow-cave-pool",
+    "slug": "cabagnow-cave-pool",
+    "name": "Cabagnow Cave Pool",
+    "province": "Bohol",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "The exact Cabagnow photograph by Jeffrey Rilles/Traveling Morion is All rights reserved; assigned official-source image also lacks a documented reusable grant."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Image-specific permission from the actual owner, or a verified open-licensed photo of Cabagnow Cave Pool in Anda.",
+      "Original/source URL, creator, license terms and any attribution/cropping conditions."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Obtain a grant from Jeffrey Rilles or the actual assigned-image owner; do not copy a CC label from a different Anda photo.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://www.flickr.com/photos/travelingmorion/40286528182",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Jeffrey Rilles identifies Cabagnow Cave Pool, Anda, Bohol; page states All rights reserved. Correct identity does not clear reuse."
+      },
+      {
+        "url": "https://www.flickr.com/photos/travelingmorion/40286528182",
+        "method": "Phase12 actual file-page read through web retrieval",
+        "checkedDate": "2026-11-06",
+        "result": "Caption identifies Cabagnow Cave Pool,Anda,Bohol; Jeffrey Rilles is the named photographer; the page explicitly states All rights reserved. No change to the rights blocker."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "ulan-ulan-falls",
+    "slug": "ulan-ulan-falls",
+    "name": "Ulan-Ulan Falls",
+    "province": "Biliran",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "No verified open license for the assigned Ulan-Ulan waterfall image."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "A photograph explicitly identifying Ulan-Ulan Falls,Sampao,Almeria,Biliran.",
+      "Original creator and compatible image-specific reuse license or written permission."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Ask the provincial tourism office to identify the image creator and supply rights evidence, or source an admissible exact-waterfall replacement.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://biliran.gov.ph/2024/11/05/ulan-ulan-falls/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Existing province-backed location and overview remain valid. No exact open-licensed photo was verified; Commons false positives concern fish called ulan-ulan and unrelated overseas waterfalls. No replacement adopted."
+      },
+      {
+        "query": "\"Ulan Ulan Falls\" \"Creative Commons\"",
+        "method": "Phase12 bounded photo-license search; discovery only",
+        "checkedDate": "2026-11-06",
+        "result": "No exact Biliran waterfall file with a fully verified open license established. Unrelated ULAN artist-authority records/overseas waterfalls are not candidates."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "bega-falls",
+    "slug": "bega-falls",
+    "name": "Bega Falls",
+    "province": "Agusan del Sur",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Official destination gallery has reserved-rights evidence and no image-specific reuse grant."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Exact Bega Falls,Mabuhay,Prosperidad photograph with creator/source evidence.",
+      "Written image-specific permission or an admissible license from the actual rights holder; government hosting alone is insufficient."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Request a release from the Provincial Tourism Office/actual photographer identifying the exact photo and permitted website adaptations.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Correct official destination gallery is accessible, but footer states Copyright 2026 Provincial Tourism Office of Agusan del Sur, All rights reserved. Government hosting alone is not a reuse license."
+      },
+      {
+        "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+        "method": "Phase12 direct web retrieval attempted",
+        "checkedDate": "2026-11-06",
+        "result": "Tool could not retrieve this URL. No new permission or factual verification inferred; the separately preserved Phase11 actual body/footer evidence remains the basis for the blocker."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "tugonan-falls",
+    "slug": "tugonan-falls",
+    "name": "Tugonan Falls",
+    "province": "Agusan del Sur",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Official visitor page reserves rights; reuse authority for the photograph is not verified."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Exact Tugonan Falls,San Lorenzo,Prosperidad depiction.",
+      "Photographer identity plus image-specific reuse permission or compatible open-license record."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Ask the tourism office to provide photographer ownership and the exact image grant, rather than relying on its public gallery.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Substantive source-backed guidance already exists. Footer states All rights reserved; no image-specific license or staff-ownership clearance was established."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "kopiat-island",
+    "slug": "kopiat-island",
+    "name": "Kopiat Island",
+    "province": "Davao de Oro",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Operator marketing images provide no explicit application reuse grant; the separately verified Louie Bryan Lapat image is All rights reserved."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Image identifying Kopiat Island/Mabini or an accurately qualified view at the resort.",
+      "Owner permission or compatible license including website use,cropping and required credit."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Obtain an image-specific release from Dusit/its actual photographer or Louie Bryan Lapat; booking access is not a media license.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://www.flickr.com/photos/louielapat/8874287731",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Louie Bryan Lapat identifies Kopiat Island, Mabini; page states All rights reserved."
+      },
+      {
+        "url": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Operator materials support the island resort context but do not give this application an explicit reuse grant for its marketing photographs. No permission was inferred from booking availability."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "balut-island",
+    "slug": "balut-island",
+    "name": "Balut Island",
+    "province": "Davao Occidental",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Existing source and exact Sarangani/Davao Occidental Flickr photographs reserve rights."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Exact Balut Island in Sarangani municipality,Davao Occidental,not the separate Kalamansig island or Tondo.",
+      "Original creator and compatible license/written permission for the selected photograph."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Obtain owner permission or a licensed exact-island replacement; keep historic shipping/province labels out of current claims.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://gensantos.com/my-journey-to-balut-island-the-series-on-board-mv-song-of-dolly/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Footer states All Rights Reserved. The old story’s historical province/municipality labels and shipping details are not used to replace the newer verified records."
+      },
+      {
+        "url": "https://www.flickr.com/photos/eazy360/14853148788",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Exact Balut Island, Sarangani, Davao Occidental caption; All rights reserved. A separate Balut Island in Kalamansig was rejected."
+      },
+      {
+        "url": "https://www.flickr.com/photos/29421855@N07/4787976952",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Correct Sarangani island-group setting but All rights reserved. No reuse permission established."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "bitaog-beach",
+    "slug": "bitaog-beach",
+    "name": "Bitaog Beach",
+    "province": "Dinagat Islands",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "The DOT Caraga account photo identifies Bitaog but explicitly reserves all rights; no reuse clearance is verified."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Exact Bitaog Beach,Unib Island/Basilisa,Dinagat Islands depiction.",
+      "Image-specific rights release/ownership evidence or compatible license; public-government account status alone cannot override the stated terms."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Ask DOT Caraga/the actual photographer for an exact-image release or provide a verified licensed substitute.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://www.flickr.com/photos/dotcaraga/3309816301/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "DOT Caraga uploader and Bitaog Beach, Dinagat Islands title establish identity, but the specific photo page explicitly says All rights reserved. Government account status is not used to override that statement."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "pangabangan-tidal-pool",
+    "slug": "pangabangan-tidal-pool",
+    "name": "Pangabangan Tidal Pool",
+    "province": "Dinagat Islands",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "The photographer image reserves rights and broadly identifies Pangabangan Island rather than the specific tidal pool."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [
+      "candidate-image-identity-unverified"
+    ],
+    "evidenceNeeded": [
+      "A caption/provenance trail identifying the actual Pangabangan tidal pool/Blue Lagoon in Libjo.",
+      "Creator and compatible open license or written image-specific permission; a generic island view is insufficient for a pool claim."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Obtain a correctly identified pool image and reuse permission; do not relabel the rights-reserved broad island landscape.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://www.flickr.com/photos/31891584@N02/52463255342/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "J. P. Leo Castillo’s Pangabangan Island landscape page explicitly displays All rights reserved. Generic license options embedded in Flickr’s application bundle are not the photo’s license. Its broad karst-island caption also does not identify the tidal pool itself."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "sapang-dalaga-falls",
+    "slug": "sapang-dalaga-falls",
+    "name": "Sapang Dalaga Falls",
+    "province": "Misamis Occidental",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Source photograph is identifiable and decodes at a usable size,but its reuse permission remains unverified."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Original creator identification for the exact Sapang Dalaga waterfall photo.",
+      "Explicit image-specific license or owner consent for commercial website display and resizing/cropping."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Ask Misamis Society/the actual photographer for the grant or choose a fully verified licensed replacement.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://misamissociety.wordpress.com/msf-gallery/sapang-dalaga-falls-of-sapang-dalaga/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "The source identifies the falls and a 513×590 image, but no explicit photo-reuse permission was established. A Flickr album search alone does not verify exact photo rights."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "mount-minandar",
+    "slug": "mount-minandar",
+    "name": "Mount Minandar",
+    "province": "Maguindanao del Norte",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Third-party government-work attribution links only to the LGU homepage; primary creator ownership/reuse authority is missing."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "Exact Mount Minandar photograph and creator/provenance from the primary source.",
+      "Documented image-specific open terms,government-employee official-duty ownership evidence,or rights-holder permission."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Request primary image-specific rights evidence from the LGU/photographer; do not inherit an independent guide's public-domain assertion.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://travel.betterbarmm.com/places/mount-minandar",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "The independent guide labels the municipality photo a government work, but links only to the LGU homepage. Its own public-domain footer cannot establish another photographer’s rights."
+      },
+      {
+        "url": "https://datuodinsinsuat.gov.ph/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Correct MINANDAR image labels exist; no explicit creator ownership or image-specific reuse grant was established in the retrieved body. Keep the rights blocker rather than inheriting a third-party assertion."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "mauboh-beach",
+    "slug": "mauboh-beach",
+    "name": "Mauboh Beach",
+    "province": "Sulu",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Assigned travel-blog image lacks verified reuse permission; a public-domain BIO article does not identify a specific Mauboh beach image."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [
+      "candidate-image-identity-unverified"
+    ],
+    "evidenceNeeded": [
+      "Exact Mauboh/Umangay beach depiction,not a generic Sulu beach or infrastructure photograph.",
+      "Creator and image-specific reuse terms; if using the BIO candidate,the actual image/caption must first establish beach identity."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Ask the photographer or BIO to identify and clear an exact beach photograph; a page-wide rights statement cannot supply missing image identity.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "The government article has an explicit public-domain footer and mentions Mauboh/Umangay Beach. Its accessible images concern infrastructure and lack a caption identifying a specific Mauboh beach view. Rights on a page do not resolve photographic identity; no image was relabelled as this beach."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  },
+  {
+    "id": "bugtong-bato-falls",
+    "slug": "bugtong-bato-falls",
+    "name": "Bugtong Bato Falls",
+    "province": "Antique",
+    "checkedDate": "2026-11-06",
+    "exactBlockers": [
+      "Substantive core content was recovered in Phase11,but no correctly identified reusable photograph has been cleared."
+    ],
+    "baselineBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "rootCause": "photo-reuse-permission",
+    "secondaryRootCauses": [],
+    "evidenceNeeded": [
+      "An exact Bugtong Bato Falls,Tuno,Tibiao,Antique image,not the same-name Malapascua dive site.",
+      "Original creator,source and compatible license or written permission for the chosen waterfall photo."
+    ],
+    "automaticNow": false,
+    "automaticResolutionAvailable": false,
+    "manualReviewRequired": true,
+    "automaticPath": "Conditional only: automatically verify and integrate a new authentic exact-destination photograph after a compatible license/ownership grant and depiction evidence are actually available. No such admissible replacement was verified in this review.",
+    "manualAction": "Obtain permission for the actual waterfall image or a verified licensed substitute; preserve the existing dated source-backed route notes.",
+    "resolutionEffort": "Medium: one media-clearance dependency; effort depends on owner response or a new verified replacement.",
+    "seoValueStatus": "Unknown traffic/search volume; parent ranks using observed internal-link counts and completeness,not invented demand.",
+    "sourceChecks": [
+      {
+        "url": "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Alex C. Delos Santos’s 29 December 2020 reporting supplies substantive Tuno approach and organized-guiding evidence. This resolves the previous lack of a meaningful destination description, not current access permission. The article’s photos remain All Rights Reserved."
+      },
+      {
+        "url": "https://experiencewesternvisayas.com/antique/",
+        "method": "Phase12 review of preserved Phase11 verified evidence; not a fresh retrieval",
+        "evidenceFile": "audits/phase11/research-c.json",
+        "sourceReadDate": "2026-11-06",
+        "result": "Page still says website is being tested; ownership was not established, so it is not treated as definitive DOT evidence. The 109MB Southwest operator PDF could not be fully retrieved by the web tool and is not counted as a read source."
+      },
+      {
+        "url": "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times",
+        "method": "Phase12 actual complete reporter article and footer read",
+        "checkedDate": "2026-11-06",
+        "result": "The 29December2020 report still supplies dated route and landscape context; its footer states All Rights Reserved. No reusable photo grant identified; old fares,timings and tier access are not promoted as current."
+      }
+    ],
+    "decision": "Remain blocked; do not promote without the unmet media gate",
+    "qualityGateDecision": "Existing verified content retained. No facts,coordinates,prices,schedules,photographs or citations invented."
+  }
+]

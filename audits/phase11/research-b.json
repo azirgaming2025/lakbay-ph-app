@@ -1,0 +1,426 @@
+[
+  {
+    "id": "lake-holon",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Phase 8 core verification incomplete; editorial approval withheld",
+      "Core factual review: A current official reopening or access decision is needed after the documented April 2026 tourism suspension before a normal trekking visit can be recommended."
+    ],
+    "checks": [
+      {
+        "url": "https://www.gmanetwork.com/regionaltv/news/114366/lake-holon-closed-temporarily-after-mindanao-quake-landslides/story/",
+        "method": "Opened and read the complete54-line GMA Regional TV article, publishedJune9,2026",
+        "result": "GMA reports DENR-12 suspended visitor/trekking access afterJune8quake/landslides untilfurthernotice. This supersedes April-only chronology, but is not a personally retrieved DENR notice or a reopening."
+      },
+      {
+        "query": "site:r12.denr.gov.ph \"Holon\" \"2026\"",
+        "method": "Bounded primary-domain search",
+        "result": "No readable later official reopening decision found. April reopening leads precede the June closure and do not resolve it."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block."
+    ],
+    "recommendedAction": "Update the access chronology with the later attributed news report; retain the readiness block until a dated official reopening decision is verified.",
+    "editorialPatch": {
+      "overview": "Lake Holon’s access needs a fresh official check before any trekking plan. In a report published on 9 June 2026, GMA Regional TV says DENR-12 temporarily suspended visitors and trekking after the 8 June earthquake and reported landslides around Mt. Melibengoy. The report says the closure continues until further notice. This is later than the April suspension notice previously cited here; no subsequent official reopening decision was verified in this review.",
+      "sourcesToAdd": [
+        {
+          "url": "https://www.gmanetwork.com/regionaltv/news/114366/lake-holon-closed-temporarily-after-mindanao-quake-landslides/story/",
+          "title": "Lake Holon closed temporarily after Mindanao quake, landslides",
+          "publisher": "GMA Regional TV News",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete accessible news article. It reports a DENR notice; the original notice was not independently retrieved.",
+          "verifiedClaims": [
+            "The June9,2026 report describes a post-earthquake suspension of visitors and trekking until further notice."
+          ]
+        }
+      ],
+      "blockingIssues": [
+        "A dated official reopening/access decision after the June2026 earthquake-related closure has not been verified; retain the normal-visit readiness block."
+      ],
+      "verificationGapsToAdd": [
+        "The April reopening reports precede the June closure; no later official reopening decision was verified."
+      ]
+    }
+  },
+  {
+    "id": "lang-dulay-weaving-center",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; source reserves rights and no explicit reusable photograph license was established."
+      },
+      {
+        "url": "https://www.flickr.com/photos/eazy360/6161954707/",
+        "method": "Exact-photo page request and bounded author search",
+        "result": "Correct center title found, but direct page cache miss; no admissible explicit photo license verified. Tag-page statements belong to mixed authors and cannot license this photograph."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "laswitan-lagoon",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://surigaodelsur.gov.ph/tourism/spotlight",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "Source request failed; no new permission inferred."
+      },
+      {
+        "query": "site:commons.wikimedia.org \"Laswitan\"",
+        "method": "Bounded Commons-focused web search",
+        "result": "No correct openly licensed image established. Prior exact-location Flickr images remain all-rights-reserved."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "sohoton-cove",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Phase 5 core verification incomplete; editorial approval withheld",
+      "Core factual review: The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "checks": [
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Middle_Bucas_Grande_in_Dapa,_Siargao.jpg",
+        "method": "Read actual photographer caption and license",
+        "result": "Own-work caption says scene en route to Sohoton Cove, not inside it. The previous image-identity blocker is confirmed."
+      },
+      {
+        "url": "https://www.flickr.com/photos/iwanttobeanomad/24841354455/",
+        "method": "Read actual photo page and followed its license link",
+        "result": "Yidian Cheow identifies Sohoton Cove, taken June23,2015, but its license is CC BY-NC-ND2.0, not an admissible open commercial/cropping license."
+      },
+      {
+        "url": "https://creativecommons.org/licenses/by-nc-nd/2.0/deed.en",
+        "method": "Opened exact license linked by the photograph",
+        "result": "License includes NonCommercial and NoDerivatives restrictions; not adopted."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Phase 5 core verification incomplete; editorial approval withheld",
+      "Core factual review: The existing credited image identifies Middle Bucas Grande, not a verified view of Sohoton Cove. Confirm depiction or obtain a correctly identified licensed replacement.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "recommendedAction": "Obtain a correctly identified depiction and admissible reuse rights; preserve existing qualified context image and block."
+  },
+  {
+    "id": "masjid-dimaukom",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.rjdexplorer.com/pink-mosque-masjid-dimaukom/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/File:Cotabato_City_Plaza_stage,_Sinsuat_Avenue_top_view_night_(Cotabato_City;_08-16-2023).jpg",
+        "method": "Read Commons caption/license, fetched exact-file API metadata, downloaded and visually inspected original thumbnail",
+        "result": "Rejected: description incorrectly names Masjid Dimaukom, while the actual photograph depicts a nighttime Cotabato street/plaza. Evidence image and metadata saved under b/evidence. CC BY-SA rights do not cure wrong depiction."
+      },
+      {
+        "url": "https://commons.wikimedia.org/wiki/User_talk:Herbertkikoy",
+        "method": "Read photo-permission notices in returned source body",
+        "result": "Dimaukom Mosque photo leads have permission/deletion notices; not reuploaded or adopted."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "kaparkan-falls",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://abramazing.com/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; source reserves rights and no explicit reusable photograph license was established."
+      },
+      {
+        "query": "site:commons.wikimedia.org \"Kaparkan Falls\"",
+        "method": "Bounded web search",
+        "result": "No correct openly licensed image established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "dupag-rock-formation",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+      },
+      {
+        "query": "site:commons.wikimedia.org \"Dupag\"",
+        "method": "Bounded web search",
+        "result": "No correct open-licensed destination image established. A Flickr DuPage ice-rescue result is unrelated and rejected."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "lussok-crystal-cave",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://lunaapayao.gov.ph/destinations/lussok-cave/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+      },
+      {
+        "query": "site:commons.wikimedia.org \"Lussok\" \"Apayao\"",
+        "method": "Bounded search plus retained previous candidate identity audit",
+        "result": "No correct Luna/Apayao candidate established. Prior Lussok Cave and Subterranean Lagoon photograph is in Calayan, a different destination."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "balbalasang",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Phase 3 core verification incomplete; editorial approval withheld",
+      "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "checks": [
+      {
+        "url": "https://www.episcopalarchives.org/files/som/Spirit_of_Missions_19260901.pdf",
+        "method": "Read returned archive body and explicit reuse statement",
+        "result": "Caption identifies Balbalasang school plaza, but archive states copyright2022 Domestic and Foreign Missionary Society and permission required for reuse/publication. No inferred public-domain clearance."
+      },
+      {
+        "url": "https://thecordillerareview.upb.edu.ph/wp-content/uploads/2021/03/TCRIV2_2_griffiths.html",
+        "method": "Read returned article captions and photographer attribution",
+        "result": "Article identifies village homes, church and valley photographs by Al Griffiths, but no photograph reuse permission was established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Phase 3 core verification incomplete; editorial approval withheld",
+      "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "recommendedAction": "Obtain a correctly identified depiction and admissible reuse rights; preserve existing qualified context image and block."
+  },
+  {
+    "id": "calinawan-cave",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://rizalprovince.ph/pages/tourism.html",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+      },
+      {
+        "query": "\"Calinawan Cave\" \"Some rights reserved\"",
+        "method": "Bounded exact-place image-rights search",
+        "result": "No admissible correct-destination photo license established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "catandayagan-falls",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+      },
+      {
+        "query": "\"Catandayagan\" \"Creative Commons\"",
+        "method": "Bounded exact-place license search",
+        "result": "Video music licensing and an academic CC BY-NC article do not establish an admissible destination photograph license. Neither adopted."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "halea-nature-park",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+      },
+      {
+        "query": "\"Halea\" \"Creative Commons\"",
+        "method": "Bounded exact-place license search",
+        "result": "Returned unrelated author-name results, not destination photographs; rejected."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "borobangcaso",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; no explicit photograph reuse license was established in the inspected license/rights context. Government publication or credit is not sufficient."
+      },
+      {
+        "query": "\"Borobangkaso\" \"Flickr\"",
+        "method": "Bounded exact-place photo search",
+        "result": "No admissible correct-destination photo license established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "tukuran-falls",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+      },
+      {
+        "query": "site:commons.wikimedia.org \"Tukuran\"",
+        "method": "Bounded Commons-focused search and result identity review",
+        "result": "Results concern Tukuran municipality in Zamboanga del Sur, not Tukuran Falls in Oriental Mindoro; rejected."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "aslom-island",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.travelorientalmindoro.ph/place/aslom-island",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+      },
+      {
+        "query": "\"Aslom Island\" \"Creative Commons\"",
+        "method": "Bounded image-rights search and returned place/scope review",
+        "result": "An Aslom village/Biliran photograph and a habitat map are not an authentic Bulalacao island landscape replacement."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  },
+  {
+    "id": "suguicay-island",
+    "checkedDate": "2026-11-06",
+    "priorBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "checks": [
+      {
+        "url": "https://www.travelorientalmindoro.ph/place/suguicay-island",
+        "method": "Fetched public source HTML and inspected recorded rights/license context; evidence saved in b/evidence/source-rights-fetch.json",
+        "result": "HTTP200; map copyright link applies to map data, not destination photographs. No explicit photo reuse grant established."
+      },
+      {
+        "query": "\"Suguicay\" \"Some rights reserved\"",
+        "method": "Bounded exact-place photo-rights search",
+        "result": "No admissible correct-destination photograph license established."
+      }
+    ],
+    "decision": "unresolved",
+    "remainingBlockers": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "recommendedAction": "Obtain an authentic exact-destination photo with explicit admissible reuse permission; do not substitute same-name or nearby places."
+  }
+]

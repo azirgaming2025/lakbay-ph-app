@@ -1,0 +1,155 @@
+{
+  "generated": "2026-11-06T16:05:24.391Z",
+  "batchSize": 2,
+  "records": {
+    "hinagdanan-cave": {
+      "id": "hinagdanan-cave",
+      "sources": [
+        {
+          "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+          "title": "Bohol Island UNESCO Global Geopark — Hinagdanan Cave",
+          "publisher": "Bohol Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "Hinagdanan Cave is in Dauis.",
+            "The geosite description identifies natural lighting, stalactites, stalagmites and an underground lagoon."
+          ]
+        }
+      ],
+      "overview": "Hinagdanan Cave in Dauis combines limestone formations with an underground lagoon. The provincial geosite account emphasizes the light entering the cave and the contrasting stalactites and stalagmites. Look at these features from the designated route rather than treating the water as automatically open for swimming. Ask staff which parts can be visited and whether a guide is required. For an itinerary, distinguish this underground stop from nearby outdoor beach activities so that appropriate footwear and access needs can be considered.",
+      "location": "Dauis, Bohol",
+      "municipality": "Dauis",
+      "transport": null,
+      "activities": [
+        "Observing cave formations from the visitor route",
+        "Looking at the naturally lit underground lagoon"
+      ],
+      "tips": [
+        "Do not touch or climb mineral formations.",
+        "Ask about wet steps and current water-entry restrictions."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current swimming permission, entry conditions, fees and hours were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 10,
+      "heroAlt": "Interior of Hinagdanan Cave in Bohol",
+      "photoOverride": {
+        "src": "images/editorial-completion/hinagdanan-cave.webp",
+        "title": "Hinagdanan cave, Bohol.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Hinagdanan_cave,_Bohol.jpg",
+        "author": "Qaalvin",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Hinagdanan_cave,_Bohol.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Photographer caption and category identify Hinagdanan Cave, Bohol. Image identity does not establish current swimming permission.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "balbalasang": {
+      "id": "balbalasang",
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/balbalan-eco-village-named-best-tourism-community-in-cordillera/",
+          "title": "Balbalan Eco-Village named best tourism community in Cordillera",
+          "publisher": "Philippine Information Agency, reporting Balbalan LGU and DOT-CAR",
+          "checkedDate": "2026-11-05",
+          "verificationMethod": "Full primary government report read; published 2025-10-10",
+          "verifiedClaims": [
+            "Balbalasang Eco-Village is in Balbalan, Kalinga, within Balbalasang-Balbalan National Park.",
+            "The community was recognized in the 2025 Cordillera tourism-village awards.",
+            "The report identifies an Anglican church, Saltan River and community-based cultural experiences."
+          ]
+        }
+      ],
+      "overview": "Balbalasang Eco-Village is a community destination within the wider Balbalasang-Balbalan National Park, not a synonym for the entire protected area. A government report on its tourism-village recognition highlights community involvement alongside the Anglican church and Saltan River. The distinction matters when arranging a visit: village interpretation and a wider park excursion are different requests.",
+      "location": "Balbalasang Eco-Village, municipality of Balbalan, Kalinga, in the Cordillera. Keep the village destination distinct from the full national-park boundary.",
+      "municipality": "Balbalan",
+      "adminRegion": "Cordillera Administrative Region",
+      "transport": null,
+      "activities": [
+        "Ask the community tourism organizers about cultural interpretation and a church-area visit.",
+        "Discuss permitted local walks or Saltan River viewpoints before setting an excursion route."
+      ],
+      "tips": [
+        "Planning advice: tell the tourism office whether you want a village visit or a wider protected-area excursion, and obtain permission before entering community spaces."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current road access, public-transfer services, community-guide availability and booking procedure were not verified.",
+        "Park permits, excursion charges, opening arrangements and trail conditions require local confirmation.",
+        "No flower-blooming calendar, wildlife-sighting promise or best visiting month is asserted.",
+        "Existing image is regional park context only, not a verified depiction of Balbalasang Eco-Village."
+      ],
+      "blockingIssues": [
+        "The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed."
+      ],
+      "sourceReplacement": {
+        "previousURL": "https://pia.gov.ph/news/dot-promotes-community-based-tourism-with-best-tourism-village/",
+        "reason": "Use the newer 2025 government report, which specifically distinguishes the eco-village and national-park setting."
+      },
+      "phase": 3,
+      "heroAlt": "Forested river landscape in Balbalasang-Balbalan National Park; regional context for the eco-village guide",
+      "contextualImage": true,
+      "heroCaption": "Regional park landscape photograph. The eco-village is not confirmed as depicted in this image.",
+      "researchLimitations": [],
+      "approvedForIndexing": false,
+      "status": "source-checked-partial",
+      "implementation": "Existing verified notes retained; village-photo blocker reconfirmed",
+      "completionResearch": {
+        "id": "balbalasang",
+        "overview": "Balbalasang Eco-Village is a community destination within the wider Balbalasang-Balbalan National Park, not a synonym for the entire protected area. A government report on its tourism-village recognition highlights community involvement alongside the Anglican church and Saltan River. The distinction matters when arranging a visit: village interpretation and a wider park excursion are different requests.",
+        "location": "Balbalasang Eco-Village, Balbalan, Kalinga",
+        "sources": [
+          {
+            "url": "https://pia.gov.ph/news/balbalan-eco-village-named-best-tourism-community-in-cordillera/",
+            "title": "Balbalan Eco-Village named best tourism community in Cordillera",
+            "publisher": "Philippine Information Agency, reporting Balbalan LGU and DOT-CAR",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The eco-village is in Balbalan within Balbalasang-Balbalan National Park.",
+              "The 10 October 2025 report records tourism-village recognition and highlights the Anglican church, Saltan River and community experiences."
+            ],
+            "verificationMethod": "Fully read the government report again on 2026-11-06; preserve previous verified content and the separate photo blocker."
+          }
+        ],
+        "activities": [
+          "Asking community organizers about cultural interpretation",
+          "Discussing permitted church-area or river-viewpoint visits"
+        ],
+        "tips": [
+          "Specify whether you want a village visit or a wider park excursion.",
+          "Obtain permission before entering community spaces."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current community-guide availability, road conditions, booking and permits require local confirmation.",
+          "The existing image depicts regional park scenery rather than a verified eco-village view."
+        ],
+        "blockingIssues": [
+          "The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed."
+        ],
+        "municipality": "Balbalan",
+        "adminRegion": "Cordillera Administrative Region",
+        "contextualImage": true,
+        "heroAlt": "Forested river landscape in Balbalasang-Balbalan National Park; regional context for the eco-village guide",
+        "heroCaption": "Regional park landscape photograph. The eco-village is not confirmed as depicted in this image."
+      }
+    }
+  },
+  "combinedNotes": 161
+}

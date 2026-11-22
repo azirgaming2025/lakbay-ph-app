@@ -1,0 +1,20 @@
+{
+  "checked": "2026-11-07T01:41:18.624Z",
+  "baselineReady": 224,
+  "reviewed": 46,
+  "verifiedReplacementPhotos": 6,
+  "coreInformationImproved": [
+    "cresta-de-gallo"
+  ],
+  "accessDecisionsResolved": 0,
+  "changedIDs": [
+    "malagos-chocolate-museum",
+    "sohoton-cove",
+    "masjid-dimaukom",
+    "kaparkan-falls",
+    "tukuran-falls",
+    "balut-island",
+    "cresta-de-gallo"
+  ],
+  "productionDeployment": "Not authorized; local only"
+}

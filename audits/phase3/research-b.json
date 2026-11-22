@@ -1,0 +1,113 @@
+[
+  {
+    "id":"bakhawan-ecopark",
+    "sources":[{"url":"https://kaliboaklan.gov.ph/vibrant-kalibo/","title":"Vibrant Kalibo — Places","publisher":"Municipal Government of Kalibo","checkedDate":"2026-11-05","verificationMethod":"Full primary page read","verifiedClaims":["Bakhawan Eco-Park is listed among Kalibo's visitor attractions.","The municipality describes its mangrove-reforestation origin and boardwalk-based eco-tourism features."]}],
+    "overview":"Bakhawan's main story is the rehabilitation of a mangrove coast, rather than a conventional beach-resort visit. Kalibo's municipal guide describes how the reforestation project developed into an eco-tourism site with a boardwalk and study-visit facilities. A visit can focus on the relationship between coastal habitats and community conservation, subject to confirmed site access.",
+    "location":"Bakhawan Eco-Park is in the municipality of Kalibo, Aklan. This is a specific mangrove attraction, not a name for all of Kalibo's coast.",
+    "municipality":"Kalibo",
+    "transport":null,
+    "activities":["Ask about permitted boardwalk access for observing the mangrove environment.","Use the visit to learn about the site's reforestation history."],
+    "tips":["Planning advice: confirm boardwalk condition and the currently accessible sections before travelling; a listed facility is not proof that every section is open."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["No current closure notice or same-day access confirmation was obtained; this page does not promise the boardwalk is open.","Current entrance fees, hours, accessible paths and guided-study arrangements remain unverified.","The specific town-to-entrance public-transport route and fares were not verified.","No destination-specific best month or tide-based visiting window was verified."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.tpb.gov.ph/wp-content/uploads/2023/10/REGION-6.pdf","reason":"Use the fully read municipal destination description as the primary source; retain the older regional brochure as historical background, not current access verification."}
+  },
+  {
+    "id":"balbalasang",
+    "sources":[{"url":"https://pia.gov.ph/news/balbalan-eco-village-named-best-tourism-community-in-cordillera/","title":"Balbalan Eco-Village named best tourism community in Cordillera","publisher":"Philippine Information Agency, reporting Balbalan LGU and DOT-CAR","checkedDate":"2026-11-05","verificationMethod":"Full primary government report read; published 2025-10-10","verifiedClaims":["Balbalasang Eco-Village is in Balbalan, Kalinga, within Balbalasang-Balbalan National Park.","The community was recognized in the 2025 Cordillera tourism-village awards.","The report identifies an Anglican church, Saltan River and community-based cultural experiences."]}],
+    "overview":"Balbalasang Eco-Village is a community destination within the wider Balbalasang-Balbalan National Park, not a synonym for the entire protected area. A government report on its tourism-village recognition highlights community involvement alongside the Anglican church and Saltan River. The distinction matters when arranging a visit: village interpretation and a wider park excursion are different requests.",
+    "location":"Balbalasang Eco-Village, municipality of Balbalan, Kalinga, in the Cordillera. Keep the village destination distinct from the full national-park boundary.",
+    "municipality":"Balbalan","adminRegion":"Cordillera Administrative Region",
+    "transport":null,
+    "activities":["Ask the community tourism organizers about cultural interpretation and a church-area visit.","Discuss permitted local walks or Saltan River viewpoints before setting an excursion route."],
+    "tips":["Planning advice: tell the tourism office whether you want a village visit or a wider protected-area excursion, and obtain permission before entering community spaces."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current road access, public-transfer services, community-guide availability and booking procedure were not verified.","Park permits, excursion charges, opening arrangements and trail conditions require local confirmation.","No flower-blooming calendar, wildlife-sighting promise or best visiting month is asserted."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://pia.gov.ph/news/dot-promotes-community-based-tourism-with-best-tourism-village/","reason":"Use the newer 2025 government report, which specifically distinguishes the eco-village and national-park setting."}
+  },
+  {
+    "id":"baluarte-san-diego",
+    "sources":[
+      {"url":"https://intramuros.gov.ph/bsd/","title":"Welcome to Baluarte de San Diego","publisher":"Intramuros Administration","checkedDate":"2026-11-05","verificationMethod":"Full primary site-operator page read","verifiedClaims":["The site contains the remains of an earlier circular fort integrated into a later bulwark.","The circular fort was excavated in 1979 and the baluarte restored by 1992.","A garden was added and the garden area is also used for private functions."]},
+      {"url":"https://intramuros.gov.ph/hours/","title":"Intramuros Sites — Operating Hours and Fees","publisher":"Intramuros Administration","checkedDate":"2026-11-05","verificationMethod":"Full primary operating-information page read","verifiedClaims":["Baluarte de San Diego is listed Monday-Sunday, 08:00–17:00, with last entry at 16:00.","The Fort Santiago price shown on the page is not established as a Baluarte de San Diego ticket price."]}
+    ],
+    "overview":"Baluarte de San Diego reveals two layers of Manila's fortifications: an earlier circular tower and the later bulwark around it. Excavation exposed the older fort, while restoration and the added garden created an archaeological-park setting. The garden's use for private functions makes it sensible to check visitor access separately from the published general hours.",
+    "location":"Baluarte de San Diego in Intramuros, City of Manila, Metro Manila. This guide concerns the fortification and garden, not an admission pass for the entire walled district.",
+    "municipality":"City of Manila",
+    "transport":null,
+    "activities":["Compare the circular fort remains with the enclosing bulwark.","Explore permitted garden areas while respecting event or conservation barriers."],
+    "tips":["Planning advice: plan around the last-entry cutoff, and ask whether a private function affects the areas you intend to visit."],
+    "season":null,"fees":null,
+    "hours":{"text":"The Intramuros Administration lists Baluarte de San Diego as open Monday-Sunday from 08:00 to 17:00, with last entry at 16:00.","sourceURL":"https://intramuros.gov.ph/hours/","checkedDate":"2026-11-05","caveat":"Published operator hours, not a guarantee against closures or private-function restrictions; reconfirm before visiting."},
+    "verificationGaps":["A current Baluarte-specific admission price was not verified; Fort Santiago's price must not be copied here.","Specific public-transport stops, fares, event closures and step-free access remain unverified.","No preferred visiting season is asserted."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://intramuros.gov.ph/faq/","reason":"Prefer the attraction-specific operator history page, with the separate official operating-information page for hours."}
+  },
+  {
+    "id":"basilica-santo-nino-cebu",
+    "sources":[
+      {"url":"https://santoninodecebubasilica.org/8-ways-to-have-a-meaningful-pilgrimage-at-the-home-of-the-sto-nino/","title":"Eight ways to have a meaningful pilgrimage at the Home of the Sto. Niño","publisher":"Basilica Minore del Sto. Niño de Cebu, Augustinian community","checkedDate":"2026-11-05","verificationMethod":"Full primary basilica pilgrim-information page read; old candle prices were not reused","verifiedClaims":["The basilica is a living devotional site with a Santo Niño chapel and an associated pilgrimage museum.","The basilica asks pilgrims to queue quietly and orderly at the chapel."]},
+      {"url":"https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/museum/","title":"Basilica Minore del Santo Niño Museum","publisher":"Basilica Minore del Sto. Niño de Cebu","checkedDate":"2026-11-05","verificationMethod":"Full primary museum-information page read","verifiedClaims":["The museum is in the basement of the Santo Niño Pilgrim Center, at Osmeña Boulevard corner P. Burgos Street, Cebu City.","Its collections and interpretation concern the Santo Niño image and the history of Christianization.","Published daily museum hours are 08:00–11:45 and 13:00–16:45."]}
+    ],
+    "overview":"The basilica combines an active place of devotion with a separate museum visit. Its pilgrim guidance distinguishes the Santo Niño chapel from the museum in the Pilgrim Center's basement, where interpretation concerns the image and its religious history. Visitors interested in heritage can therefore plan museum time without treating worship spaces as an ordinary sightseeing queue.",
+    "location":"Basilica Minore del Santo Niño complex, Cebu City. The museum's published address is Osmeña Boulevard corner P. Burgos Street; its hours are not a schedule for every part of the basilica.",
+    "municipality":"Cebu City",
+    "transport":null,
+    "activities":["Visit the associated museum for religious-history interpretation when admission is available.","Observe the basilica's chapel and devotional spaces respectfully, following the attendants' guidance."],
+    "tips":["Planning advice: follow the basilica's quiet, orderly chapel queue and keep museum sightseeing separate from worship or services."],
+    "season":null,"fees":null,
+    "hours":{"text":"The basilica's museum page publishes daily museum visiting periods of 08:00–11:45 and 13:00–16:45.","sourceURL":"https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/museum/","checkedDate":"2026-11-05","caveat":"These hours apply to the museum, not the church, chapel or Masses; confirm any special-event changes directly."},
+    "verificationGaps":["Current museum admission charges and church/chapel access or worship schedules were not independently verified.","No airport-to-site route, public-transport timetable or fare is supplied.","Fiesta crowd arrangements and weather conditions require checks for the planned date."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.cebu.gov.ph/about/","reason":"The basilica's own pilgrim and museum pages directly support attraction-specific facts, unlike the general provincial overview."}
+  },
+  {
+    "id":"bayombong-cathedral",
+    "sources":[
+      {"url":"https://r2invest.rdc2.gov.ph/?page_id=1926","title":"Municipalities of Nueva Vizcaya","publisher":"Regional Development Council II investment website","checkedDate":"2026-11-05","verificationMethod":"Full primary regional-government page read","verifiedClaims":["St. Dominic Cathedral is identified as a historical site in Bayombong, Nueva Vizcaya.","Bayombong is the provincial capital of Nueva Vizcaya."]},
+      {"url":"https://www.nationalmuseum.gov.ph/2022/01/20/built-heritage-tradition-of-the-peoples-museum-and-library-of-bayombong-in-the-municipality-of-bayombong-nueva-vizcaya/","title":"Built Heritage Tradition of the People's Museum and Library of Bayombong","publisher":"National Museum of the Philippines","checkedDate":"2026-11-05","verificationMethod":"Full primary National Museum article read; published 2022-01-20","verifiedClaims":["The Cathedral of St. Dominic has an adjoining plaza.","The People's Museum and Library is adjacent to the cathedral/plaza and Children's Park.","The museum occupies the former provincial-capitol building."]}
+    ],
+    "overview":"Bayombong's St. Dominic Cathedral belongs to a town-centre heritage setting rather than the Cagayan province itinerary previously linked here. The National Museum describes the cathedral and its plaza alongside the nearby People's Museum and Library, housed in the former provincial capitol. That relationship gives visitors a useful way to combine religious heritage with local-history interpretation, subject to each site's access rules.",
+    "location":"St. Dominic Cathedral, municipality of Bayombong, Nueva Vizcaya. Nueva Vizcaya is the province for this destination; it must not be confused with the separate province of Cagayan.",
+    "municipality":"Bayombong",
+    "transport":null,
+    "activities":["View the cathedral's exterior and adjoining plaza where public access is permitted.","Consider the nearby People's Museum and Library as a separate heritage stop after checking its opening arrangements."],
+    "tips":["Planning advice: use Bayombong, Nueva Vizcaya in transport and map inquiries, and check cathedral services separately from museum opening hours."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current cathedral interior access, service times, museum hours and admission policies remain unverified.","A specific terminal-to-cathedral route, fare and entrance pin were not verified.","No architectural date or current restoration status is asserted without a cathedral-specific primary source."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.tourism.gov.ph/article/a-history-lover-s-guide-to-cagayan-0/","reason":"The previous Cagayan article is not an adequate destination-specific source for Bayombong in Nueva Vizcaya; replace it with the read regional-government and National Museum references."}
+  },
+  {
+    "id":"bonifacio-trial-house",
+    "sources":[{"url":"https://philhistoricsites.nhcp.gov.ph/registry_database/where-bonifacio-was-court-martialled/","title":"Where Bonifacio was Court-Martialled","publisher":"National Historical Commission of the Philippines","checkedDate":"2026-11-05","verificationMethod":"Full primary NHCP registry entry and marker text read","verifiedClaims":["The Bonifacio Trial House is on Col. C. Riel Street in Maragondon, Cavite.","The NHCP marker records that the house was built for Teodorico Reyes in 1889 and hosted the May 1897 trial of Andres and Procopio Bonifacio.","The entry records a historical marker dated 1948."]}],
+    "overview":"The Bonifacio Trial House is a specific venue connected with the court-martial of Andres and Procopio Bonifacio, not a claim that it was their ancestral home. The NHCP marker identifies a house built for Teodorico Reyes and records the brothers' trial there in May 1897. Reading that marker gives the visit a clear historical focus within Maragondon.",
+    "location":"Bonifacio Trial House, Col. C. Riel Street, Maragondon, Cavite. Distinguish the trial venue from sites commemorating Bonifacio's execution elsewhere.",
+    "municipality":"Maragondon",
+    "transport":null,
+    "activities":["Read the NHCP historical marker and relate the building to the court-martial account.","Ask the operator about current museum interpretation and interior access before planning an exhibition visit."],
+    "tips":["Planning advice: specify the Trial House and its Col. C. Riel Street address when arranging a local visit; a general request for a Bonifacio memorial can refer to a different site."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Present exhibition content, opening hours, admission, photography and accessibility rules were not verified.","No current public-transport service, timetable or fare was verified.","An older 2018 PNA account was not used as evidence of current museum hours; its direct request timed out."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://travelfair.cavite.gov.ph/offers/cavite-passport-tour-kdtd7e","reason":"Use the attraction-specific NHCP registry and marker instead of relying on a general provincial tour-offer listing."}
+  },
+  {
+    "id":"bucari-leon",
+    "sources":[
+      {"url":"https://iloilo.gov.ph/en/2nd-district","title":"Second District — Bucari and municipal access","publisher":"Iloilo Provincial Government","checkedDate":"2026-11-05","verificationMethod":"Full primary provincial page read; page created 2021, so current transport operation is not guaranteed","verifiedClaims":["The provincial page locates Bucari in Leon and describes its pine-forest and upland setting.","It describes jeepney/van approaches from the terminal in Barangay Desamparados, Jaro, Iloilo City to towns including Leon."]},
+      {"url":"https://iloilo.gov.ph/en/node/162","title":"Leon","publisher":"Iloilo Provincial Government","checkedDate":"2026-11-05","verificationMethod":"Full primary municipal-profile page read; old demographic and office-holder details omitted","verifiedClaims":["Leon is a municipality of Iloilo province.","The provincial profile names the Bucari Area as a tourist attraction associated with Leon's uplands and vegetable-growing setting."]}
+    ],
+    "overview":"Bucari is an upland destination associated with Leon, outside Iloilo City's urban sightseeing area. Provincial descriptions emphasize pine scenery and the cooler mountain setting, while Leon's profile also connects the municipality with vegetable growing. Plan it as an out-of-city excursion with a separately confirmed onward approach, rather than as another stop along a city heritage walk.",
+    "location":"Bucari area, municipality of Leon, Iloilo. This existing guide concerns the Leon upland destination, not all attractions across the province or a single verified entrance point.",
+    "municipality":"Leon",
+    "transport":"The provincial district guide describes jeepney and van approaches from Barangay Desamparados in Jaro, Iloilo City, to municipalities including Leon. Confirm the current terminal and town service, then arrange the onward Bucari leg locally; the published town approach does not establish a direct service to every upland attraction.",
+    "activities":["Discuss permitted pine-area walks and local viewpoints with the tourism office.","Plan the upland visit separately from an Iloilo City heritage itinerary."],
+    "tips":["Planning advice: confirm the actual Bucari meeting point and return arrangement, rather than assuming a vehicle to Leon town continues to your chosen upland stop."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current Bucari entrance/camping charges, visiting hours, trail conditions and guide arrangements remain unverified.","Current terminal operation, road conditions, fares and the specific Leon-to-site transfer require confirmation.","The description of a cooler setting is not a weather forecast or a verified best-month recommendation."],
+    "blockingIssues":[]
+  }
+]

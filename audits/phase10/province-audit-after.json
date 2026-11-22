@@ -1,0 +1,1335 @@
+{
+  "checked": "2026-11-06T16:05:42.161Z",
+  "guides": 87,
+  "issues": [],
+  "overlappingCoverage": [
+    {
+      "areas": [
+        "Surigao del Norte",
+        "Agusan del Norte"
+      ],
+      "destinations": [
+        "lake-mainit"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "Ifugao",
+        "Benguet"
+      ],
+      "destinations": [
+        "mount-pulag"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "Ifugao",
+        "Nueva Vizcaya"
+      ],
+      "destinations": [
+        "mount-pulag"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "Benguet",
+        "Nueva Vizcaya"
+      ],
+      "destinations": [
+        "mount-pulag"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "South Cotabato",
+        "Sarangani"
+      ],
+      "destinations": [
+        "mount-matutum-protected-landscape"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "Laguna",
+        "Batangas"
+      ],
+      "destinations": [
+        "mount-makiling"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "Occidental Mindoro",
+        "Oriental Mindoro"
+      ],
+      "destinations": [
+        "iglit-baco"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "Iligan City",
+        "Lanao del Norte"
+      ],
+      "destinations": [
+        "tinago-falls"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    },
+    {
+      "areas": [
+        "Davao del Sur",
+        "Cotabato"
+      ],
+      "destinations": [
+        "mount-apo-natural-park"
+      ],
+      "explanation": "Shared province membership in the catalog; review destination scope rather than canonicalizing distinct areas together."
+    }
+  ],
+  "singleDestinationGuides": 21,
+  "rows": [
+    {
+      "area": "Palawan",
+      "url": "https://lakbay.online/provinces/palawan/",
+      "title": "Palawan Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 8,
+      "destinations": [
+        "el-nido",
+        "coron",
+        "puerto-princesa",
+        "tabon-caves",
+        "tubbataha-reefs",
+        "kayangan-lake",
+        "barracuda-lake",
+        "maquinit-hot-spring"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Aklan",
+      "url": "https://lakbay.online/provinces/aklan/",
+      "title": "Aklan Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "boracay",
+        "bakhawan-ecopark",
+        "jawili-falls",
+        "hurom-hurom-spring"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Surigao del Norte",
+      "url": "https://lakbay.online/provinces/surigao-del-norte/",
+      "title": "Surigao del Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 6,
+      "destinations": [
+        "siargao",
+        "sohoton-cove",
+        "magpupungko-rock-pools",
+        "sugba-lagoon",
+        "cloud-nine-siargao",
+        "lake-mainit"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Bohol",
+      "url": "https://lakbay.online/provinces/bohol/",
+      "title": "Bohol Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 8,
+      "destinations": [
+        "bohol",
+        "baclayon-church",
+        "loboc-river",
+        "hinagdanan-cave",
+        "alicia-panoramic-park",
+        "lamanok-point",
+        "cabagnow-cave-pool",
+        "dauis-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Ifugao",
+      "url": "https://lakbay.online/provinces/ifugao/",
+      "title": "Ifugao Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 6,
+      "destinations": [
+        "batad",
+        "mount-pulag",
+        "hungduan-terraces",
+        "bangaan-terraces",
+        "nagacadan-terraces",
+        "mayoyao-terraces"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Ilocos Sur",
+      "url": "https://lakbay.online/provinces/ilocos-sur/",
+      "title": "Ilocos Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "vigan",
+        "santa-maria-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Metro Manila",
+      "url": "https://lakbay.online/provinces/metro-manila/",
+      "title": "Metro Manila Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 8,
+      "destinations": [
+        "intramuros",
+        "fort-santiago",
+        "casa-manila",
+        "baluarte-san-diego",
+        "san-agustin-manila",
+        "national-museum-fine-arts",
+        "national-museum-anthropology",
+        "national-museum-natural-history"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Mountain Province",
+      "url": "https://lakbay.online/provinces/mountain-province/",
+      "title": "Mountain Province Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "sagada",
+        "sumaguing-cave"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Batanes",
+      "url": "https://lakbay.online/provinces/batanes/",
+      "title": "Batanes Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "batanes"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Albay",
+      "url": "https://lakbay.online/provinces/albay/",
+      "title": "Albay Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "mayon",
+        "cagsawa-ruins",
+        "daraga-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Benguet",
+      "url": "https://lakbay.online/provinces/benguet/",
+      "title": "Benguet Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 6,
+      "destinations": [
+        "baguio",
+        "mount-pulag",
+        "mount-ulap",
+        "northern-blossom",
+        "la-trinidad-strawberry-farm",
+        "stobosa"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Cebu",
+      "url": "https://lakbay.online/provinces/cebu/",
+      "title": "Cebu Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 12,
+      "destinations": [
+        "moalboal",
+        "bantayan",
+        "magellans-cross",
+        "basilica-santo-nino-cebu",
+        "fort-san-pedro-cebu",
+        "osmena-peak",
+        "kawasan-falls-badian",
+        "malapascua-island",
+        "bojo-river-aloguinsan",
+        "inambakan-falls",
+        "boljoon-church",
+        "argao-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Siquijor",
+      "url": "https://lakbay.online/provinces/siquijor/",
+      "title": "Siquijor Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "siquijor",
+        "cambugahay-falls",
+        "lazi-church-convent",
+        "cantabon-cave",
+        "salagdoong-beach"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Negros Oriental",
+      "url": "https://lakbay.online/provinces/negros-oriental/",
+      "title": "Negros Oriental Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 7,
+      "destinations": [
+        "apo-island",
+        "balinsasayao-twin-lakes",
+        "rizal-boulevard-dumaguete",
+        "casaroro-falls",
+        "manjuyod-sandbar",
+        "mabinay-caves",
+        "lake-balanan"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Iloilo",
+      "url": "https://lakbay.online/provinces/iloilo/",
+      "title": "Iloilo Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 7,
+      "destinations": [
+        "iloilo",
+        "miagao-church",
+        "molo-church",
+        "islas-de-gigantes",
+        "bucari-leon",
+        "garin-farm-san-joaquin",
+        "san-joaquin-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Camiguin",
+      "url": "https://lakbay.online/provinces/camiguin/",
+      "title": "Camiguin Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "camiguin",
+        "white-island-camiguin",
+        "mantigue-island",
+        "sunken-cemetery",
+        "katibawasan-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Davao del Norte",
+      "url": "https://lakbay.online/provinces/davao-del-norte/",
+      "title": "Davao del Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "samal",
+        "monfort-bat-sanctuary"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "South Cotabato",
+      "url": "https://lakbay.online/provinces/south-cotabato/",
+      "title": "South Cotabato Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "lake-sebu",
+        "lake-holon",
+        "seven-falls-lake-sebu",
+        "lang-dulay-weaving-center",
+        "mount-matutum-protected-landscape"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Surigao del Sur",
+      "url": "https://lakbay.online/provinces/surigao-del-sur/",
+      "title": "Surigao del Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "enchanted-river",
+        "tinuy-an-falls",
+        "britania-islands",
+        "cagwait-white-beach",
+        "laswitan-lagoon"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Davao Oriental",
+      "url": "https://lakbay.online/provinces/davao-oriental/",
+      "title": "Davao Oriental Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "dahican",
+        "mount-hamiguitan-range-wildlife-sanctuary",
+        "aliwagwag-falls",
+        "cape-san-agustin",
+        "pujada-bay"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Zamboanga City",
+      "url": "https://lakbay.online/provinces/zamboanga-city/",
+      "title": "Zamboanga City Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 6,
+      "destinations": [
+        "zamboanga",
+        "fort-pilar",
+        "great-santa-cruz-island",
+        "once-islas",
+        "merloquet-falls",
+        "pasonanca-natural-park"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Ilocos Norte",
+      "url": "https://lakbay.online/provinces/ilocos-norte/",
+      "title": "Ilocos Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "paoay-church",
+        "saud-beach",
+        "kapurpurawan",
+        "bangui-wind-farm",
+        "bacarra-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "La Union",
+      "url": "https://lakbay.online/provinces/la-union/",
+      "title": "La Union Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "tangadan-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Pangasinan",
+      "url": "https://lakbay.online/provinces/pangasinan/",
+      "title": "Pangasinan Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "hundred-islands",
+        "patar-beach",
+        "cape-bolinao-lighthouse",
+        "bolinao-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Nueva Vizcaya",
+      "url": "https://lakbay.online/provinces/nueva-vizcaya/",
+      "title": "Nueva Vizcaya Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "mount-pulag",
+        "balete-pass",
+        "bayombong-cathedral"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Cagayan",
+      "url": "https://lakbay.online/provinces/cagayan/",
+      "title": "Cagayan Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "callao-cave",
+        "palaui-island",
+        "cape-engano-lighthouse"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Isabela",
+      "url": "https://lakbay.online/provinces/isabela/",
+      "title": "Isabela Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "ilagan-japanese-tunnel",
+        "tumauini-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Quirino",
+      "url": "https://lakbay.online/provinces/quirino/",
+      "title": "Quirino Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "governors-rapids"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Zambales",
+      "url": "https://lakbay.online/provinces/zambales/",
+      "title": "Zambales Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "anawangin-cove",
+        "nagsasa-cove",
+        "capones-island"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Bataan",
+      "url": "https://lakbay.online/provinces/bataan/",
+      "title": "Bataan Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "mount-samat-shrine"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Bulacan",
+      "url": "https://lakbay.online/provinces/bulacan/",
+      "title": "Bulacan Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "biak-na-bato",
+        "barasoain-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Nueva Ecija",
+      "url": "https://lakbay.online/provinces/nueva-ecija/",
+      "title": "Nueva Ecija Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "minalungao"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Aurora",
+      "url": "https://lakbay.online/provinces/aurora/",
+      "title": "Aurora Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "museo-de-baler",
+        "sabang-beach-baler",
+        "ditumabo-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Laguna",
+      "url": "https://lakbay.online/provinces/laguna/",
+      "title": "Laguna Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "pagsanjan-falls",
+        "rizal-shrine-calamba",
+        "mount-makiling",
+        "sampaloc-lake"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Batangas",
+      "url": "https://lakbay.online/provinces/batangas/",
+      "title": "Batangas Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "mount-makiling",
+        "taal-basilica"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Cavite",
+      "url": "https://lakbay.online/provinces/cavite/",
+      "title": "Cavite Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "aguinaldo-shrine",
+        "kawit-mary-magdalene",
+        "bonifacio-trial-house",
+        "maragondon-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Quezon",
+      "url": "https://lakbay.online/provinces/quezon/",
+      "title": "Quezon Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "cagbalete-island"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Occidental Mindoro",
+      "url": "https://lakbay.online/provinces/occidental-mindoro/",
+      "title": "Occidental Mindoro Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "apo-reef",
+        "iglit-baco"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Romblon",
+      "url": "https://lakbay.online/provinces/romblon/",
+      "title": "Romblon Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "bonbon-beach",
+        "cresta-de-gallo"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Marinduque",
+      "url": "https://lakbay.online/provinces/marinduque/",
+      "title": "Marinduque Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "maniwaya-island",
+        "mount-malindig"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Oriental Mindoro",
+      "url": "https://lakbay.online/provinces/oriental-mindoro/",
+      "title": "Oriental Mindoro Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "iglit-baco",
+        "tukuran-falls",
+        "aslom-island",
+        "suguicay-island"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Camarines Norte",
+      "url": "https://lakbay.online/provinces/camarines-norte/",
+      "title": "Camarines Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "bagasbas-beach",
+        "calaguas-islands",
+        "first-rizal-monument"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Catanduanes",
+      "url": "https://lakbay.online/provinces/catanduanes/",
+      "title": "Catanduanes Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "puraran-beach"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Camarines Sur",
+      "url": "https://lakbay.online/provinces/camarines-sur/",
+      "title": "Camarines Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "caramoan-islands",
+        "gota-beach",
+        "mount-isarog"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Sorsogon",
+      "url": "https://lakbay.online/provinces/sorsogon/",
+      "title": "Sorsogon Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "bulusan-lake",
+        "donsol-whale-sharks"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Negros Occidental",
+      "url": "https://lakbay.online/provinces/negros-occidental/",
+      "title": "Negros Occidental Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "the-ruins-talisay",
+        "mambukal-resort-sanctuary",
+        "danjugan-island",
+        "balay-negrense",
+        "punta-bulata-beach"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Guimaras",
+      "url": "https://lakbay.online/provinces/guimaras/",
+      "title": "Guimaras Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "alubihod-beach",
+        "guisi-lighthouse",
+        "taklong-marine-reserve",
+        "roca-encantada"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Antique",
+      "url": "https://lakbay.online/provinces/antique/",
+      "title": "Antique Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "malalison-island",
+        "seco-island",
+        "bugang-river",
+        "malumpati-cold-spring",
+        "bugtong-bato-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Capiz",
+      "url": "https://lakbay.online/provinces/capiz/",
+      "title": "Capiz Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "panay-church",
+        "baybay-beach-roxas",
+        "panublion-museum",
+        "suhot-cave-spring"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Leyte",
+      "url": "https://lakbay.online/provinces/leyte/",
+      "title": "Leyte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 6,
+      "destinations": [
+        "san-juanico-bridge",
+        "macarthur-landing-park",
+        "kalanggaman-island",
+        "lake-danao-ormoc",
+        "cuatro-islas",
+        "canigao-island"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Southern Leyte",
+      "url": "https://lakbay.online/provinces/southern-leyte/",
+      "title": "Southern Leyte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "limasawa-island",
+        "napantao-dive-site",
+        "agas-agas-bridge",
+        "hinunangan-twin-islands"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Biliran",
+      "url": "https://lakbay.online/provinces/biliran/",
+      "title": "Biliran Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "sambawan-island",
+        "tinago-falls-biliran",
+        "higatangan-island",
+        "ulan-ulan-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Samar",
+      "url": "https://lakbay.online/provinces/samar/",
+      "title": "Samar Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "sohoton-caves-basey",
+        "langun-gobingob-caves",
+        "lulugayan-falls",
+        "tarangban-falls",
+        "marabut-rock-formations"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Eastern Samar",
+      "url": "https://lakbay.online/provinces/eastern-samar/",
+      "title": "Eastern Samar Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "homonhon-island",
+        "calicoan-island",
+        "divinubo-island",
+        "guiuan-church",
+        "sulangan-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Northern Samar",
+      "url": "https://lakbay.online/provinces/northern-samar/",
+      "title": "Northern Samar Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 5,
+      "destinations": [
+        "biri-rock-formations",
+        "capul-lighthouse",
+        "capul-church-fortress",
+        "pinipisakan-falls-las-navas",
+        "dalupiri-san-antonio"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Zamboanga del Norte",
+      "url": "https://lakbay.online/provinces/zamboanga-del-norte/",
+      "title": "Zamboanga del Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "rizal-shrine-dapitan",
+        "aliguay-island",
+        "linabo-peak"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Iligan City",
+      "url": "https://lakbay.online/provinces/iligan-city/",
+      "title": "Iligan City Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "maria-cristina-falls",
+        "tinago-falls",
+        "mimbalot-falls",
+        "timoga-cold-springs"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Lanao del Norte",
+      "url": "https://lakbay.online/provinces/lanao-del-norte/",
+      "title": "Lanao del Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "tinago-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Bukidnon",
+      "url": "https://lakbay.online/provinces/bukidnon/",
+      "title": "Bukidnon Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "mount-kitanglad-range-natural-park",
+        "dahilayan-adventure-park"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Davao del Sur",
+      "url": "https://lakbay.online/provinces/davao-del-sur/",
+      "title": "Davao del Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "mount-apo-natural-park"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Cotabato",
+      "url": "https://lakbay.online/provinces/cotabato/",
+      "title": "Cotabato Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "mount-apo-natural-park",
+        "asik-asik-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Davao City",
+      "url": "https://lakbay.online/provinces/davao-city/",
+      "title": "Davao City Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 4,
+      "destinations": [
+        "philippine-eagle-center",
+        "malagos-garden-resort",
+        "malagos-chocolate-museum",
+        "national-museum-davao"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Sarangani",
+      "url": "https://lakbay.online/provinces/sarangani/",
+      "title": "Sarangani Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "gumasa-beach",
+        "mount-matutum-protected-landscape"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Sultan Kudarat",
+      "url": "https://lakbay.online/provinces/sultan-kudarat/",
+      "title": "Sultan Kudarat Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "baras-bird-sanctuary"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Agusan del Norte",
+      "url": "https://lakbay.online/provinces/agusan-del-norte/",
+      "title": "Agusan del Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "balangay-dig-site",
+        "lake-mainit"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Cotabato City",
+      "url": "https://lakbay.online/provinces/cotabato-city/",
+      "title": "Cotabato City Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "sultan-haji-hassanal-bolkiah-mosque"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Maguindanao del Sur",
+      "url": "https://lakbay.online/provinces/maguindanao-del-sur/",
+      "title": "Maguindanao del Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "masjid-dimaukom"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Lanao del Sur",
+      "url": "https://lakbay.online/provinces/lanao-del-sur/",
+      "title": "Lanao del Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "lake-lanao"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Tawi-Tawi",
+      "url": "https://lakbay.online/provinces/tawi-tawi/",
+      "title": "Tawi-Tawi Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "bud-bongao",
+        "panampangan-island",
+        "sheikh-karimul-makhdum-mosque"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Abra",
+      "url": "https://lakbay.online/provinces/abra/",
+      "title": "Abra Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "tayum-church",
+        "kaparkan-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Apayao",
+      "url": "https://lakbay.online/provinces/apayao/",
+      "title": "Apayao Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "dupag-rock-formation",
+        "lussok-crystal-cave"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Kalinga",
+      "url": "https://lakbay.online/provinces/kalinga/",
+      "title": "Kalinga Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "balbalasang",
+        "chico-river-rafting"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Pampanga",
+      "url": "https://lakbay.online/provinces/pampanga/",
+      "title": "Pampanga Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "betis-church",
+        "san-guillermo-bacolor",
+        "santa-rita-church"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Tarlac",
+      "url": "https://lakbay.online/provinces/tarlac/",
+      "title": "Tarlac Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "capas-national-shrine",
+        "monasterio-de-tarlac"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Rizal",
+      "url": "https://lakbay.online/provinces/rizal/",
+      "title": "Rizal Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "daranak-falls",
+        "calinawan-cave",
+        "pililla-wind-farm"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Masbate",
+      "url": "https://lakbay.online/provinces/masbate/",
+      "title": "Masbate Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 3,
+      "destinations": [
+        "catandayagan-falls",
+        "halea-nature-park",
+        "borobangcaso"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Agusan del Sur",
+      "url": "https://lakbay.online/provinces/agusan-del-sur/",
+      "title": "Agusan del Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "bega-falls",
+        "tugonan-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Basilan",
+      "url": "https://lakbay.online/provinces/basilan/",
+      "title": "Basilan Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "bulingan-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Davao de Oro",
+      "url": "https://lakbay.online/provinces/davao-de-oro/",
+      "title": "Davao de Oro Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "kopiat-island"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Davao Occidental",
+      "url": "https://lakbay.online/provinces/davao-occidental/",
+      "title": "Davao Occidental Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "balut-island"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Dinagat Islands",
+      "url": "https://lakbay.online/provinces/dinagat-islands/",
+      "title": "Dinagat Islands Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "bitaog-beach",
+        "pangabangan-tidal-pool"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Misamis Occidental",
+      "url": "https://lakbay.online/provinces/misamis-occidental/",
+      "title": "Misamis Occidental Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "sapang-dalaga-falls"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Misamis Oriental",
+      "url": "https://lakbay.online/provinces/misamis-oriental/",
+      "title": "Misamis Oriental Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "initao-lasang"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Maguindanao del Norte",
+      "url": "https://lakbay.online/provinces/maguindanao-del-norte/",
+      "title": "Maguindanao del Norte Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 2,
+      "destinations": [
+        "mount-minandar",
+        "blue-lagoon-dos"
+      ],
+      "issues": [],
+      "helpfulness": "Curated collection with destination links; not an exhaustive province travel article",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Sulu",
+      "url": "https://lakbay.online/provinces/sulu/",
+      "title": "Sulu Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "mauboh-beach"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Zamboanga Sibugay",
+      "url": "https://lakbay.online/provinces/zamboanga-sibugay/",
+      "title": "Zamboanga Sibugay Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "buluan-island"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    },
+    {
+      "area": "Zamboanga del Sur",
+      "url": "https://lakbay.online/provinces/zamboanga-del-sur/",
+      "title": "Zamboanga del Sur Destinations &amp; Travel Guides | Lakbay",
+      "destinationCount": 1,
+      "destinations": [
+        "lake-wood"
+      ],
+      "issues": [],
+      "helpfulness": "Single-destination collection: add verified local context over time; retained as an honest navigation page",
+      "recommendedAction": "Retain URL, canonical and title. Add sourced local context incrementally; avoid duplicating destination articles or inventing province-wide routes."
+    }
+  ]
+}

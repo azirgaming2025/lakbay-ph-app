@@ -1,0 +1,582 @@
+[
+  {
+    "url": "https://lakbay.online/404.html",
+    "src": "/icons/icon.svg",
+    "illustration": true
+  },
+  {
+    "url": "https://lakbay.online/accommodation-directory.html",
+    "src": "/icons/icon.svg",
+    "illustration": true
+  },
+  {
+    "url": "https://lakbay.online/destination-sources.html",
+    "src": "/images/el-nido.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/destinations/pinipisakan-falls-las-navas/",
+    "src": "/icons/icon.svg",
+    "illustration": true
+  },
+  {
+    "url": "https://lakbay.online/map.html",
+    "src": "/icons/icon.svg",
+    "illustration": true
+  },
+  {
+    "url": "https://lakbay.online/provinces/agusan-del-sur/",
+    "src": "/images/page-covers/agusan-wawa-river.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/provinces/apayao/",
+    "src": "/images/page-covers/apayao-dibagat-river.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/provinces/davao-de-oro/",
+    "src": "/images/page-covers/davao-de-oro-map.webp",
+    "illustration": true
+  },
+  {
+    "url": "https://lakbay.online/provinces/dinagat-islands/",
+    "src": "/images/page-covers/dinagat-wharf.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/provinces/misamis-occidental/",
+    "src": "/images/page-covers/misamis-duminagat-lake.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/provinces/quirino/",
+    "src": "/images/page-covers/quirino-river-landscape.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/provinces/sulu/",
+    "src": "/images/page-covers/sulu-jolo-lookout.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides.html",
+    "src": "/images/el-nido.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/aklan-beyond-boracay.html",
+    "src": "/images/bakhawan-ecopark.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/aklan-mainland-family-outings.html",
+    "src": "/images/bakhawan-ecopark.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/aloguinsan-or-moalboal.html",
+    "src": "/images/provinces/bojo-river-aloguinsan.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/anda-bohol-geology-day.html",
+    "src": "/images/page-covers/anda-coast.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/antique-islands-or-falls.html",
+    "src": "/images/malalison-island-final.png",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/bacolod-talisay-silay-heritage.html",
+    "src": "/images/the-ruins-talisay.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/baguio-la-trinidad-day.html",
+    "src": "/images/baguio.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/baler-beach-or-ditumabo.html",
+    "src": "/images/sabang-beach-baler.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/baler-town-and-sabang.html",
+    "src": "/images/museo-de-baler.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/banaue-batad-bangaan.html",
+    "src": "/images/batad.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/bantayan-or-malapascua.html",
+    "src": "/images/bantayan.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/benguet-flowers-or-hike.html",
+    "src": "/images/northern-blossom.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/biliran-island-choice.html",
+    "src": "/images/sambawan-island-final.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/biliran-waterfall-day.html",
+    "src": "/images/tinago-falls-biliran-final.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/bohol-baclayon-and-loboc.html",
+    "src": "/images/editorial-completion/baclayon-church.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/bohol-geopark-itinerary.html",
+    "src": "/images/bohol.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/bolinao-beach-lighthouse-day.html",
+    "src": "/images/patar-beach.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/bukidnon-kitanglad-or-dahilayan.html",
+    "src": "/images/mount-kitanglad-range-natural-park-final.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/bulacan-history-day.html",
+    "src": "/images/barasoain-church.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/burgos-bangui-coast-road-trip.html",
+    "src": "/images/expansion-20261114/cape-bojeador-lighthouse.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/cagayan-callao-palaui-itinerary.html",
+    "src": "/images/callao-cave.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/camarines-norte-beach-choice.html",
+    "src": "/images/bagasbas-beach-luzon.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/camiguin-land-itinerary.html",
+    "src": "/images/katibawasan-falls-final.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/camiguin-white-or-mantigue.html",
+    "src": "/images/white-island-camiguin-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/capiz-panay-or-suhot.html",
+    "src": "/images/panay-church.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/capul-heritage-day.html",
+    "src": "/images/capul-lighthouse-final.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/caramoan-islands-or-gota.html",
+    "src": "/images/caramoan-islands-luzon.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/cavite-heritage-church-pair.html",
+    "src": "/images/kawit-mary-magdalene.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/cebu-city-historic-core-walk.html",
+    "src": "/images/magellans-cross.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/cebu-museum-harbor-day.html",
+    "src": "/images/expansion-20261114/national-museum-cebu.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/cebu-southern-churches.html",
+    "src": "/images/expansion/argao-church.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/coron-lake-or-hot-spring.html",
+    "src": "/images/kayangan-lake.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/daet-beach-history-day.html",
+    "src": "/images/bagasbas-beach-luzon.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/dapitan-culture-or-island.html",
+    "src": "/images/editorial-completion/rizal-shrine-dapitan.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/daraga-mayon-heritage.html",
+    "src": "/images/cagsawa-ruins-luzon.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/davao-malagos-visit-plan.html",
+    "src": "/images/philippine-eagle-center-final.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/davao-museum-or-eagle-center.html",
+    "src": "/images/national-museum-davao.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/davao-oriental-heritage-and-nature.html",
+    "src": "/images/mount-hamiguitan-range-wildlife-sanctuary.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/dumaguete-land-or-sea.html",
+    "src": "/images/apo-island.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/east-bohol-outdoors-alicia-anda.html",
+    "src": "/images/editorial-completion/alicia-panoramic-park.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/guimaras-heritage-itinerary.html",
+    "src": "/images/guisi-lighthouse.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/guiuan-calicoan-heritage-coast.html",
+    "src": "/images/editorial-completion/guiuan-church.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/ifugao-rice-terrace-west.html",
+    "src": "/images/hungduan-terraces.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/ifugao-terrace-overnight-choice.html",
+    "src": "/images/expansion/mayoyao-terraces.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/iligan-falls-and-springs-day.html",
+    "src": "/images/tinago-falls.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/ilocos-norte-church-route.html",
+    "src": "/images/paoay-church.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/ilocos-sur-heritage-two-stops.html",
+    "src": "/images/vigan.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/ilocos-sur-history-bessang-pass.html",
+    "src": "/images/vigan.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/iloilo-city-heritage-day.html",
+    "src": "/images/molo-church-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/iloilo-gigantes-or-bucari.html",
+    "src": "/images/islas-de-gigantes-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/intramuros-half-day-walk.html",
+    "src": "/images/fort-santiago.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/isabela-history-itinerary.html",
+    "src": "/images/ilagan-japanese-tunnel.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/kawit-maragondon-revolution-itinerary.html",
+    "src": "/images/aguinaldo-shrine.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/laguna-culture-and-lakes.html",
+    "src": "/images/rizal-shrine-calamba.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/laguna-nature-choose-your-outing.html",
+    "src": "/images/pagsanjan-falls.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/lake-sebu-culture-or-falls.html",
+    "src": "/images/lake-sebu.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/lazi-siquijor-waterfall-heritage.html",
+    "src": "/images/lazi-church-convent-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/leyte-island-day-choice.html",
+    "src": "/images/kalanggaman-island-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/leyte-palo-tacloban-landmarks.html",
+    "src": "/images/macarthur-landing-park.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/manila-historic-church-architecture.html",
+    "src": "/images/san-agustin-manila.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/manila-national-museum-day.html",
+    "src": "/images/national-museum-fine-arts.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/manjuyod-or-mabinay.html",
+    "src": "/images/manjuyod-sandbar.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/marinduque-land-or-island.html",
+    "src": "/images/expansion-20261115/marinduque-national-museum.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/mati-dahican-pujada.html",
+    "src": "/images/dahican.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/negros-occidental-nature-options.html",
+    "src": "/images/provinces/punta-bulata-beach.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/negros-oriental-falls-or-lake.html",
+    "src": "/images/casaroro-falls.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/northern-samar-island-choice.html",
+    "src": "/images/editorial-completion/biri-rock-formations.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/nueva-valencia-guimaras-day-trip.html",
+    "src": "/images/guisi-lighthouse.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/nueva-vizcaya-history-and-caves.html",
+    "src": "/images/balete-pass.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/oriental-mindoro-falls-or-islands.html",
+    "src": "/images/phase13/tukuran-falls.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/ormoc-lake-or-island.html",
+    "src": "/images/lake-danao-ormoc-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/pagudpud-and-bangui-weekend.html",
+    "src": "/images/saud-beach-luzon.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/palawan-el-nido-or-coron.html",
+    "src": "/images/el-nido.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/palawan-underground-river-or-tabon.html",
+    "src": "/images/puerto-princesa.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/pampanga-heritage-church-itinerary.html",
+    "src": "/images/provinces/betis-church.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/pandan-antique-river-spring.html",
+    "src": "/images/provinces/malumpati-cold-spring.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/pangasinan-islands-or-beach.html",
+    "src": "/images/hundred-islands.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/panglao-dauis-cave-and-church.html",
+    "src": "/images/editorial-completion/hinagdanan-cave.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/pinatubo-or-tarlac-heritage.html",
+    "src": "/images/expansion-20261115/mount-pinatubo.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/rizal-park-paco-park-itinerary.html",
+    "src": "/images/expansion-20261114/rizal-park-luneta.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/romblon-island-base-choice.html",
+    "src": "/images/editorial-completion/bonbon-beach.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/roxas-city-museum-and-baybay.html",
+    "src": "/images/baybay-beach-roxas.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/sagada-cave-or-town.html",
+    "src": "/images/sagada.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/samar-cave-choice.html",
+    "src": "/images/sohoton-caves-basey.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/samar-waterfall-or-coast.html",
+    "src": "/images/provinces/marabut-rock-formations.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/siargao-cloud-nine-or-sugba.html",
+    "src": "/images/cloud-nine-siargao.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/siargao-tides-or-sohoton.html",
+    "src": "/images/magpupungko-rock-pools.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/siquijor-cantabon-or-salagdoong.html",
+    "src": "/images/provinces/salagdoong-beach.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/sorsogon-lake-whale-shark-trip.html",
+    "src": "/images/bulusan-lake.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/south-cebu-hike-or-waterfall.html",
+    "src": "/images/osmena-peak.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/south-cotabato-lake-holon-or-sebu.html",
+    "src": "/images/editorial-completion/lake-holon.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/southern-iloilo-churches.html",
+    "src": "/images/miagao-church-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/southern-leyte-bridge-or-islands.html",
+    "src": "/images/agas-agas-bridge-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/southern-leyte-limasawa-or-napantao.html",
+    "src": "/images/limasawa-island-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/southwest-cebu-sea-or-falls.html",
+    "src": "/images/moalboal.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/surigao-del-sur-coast-choices.html",
+    "src": "/images/editorial-completion/britania-islands.webp",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/surigao-del-sur-river-or-falls.html",
+    "src": "/images/enchanted-river.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/tanay-pililla-day-trip.html",
+    "src": "/images/provinces/daranak-falls.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/tarlac-heritage-and-monastery.html",
+    "src": "/images/provinces/capas-national-shrine.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/tawi-tawi-land-or-island.html",
+    "src": "/images/bud-bongao-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/zambales-cove-comparison.html",
+    "src": "/images/anawangin-cove.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/zamboanga-city-history-and-nature.html",
+    "src": "/images/fort-pilar-remaining.jpg",
+    "illustration": false
+  },
+  {
+    "url": "https://lakbay.online/travel-guides/zamboanga-island-choices.html",
+    "src": "/images/great-santa-cruz-island-remaining.jpg",
+    "illustration": false
+  }
+]

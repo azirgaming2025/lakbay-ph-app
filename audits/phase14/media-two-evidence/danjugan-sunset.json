@@ -1,0 +1,28 @@
+{
+  "url": "https://www.flickr.com/photos/pacificklaus/55079322073",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:57:40.807Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/65535/55079322073_dcb3a0071a_b.jpg",
+    "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "acquireLicensePage": "https://www.flickr.com/photos/pacificklaus/55079322073",
+    "author": {
+      "@type": "Person",
+      "name": "Klaus Stiefel",
+      "url": "https://www.flickr.com/photos/pacificklaus",
+      "image": "https://live.staticflickr.com/7460/buddyicons/41059842@N03.jpg?1369200045#41059842@N03"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Klaus Stiefel",
+      "url": "https://www.flickr.com/photos/pacificklaus",
+      "image": "https://live.staticflickr.com/7460/buddyicons/41059842@N03.jpg?1369200045#41059842@N03"
+    }
+  },
+  "licenseModels": [
+    "14",
+    "14"
+  ]
+}

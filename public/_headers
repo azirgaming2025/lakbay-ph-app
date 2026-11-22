@@ -1,0 +1,8 @@
+/admin
+  X-Robots-Tag: noindex, nofollow
+/admin.html
+  X-Robots-Tag: noindex, nofollow
+/api/*
+  X-Robots-Tag: noindex, nofollow
+/78f33313b26a36af3392d4ee08c43650.txt
+  X-Robots-Tag: noindex

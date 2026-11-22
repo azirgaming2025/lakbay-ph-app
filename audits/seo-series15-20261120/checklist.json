@@ -1,0 +1,458 @@
+[
+  {
+    "id": "intramuros",
+    "title": "Intramuros Walls and Gates: Plan a Thoughtful Heritage Walk",
+    "slug": "intramuros-walls-gates-heritage-walk",
+    "province": "Metro Manila",
+    "intent": "Interpret fortifications and plan a selective district walk; distinct from the existing Fort Santiago and Casa Manila articles.",
+    "photo": {
+      "src": "images/intramuros.jpg",
+      "title": "Baluartillo de San José, Manila, Filipinas, 2023-08-26, DD 41.jpg",
+      "author": "Diego Delso",
+      "source": "https://commons.wikimedia.org/wiki/File:Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg/1280px-Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+      "authorURL": "https://delso.photo"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "Intramuros Administration: sites",
+        "https://intramuros.gov.ph/sites/"
+      ],
+      [
+        "Intramuros Administration: Baluarte de San Diego",
+        "https://intramuros.gov.ph/bsd/"
+      ],
+      [
+        "Intramuros Administration: visitor FAQ",
+        "https://intramuros.gov.ph/faq/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/intramuros-walls-gates-heritage-walk.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "batanes",
+    "title": "Batanes Travel Guide: Ivatan Houses, Islands and Landscape",
+    "slug": "batanes-ivatan-houses-landscape-travel-guide",
+    "province": "Batanes",
+    "intent": "Understand architecture and landscape while choosing islands; not an attraction-list duplicate.",
+    "photo": {
+      "src": "images/batanes.jpg",
+      "title": "Sabtang Batanes.jpg",
+      "author": "Ranieljosecastaneda",
+      "source": "https://commons.wikimedia.org/wiki/File:Sabtang_Batanes.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sabtang_Batanes.jpg/1280px-Sabtang_Batanes.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "changes": "Wikimedia thumbnail; displayed with responsive cropping."
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "UN Tourism: Batanes cultural landscape",
+        "https://www.untourism.int/observatories/batanes"
+      ],
+      [
+        "Department of Tourism Region 2: Batanes",
+        "https://www.region2fun.ph/official/batanes-2/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/batanes-ivatan-houses-landscape-travel-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "mount-pulag",
+    "title": "Mount Pulag First Trek: Forests, Grassland and Preparation",
+    "slug": "mount-pulag-first-trek-forests-grassland-planning",
+    "province": "Benguet",
+    "intent": "Preparation and landscape observation for a first guided trek; no promised summit, visibility or current access.",
+    "photo": {
+      "src": "images/mount-pulag.jpg",
+      "title": "Panoramic Shot of Mt. Pulag Summit and Grassland.jpg",
+      "author": "Bien02",
+      "source": "https://commons.wikimedia.org/wiki/File:Panoramic_Shot_of_Mt._Pulag_Summit_and_Grassland.jpg",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Mount Pulag"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "Benguet Provincial Tourism: Mount Pulag",
+        "https://tourism.benguet.gov.ph/tourist_spots/mt-pulag/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/mount-pulag-first-trek-forests-grassland-planning.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "donsol-whale-sharks",
+    "title": "Donsol Whale Sharks: Plan a Responsible Wildlife Encounter",
+    "slug": "donsol-whale-shark-responsible-encounter-guide",
+    "province": "Sorsogon",
+    "intent": "Wildlife welfare and evaluating a regulated encounter; distinct from a general destination listing.",
+    "photo": {
+      "src": "images/donsol-whale-sharks-luzon.jpg",
+      "title": "Butanding Whale Shark (Donsol, Sorsogon) (794278440).jpg",
+      "author": "Shubert Ciencia from Nueva Ecija, Philippines",
+      "source": "https://commons.wikimedia.org/wiki/File:Butanding_Whale_Shark_(Donsol%2C_Sorsogon)_(794278440).jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "Donsol Tourism: responsible whale shark interaction",
+        "https://www.donsol.gov.ph/whale-sharks.html"
+      ],
+      [
+        "DOT: Donsol destination overview",
+        "https://philippines.travel/destinations/donsol-whale-sharks/index"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/donsol-whale-shark-responsible-encounter-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "bulusan-lake",
+    "title": "Bulusan Lake Guide: Forest, Water and a Flexible Nature Visit",
+    "slug": "bulusan-lake-forest-water-landscape-guide",
+    "province": "Sorsogon",
+    "intent": "Freshwater and forest interpretation with date-specific access checks; no current volcanic safety certification.",
+    "photo": {
+      "src": "images/bulusan-lake.jpg",
+      "title": "Bulusan lake photo 2.jpg",
+      "author": "Zyrahila",
+      "source": "https://commons.wikimedia.org/wiki/File:Bulusan_lake_photo_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Bulusan lake photo 2"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "DENR: Bulusan ecotourism initiative",
+        "https://calabarzon.denr.gov.ph/news-events/denr-bicol-supports-bulusan-eco-adventours-launch/"
+      ],
+      [
+        "PHIVOLCS: official volcano bulletins",
+        "https://wovodat.phivolcs.dost.gov.ph/bulletin/list-of-bulletin"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/bulusan-lake-forest-water-landscape-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "apo-reef",
+    "title": "Apo Reef from Sablayan: Plan a Marine Park Visit",
+    "slug": "apo-reef-sablayan-marine-trip-planning",
+    "province": "Occidental Mindoro",
+    "intent": "Choose and organize the Occidental Mindoro marine park trip; correct the common Apo destination mix-up.",
+    "photo": {
+      "src": "images/apo-reef.jpg",
+      "title": "Apo reef.jpg",
+      "author": "Tomacruz",
+      "source": "https://commons.wikimedia.org/wiki/File:Apo_reef.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Apo Reef"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "Sablayan Municipal Government: Apo Reef and tourism advisory",
+        "https://sablayan.gov.ph/aporeef.html"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/apo-reef-sablayan-marine-trip-planning.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "las-pinas-bamboo-organ",
+    "title": "Las Piñas Bamboo Organ: A Listening and Heritage Guide",
+    "slug": "las-pinas-bamboo-organ-listening-heritage-guide",
+    "province": "Metro Manila",
+    "intent": "How to listen and understand a working heritage instrument; dates conflicting between sources will not be asserted.",
+    "photo": {
+      "src": "images/expansion-20261114/las-pinas-bamboo-organ.webp",
+      "title": "Bamboo Organ in Las Pinas City (2021).jpg",
+      "author": "Ralff Nestor Nacor",
+      "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Organ_in_Las_Pinas_City_(2021).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bamboo_Organ_in_Las_Pinas_City_%282021%29.jpg",
+      "changes": "Resized and converted to WebP. Display may crop to fit."
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "Las Piñas City: Bamboo Organ history",
+        "https://laspinascity.gov.ph/lifestyle/18/bamboo-organ"
+      ],
+      [
+        "Bamboo Organ Foundation: tours and instrument",
+        "https://bamboo-organ.com/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/las-pinas-bamboo-organ-listening-heritage-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "capisaan-cave-system",
+    "title": "Capisaan Cave in Kasibu: Plan a Guided Underground Visit",
+    "slug": "capisaan-cave-kasibu-guided-visit-guide",
+    "province": "Nueva Vizcaya",
+    "intent": "Interpret formations and choose an appropriate guided section; programme reports are not used as current opening guarantees.",
+    "photo": {
+      "src": "images/expansion-20261114/capisaan-cave-system.webp",
+      "title": "Capisaan Cave System of Nueva Vizcaya.jpg",
+      "author": "Jsinglador",
+      "source": "https://commons.wikimedia.org/wiki/File:Capisaan_Cave_System_of_Nueva_Vizcaya.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Capisaan_Cave_System_of_Nueva_Vizcaya.jpg",
+      "changes": "Resized and converted to WebP. Display may crop to fit."
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "Nueva Vizcaya: Capisaan C3 programme",
+        "https://nuevavizcaya.gov.ph/outdoors-enthusiasts-congregate-for-capisaan-c3-experience/"
+      ],
+      [
+        "PIA: Capisaan tourism information centre",
+        "https://pia.gov.ph/news/nueva-vizcaya-opens-p10-4-m-tourism-center/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/capisaan-cave-kasibu-guided-visit-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "mount-pinatubo",
+    "title": "Pinatubo Crater Lake from Capas: Landscape and Trip Planning",
+    "slug": "pinatubo-crater-lake-capas-landscape-guide",
+    "province": "Tarlac",
+    "intent": "Read the changed landscape and organize the Capas approach; no unverified route status or current hazard rating.",
+    "photo": {
+      "src": "images/expansion-20261115/mount-pinatubo.webp",
+      "title": "Crater Lake at the Mount Pinatubo Caldera in the Philippines.jpg",
+      "author": "Lance Vanlewen",
+      "source": "https://commons.wikimedia.org/wiki/File:Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/23/Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines.jpg",
+      "changes": "Resized and converted to WebP. Display may crop to fit."
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "USGS: 1991 Pinatubo eruption",
+        "https://pubs.usgs.gov/fs/1997/fs113-97/"
+      ],
+      [
+        "USGS and PHIVOLCS research: crater lake",
+        "https://pubs.usgs.gov/pinatubo/campita/index.html"
+      ],
+      [
+        "Capas: tourism services charter",
+        "https://www.capastarlac.gov.ph/wp-content/uploads/Capas_CC_20240326-Citizens-Charter.pdf"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/pinatubo-crater-lake-capas-landscape-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "rizal-shrine-calamba",
+    "title": "Rizal’s Calamba House Museum: Read the Home and Memorial",
+    "slug": "rizal-calamba-house-museum-history-guide",
+    "province": "Laguna",
+    "intent": "Distinguish the birthplace, reconstructed house and national memorial; complement rather than duplicate the existing Dapitan article.",
+    "photo": {
+      "src": "images/rizal-shrine-calamba.jpg",
+      "title": "Rizal Shrine Calamba 2023.jpg",
+      "author": "Tagaaplaya",
+      "source": "https://commons.wikimedia.org/wiki/File:Rizal_Shrine_Calamba_2023.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Rizal Shrine (Calamba)"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "NHCP registry: Rizal Shrine Calamba",
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-calamba/"
+      ],
+      [
+        "NHCP: museum virtual tour",
+        "https://memory.nhcp.gov.ph/a-v-material/museo-ni-jose-rizal-calamba-nhcp-museum-virtual-tour/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/rizal-calamba-house-museum-history-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "molo-church",
+    "title": "Molo Church and Plaza: A Careful Iloilo Heritage Visit",
+    "slug": "molo-iloilo-church-plaza-heritage-guide",
+    "province": "Iloilo",
+    "intent": "Read an urban church precinct and distinguish Molo from Miagao and broader heritage designations.",
+    "photo": {
+      "src": "images/molo-church-remaining.jpg",
+      "title": "Molo Church view (with the Plaza Molo fountain).jpg",
+      "author": "Johngaje92",
+      "source": "https://commons.wikimedia.org/wiki/File:Molo_Church_view_(with_the_Plaza_Molo_fountain).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "NCCA heritage inventory: Visayas cultural properties",
+        "https://talapamana.ncca.gov.ph/index.php/component/content/article/talapamana-visayas?Itemid=101&catid=10"
+      ],
+      [
+        "Senate legislative archive: Iloilo cultural heritage tourism zone",
+        "https://ldr.senate.gov.ph/subject/iloilo-city-cultural-heritage-conservation-council"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/molo-iloilo-church-plaza-heritage-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "bojo-river-aloguinsan",
+    "title": "Bojo River in Aloguinsan: Understand Community Ecotourism",
+    "slug": "bojo-river-aloguinsan-community-ecotourism-guide",
+    "province": "Cebu",
+    "intent": "Evaluate a community-led river programme and listen to local interpretation; not a generic Cebu island-hopping article.",
+    "photo": {
+      "src": "images/provinces/bojo-river-aloguinsan.jpg",
+      "title": "Bojo River.jpg",
+      "author": "Warrendering",
+      "source": "https://commons.wikimedia.org/wiki/File:Bojo_River.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Resized and JPEG compressed"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "DOT through PIA: Bojo tourism village recognition",
+        "https://mirror.pia.gov.ph/press-releases/2021/12/06/brgy-bojo-in-aloguinsan-cebu-bags-unwto-best-tourism-village-award"
+      ],
+      [
+        "BAETAS partner profile: community association",
+        "https://www.ecoviperasmus.eu/about/partners/bojo-aloguinsan-ecotourism-association"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/bojo-river-aloguinsan-community-ecotourism-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "mount-makiling",
+    "title": "Mount Makiling Forest and Botanic Gardens: A Learning Visit",
+    "slug": "makiling-forest-botanic-gardens-learning-guide",
+    "province": "Laguna",
+    "intent": "Plan a forest-learning visit that can be meaningful without a summit; distinguish garden, reserve and authorized trail.",
+    "photo": {
+      "src": "images/mount-makiling.jpg",
+      "title": "Mount Makiling from SLEX 2023-08-13.jpg",
+      "author": "LMP 2001",
+      "source": "https://commons.wikimedia.org/wiki/File:Mount_Makiling_from_SLEX_2023-08-13.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "wikiTitle": "Mount Makiling"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "Makiling Center for Mountain Ecosystems",
+        "https://makiling.center/"
+      ],
+      [
+        "ASEAN Centre for Biodiversity: Makiling Forest Reserve",
+        "https://www.aseanbiodiversity.org/asean-heritage-parks/mount-makiling-forest-reserve/"
+      ],
+      [
+        "UPLB research: threatened plants in Makiling Botanic Gardens",
+        "https://ovcre.uplb.edu.ph/journals-uplb/index.php/EDJ/article/download/952/805/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/makiling-forest-botanic-gardens-learning-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "baguio",
+    "title": "Baguio Crafts and Folk Art: Plan a Creative City Visit",
+    "slug": "baguio-crafts-folk-art-creative-city-guide",
+    "province": "Baguio",
+    "intent": "Choose and understand creative encounters and craft purchases; not a generic list of mountain city attractions.",
+    "photo": {
+      "src": "images/baguio.jpg",
+      "title": "Baguio city proper overlooking Burnham-Harrison side (Baguio city; 12-04-2022).jpg",
+      "author": "Patrickroque01",
+      "source": "https://commons.wikimedia.org/wiki/File:Baguio_city_proper_overlooking_Burnham-Harrison_side_(Baguio_city%3B_12-04-2022).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Baguio_city_proper_overlooking_Burnham-Harrison_side_%28Baguio_city%3B_12-04-2022%29.jpg/1280px-Baguio_city_proper_overlooking_Burnham-Harrison_side_%28Baguio_city%3B_12-04-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+      "changes": "Wikimedia thumbnail; displayed with responsive cropping."
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "UNESCO: Baguio Creative City",
+        "https://www.unesco.org/en/creative-cities/baguio-city"
+      ],
+      [
+        "Baguio City: VISITA tourism portal",
+        "https://visita.baguio.gov.ph/"
+      ],
+      [
+        "UNESCO: Baguio learning-city profile",
+        "https://www.uil.unesco.org/en/learning-cities/baguio"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/baguio-crafts-folk-art-creative-city-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  },
+  {
+    "id": "national-museum-davao",
+    "title": "National Museum Davao: Nature, Textiles and Art Guide",
+    "slug": "national-museum-davao-nature-textiles-art-guide",
+    "province": "Davao del Sur",
+    "intent": "Read Davao collections across nature, archaeology, textiles and art; avoid reproducing the Manila museum comparison.",
+    "photo": {
+      "src": "images/national-museum-davao.jpg",
+      "title": "National Museum of the Philippines Davao.jpg",
+      "author": "Herbertkikoy",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_the_Philippines_Davao.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "National Museum of the Philippines_Davao"
+    },
+    "status": "Published; canonical HTTP 200, 2500 prose words, licensed image, regression and browser checks passed",
+    "sources": [
+      [
+        "National Museum: Davao visitor and collection overview",
+        "https://www.nationalmuseum.gov.ph/nmp-davao/"
+      ],
+      [
+        "National Museum: Davao opening and exhibitions",
+        "https://www.nationalmuseum.gov.ph/2024/12/01/nmp-opens-component-museum-in-davao/"
+      ]
+    ],
+    "url": "https://lakbay.online/articles/national-museum-davao-nature-textiles-art-guide.html",
+    "verifiedAt": "2026-11-20T11:12:46.755Z"
+  }
+]

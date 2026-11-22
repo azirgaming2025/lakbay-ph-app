@@ -1,0 +1,506 @@
+{
+  "reviewedOn": "2026-11-21",
+  "scope": "Five individually commissioned articles, first release towards the requested 2000 new pages. This is not a 2000-page completion report.",
+  "keywordEvidence": "Natural topic and intent phrases selected from coverage gaps. No current keyword-volume or ranking data available for these topics; no claim that these are statistically the best keywords.",
+  "articles": [
+    {
+      "id": "moalboal",
+      "slug": "moalboal-sardine-run-snorkelling-diving-guide",
+      "intent": "Choose an appropriate sardine-focused activity and understand the separate Moalboal experiences.",
+      "primaryKeyword": "Moalboal sardine run",
+      "supportingKeywords": [
+        "Panagsama snorkelling",
+        "Moalboal snorkelling or diving",
+        "Pescador Island excursion"
+      ],
+      "volume": null,
+      "performanceEvidence": "Unknown for this topic",
+      "verifiedClaims": [
+        "Panagsama Beach is the sardine-run location; snorkelling and diving are published activities.",
+        "The DOT describes the Cebu South Bus Terminal–Moalboal town–Panagsama approach.",
+        "The municipality distinguishes Panagsama, Basdaku White Beach and Pescador Island.",
+        "Municipal guidance asks visitors to consider sea and weather conditions for island excursions."
+      ],
+      "sources": [
+        {
+          "title": "DOT Central Visayas: sardine run at Panagsama",
+          "url": "https://visitcentralvisayas.ph/destinations/sardine-run-panagsama-beach/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "Panagsama Beach is the sardine-run location; snorkelling and diving are published activities.",
+            "The DOT describes the Cebu South Bus Terminal–Moalboal town–Panagsama approach."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Municipality of Moalboal: things to do",
+          "url": "https://moalboalcebu.gov.ph/what-to-do/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "The municipality distinguishes Panagsama, Basdaku White Beach and Pescador Island.",
+            "Municipal guidance asks visitors to consider sea and weather conditions for island excursions."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "id": "moalboal",
+          "src": "images/moalboal.jpg",
+          "title": "Sardine run over seafloor in Moalboal 03.jpg",
+          "author": "Iampjanz",
+          "source": "https://commons.wikimedia.org/wiki/File:Sardine%20run%20over%20seafloor%20in%20Moalboal%2003.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sardine_run_over_seafloor_in_Moalboal_03.jpg/1280px-Sardine_run_over_seafloor_in_Moalboal_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+          "width": 1000,
+          "height": 569,
+          "alt": "Sardine run over seafloor in Moalboal 03.jpg",
+          "caption": "Moalboal",
+          "reviewedOn": "2026-11-21",
+          "depictionEvidence": "Commons file description and displayed local asset reviewed; exact place retained in alt text and caption",
+          "permissionBasis": "Photographer-published CC BY-SA 4.0; no new private permission claimed",
+          "obligations": "Credit creator, link source and license, identify cropping; image adaptations retain same license",
+          "additionalAttribution": null
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Current admission prices",
+        "Current opening schedule",
+        "Date-specific access",
+        "Transport departures and fares"
+      ],
+      "editorialAdvice": "Planning comparisons, example enquiries and observation exercises are original editorial recommendations, not verified operating facts.",
+      "reviewDecision": "Eligible for technical validation; article purpose does not require invented optional operating details."
+    },
+    {
+      "id": "callao-cave",
+      "slug": "callao-cave-archaeology-homo-luzonensis-guide",
+      "intent": "Interpret the archaeological evidence, research chronology and heritage status without confusing them with public cave access.",
+      "primaryKeyword": "Callao Cave archaeology",
+      "supportingKeywords": [
+        "Homo luzonensis Callao Cave",
+        "Callao Cave Peñablanca",
+        "Callao Cave UNESCO status"
+      ],
+      "volume": null,
+      "performanceEvidence": "Unknown for this topic",
+      "verifiedClaims": [
+        "The 2019 abstract names Homo luzonensis from Callao fossil material and discusses the 2007 metatarsal find.",
+        "Anatomical feature combinations, rather than a reconstructed biography, underpin the species description.",
+        "UP identifies the excavation in Callao Cave, Peñablanca, Cagayan, and the collaborative research team.",
+        "The published record is a Tentative List submission, not an inscribed World Heritage property.",
+        "Callao limestone sites and the Kalinga site are distinct parts of the wider submission; current description presents revised chronology.",
+        "The 2007 NCCA account describes a chapel in the main cave chamber."
+      ],
+      "sources": [
+        {
+          "title": "Détroit and colleagues: 2019 research abstract in PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30971845/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Primary research abstract read in PubMed; Nature full-text retrieval failed",
+          "verifiedClaims": [
+            "The 2019 abstract names Homo luzonensis from Callao fossil material and discusses the 2007 metatarsal find.",
+            "Anatomical feature combinations, rather than a reconstructed biography, underpin the species description."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "University of the Philippines: research team and discovery",
+          "url": "https://up.edu.ph/up-led-international-team-discovers-new-human-species-in-the-philippines/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "UP identifies the excavation in Callao Cave, Peñablanca, Cagayan, and the collaborative research team."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "UNESCO: Cagayan Valley Basin Tentative List submission",
+          "url": "https://whc.unesco.org/en/tentativelists/6720",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "The published record is a Tentative List submission, not an inscribed World Heritage property.",
+            "Callao limestone sites and the Kalinga site are distinct parts of the wider submission; current description presents revised chronology."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "NCCA: Cagayan heritage account, published 2007",
+          "url": "https://ncca.gov.ph/about-culture-and-arts/in-focus/spirit-shaped-from-the-earth-a-short-heritage-tour-of-cagayan/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "NCCA indexed primary passage reviewed; full retrieval returned 502",
+          "verifiedClaims": [
+            "The 2007 NCCA account describes a chapel in the main cave chamber."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "id": "callao-cave",
+          "src": "images/callao-cave.jpg",
+          "title": "Callao Cave.jpg",
+          "author": "Ervin Malicdem",
+          "source": "https://commons.wikimedia.org/wiki/File:Callao_Cave.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "wikiTitle": "Callao Cave",
+          "width": 1000,
+          "height": 750,
+          "alt": "Callao Cave.jpg",
+          "caption": "Callao Cave",
+          "reviewedOn": "2026-11-21",
+          "depictionEvidence": "Commons file description and displayed local asset reviewed; exact place retained in alt text and caption",
+          "permissionBasis": "Photographer-published CC BY-SA 4.0; no new private permission claimed",
+          "obligations": "Credit creator, link source and license, identify cropping; image adaptations retain same license",
+          "additionalAttribution": "https://commons.wikimedia.org/wiki/User:Schadow1"
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Current admission prices",
+        "Current opening schedule",
+        "Date-specific access",
+        "Transport departures and fares"
+      ],
+      "editorialAdvice": "Planning comparisons, example enquiries and observation exercises are original editorial recommendations, not verified operating facts.",
+      "reviewDecision": "Eligible for technical validation; article purpose does not require invented optional operating details."
+    },
+    {
+      "id": "siargao",
+      "slug": "siargao-non-surfers-lagoons-tides-guide",
+      "intent": "Choose between distinct non-surfing landscapes and organise a base and outing sequence around real constraints.",
+      "primaryKeyword": "Siargao for non surfers",
+      "supportingKeywords": [
+        "Sugba Lagoon trip planning",
+        "Magpupungko low tide",
+        "Siargao without surfing"
+      ],
+      "volume": null,
+      "performanceEvidence": "Unknown for this topic",
+      "verifiedClaims": [
+        "Sayak Airport is in Del Carmen; Cloud 9 is associated with General Luna.",
+        "Sugba Lagoon is in Del Carmen; Magpupungko pools are in Pilar and are revealed at low tide.",
+        "Municipal tourism material describes a boat approach and kayak/paddleboard offerings; current availability is not established.",
+        "The provincial search extract identifies Del Carmen mangroves and Sugba among local interests."
+      ],
+      "sources": [
+        {
+          "title": "Philippine DOT Australia and New Zealand: Siargao",
+          "url": "https://www.tourismphilippines.com.au/where/siargao",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "Sayak Airport is in Del Carmen; Cloud 9 is associated with General Luna.",
+            "Sugba Lagoon is in Del Carmen; Magpupungko pools are in Pilar and are revealed at low tide."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Del Carmen tourism: Sugba Lagoon",
+          "url": "https://www.visitdelcarmen.com/sugba-lagoon/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "Municipal tourism material describes a boat approach and kayak/paddleboard offerings; current availability is not established."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Surigao del Norte: Del Carmen",
+          "url": "https://surigaodelnorte.gov.ph/del-carmen/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Official provincial search extract reviewed; full page returned 403",
+          "verifiedClaims": [
+            "The provincial search extract identifies Del Carmen mangroves and Sugba among local interests."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "id": "siargao",
+          "src": "images/siargao.jpg",
+          "title": "Cloud 9 Boardwalk, Siargao.jpg",
+          "author": "JupitReyes",
+          "source": "https://commons.wikimedia.org/wiki/File:Cloud_9_Boardwalk%2C_Siargao.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Cloud_9_Boardwalk%2C_Siargao.jpg/1280px-Cloud_9_Boardwalk%2C_Siargao.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+          "width": 1000,
+          "height": 666,
+          "alt": "Cloud 9 Boardwalk, Siargao.jpg",
+          "caption": "Siargao",
+          "reviewedOn": "2026-11-21",
+          "depictionEvidence": "Commons file description and displayed local asset reviewed; exact place retained in alt text and caption",
+          "permissionBasis": "Photographer-published CC BY-SA 4.0; no new private permission claimed",
+          "obligations": "Credit creator, link source and license, identify cropping; image adaptations retain same license",
+          "additionalAttribution": null
+        },
+        {
+          "id": "sugba-lagoon",
+          "src": "images/sugba-lagoon.jpg",
+          "title": "SUGBA LAGOON (MAY 2019).jpg",
+          "author": "Lucky Ambago Purok Otso",
+          "source": "https://commons.wikimedia.org/wiki/File:SUGBA_LAGOON_(MAY_2019).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "description": "Sugba Lagoon located in Del Carmen, Surigao del Norte, and it is one of the tourist attractions.",
+          "width": 960,
+          "height": 640,
+          "alt": "SUGBA LAGOON (MAY 2019).jpg",
+          "caption": "Sugba Lagoon",
+          "reviewedOn": "2026-11-21",
+          "depictionEvidence": "Commons file description and displayed local asset reviewed; exact place retained in alt text and caption",
+          "permissionBasis": "Photographer-published CC BY-SA 4.0; no new private permission claimed",
+          "obligations": "Credit creator, link source and license, identify cropping; image adaptations retain same license",
+          "additionalAttribution": null
+        },
+        {
+          "id": "magpupungko-rock-pools",
+          "src": "images/magpupungko-rock-pools.jpg",
+          "title": "Magpupungko Beach high tide.jpg",
+          "author": "Wolfgang Hägele",
+          "source": "https://commons.wikimedia.org/wiki/File:Magpupungko_Beach_high_tide.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "description": "Magpupungko Beach, Pilar, Siargao Island",
+          "width": 960,
+          "height": 640,
+          "alt": "Magpupungko Beach high tide.jpg",
+          "caption": "Magpupungko Rock Pools",
+          "reviewedOn": "2026-11-21",
+          "depictionEvidence": "Commons file description and displayed local asset reviewed; exact place retained in alt text and caption",
+          "permissionBasis": "Photographer-published CC BY-SA 4.0; no new private permission claimed",
+          "obligations": "Credit creator, link source and license, identify cropping; image adaptations retain same license",
+          "additionalAttribution": null
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Current admission prices",
+        "Current opening schedule",
+        "Date-specific access",
+        "Transport departures and fares"
+      ],
+      "editorialAdvice": "Planning comparisons, example enquiries and observation exercises are original editorial recommendations, not verified operating facts.",
+      "reviewDecision": "Eligible for technical validation; article purpose does not require invented optional operating details."
+    },
+    {
+      "id": "sagada",
+      "slug": "sagada-without-caving-town-landscape-guide",
+      "intent": "Plan an intentional non-caving trip around craft learning, selective authorised visits and a slower pace.",
+      "primaryKeyword": "Sagada without caving",
+      "supportingKeywords": [
+        "Sagada non caving activities",
+        "Sagada weaving visit",
+        "Sagada slow travel guide"
+      ],
+      "volume": null,
+      "performanceEvidence": "Unknown for this topic",
+      "verifiedClaims": [
+        "Official municipal tourism material provides guide organisations and visitor planning information.",
+        "Municipal advice includes daylight mountain driving and limited town parking.",
+        "The official route guidance names Cubao–Sagada services and the Baguio–Halsema approach; no current timetable repeated.",
+        "Official directory provides accredited tourism partner listings, not current booking availability.",
+        "The original UP Baguio research discusses weaving, pottery and burial-site interests, including Echo Valley; this is historical research, not a current access notice."
+      ],
+      "sources": [
+        {
+          "title": "Sagada Municipal Tourism Office",
+          "url": "https://tourism.sagada.gov.ph/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "Official municipal tourism material provides guide organisations and visitor planning information.",
+            "Municipal advice includes daylight mountain driving and limited town parking."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Sagada Tourism: getting here",
+          "url": "https://tourism.sagada.gov.ph/getting-here/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "The official route guidance names Cubao–Sagada services and the Baguio–Halsema approach; no current timetable repeated."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Sagada Tourism: accredited providers",
+          "url": "https://tourism.sagada.gov.ph/accredited-partners/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "Official directory provides accredited tourism partner listings, not current booking availability."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "University of the Philippines Baguio: Sagada recreation research",
+          "url": "https://thecordillerareview.upb.edu.ph/wp-content/uploads/2021/03/D_TCR_IV-1_ABANSI.html",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "The original UP Baguio research discusses weaving, pottery and burial-site interests, including Echo Valley; this is historical research, not a current access notice."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "id": "sagada",
+          "src": "images/sagada.jpg",
+          "title": "Sagada skyline (Sagada, Mountain Province; 12-01-2022).jpg",
+          "author": "Patrickroque01",
+          "source": "https://commons.wikimedia.org/wiki/File:Sagada_skyline_(Sagada%2C_Mountain_Province%3B_12-01-2022).jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Sagada_skyline_%28Sagada%2C_Mountain_Province%3B_12-01-2022%29.jpg/1280px-Sagada_skyline_%28Sagada%2C_Mountain_Province%3B_12-01-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+          "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+          "width": 1000,
+          "height": 750,
+          "alt": "Sagada skyline (Sagada, Mountain Province; 12-01-2022).jpg",
+          "caption": "Sagada",
+          "reviewedOn": "2026-11-21",
+          "depictionEvidence": "Commons file description and displayed local asset reviewed; exact place retained in alt text and caption",
+          "permissionBasis": "Photographer-published CC BY-SA 4.0; no new private permission claimed",
+          "obligations": "Credit creator, link source and license, identify cropping; image adaptations retain same license",
+          "additionalAttribution": null
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Current admission prices",
+        "Current opening schedule",
+        "Date-specific access",
+        "Transport departures and fares"
+      ],
+      "editorialAdvice": "Planning comparisons, example enquiries and observation exercises are original editorial recommendations, not verified operating facts.",
+      "reviewDecision": "Eligible for technical validation; article purpose does not require invented optional operating details."
+    },
+    {
+      "id": "monfort-bat-sanctuary",
+      "slug": "monfort-bat-sanctuary-responsible-roost-viewing",
+      "intent": "Understand roost observation, dated population estimates and wildlife-conscious visitor choices.",
+      "primaryKeyword": "Monfort Bat Sanctuary guide",
+      "supportingKeywords": [
+        "Monfort bat cave Samal",
+        "responsible bat watching",
+        "Monfort fruit bats"
+      ],
+      "volume": null,
+      "performanceEvidence": "Unknown for this topic",
+      "verifiedClaims": [
+        "The 2015 interview identifies Geoffroy’s rousette fruit bats and discusses a 2006 scientific survey.",
+        "The historical estimate and conservation account are dated, not a present census.",
+        "BCI describes Monfort observation from entrances and recommends quiet, low-disturbance bat viewing.",
+        "BCI distinguishes ecological roles across different bat feeding groups; these are not all attributed to the Monfort colony.",
+        "Samal City names Monfort Bat Conservation Park in its report of the 26 October 2026 DOT delegation visit; this is not proof of walk-in admission."
+      ],
+      "sources": [
+        {
+          "title": "Bat Conservation International: Norma Monfort interview, 2015",
+          "url": "https://www.batcon.org/women-in-bat-conservation-norma-monfort/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "The 2015 interview identifies Geoffroy’s rousette fruit bats and discusses a 2006 scientific survey.",
+            "The historical estimate and conservation account are dated, not a present census."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Bat Conservation International: bat-viewing guidance",
+          "url": "https://www.batcon.org/top-10-tips-for-bat-viewing/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "BCI describes Monfort observation from entrances and recommends quiet, low-disturbance bat viewing."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Bat Conservation International: bats and ecological roles",
+          "url": "https://www.batcon.org/about-bats/bats-101/",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "BCI distinguishes ecological roles across different bat feeding groups; these are not all attributed to the Monfort colony."
+          ],
+          "currentAccessVerified": false
+        },
+        {
+          "title": "Samal City: October 2026 DOT visit",
+          "url": "https://www.samalcity.gov.ph/our-city/samal-news/igacos-welcomes-dot-officials-for-regional-tourism-strategic-planning",
+          "checkedDate": "2026-11-21",
+          "verificationMethod": "Relevant primary page passages reviewed through web tools; dated existing catalog evidence cross-checked where present",
+          "verifiedClaims": [
+            "Samal City names Monfort Bat Conservation Park in its report of the 26 October 2026 DOT delegation visit; this is not proof of walk-in admission."
+          ],
+          "currentAccessVerified": false
+        }
+      ],
+      "photos": [
+        {
+          "id": "monfort-bat-sanctuary",
+          "src": "images/monfort-bat-sanctuary.jpg",
+          "title": "Monfort Bat Cave Number Three 001.jpg",
+          "author": "RoyKabanlit",
+          "source": "https://commons.wikimedia.org/wiki/File:Monfort_Bat_Cave_Number_Three_001.jpg",
+          "license": "CC BY-SA 4.0",
+          "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+          "changes": "Wikimedia thumbnail; responsive display cropping.",
+          "description": "The Fruit Bats on the Monfort Bat Cave Number Three.",
+          "width": 960,
+          "height": 443,
+          "alt": "Monfort Bat Sanctuary in Davao del Norte",
+          "caption": "Monfort Bat Sanctuary",
+          "reviewedOn": "2026-11-21",
+          "depictionEvidence": "Commons file description and displayed local asset reviewed; exact place retained in alt text and caption",
+          "permissionBasis": "Photographer-published CC BY-SA 4.0; no new private permission claimed",
+          "obligations": "Credit creator, link source and license, identify cropping; image adaptations retain same license",
+          "additionalAttribution": null
+        }
+      ],
+      "unverifiedOptionalFields": [
+        "Current admission prices",
+        "Current opening schedule",
+        "Date-specific access",
+        "Transport departures and fares"
+      ],
+      "editorialAdvice": "Planning comparisons, example enquiries and observation exercises are original editorial recommendations, not verified operating facts.",
+      "reviewDecision": "Eligible for technical validation; article purpose does not require invented optional operating details."
+    }
+  ],
+  "uncommissionedCandidate": {
+    "id": "kaparkan-falls",
+    "status": "Research required; no page generated",
+    "blocker": "Existing location and licensed CC0 asset do not provide enough current primary interpretation/access evidence for a distinct 2500-word article."
+  },
+  "retrievalLimitations": [
+    {
+      "url": "https://www.nature.com/articles/s41586-019-1067-9",
+      "result": "Full-text cookie/auth redirect failed; PubMed abstract used instead"
+    },
+    {
+      "url": "https://www.pna.gov.ph/articles/1187635",
+      "result": "404 on direct retrieval; removed from published citations and replaced with original UP research"
+    },
+    {
+      "url": "https://surigaodelnorte.gov.ph/del-carmen/",
+      "result": "403 on direct retrieval; only indexed official passage used"
+    },
+    {
+      "url": "https://ncca.gov.ph/about-culture-and-arts/in-focus/spirit-shaped-from-the-earth-a-short-heritage-tour-of-cagayan/",
+      "result": "502 on direct retrieval; indexed primary passage used"
+    }
+  ]
+}

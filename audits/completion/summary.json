@@ -1,0 +1,250 @@
+{
+  "date": "2026-11-06",
+  "production": "Not deployed, published, submitted to search engines or changed",
+  "totalDestinations": 270,
+  "remainingDestinationsAudited": 102,
+  "technicalAuditCoverage": 270,
+  "destinationsImproved": 100,
+  "existingVerifiedPageRetainedWithoutRewrite": [
+    "balbalasang"
+  ],
+  "auditOnlyWithoutNewFactualContent": [
+    "pinipisakan-falls-las-navas"
+  ],
+  "newlySitemapReady": 55,
+  "totalReady": 223,
+  "pending": 47,
+  "sitemap": {
+    "total": 315,
+    "categories": {
+      "homepage": 1,
+      "directory": 2,
+      "utility": 2,
+      "destination": 223,
+      "province-or-area-guide": 87
+    },
+    "failed": 0,
+    "localFile": "dist/sitemap.xml",
+    "intendedProductionURL": "https://lakbay.online/sitemap.xml",
+    "productionUpdate": false
+  },
+  "tests": {
+    "passed": 55,
+    "failed": 0
+  },
+  "brokenInternalLinksOrAssets": 0,
+  "usableDestinationPhotos": 269,
+  "replacementPhotosIntegrated": 25,
+  "photoPermissionBlockers": 42,
+  "photoIdentityBlockers": 2,
+  "factualOrAccessBlockers": [
+    {
+      "id": "cresta-de-gallo",
+      "name": "Cresta de Gallo",
+      "issues": [
+        "A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal."
+      ]
+    },
+    {
+      "id": "balay-negrense",
+      "name": "Balay Negrense",
+      "issues": [
+        "Current museum reopening/access after reported restoration work requires operator or local-government confirmation."
+      ]
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "name": "Pinipisakan Falls, Las Navas",
+      "issues": [
+        "Destination-specific source access and identity-safe route guidance remain unverified. Obtain a readable Las Navas tourism or SINP source; do not substitute the separate San Jorge Pinipisakan Falls.",
+        "No accessible source was fully read to support a new destination overview.",
+        "Source-backed core planning content is insufficient."
+      ]
+    },
+    {
+      "id": "maria-cristina-falls",
+      "name": "Maria Cristina Falls",
+      "issues": [
+        "Current public-access status is unresolved: the operator publishes an undated suspension advisory while other sources report a 2025 reopening. Obtain a dated NPC or city-tourism confirmation before presenting a normal visit itinerary."
+      ]
+    },
+    {
+      "id": "lake-holon",
+      "name": "Lake Holon",
+      "issues": [
+        "A current official reopening or access decision is needed after the documented April 2026 tourism suspension before a normal trekking visit can be recommended."
+      ]
+    },
+    {
+      "id": "bugtong-bato-falls",
+      "name": "Bugtong Bato Falls",
+      "issues": [
+        "The retrieved primary document identifies Bugtong Bato in Tibiao but does not provide sufficient destination-specific trail, waterfall or visitor-route detail. Obtain a substantive local tourism or guide source before treating the page as complete."
+      ]
+    }
+  ],
+  "unusableDestinationImages": [
+    "tarangban-falls"
+  ],
+  "sourceURLs": 112,
+  "uniqueMetadata": true,
+  "duplicateNewOverviews": 0,
+  "nearDuplicateNewOverviews": 0,
+  "modifiedDestinationHTML": 101,
+  "unchangedDestinationHTML": 169,
+  "searchConsole": "Unavailable; clicks, impressions, traffic and search volumes unknown",
+  "browserChecks": {
+    "viewport": "390×844 mobile and normal desktop",
+    "pages": [
+      "dahilayan-adventure-park",
+      "sultan-haji-hassanal-bolkiah-mosque",
+      "maria-cristina-falls"
+    ],
+    "horizontalOverflow": false,
+    "heroImageLoaded": true,
+    "plannerHandoff": "Correct destination detail opened",
+    "consoleErrors": 0,
+    "scope": "Representative shared-template checks, not 270 separate viewport captures; no account submission"
+  },
+  "checkpoints": [
+    {
+      "phase": 5,
+      "checked": "2026-11-06T11:27:10.123Z",
+      "reviewed": 20,
+      "improved": 20,
+      "newlyReady": 18,
+      "totalReady": 186,
+      "pending": 84,
+      "sitemapURLs": 278,
+      "categories": {
+        "homepage": 1,
+        "directory": 2,
+        "utility": 2,
+        "destination": 186,
+        "province-or-area-guide": 87
+      },
+      "tests": {
+        "passed": 54,
+        "failed": 0
+      },
+      "brokenInternalLinksOrAssets": 0,
+      "production": "Not deployed"
+    },
+    {
+      "phase": 6,
+      "checked": "2026-11-06T15:57:39.384Z",
+      "reviewed": 20,
+      "improved": 20,
+      "newlyReady": 15,
+      "totalReady": 201,
+      "pending": 69,
+      "sitemapURLs": 293,
+      "categories": {
+        "homepage": 1,
+        "directory": 2,
+        "utility": 2,
+        "destination": 201,
+        "province-or-area-guide": 87
+      },
+      "tests": {
+        "passed": 54,
+        "failed": 0
+      },
+      "brokenInternalLinksOrAssets": 0,
+      "production": "Not deployed"
+    },
+    {
+      "phase": 7,
+      "checked": "2026-11-06T16:02:50.768Z",
+      "reviewed": 20,
+      "improved": 20,
+      "newlyReady": 7,
+      "totalReady": 208,
+      "pending": 62,
+      "sitemapURLs": 300,
+      "categories": {
+        "homepage": 1,
+        "directory": 2,
+        "utility": 2,
+        "destination": 208,
+        "province-or-area-guide": 87
+      },
+      "tests": {
+        "passed": 55,
+        "failed": 0
+      },
+      "brokenInternalLinksOrAssets": 0,
+      "production": "Not deployed"
+    },
+    {
+      "phase": 8,
+      "checked": "2026-11-06T16:03:41.866Z",
+      "reviewed": 20,
+      "improved": 20,
+      "newlyReady": 6,
+      "totalReady": 214,
+      "pending": 56,
+      "sitemapURLs": 306,
+      "categories": {
+        "homepage": 1,
+        "directory": 2,
+        "utility": 2,
+        "destination": 214,
+        "province-or-area-guide": 87
+      },
+      "tests": {
+        "passed": 55,
+        "failed": 0
+      },
+      "brokenInternalLinksOrAssets": 0,
+      "production": "Not deployed"
+    },
+    {
+      "phase": 9,
+      "checked": "2026-11-06T16:04:39.509Z",
+      "reviewed": 20,
+      "improved": 19,
+      "newlyReady": 8,
+      "totalReady": 222,
+      "pending": 48,
+      "sitemapURLs": 314,
+      "categories": {
+        "homepage": 1,
+        "directory": 2,
+        "utility": 2,
+        "destination": 222,
+        "province-or-area-guide": 87
+      },
+      "tests": {
+        "passed": 55,
+        "failed": 0
+      },
+      "brokenInternalLinksOrAssets": 0,
+      "production": "Not deployed"
+    },
+    {
+      "phase": 10,
+      "checked": "2026-11-06T16:08:55.951Z",
+      "reviewed": 2,
+      "improved": 1,
+      "newlyReady": 1,
+      "totalReady": 223,
+      "pending": 47,
+      "sitemapURLs": 315,
+      "categories": {
+        "homepage": 1,
+        "directory": 2,
+        "utility": 2,
+        "destination": 223,
+        "province-or-area-guide": 87
+      },
+      "tests": {
+        "passed": 55,
+        "failed": 0
+      },
+      "brokenInternalLinksOrAssets": 0,
+      "production": "Not deployed"
+    }
+  ],
+  "deploymentReadiness": "Local build and technical SEO checks pass for the prepared changes. 223 destinations qualify for sitemap inclusion, not all270. The47 blockers remain explicit; photo permissions, including the Bugang restriction, require resolution or asset withholding before a complete catalog release. Production Apache/CDN behavior and real-user Core Web Vitals require authorized post-deployment verification. No deployment authorization exists."
+}

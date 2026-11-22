@@ -1,0 +1,23 @@
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+<IfModule mod_mime.c>
+AddType image/avif .avif
+AddType application/javascript .mjs
+</IfModule>
+<IfModule mod_headers.c>
+Header always set X-Content-Type-Options "nosniff"
+Header always set Referrer-Policy "strict-origin-when-cross-origin"
+<FilesMatch "^(index\.html|sw\.js|supabase-config\.js)$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.lakbay\.online(?::[0-9]+)?$ [NC]
+RewriteRule ^ https://lakbay.online%{REQUEST_URI} [R=301,L,NE]
+RewriteRule ^map/?$ /map.html [R=301,L]
+RewriteRule ^(stays|accommodation-directory)/?$ /accommodation-directory.html [R=301,L]
+RewriteCond %{THE_REQUEST} \s/+(destinations|provinces)/[^\s?]*index\.html[\s?] [NC]
+RewriteRule ^(destinations|provinces)/(.*)index\.html$ /$1/$2 [R=301,L]
+</IfModule>

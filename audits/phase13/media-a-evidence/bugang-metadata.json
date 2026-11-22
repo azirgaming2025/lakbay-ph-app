@@ -1,0 +1,195 @@
+{
+  "url": "https://www.flickr.com/photos/60417477@N00/6244707765",
+  "status": 200,
+  "retrievedAt": "2026-11-07T01:37:08.977Z",
+  "metadata": [
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "url": "http://www.flickr.com",
+          "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+        },
+        {
+          "@type": "Person",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "sameAs": [
+            "https://www.facebook.com/flickr",
+            "https://instagram.com/flickr",
+            "https://flickr.tumblr.com",
+            "https://twitter.com/flickr",
+            "https://www.youtube.com/user/smugmug",
+            "https://www.pinterest.com/flickr"
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@id": "https://www.flickr.com/photos/hulagway",
+                "name": "whologwhy",
+                "image": "https://live.staticflickr.com/8549/buddyicons/60417477@N00.jpg?1369093388#60417477@N00"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@id": "https://www.flickr.com/photos/hulagway/6244707765",
+                "name": "BUGANG",
+                "image": "https://live.staticflickr.com/6060/6244707765_c06959027e_b.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "ImageObject",
+          "contentUrl": "https://live.staticflickr.com/6060/6244707765_c06959027e_b.jpg",
+          "license": "https://creativecommons.org/licenses/by/2.0/",
+          "acquireLicensePage": "https://www.flickr.com/photos/hulagway/6244707765",
+          "author": {
+            "@type": "Person",
+            "name": "whologwhy",
+            "url": "https://www.flickr.com/photos/hulagway",
+            "image": "https://live.staticflickr.com/8549/buddyicons/60417477@N00.jpg?1369093388#60417477@N00"
+          },
+          "creator": {
+            "@type": "Person",
+            "name": "whologwhy",
+            "url": "https://www.flickr.com/photos/hulagway",
+            "image": "https://live.staticflickr.com/8549/buddyicons/60417477@N00.jpg?1369093388#60417477@N00"
+          }
+        }
+      ]
+    }
+  ],
+  "photoModel": {
+    "title": "BUGANG",
+    "description": "Bugang flower, the seeds of this is the fave food of my subject today the Maya birds. They are of the Finch family. I dont know whats the name of this in your place.",
+    "license": 4,
+    "sizes": {
+      "sq": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_s.jpg",
+        "width": 75,
+        "height": 75,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_s.jpg",
+        "key": "sq",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_s.jpg"
+      },
+      "q": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_q.jpg",
+        "width": 150,
+        "height": 150,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_q.jpg",
+        "key": "q",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_q.jpg"
+      },
+      "t": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_t.jpg",
+        "width": 100,
+        "height": 69,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_t.jpg",
+        "key": "t",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_t.jpg"
+      },
+      "s": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_m.jpg",
+        "width": 240,
+        "height": 165,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_m.jpg",
+        "key": "s",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_m.jpg"
+      },
+      "n": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_n.jpg",
+        "width": 320,
+        "height": 220,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_n.jpg",
+        "key": "n",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_n.jpg"
+      },
+      "w": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_w.jpg",
+        "width": 400,
+        "height": 275,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_w.jpg",
+        "key": "w",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_w.jpg"
+      },
+      "m": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e.jpg",
+        "width": 500,
+        "height": 343,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e.jpg",
+        "key": "m",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e.jpg"
+      },
+      "z": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_z.jpg",
+        "width": 640,
+        "height": 439,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_z.jpg",
+        "key": "z",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_z.jpg"
+      },
+      "c": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_c.jpg",
+        "width": 800,
+        "height": 549,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_c.jpg",
+        "key": "c",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_c.jpg"
+      },
+      "l": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_c06959027e_b.jpg",
+        "width": 1024,
+        "height": 703,
+        "url": "//live.staticflickr.com/6060/6244707765_c06959027e_b.jpg",
+        "key": "l",
+        "src": "//live.staticflickr.com/6060/6244707765_c06959027e_b.jpg"
+      },
+      "h": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_f4228d275c_h.jpg",
+        "width": 1600,
+        "height": 1099,
+        "url": "//live.staticflickr.com/6060/6244707765_f4228d275c_h.jpg",
+        "key": "h",
+        "src": "//live.staticflickr.com/6060/6244707765_f4228d275c_h.jpg"
+      },
+      "o": {
+        "displayUrl": "//live.staticflickr.com/6060/6244707765_ba8a27af4b_o.jpg",
+        "width": 1803,
+        "height": 1238,
+        "url": "//live.staticflickr.com/6060/6244707765_ba8a27af4b_o.jpg",
+        "key": "o",
+        "src": "//live.staticflickr.com/6060/6244707765_ba8a27af4b_o.jpg"
+      }
+    },
+    "owner": {
+      "username": "whologwhy",
+      "realname": "",
+      "nsid": "60417477@N00"
+    }
+  }
+}

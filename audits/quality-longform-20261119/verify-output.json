@@ -1,0 +1,26 @@
+{
+  "verifiedAt": "2026-11-19T14:53:13.111Z",
+  "pages": [
+    {
+      "url": "https://lakbay.online/articles/palawan-el-nido-coron-puerto-princesa-comparison.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 3,
+      "canonical": "https://lakbay.online/articles/palawan-el-nido-coron-puerto-princesa-comparison.html"
+    },
+    {
+      "url": "https://lakbay.online/articles/philippines-world-heritage-cultural-trip-planning.html",
+      "status": 200,
+      "proseWords": 2500,
+      "figures": 3,
+      "canonical": "https://lakbay.online/articles/philippines-world-heritage-cultural-trip-planning.html"
+    }
+  ],
+  "filesMatched": 7,
+  "stylesheetVerifiedAt": "https://lakbay.online/longform-articles.css?rev=1",
+  "sitemapEntries": 900,
+  "priorSitemapEntriesRetained": 898,
+  "unchangedControls": 8,
+  "internalResourcesChecked": 202,
+  "errors": []
+}

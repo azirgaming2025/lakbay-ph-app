@@ -1,0 +1,371 @@
+[
+  {
+    "id": "el-nido",
+    "url": "https://lakbay.online/destinations/el-nido/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 963,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://pia.gov.ph/press-release/el-nido-among-bbcs-top-recommended-beach-escapes-in-the-world/",
+        "title": "El Nido among BBC’s top-recommended beach escapes in the world",
+        "publisher": "Department of Tourism via Philippine Information Agency",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary DOT press release read; published 2026-04-01",
+        "verifiedClaims": [
+          "El Nido's attractions include beaches, lagoons and limestone island scenery in Bacuit Bay.",
+          "The release identifies Las Cabanas, Lio and Corong Corong as mainland beach alternatives."
+        ]
+      },
+      {
+        "url": "https://www.tourismphilippines.com.au/where/palawan",
+        "title": "Palawan",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; airline/frequency assertions omitted because they can become stale",
+        "verifiedClaims": [
+          "The guide names Lio Airport as El Nido's direct air gateway.",
+          "Big Lagoon is on Miniloc Island and the guide describes kayak exploration."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "boracay",
+    "url": "https://lakbay.online/destinations/boracay/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 960,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://www.tourismphilippines.com.au/where/boracay",
+        "title": "Boracay",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; historical fares and transfer durations deliberately omitted",
+        "verifiedClaims": [
+          "The guide distinguishes Caticlan Airport from Kalibo Airport.",
+          "Both access descriptions continue to Caticlan Jetty Port, then a boat crossing and onward island transfer.",
+          "The guide describes December–May as the dry-season travel period.",
+          "White-sand beach visits and activities such as kayaking and snorkelling are featured."
+        ]
+      },
+      {
+        "url": "https://rsso06.psa.gov.ph/content/psa-aklan-brings-national-id-services-boracay",
+        "title": "PSA Aklan brings National ID services to Boracay",
+        "publisher": "Philippine Statistics Authority Aklan",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary-source page read; release dated 2025-12-19, reference PR2025-042",
+        "verifiedClaims": [
+          "Boracay is in Malay, Aklan."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "bohol",
+    "url": "https://lakbay.online/destinations/bohol/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 935,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://tourism.bohol.gov.ph/visitbohol-carmen/",
+        "title": "Carmen — Behold Bohol",
+        "publisher": "Bohol Provincial Tourism Office",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full provincial tourism page read",
+        "verifiedClaims": [
+          "Carmen is an interior town near the centre of Bohol.",
+          "The Chocolate Hills are described as a limestone/cone-karst landscape.",
+          "The provincial guide lists visiting the Chocolate Hills among Carmen's activities."
+        ]
+      },
+      {
+        "url": "https://whc.unesco.org/en/tentativelists/5024/",
+        "title": "Chocolate Hills Natural Monument — Tentative List",
+        "publisher": "UNESCO World Heritage Centre; submitted by Philippine DENR",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full primary Tentative List entry read; not mistaken for World Heritage inscription",
+        "verifiedClaims": [
+          "The entry locates the hills across Carmen, Batuan and Sagbayan.",
+          "Grass-covered hills become brown in dry conditions.",
+          "The entry is on UNESCO's Tentative List, not proof of World Heritage inscription."
+        ]
+      },
+      {
+        "url": "https://www.tourismphilippines.com.au/where/bohol",
+        "title": "Bohol",
+        "publisher": "Philippine Department of Tourism Australia & New Zealand",
+        "checkedDate": "2026-11-05",
+        "verificationMethod": "Full official DOT regional page read; flight/ferry frequencies and fares omitted",
+        "verifiedClaims": [
+          "Bohol-Panglao International Airport replaced the old Tagbilaran airport.",
+          "The guide includes a sea approach through Tagbilaran Port.",
+          "The Chocolate Hills Complex has a viewing deck.",
+          "The guide describes December–May as a dry-season planning period."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "vigan",
+    "url": "https://lakbay.online/destinations/vigan/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 946,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://whc.unesco.org/en/list/502/",
+        "title": "Historic City of Vigan",
+        "publisher": "UNESCO World Heritage Centre",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": [
+          "Ilocos Sur location; World Heritage inscription in 1999",
+          "Historic street grid, Plaza Salcedo and Plaza Burgos",
+          "Architecture combines Philippine, Chinese and European influences"
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "intramuros",
+    "url": "https://lakbay.online/destinations/intramuros/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 947,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://intramuros.gov.ph/faq/",
+        "title": "Frequently Asked Questions",
+        "publisher": "Intramuros Administration",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": [
+          "Intramuros is the historic walled district in Manila",
+          "Fort Santiago, Casa Manila, Baluarte de San Diego and museums are separate attractions",
+          "Accredited guides may be booked at the Fort Santiago booth"
+        ]
+      },
+      {
+        "url": "https://intramuros.gov.ph/hours/",
+        "title": "Intramuros Sites Operating Hours and Fees",
+        "publisher": "Intramuros Administration",
+        "checkedDate": "2026-11-05",
+        "verifiedClaims": [
+          "Fort Santiago regular admission PHP75, discounted admission PHP50",
+          "Fort Santiago weekday/weekend opening and last-entry distinctions",
+          "Casa Manila is closed Monday and opens Tuesday-Sunday"
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Both current official-source requests returned HTTP 526 on 2026-11-19. Previously read facts retain their 2026-11-05 dates and caveats. No operating-hours or fee refresh is claimed."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "kapurpurawan",
+    "url": "https://lakbay.online/destinations/kapurpurawan/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 862,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://app.philippines.travel/experiences/kapurpurawan-limestone-formation",
+        "title": "Kapurpurawan White Rock Formation",
+        "publisher": "Department of Tourism — Travel Philippines",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+        "verifiedClaims": [
+          "The destination is in Burgos, Ilocos Norte.",
+          "The page describes a short hike to white limestone formations with views of the sea and windmills.",
+          "The page describes land travel from Laoag City."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "tukuran-falls",
+    "url": "https://lakbay.online/destinations/tukuran-falls/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 843,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://www.travelorientalmindoro.ph/place/tukuran-falls",
+        "title": "Tukuran Falls — Puerto Galera",
+        "publisher": "Travel Oriental Mindoro portal",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+        "verifiedClaims": [
+          "The listing places the falls in Villaflor, Puerto Galera.",
+          "It describes a carabao-drawn cart approach and water below and above a rock formation."
+        ]
+      },
+      {
+        "url": "https://www.travelorientalmindoro.ph/page/how-to-get-here",
+        "title": "How To Get Here — Oriental Mindoro",
+        "publisher": "Travel Oriental Mindoro portal",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the province transport page through web retrieval on 2026-11-19. Used only for the gateway route, not its listed schedules, travel times or operator availability.",
+        "verifiedClaims": [
+          "The route guidance describes sea access from Batangas to Puerto Galera."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "pasonanca-natural-park",
+    "url": "https://lakbay.online/destinations/pasonanca-natural-park/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 834,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/pasonanca-natural-park/",
+        "title": "Pasonanca Natural Park — ASEAN Heritage Parks",
+        "publisher": "ASEAN Centre for Biodiversity",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+        "verifiedClaims": [
+          "The protected landscape is in northern Zamboanga City, Region IX.",
+          "The profile identifies Important Bird Area status and a 2022 ASEAN Heritage Park designation.",
+          "The page discusses forest habitat, watersheds and nature-based visitor possibilities."
+        ]
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/Pasonanca_Natural_Park",
+        "title": "Pasonanca Natural Park — destination distinction and reference coordinates",
+        "publisher": "Wikipedia contributors",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the article body and coordinate reference on 2026-11-19. Used for identity distinction and the existing area reference, not current access rules.",
+        "verifiedClaims": [
+          "The conservation area is distinguished from Pasonanca Park, a public city eco-park.",
+          "The existing recorded coordinates match the article reference, not a verified visitor entrance."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "cantabon-cave",
+    "url": "https://lakbay.online/destinations/cantabon-cave/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 836,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://siquijorprovince.com/siquijor-mountain-tour/",
+        "title": "Siquijor Mountain Tour — Cantabon Cave",
+        "publisher": "Siquijor Provincial Tourism Office",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the destination-specific page body through web retrieval on 2026-11-19. Current operating availability is not inferred from descriptive visitor information.",
+        "verifiedClaims": [
+          "The provincial tourism page places Cantabon Cave in Cantabon, municipality of Siquijor, near Mt. Bandilaan.",
+          "It identifies crystal terraces and named formations including the King’s Bed and Shower Bell."
+        ]
+      },
+      {
+        "url": "https://siquijorprovince.com/how-to-get-there/",
+        "title": "How to get there — Siquijor",
+        "publisher": "Siquijor Provincial Tourism Office",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the provincial transport page on 2026-11-19. Used only for the gateway connection; dated operator schedules and departure times are not republished.",
+        "verifiedClaims": [
+          "The provincial tourism page describes reaching Siquijor by ferry from Dumaguete."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Current operating information is not inferred from descriptive sources; recorded evidence dates are retained."
+    ],
+    "newPhoto": false
+  },
+  {
+    "id": "jawili-falls",
+    "url": "https://lakbay.online/destinations/jawili-falls/",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 823,
+    "natureOfAddition": "Original practical planning recommendations, explicitly distinguished from verified descriptive facts. No new prices, schedules, exact route promises, coordinates or photographs.",
+    "sources": [
+      {
+        "url": "https://rsc6.gov.ph/wp-content/uploads/2024/10/WV-RSET-Chapter-8-TOURISM.pdf",
+        "title": "Western Visayas Regional Social and Economic Trends, Chapter 8 Tourism, Table 8.6: Major Tourist Attractions by Province, 2022",
+        "publisher": "Regional Statistics Committee VI; table source: Department of Tourism",
+        "checkedDate": "2026-11-06",
+        "verificationMethod": "Read the official PDF's Aklan entry on PDF page 12, including its municipality, description and DOT source attribution; use this dated inventory for identity and landscape, not current swimming conditions.",
+        "verifiedClaims": [
+          "Jawili Falls and Beach are listed under Aklan, at Barangay Jawili, Tangalan.",
+          "The falls have seven differently shaped rock basins.",
+          "Jawili Beach is identified as a nearby separate coastal attraction."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Reused the earlier fully read official regional inventory and retained its 2026-11-06 verification date. No new claim of PDF retrieval or current operating verification."
+    ],
+    "newPhoto": false
+  },
+  {
+    "slug": "loboc-river-cruise-planning",
+    "url": "https://lakbay.online/articles/loboc-river-cruise-planning.html",
+    "editorialReviewDate": "2026-11-19",
+    "authoredAdviceWords": 1052,
+    "natureOfAddition": "Individual planning advice for a specific article topic; original article text, metadata and licensed image retained.",
+    "sources": [
+      {
+        "url": "https://tourism.bohol.gov.ph/visitbohol-loboc/",
+        "publisher": "Bohol Provincial Tourism Office",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the primary destination page body through web retrieval.",
+        "verifiedClaims": [
+          "Loboc is a town in Bohol.",
+          "The page describes river cruises, floating restaurants and local performers.",
+          "Loboc Church is listed as a separate heritage attraction."
+        ]
+      },
+      {
+        "url": "https://tourism.bohol.gov.ph/visitbohol-loay/",
+        "publisher": "Bohol Provincial Tourism Office",
+        "checkedDate": "2026-11-19",
+        "verificationMethod": "Read the primary destination page body through web retrieval; did not adopt the page’s inconsistent relative direction to Tagbilaran or its approximate cruise duration as transport guidance.",
+        "verifiedClaims": [
+          "Loay is at the mouth of the Loboc River.",
+          "The page lists a river cruise with food and performance possibilities.",
+          "The Museo ng Pamana at Kasaysayang Boholano is listed separately in Loay."
+        ]
+      }
+    ],
+    "researchLimitations": [
+      "Tourism-office descriptions do not verify current operators, rates, departure times or package inclusions."
+    ],
+    "newPhoto": false
+  }
+]

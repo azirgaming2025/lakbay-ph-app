@@ -1,0 +1,11 @@
+{
+  "retrievedAt": "2026-11-07T08:07:31.545Z",
+  "checkedDate": "2026-11-07",
+  "url": "https://silaycity.gov.ph/caption-silay-city-department-offices/",
+  "method": "Read actual official-government contact table with web reader, lines73–98; direct HTTP download returned403, saved response is not the directory body.",
+  "verifiedFacts": [
+    "Mayor office: (034)495-0061, (034)495-0587, (034)495-5269",
+    "City Administrator: (034)495-0587"
+  ],
+  "limits": "Cloudflare email not recovered from the fresh403 body; no guessed email included."
+}

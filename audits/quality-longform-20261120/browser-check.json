@@ -1,0 +1,34 @@
+{
+  "museum": {
+    "overflow": false,
+    "photos": [
+      {
+        "alt": "National Museum of Fine Arts building in Manila",
+        "loaded": true
+      },
+      {
+        "alt": "National Museum of Anthropology building in Manila",
+        "loaded": true
+      },
+      {
+        "alt": "National Museum of Natural History building in Manila",
+        "loaded": true
+      }
+    ],
+    "proseWords": 2500,
+    "title": "National Museum Manila Guide: Choose Among Three Museums",
+    "url": "https://lakbay.online/articles/national-museum-manila-three-museums-guide.html",
+    "width": 1920
+  },
+  "mobile": {
+    "doc": 375,
+    "reading": 343,
+    "width": 390
+  },
+  "bohol": {
+    "proseWords": 2500,
+    "photosLoaded": 3,
+    "overflow": false,
+    "tocHash": "#article-section-4"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "checked": "2026-11-07T01:47:49.057Z",
+  "local": [
+    {
+      "bodyTextLength": 6229,
+      "canonical": "https://lakbay.online/destinations/sohoton-cove/",
+      "contentWidth": 510,
+      "credit": "Photo: WayPH.com · CC BY 2.0 · WayPH.com · Cropped to fit. Sohoton Cove, as identified by the photographer; this view does not identify a particular cave or sanctuary stop.",
+      "h1": [
+        "Sohoton Cove"
+      ],
+      "hero": [
+        {
+          "alt": "Sohoton Cove landscape with an outrigger boat, photographed by WayPH.com",
+          "complete": true,
+          "src": "/images/phase13/sohoton-cove.webp",
+          "width": 1200
+        }
+      ],
+      "robots": "index,follow,max-image-preview:large",
+      "url": "http://127.0.0.1:5094/destinations/sohoton-cove/",
+      "viewport": 525
+    },
+    {
+      "contentWidth": 375,
+      "credit": "Photo: WayPH.com · CC BY 2.0 · WayPH.com · Cropped to fit. Sohoton Cove, as identified by the photographer; this view does not identify a particular cave or sanctuary stop.",
+      "url": "http://127.0.0.1:5094/destinations/sohoton-cove/",
+      "viewport": 390
+    }
+  ],
+  "localDiscover": {
+    "destination": "kaparkan-falls",
+    "photo": "images/phase13/kaparkan-falls.webp",
+    "alt": "Tiered limestone cascades at Kaparkan Falls in Tineg, Abra",
+    "filterResult": "1 of1; Discover dialog opens with source and CC0 credit"
+  },
+  "production": [
+    {
+      "bodyTextLength": 3556,
+      "canonical": "https://lakbay.online/destinations/paoay-church/",
+      "contentWidth": 510,
+      "h1": [
+        "Paoay Church"
+      ],
+      "hero": [
+        {
+          "complete": true,
+          "src": "/images/paoay-church.jpg",
+          "width": 1000
+        }
+      ],
+      "robots": "index,follow,max-image-preview:large",
+      "url": "https://lakbay.online/destinations/paoay-church/",
+      "viewport": 525
+    },
+    {
+      "bodyTextLength": 3362,
+      "canonical": "https://lakbay.online/destinations/garin-farm-san-joaquin/",
+      "h1": [
+        "Garin Farm"
+      ],
+      "hero": [
+        {
+          "complete": true,
+          "src": "/images/provinces/garin-farm-san-joaquin.jpg",
+          "width": 959
+        }
+      ],
+      "robots": "index,follow,max-image-preview:large",
+      "url": "https://lakbay.online/destinations/garin-farm-san-joaquin/"
+    }
+  ],
+  "unknownRouteObservation": {
+    "bodyTextLength": 129,
+    "contentWidth": 525,
+    "h1": [
+      "This Page Does Not Exist"
+    ],
+    "hero": [],
+    "robots": "",
+    "url": "https://lakbay.online/destinations/garin-farm/",
+    "viewport": 525
+  },
+  "limits": "Representative rendered observations; all270 status/canonical/metadata/schema checked separately by HTTP. Browser widths reflect viewport; no field Core Web Vitals or Search Console evidence."
+}

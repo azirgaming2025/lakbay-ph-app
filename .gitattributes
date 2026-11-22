@@ -1,0 +1,2 @@
+# Frozen HTML baselines use byte hashes; preserve existing line endings on every OS.
+* -text

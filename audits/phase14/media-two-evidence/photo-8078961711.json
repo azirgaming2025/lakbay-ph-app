@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos/8078961711",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:53.894Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/8467/8078961711_d20e103fcb_m.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos/8078961711",
+    "author": {
+      "@type": "Person",
+      "name": "FLICKERJOE2010",
+      "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos",
+      "image": "https://live.staticflickr.com/5006/buddyicons/57890760@N08.jpg?1294067656#57890760@N08"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "FLICKERJOE2010",
+      "url": "https://www.flickr.com/photos/wwwjoephilippinestravelflickercomphotos",
+      "image": "https://live.staticflickr.com/5006/buddyicons/57890760@N08.jpg?1294067656#57890760@N08"
+    }
+  },
+  "title": "SAPANG DALAGA WATERFALLS,. MAGNIFICIENT AND MESMERIZING FALLS OF SAPANG DALAGA MIS OCC,.(SUROY2 PROBINSYA)",
+  "description": "",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

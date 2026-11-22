@@ -1,0 +1,114 @@
+{
+  "date": "2026-11-06",
+  "scope": "Local changes, read-only production validation; no deployment",
+  "totalDestinations": 270,
+  "blockedDestinationsIndividuallyAudited": 47,
+  "newlyImprovedPages": 4,
+  "improvedIDs": [
+    "pinipisakan-falls-las-navas",
+    "lake-holon",
+    "garin-farm-san-joaquin",
+    "bugtong-bato-falls"
+  ],
+  "newlyReady": 1,
+  "ready": 224,
+  "blocked": 46,
+  "previouslyApprovedPreserved": 223,
+  "changedDestinationHTML": 9,
+  "changedIDs": [
+    "cresta-de-gallo",
+    "balay-negrense",
+    "pinipisakan-falls-las-navas",
+    "maria-cristina-falls",
+    "lake-holon",
+    "sohoton-cove",
+    "balbalasang",
+    "garin-farm-san-joaquin",
+    "bugtong-bato-falls"
+  ],
+  "explicitCoreIndexingHolds": 6,
+  "holdIDs": [
+    "cresta-de-gallo",
+    "balay-negrense",
+    "maria-cristina-falls",
+    "lake-holon",
+    "sohoton-cove",
+    "balbalasang"
+  ],
+  "photoPermissionCases": 41,
+  "missingUsablePhoto": [
+    "tarangban-falls"
+  ],
+  "localSitemap": {
+    "total": 316,
+    "categories": {
+      "homepage": 1,
+      "directory": 2,
+      "utility": 2,
+      "destination": 224,
+      "province-or-area-guide": 87
+    },
+    "failures": 0,
+    "location": "dist/sitemap.xml",
+    "lastmodPolicy": "Optional lastmod omitted; no build dates or unverified publication dates invented"
+  },
+  "tests": {
+    "passed": 63,
+    "failed": 0,
+    "retained": 55,
+    "added": 8
+  },
+  "brokenLocalInternalLinksOrAssets": 0,
+  "production": {
+    "robotsStatus": 200,
+    "sitemapStatus": 200,
+    "sitemapURLs": 275,
+    "categories": {
+      "homepage": 1,
+      "directory": 2,
+      "other": 2,
+      "destination": 270
+    },
+    "URLsPassing": 274,
+    "URLsFailing": 1,
+    "errors": [
+      {
+        "url": "https://lakbay.online/accommodation-directory",
+        "status": 404,
+        "issues": [
+          "HTTP 404",
+          "Canonical mismatch or absent"
+        ]
+      }
+    ],
+    "destinationHTTP200": 270,
+    "destinationCanonicalOrMetadataErrors": 0,
+    "duplicateTitles": 0,
+    "duplicateDescriptions": 0,
+    "duplicateCanonicals": 0,
+    "blockedReviewURLsStillListed": 47,
+    "sourceCheckedNotesPresent": 0,
+    "lastmod": [
+      "2026-11-05"
+    ],
+    "lastmodProvenance": "Not independently established; existing live values were only read"
+  },
+  "browser": {
+    "hero": "Garin Farm documented view-from-site photo loads with CC BY-SA credit and qualified caption",
+    "mobile": "390×844, no horizontal overflow on sampled pages",
+    "hold": "Lake Holon browser metadata is noindex,follow and June report is visible",
+    "screenshots": [
+      "garin-desktop.png",
+      "lake-holon-mobile.png"
+    ]
+  },
+  "schemaValidation": "All270 local graphs parsed and checked for supported entity types, unique graph IDs, canonical/entity references, PostalAddress, BreadcrumbList positions/URLs and bounded sourced geo; no invented reviews or offers. Live270 graphs parse without recorded JSON errors. Not a Rich Results or indexing guarantee.",
+  "googleIndexingOrRanking": "Unknown; no actual Search Console performance or URL Inspection data available. HTTP200 and sitemaps do not prove indexing.",
+  "deployment": "Not authorized; production unchanged. Local release and full catalog require editorial/media review; explicit core holds and corrected sitemap remain pending publication.",
+  "outstandingActions": [
+    "Review the prepared release and explicitly authorize production deployment before any upload or publishing.",
+    "Resolve or withhold inherited rights-pending media before a complete catalog release; keep unresolved required-evidence pages out of sitemap.",
+    "After authorized deployment, re-run live canonical/robots/sitemap/404 checks, confirm the accommodation-directory canonical and verify all core noindex holds are publicly served.",
+    "Verify lakbay.online ownership in Search Console and inspect actual page indexing data. Submit the corrected sitemap only after the live release passes validation; request recrawling as appropriate."
+  ]
+}

@@ -1,0 +1,5151 @@
+{
+  "governors-rapids": {
+    "query": "governorsrapids",
+    "apiURL": "https://api.openverse.org/v1/images/?q=governorsrapids&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:08.852Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "cresta-de-gallo": {
+    "query": "crestadegallo",
+    "apiURL": "https://api.openverse.org/v1/images/?q=crestadegallo&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:11.821Z",
+    "resultCount": 14,
+    "candidates": [
+      {
+        "id": "7f3ff9b5-5de3-4653-a6ee-1e8fbe7bff84",
+        "title": "Dia de las fl✿res en flickr ¸.•*¨¨*•.¸ ¸.•*¨¨*•.¸ ♥ 'Flor de terciopelo'",
+        "source": "https://www.flickr.com/photos/70626035@N00/7938270606",
+        "imageURL": "https://live.staticflickr.com/8458/7938270606_a9d37a0923_b.jpg",
+        "creator": "jacilluch",
+        "creatorURL": "https://www.flickr.com/photos/70626035@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 808,
+        "tags": [
+          {
+            "name": "amarantoplumoso",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "blossoms",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "celosia",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chikuan",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "cockscomb",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "cristata",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "fleur",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flor",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flordeterciopelo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "jardin",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macro",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "magenta",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "pink",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "rosa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Dia de las fl✿res en flickr ¸.•*¨¨*•.¸ ¸.•*¨¨*•.¸ ♥ 'Flor de terciopelo'\" by jacilluch is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "61fcfa2e-c9d6-41a2-8b6c-d63fc79f2d0c",
+        "title": "Cresta de gallo y pintxo de salmón y queso",
+        "source": "https://www.flickr.com/photos/25658898@N00/417331353",
+        "imageURL": "https://live.staticflickr.com/186/417331353_c6f232fae3_b.jpg",
+        "creator": "BocaDorada",
+        "creatorURL": "https://www.flickr.com/photos/25658898@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 768,
+        "tags": [
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "pintxo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "xukela",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Cresta de gallo y pintxo de salmón y queso\" by BocaDorada is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "324e0130-aa6c-477a-9ae6-31b4309b6de9",
+        "title": "Martini preparado con pintxos",
+        "source": "https://www.flickr.com/photos/25658898@N00/417331352",
+        "imageURL": "https://live.staticflickr.com/178/417331352_49b256a515_b.jpg",
+        "creator": "BocaDorada",
+        "creatorURL": "https://www.flickr.com/photos/25658898@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 768,
+        "tags": [
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "pintxo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "salmu00f3n",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "xukela",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Martini preparado con pintxos\" by BocaDorada is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "87332cda-6142-4055-9c53-a920a90713d5",
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142316480",
+        "imageURL": "https://live.staticflickr.com/8188/8142316480_be1053ebb2_b.jpg",
+        "creator": "M. Martin Vicente",
+        "creatorURL": "https://www.flickr.com/photos/32179778@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 943,
+        "height": 1024,
+        "tags": [
+          {
+            "name": "celosiaargenteavarcristata",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flor",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flowers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "fotosgratis",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "freeimage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "libres",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "manuelmartu00ednvicente",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "manuelmart\\xednvicente",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "martius",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "naturaleza",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nature",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfotografu00edsdemanuelu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cfotograf\\xedsdemanuel\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfreepicturesu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cfreepictures\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimagesfreeu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cimagesfree\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1genesgratisu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1geneslibresu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cim\\xe1genesgratis\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cim\\xe1geneslibres\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Celosia argentea var. cristata\" by M. Martin Vicente is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "4ef11984-44af-4c79-8d8f-c201ef58da57",
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142308756",
+        "imageURL": "https://live.staticflickr.com/8471/8142308756_22a000b3c0_b.jpg",
+        "creator": "M. Martin Vicente",
+        "creatorURL": "https://www.flickr.com/photos/32179778@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 943,
+        "height": 1024,
+        "tags": [
+          {
+            "name": "celosiaargenteavarcristata",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flor",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flowers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "fotosgratis",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "freeimage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "libres",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "manuelmartu00ednvicente",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "martius",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "naturaleza",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nature",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfotografu00edsdemanuelu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfreepicturesu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimagesfreeu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1genesgratisu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1geneslibresu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Celosia argentea var. cristata\" by M. Martin Vicente is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "403e1d78-a71c-41af-b5d6-b5a23e849295",
+        "title": "Buscando formas. ¿Montera de torero, cabeza de toro?",
+        "source": "https://www.flickr.com/photos/9538787@N07/1070227330",
+        "imageURL": "https://live.staticflickr.com/1025/1070227330_38fdc7cab4_b.jpg",
+        "creator": "maesejose",
+        "creatorURL": "https://www.flickr.com/photos/9538787@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 768,
+        "tags": [
+          {
+            "name": "algodonales",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "andalucu00eda",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "colores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "colours",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "cu00e1diz",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "espau00f1a",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flowers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "formas",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "garden",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "jardu00edn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "rojo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "spain",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "beautiful",
+            "accuracy": 0.93195,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "blooming",
+            "accuracy": 0.97777,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "bouquet",
+            "accuracy": 0.96983,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "bright",
+            "accuracy": 0.98123,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "closeup",
+            "accuracy": 0.96211,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "color",
+            "accuracy": 0.9755,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "decoration",
+            "accuracy": 0.9572,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "flora",
+            "accuracy": 0.99313,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "floral",
+            "accuracy": 0.9849,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "flower",
+            "accuracy": 0.99581,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "garden",
+            "accuracy": 0.99148,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "growth",
+            "accuracy": 0.95847,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "head",
+            "accuracy": 0.96541,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leaf",
+            "accuracy": 0.98163,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "nature",
+            "accuracy": 0.99572,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "petal",
+            "accuracy": 0.96302,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "season",
+            "accuracy": 0.9486,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "summer",
+            "accuracy": 0.9769,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "vibrant",
+            "accuracy": 0.9444,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Buscando formas. ¿Montera de torero, cabeza de toro?\" by maesejose is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "349446a9-aa83-4f6e-8ab3-7afb1b151279",
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142283123",
+        "imageURL": "https://live.staticflickr.com/8334/8142283123_355923f5d4_b.jpg",
+        "creator": "M. Martin Vicente",
+        "creatorURL": "https://www.flickr.com/photos/32179778@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 944,
+        "height": 1024,
+        "tags": [
+          {
+            "name": "celosiaargenteavarcristata",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flor",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flowers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "fotosgratis",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "freeimage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "libres",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "manuelmartu00ednvicente",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "manuelmart\\xednvicente",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "martius",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "naturaleza",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nature",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfotografu00edsdemanuelu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cfotograf\\xedsdemanuel\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfreepicturesu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cfreepictures\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimagesfreeu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cimagesfree\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1genesgratisu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1geneslibresu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cim\\xe1genesgratis\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "\\u201cim\\xe1geneslibres\\u201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Celosia argentea var. cristata\" by M. Martin Vicente is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "94ff4734-f437-438a-bff3-4f14f88d332e",
+        "title": "Celosia argentea var. cristata",
+        "source": "https://www.flickr.com/photos/32179778@N00/8142274859",
+        "imageURL": "https://live.staticflickr.com/8467/8142274859_cca81c7ee7_b.jpg",
+        "creator": "M. Martin Vicente",
+        "creatorURL": "https://www.flickr.com/photos/32179778@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 942,
+        "height": 1024,
+        "tags": [
+          {
+            "name": "celosiaargenteavarcristata",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flor",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flowers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "fotosgratis",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "freeimage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "libres",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "manuelmartu00ednvicente",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "martius",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "naturaleza",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nature",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfotografu00edsdemanuelu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cfreepicturesu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimagesfreeu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1genesgratisu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "u201cimu00e1geneslibresu201d",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Celosia argentea var. cristata\" by M. Martin Vicente is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "97699026-7a4e-4dae-8f7b-9d09fa779a64",
+        "title": "Buscando formas. ¿Copa?",
+        "source": "https://www.flickr.com/photos/9538787@N07/1070230526",
+        "imageURL": "https://live.staticflickr.com/1352/1070230526_6fe3f79080_b.jpg",
+        "creator": "maesejose",
+        "creatorURL": "https://www.flickr.com/photos/9538787@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 768,
+        "tags": [
+          {
+            "name": "algodonales",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "andalucu00eda",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "colores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "colours",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "cu00e1diz",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "espau00f1a",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flores",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flowers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "formas",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "garden",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "jardu00edn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "rojo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "spain",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "beautiful",
+            "accuracy": 0.90975,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "bright",
+            "accuracy": 0.92383,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "color",
+            "accuracy": 0.96029,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "flora",
+            "accuracy": 0.9539,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "flower",
+            "accuracy": 0.97631,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "love",
+            "accuracy": 0.92213,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "nature",
+            "accuracy": 0.9831,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "outdoors",
+            "accuracy": 0.91272,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "romance",
+            "accuracy": 0.90785,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "summer",
+            "accuracy": 0.92268,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "tropical",
+            "accuracy": 0.92002,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Buscando formas. ¿Copa?\" by maesejose is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "5532947f-2b5f-4d84-9843-836f7605c481",
+        "title": "Isoplexis isabelliana",
+        "source": "https://www.flickr.com/photos/81724454@N00/234197803",
+        "imageURL": "https://live.staticflickr.com/98/234197803_9f779ee1da_b.jpg",
+        "creator": "Marianne Perdomo",
+        "creatorURL": "https://www.flickr.com/photos/81724454@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 768,
+        "tags": [
+          {
+            "name": "canaryflora",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flora",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "floracanaria",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "isoplexis",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "isoplexisisabelliana",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macaronesian",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "safe200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sillailla",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Isoplexis isabelliana\" by Marianne Perdomo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "a47c6acc-5b78-4873-83eb-ccc3d438c97c",
+        "title": "Isoplexis isabelliana",
+        "source": "https://www.flickr.com/photos/81724454@N00/234197801",
+        "imageURL": "https://live.staticflickr.com/85/234197801_14c08c990b_b.jpg",
+        "creator": "Marianne Perdomo",
+        "creatorURL": "https://www.flickr.com/photos/81724454@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 1024,
+        "height": 768,
+        "tags": [
+          {
+            "name": "canaryflora",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flora",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "floracanaria",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "isoplexis",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "isoplexisisabelliana",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macaronesian",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "safe200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sillailla",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Isoplexis isabelliana\" by Marianne Perdomo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      },
+      {
+        "id": "87a5cd79-ca18-480b-bac1-6933a4844db9",
+        "title": "Isoplexis isabelliana",
+        "source": "https://www.flickr.com/photos/81724454@N00/234197804",
+        "imageURL": "https://live.staticflickr.com/91/234197804_d8608bc504_b.jpg",
+        "creator": "Marianne Perdomo",
+        "creatorURL": "https://www.flickr.com/photos/81724454@N00",
+        "license": "by-sa",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "width": 768,
+        "height": 1024,
+        "tags": [
+          {
+            "name": "canaryflora",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "crestadegallo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flora",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "floracanaria",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "isoplexis",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "isoplexisisabelliana",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macaronesian",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "safe200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sillailla",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Isoplexis isabelliana\" by Marianne Perdomo is licensed under CC BY-SA 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/2.0/."
+      }
+    ]
+  },
+  "lamanok-point": {
+    "query": "Lamanoc",
+    "apiURL": "https://api.openverse.org/v1/images/?q=Lamanoc&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:14.478Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "danjugan-island": {
+    "query": "danjuganisland",
+    "apiURL": "https://api.openverse.org/v1/images/?q=danjuganisland&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:17.998Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "cantabon-cave": {
+    "query": "Cantabon",
+    "apiURL": "https://api.openverse.org/v1/images/?q=Cantabon&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:20.868Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "alubihod-beach": {
+    "query": "alubihod",
+    "apiURL": "https://api.openverse.org/v1/images/?q=alubihod&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:23.143Z",
+    "resultCount": 5,
+    "candidates": [
+      {
+        "id": "5d6bcced-6026-45ee-8171-d2f94be450a4",
+        "title": "Yungib (Cave)",
+        "source": "https://www.flickr.com/photos/8696648@N03/3588330839",
+        "imageURL": "https://live.staticflickr.com/3395/3588330839_eda2472a0c.jpg",
+        "creator": "Darkside_sithlord [Marlon Garcia]",
+        "creatorURL": "https://www.flickr.com/photos/8696648@N03",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 500,
+        "tags": [
+          {
+            "name": "animals",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "antics",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "bicol",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "boat",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "building",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camarinessur",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camera",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "car",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "country",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "destination",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "doha",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohapinoyshooterclub",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohazoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dpsc",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "festival",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "friends",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "green",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "group",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "heritage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "iloilo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "japan",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "lake",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "location",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macro",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mayon",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mia",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mountain",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "museum",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nightshot",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "people",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "philippine",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "photographer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "places",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "portrait",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "qatar",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "road",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sonyalpha200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "strobist",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "summer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sunset",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "time",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "toyota",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "travel",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trees",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trip",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "vacation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "watch",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "zoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dark",
+            "accuracy": 0.94119,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "dawn",
+            "accuracy": 0.91641,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "landscape",
+            "accuracy": 0.95369,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leaf",
+            "accuracy": 0.91508,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "light",
+            "accuracy": 0.90831,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "nature",
+            "accuracy": 0.99236,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "outdoors",
+            "accuracy": 0.96601,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "park",
+            "accuracy": 0.92997,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "summer",
+            "accuracy": 0.9471,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "sun",
+            "accuracy": 0.93539,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "tree",
+            "accuracy": 0.90295,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "water",
+            "accuracy": 0.95452,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "wild",
+            "accuracy": 0.90355,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "wood",
+            "accuracy": 0.96123,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Yungib (Cave)\" by Darkside_sithlord [Marlon Garcia] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "f75c5c79-bf33-45cb-9a57-e126f7a24387",
+        "title": "Dalampasigan",
+        "source": "https://www.flickr.com/photos/8696648@N03/3589128628",
+        "imageURL": "https://live.staticflickr.com/3376/3589128628_4befc36586.jpg",
+        "creator": "Darkside_sithlord [Marlon Garcia]",
+        "creatorURL": "https://www.flickr.com/photos/8696648@N03",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 500,
+        "tags": [
+          {
+            "name": "animals",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "antics",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "bicol",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "boat",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "building",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camarinessur",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camera",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "car",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "country",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "destination",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "doha",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohapinoyshooterclub",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohazoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dpsc",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "festival",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "friends",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "green",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "group",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "heritage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "iloilo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "japan",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "lake",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "location",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macro",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mayon",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mia",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mountain",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "museum",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nightshot",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "people",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "philippine",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "photographer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "places",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "portrait",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "qatar",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "road",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sonyalpha200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "strobist",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "summer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sunset",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "time",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "toyota",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "travel",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trees",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trip",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "vacation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "watch",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "zoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "beach",
+            "accuracy": 0.98796,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "coconut",
+            "accuracy": 0.95514,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "exotic",
+            "accuracy": 0.96185,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "fair weather",
+            "accuracy": 0.92372,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "island",
+            "accuracy": 0.92798,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "nature",
+            "accuracy": 0.94826,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "outdoors",
+            "accuracy": 0.9327,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "palm",
+            "accuracy": 0.98914,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "relaxation",
+            "accuracy": 0.9369,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "sand",
+            "accuracy": 0.98001,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "sky",
+            "accuracy": 0.96288,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "summer",
+            "accuracy": 0.96482,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "sun",
+            "accuracy": 0.95224,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "travel",
+            "accuracy": 0.96355,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "tree",
+            "accuracy": 0.95416,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "tropical",
+            "accuracy": 0.99697,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "vacation",
+            "accuracy": 0.91593,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "water",
+            "accuracy": 0.9253,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Dalampasigan\" by Darkside_sithlord [Marlon Garcia] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "12167307-69d4-477c-a1cd-34df0ed12210",
+        "title": "Baka (Cow)",
+        "source": "https://www.flickr.com/photos/8696648@N03/3589105664",
+        "imageURL": "https://live.staticflickr.com/2450/3589105664_955e9bf5ec.jpg",
+        "creator": "Darkside_sithlord [Marlon Garcia]",
+        "creatorURL": "https://www.flickr.com/photos/8696648@N03",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 500,
+        "tags": [
+          {
+            "name": "animals",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "antics",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "bicol",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "boat",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "building",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camarinessur",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camera",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "car",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "country",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "destination",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "doha",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohapinoyshooterclub",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohazoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dpsc",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "festival",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "friends",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "green",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "group",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "heritage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "iloilo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "japan",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "lake",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "location",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macro",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mayon",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mia",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mountain",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "museum",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nightshot",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "people",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "philippine",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "photographer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "places",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "portrait",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "qatar",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "road",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sonyalpha200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "strobist",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "summer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sunset",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "time",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "toyota",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "travel",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trees",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trip",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "vacation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "watch",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "zoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Baka (Cow)\" by Darkside_sithlord [Marlon Garcia] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "142f03e8-7181-49c3-a294-8199e8138671",
+        "title": "Duyan",
+        "source": "https://www.flickr.com/photos/8696648@N03/3588524501",
+        "imageURL": "https://live.staticflickr.com/3331/3588524501_6735332ede_b.jpg",
+        "creator": "Darkside_sithlord [Marlon Garcia]",
+        "creatorURL": "https://www.flickr.com/photos/8696648@N03",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 731,
+        "tags": [
+          {
+            "name": "animals",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "antics",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "bicol",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "boat",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "building",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camarinessur",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camera",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "car",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "country",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "destination",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "doha",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohapinoyshooterclub",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohazoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dpsc",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "festival",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "friends",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "green",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "group",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "heritage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "iloilo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "japan",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "lake",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "location",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macro",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mayon",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mia",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mountain",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "museum",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nightshot",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "people",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "philippine",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "photographer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "places",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "portrait",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "qatar",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "road",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sonyalpha200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "strobist",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "summer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sunset",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "time",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "toyota",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "travel",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trees",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trip",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "vacation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "watch",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "zoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "beautiful",
+            "accuracy": 0.9731,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "girl",
+            "accuracy": 0.96672,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "grass",
+            "accuracy": 0.97151,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leaf",
+            "accuracy": 0.95889,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leisure",
+            "accuracy": 0.95988,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "nature",
+            "accuracy": 0.99809,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "outdoors",
+            "accuracy": 0.97137,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "outside",
+            "accuracy": 0.91377,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "park",
+            "accuracy": 0.98412,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "people",
+            "accuracy": 0.93738,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "person",
+            "accuracy": 0.90738,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "relaxation",
+            "accuracy": 0.96249,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "summer",
+            "accuracy": 0.97889,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "tree",
+            "accuracy": 0.96556,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.94481,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "wood",
+            "accuracy": 0.99113,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "young",
+            "accuracy": 0.93781,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Duyan\" by Darkside_sithlord [Marlon Garcia] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "28f3abf8-ad2e-4102-9ebf-4a090e272906",
+        "title": "Duyan",
+        "source": "https://www.flickr.com/photos/8696648@N03/3588524825",
+        "imageURL": "https://live.staticflickr.com/3389/3588524825_a0a2036198.jpg",
+        "creator": "Darkside_sithlord [Marlon Garcia]",
+        "creatorURL": "https://www.flickr.com/photos/8696648@N03",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 463,
+        "height": 500,
+        "tags": [
+          {
+            "name": "animals",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "antics",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "bicol",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "boat",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "building",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camarinessur",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "camera",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "car",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "country",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "destination",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "doha",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohapinoyshooterclub",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dohazoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dpsc",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "festival",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "flower",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "friends",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "green",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "group",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "heritage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "iloilo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "japan",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "lake",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "location",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "macro",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mayon",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mia",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "mountain",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "museum",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "nightshot",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "people",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "philippine",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "photographer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "places",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "portrait",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "qatar",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "road",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sonyalpha200",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "strobist",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "summer",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "sunset",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "time",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "toyota",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "travel",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trees",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "trip",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "vacation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "watch",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "zoo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Duyan\" by Darkside_sithlord [Marlon Garcia] is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      }
+    ]
+  },
+  "bugang-river": {
+    "query": "Bugang",
+    "apiURL": "https://api.openverse.org/v1/images/?q=Bugang&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:26.654Z",
+    "resultCount": 8,
+    "candidates": [
+      {
+        "id": "f86e65bd-41aa-4bd8-ba65-f54b9cdcdee1",
+        "title": "BUGANG",
+        "source": "https://www.flickr.com/photos/60417477@N00/6244707765",
+        "imageURL": "https://live.staticflickr.com/6060/6244707765_c06959027e_b.jpg",
+        "creator": "whologwhy",
+        "creatorURL": "https://www.flickr.com/photos/60417477@N00",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 703,
+        "tags": [
+          {
+            "name": "cebusugbo",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "greencoil",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "maya",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "blue sky",
+            "accuracy": 0.92114,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "bright",
+            "accuracy": 0.9416,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "growth",
+            "accuracy": 0.91665,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leaf",
+            "accuracy": 0.90397,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "nature",
+            "accuracy": 0.98689,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "outdoors",
+            "accuracy": 0.9641,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "sky",
+            "accuracy": 0.96483,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "summer",
+            "accuracy": 0.97071,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"BUGANG\" by whologwhy is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "28f725e1-26a5-434b-83fb-3101f20cc51d",
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 0",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123685",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/f/f8/%28Arya%29_Clerodendrum_calamitosum_%28bugang%29_Pilangsari_2019_0.jpg",
+        "creator": "Aris riyanto",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Aris_riyanto",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 2340,
+        "height": 4160,
+        "tags": [],
+        "attribution": "\"(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 0\" by Aris riyanto is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "26e4469a-9ad3-45c8-a2e0-0b541baa4dc9",
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 4",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123689",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/6/63/%28Arya%29_Clerodendrum_calamitosum_%28bugang%29_Pilangsari_2019_4.jpg",
+        "creator": "Aris riyanto",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Aris_riyanto",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 1080,
+        "height": 1440,
+        "tags": [],
+        "attribution": "\"(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 4\" by Aris riyanto is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "3bbe664d-f20d-4fd3-844b-2253d37dd745",
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 3",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123688",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/f/f0/%28Arya%29_Clerodendrum_calamitosum_%28bugang%29_Pilangsari_2019_3.jpg",
+        "creator": "Aris riyanto",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Aris_riyanto",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 2592,
+        "height": 1944,
+        "tags": [],
+        "attribution": "\"(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 3\" by Aris riyanto is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "22703ba3-4134-4e2e-a894-a7a60e9d21fe",
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 1",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123686",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/1/18/%28Arya%29_Clerodendrum_calamitosum_%28bugang%29_Pilangsari_2019_1.jpg",
+        "creator": "Aris riyanto",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Aris_riyanto",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4320,
+        "height": 3240,
+        "tags": [],
+        "attribution": "\"(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 1\" by Aris riyanto is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "cb326fa9-1a0c-44e7-b31a-671b8bffb8fc",
+        "title": "(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 2",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=82123687",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/7/7b/%28Arya%29_Clerodendrum_calamitosum_%28bugang%29_Pilangsari_2019_2.jpg",
+        "creator": "Aris riyanto",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Aris_riyanto",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4320,
+        "height": 3240,
+        "tags": [],
+        "attribution": "\"(Arya) Clerodendrum calamitosum (bugang) Pilangsari 2019 2\" by Aris riyanto is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "0c7eede6-62e0-44a7-b8fd-f3df70e6c4d0",
+        "title": "File:Bugang Station.jpg",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=37245423",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/9/93/Bugang_Station.jpg",
+        "creator": "Minseong Kim",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:IMKSv",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4052,
+        "height": 2020,
+        "tags": [],
+        "attribution": "\"File:Bugang Station.jpg\" by Minseong Kim is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "df121082-a93f-41c2-9db2-34b4939c2adf",
+        "title": "23JPEG",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=105817172",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/a/ae/23JPEG.jpg",
+        "creator": "Nisyy",
+        "creatorURL": "https://commons.wikimedia.org/w/index.php?title=User:Nisyy&action=edit&redlink=1",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4032,
+        "height": 3024,
+        "tags": [],
+        "attribution": "\"23JPEG\" by Nisyy is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      }
+    ]
+  },
+  "panublion-museum": {
+    "query": "panublionmuseum",
+    "apiURL": "https://api.openverse.org/v1/images/?q=panublionmuseum&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:30.072Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "napantao-dive-site": {
+    "query": "napantao sanctuary",
+    "apiURL": "https://api.openverse.org/v1/images/?q=napantao+sanctuary&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:33.596Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "lulugayan-falls": {
+    "query": "lulugayan",
+    "apiURL": "https://api.openverse.org/v1/images/?q=lulugayan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:35.560Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "tarangban-falls": {
+    "query": "tarangbanfalls",
+    "apiURL": "https://api.openverse.org/v1/images/?q=tarangbanfalls&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:39.071Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "divinubo-island": {
+    "query": "divinubo",
+    "apiURL": "https://api.openverse.org/v1/images/?q=divinubo&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:41.630Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "pinipisakan-falls-las-navas": {
+    "query": "pinipisakan",
+    "apiURL": "https://api.openverse.org/v1/images/?q=pinipisakan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:43.604Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "lang-dulay-weaving-center": {
+    "query": "langdulay",
+    "apiURL": "https://api.openverse.org/v1/images/?q=langdulay&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:46.407Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "laswitan-lagoon": {
+    "query": "laswitan",
+    "apiURL": "https://api.openverse.org/v1/images/?q=laswitan&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:49.348Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "masjid-dimaukom": {
+    "query": "Dimaukom",
+    "apiURL": "https://api.openverse.org/v1/images/?q=Dimaukom&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:54.215Z",
+    "resultCount": 8,
+    "candidates": [
+      {
+        "id": "ab0cfad3-e2ea-4f4f-9daa-ae49d97c68b5",
+        "title": "Dimaukom Mosque (Pink Mosque) 03",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=185454460",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Dimaukom_Mosque_%28Pink_Mosque%29_03.jpg",
+        "creator": "Herbertkikoy",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Herbertkikoy",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3072,
+        "height": 4096,
+        "tags": [],
+        "attribution": "\"Dimaukom Mosque (Pink Mosque) 03\" by Herbertkikoy is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "8d2f8837-f365-4b20-b30f-4722ba6cb3f9",
+        "title": "Dimaukom Mosque or Pink Mosque in Maguindanao",
+        "source": "https://www.flickr.com/photos/93788068@N02/52000165758",
+        "imageURL": "https://live.staticflickr.com/65535/52000165758_9e0cd445bb_b.jpg",
+        "creator": "WayPH.com",
+        "creatorURL": "https://www.flickr.com/photos/93788068@N02",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 768,
+        "tags": [],
+        "attribution": "\"Dimaukom Mosque or Pink Mosque in Maguindanao\" by WayPH.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "23501e5e-6448-4310-b38b-e758d4c0498c",
+        "title": "Dimaukom Mosque or Pink Mosque in Maguindanao",
+        "source": "https://www.flickr.com/photos/93788068@N02/52000362044",
+        "imageURL": "https://live.staticflickr.com/65535/52000362044_b393fef3af_b.jpg",
+        "creator": "WayPH.com",
+        "creatorURL": "https://www.flickr.com/photos/93788068@N02",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 678,
+        "tags": [],
+        "attribution": "\"Dimaukom Mosque or Pink Mosque in Maguindanao\" by WayPH.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "95ca9f38-f724-41ce-9a6f-727033d8f1b8",
+        "title": "Dimaukom Mosque or Pink Mosque in Maguindanao",
+        "source": "https://www.flickr.com/photos/93788068@N02/52000165823",
+        "imageURL": "https://live.staticflickr.com/65535/52000165823_1d6d70e7a4_b.jpg",
+        "creator": "WayPH.com",
+        "creatorURL": "https://www.flickr.com/photos/93788068@N02",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 678,
+        "tags": [],
+        "attribution": "\"Dimaukom Mosque or Pink Mosque in Maguindanao\" by WayPH.com is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "c60d9509-4e9a-48bf-af12-c9d412430c57",
+        "title": "Dimaukom Mosque (Pink Mosque) 02",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=185454459",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/8/88/Dimaukom_Mosque_%28Pink_Mosque%29_02.jpg",
+        "creator": "Herbertkikoy",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Herbertkikoy",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4000,
+        "height": 6000,
+        "tags": [],
+        "attribution": "\"Dimaukom Mosque (Pink Mosque) 02\" by Herbertkikoy is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "28e49884-a86d-486b-9dc7-870a85892588",
+        "title": "Dimaukom Mosque (Pink Mosque) 01",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=185454458",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/3/31/Dimaukom_Mosque_%28Pink_Mosque%29_01.jpg",
+        "creator": "Herbertkikoy",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Herbertkikoy",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 6000,
+        "height": 4000,
+        "tags": [],
+        "attribution": "\"Dimaukom Mosque (Pink Mosque) 01\" by Herbertkikoy is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "55466c8a-e445-479e-8561-29e3867b7715",
+        "title": "File:Masjid Pink.jpg",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=74574555",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/b/be/Masjid_Pink.jpg",
+        "creator": "Marwan Khan",
+        "creatorURL": "https://commons.wikimedia.org/wiki/User:Marwan_Khan",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 5184,
+        "height": 3456,
+        "tags": [],
+        "attribution": "\"File:Masjid Pink.jpg\" by Marwan Khan is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      },
+      {
+        "id": "74fbd421-e23d-4efa-bef0-c092df8f959b",
+        "title": "Cotabato City Plaza stage, Sinsuat Avenue top view night (Cotabato City; 08-16-2023)",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=136887621",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Cotabato_City_Plaza_stage%2C_Sinsuat_Avenue_top_view_night_%28Cotabato_City%3B_08-16-2023%29.jpg",
+        "creator": "Patrickroque01",
+        "creatorURL": null,
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 3552,
+        "height": 2664,
+        "tags": [],
+        "attribution": "\"Cotabato City Plaza stage, Sinsuat Avenue top view night (Cotabato City; 08-16-2023)\" by Patrickroque01 is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      }
+    ]
+  },
+  "dupag-rock-formation": {
+    "query": "Dupag",
+    "apiURL": "https://api.openverse.org/v1/images/?q=Dupag&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:56.736Z",
+    "resultCount": 240,
+    "candidates": [
+      {
+        "id": "a0faea07-fb31-46f0-b7b2-080f0f187dbb",
+        "title": "Champagne Lodge & Luxury Suites (DuPage County, IL)",
+        "source": "https://www.flickr.com/photos/25787577@N03/2760493435",
+        "imageURL": "https://live.staticflickr.com/3040/2760493435_a2e8f94df7.jpg",
+        "creator": "DiscoverDuPage",
+        "creatorURL": "https://www.flickr.com/photos/25787577@N03",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 500,
+        "height": 333,
+        "tags": [
+          {
+            "name": "accommodation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "champagnelodge",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicago",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "hotel",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "luxury",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "suites",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "willowbrook",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chair",
+            "accuracy": 0.97367,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "contemporary",
+            "accuracy": 0.91698,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "furniture",
+            "accuracy": 0.99509,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "home",
+            "accuracy": 0.97376,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "house",
+            "accuracy": 0.92965,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "indoors",
+            "accuracy": 0.98713,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "interior design",
+            "accuracy": 0.99156,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "luxury",
+            "accuracy": 0.92079,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "room",
+            "accuracy": 0.99246,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "seat",
+            "accuracy": 0.97841,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "sofa",
+            "accuracy": 0.96067,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "table",
+            "accuracy": 0.96998,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "trading floor",
+            "accuracy": 0.94047,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "window",
+            "accuracy": 0.94366,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Champagne Lodge & Luxury Suites (DuPage County, IL)\" by DiscoverDuPage is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "963b3522-e6bf-4da3-984b-02091d798136",
+        "title": "Entertainment Cruises (DuPage County, IL)",
+        "source": "https://www.flickr.com/photos/25787577@N03/2763151135",
+        "imageURL": "https://live.staticflickr.com/3260/2763151135_182e10dbea_b.jpg",
+        "creator": "DiscoverDuPage",
+        "creatorURL": "https://www.flickr.com/photos/25787577@N03",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 791,
+        "height": 1024,
+        "tags": [
+          {
+            "name": "chicago",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "downtownchicago",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "dupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "entertainmentcruises",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "navypier",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "odysseycruises",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "tourchicago",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"Entertainment Cruises (DuPage County, IL)\" by DiscoverDuPage is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "d8d43aaf-8617-402e-99ee-7b6997969a4a",
+        "title": "College of DuPage 2014 Commencement Ceremony 65",
+        "source": "https://www.flickr.com/photos/41431665@N07/14222252894",
+        "imageURL": "https://live.staticflickr.com/2937/14222252894_16e2958be6_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 735,
+        "tags": [
+          {
+            "name": "academic",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "accomplishments",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "commencement",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "diplomas",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "education",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glenellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "govpatquinn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "graduation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "higher",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "pecenter",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "program",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "students",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.96433,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "competition",
+            "accuracy": 0.90565,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.95571,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "graduation",
+            "accuracy": 0.91391,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "one",
+            "accuracy": 0.9761,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "outdoors",
+            "accuracy": 0.95261,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "people",
+            "accuracy": 0.9916,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "vehicle",
+            "accuracy": 0.90213,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.97102,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"College of DuPage 2014 Commencement Ceremony 65\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "9bfae35b-770d-4675-947e-4a37583b64ab",
+        "title": "Career Fair at College of DuPage 2014 35",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438785593",
+        "imageURL": "https://live.staticflickr.com/7293/12438785593_b15fd33a48_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 735,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "administration",
+            "accuracy": 0.93311,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.92357,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "business",
+            "accuracy": 0.91475,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.95394,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "election",
+            "accuracy": 0.95589,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "group",
+            "accuracy": 0.96196,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "indoors",
+            "accuracy": 0.93275,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "man",
+            "accuracy": 0.94743,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "meeting",
+            "accuracy": 0.94203,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "people",
+            "accuracy": 0.94808,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.95532,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 35\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "f7d2fd5f-2cdd-4300-927a-3cc93e4caaa2",
+        "title": "Career Fair at College of DuPage 2014 54",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438922214",
+        "imageURL": "https://live.staticflickr.com/5550/12438922214_736d43f563_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 740,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "administration",
+            "accuracy": 0.93425,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.93498,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "business",
+            "accuracy": 0.93125,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "candidate",
+            "accuracy": 0.90721,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "Congress",
+            "accuracy": 0.95647,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "convention",
+            "accuracy": 0.90143,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.97506,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "election",
+            "accuracy": 0.97803,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "group",
+            "accuracy": 0.91683,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "indoors",
+            "accuracy": 0.9308,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leader",
+            "accuracy": 0.92047,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "league",
+            "accuracy": 0.97537,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "meeting",
+            "accuracy": 0.94701,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "politician",
+            "accuracy": 0.92168,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "school",
+            "accuracy": 0.90562,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.96952,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 54\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "7edec0ea-1bb1-4e78-b74b-80f80bb4ca8e",
+        "title": "Career Fair at College of DuPage 2014 58",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438873434",
+        "imageURL": "https://live.staticflickr.com/3674/12438873434_ebee48998b_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 701,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.98879,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "business",
+            "accuracy": 0.96118,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "commerce",
+            "accuracy": 0.92263,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "conference room",
+            "accuracy": 0.90023,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "cooperation",
+            "accuracy": 0.94062,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.92862,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "employee",
+            "accuracy": 0.94866,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "facial expression",
+            "accuracy": 0.94455,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "furniture",
+            "accuracy": 0.92956,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "group",
+            "accuracy": 0.97901,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "indoors",
+            "accuracy": 0.95222,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leader",
+            "accuracy": 0.92188,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "league",
+            "accuracy": 0.92992,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "man",
+            "accuracy": 0.95805,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "meeting",
+            "accuracy": 0.9771,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "office",
+            "accuracy": 0.95223,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "people",
+            "accuracy": 0.95806,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "room",
+            "accuracy": 0.97037,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "teamwork",
+            "accuracy": 0.93855,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.98529,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 58\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "f87374e2-963c-4bfc-af9a-39ee0de12687",
+        "title": "Career Fair at College of DuPage 2014 11",
+        "source": "https://www.flickr.com/photos/41431665@N07/12439028663",
+        "imageURL": "https://live.staticflickr.com/5516/12439028663_034c260c6b_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 716,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "administration",
+            "accuracy": 0.90883,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.93188,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "business",
+            "accuracy": 0.96203,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "candidate",
+            "accuracy": 0.90327,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "commerce",
+            "accuracy": 0.91748,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "Congress",
+            "accuracy": 0.95962,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.94213,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "election",
+            "accuracy": 0.96784,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "exhibition",
+            "accuracy": 0.95703,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "group",
+            "accuracy": 0.95834,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leader",
+            "accuracy": 0.95876,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "league",
+            "accuracy": 0.96881,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "man",
+            "accuracy": 0.9187,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "meeting",
+            "accuracy": 0.98591,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "politician",
+            "accuracy": 0.94213,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.95602,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 11\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "cdd63002-f95f-4a41-a045-43f73ce91431",
+        "title": "Career Fair at College of DuPage 2014 52",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438609913",
+        "imageURL": "https://live.staticflickr.com/3771/12438609913_b1b71f89d0_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 707,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.95796,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "business",
+            "accuracy": 0.9524,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.9444,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "election",
+            "accuracy": 0.90142,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "group",
+            "accuracy": 0.91055,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "indoors",
+            "accuracy": 0.95612,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "man",
+            "accuracy": 0.9743,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "people",
+            "accuracy": 0.9628,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "wear",
+            "accuracy": 0.93367,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.97424,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 52\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "81429ca9-da09-40d8-83fd-6a61a5dcac7b",
+        "title": "Career Fair at College of DuPage 2014 38",
+        "source": "https://www.flickr.com/photos/41431665@N07/12439109024",
+        "imageURL": "https://live.staticflickr.com/5514/12439109024_bfaca7002d_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 713,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.95391,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "child",
+            "accuracy": 0.91476,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "class",
+            "accuracy": 0.9284,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.98526,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "election",
+            "accuracy": 0.93349,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "group",
+            "accuracy": 0.98597,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "man",
+            "accuracy": 0.92431,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "people",
+            "accuracy": 0.96186,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "portrait",
+            "accuracy": 0.90055,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "school",
+            "accuracy": 0.98095,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "university",
+            "accuracy": 0.96307,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.98846,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 38\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "95034581-7948-46ce-94f8-8891e0ee42c5",
+        "title": "College of DuPage 2014 Commencement Ceremony 167",
+        "source": "https://www.flickr.com/photos/41431665@N07/14035836847",
+        "imageURL": "https://live.staticflickr.com/2912/14035836847_d74d6942f8_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 683,
+        "tags": [
+          {
+            "name": "academic",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "accomplishments",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "commencement",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "diplomas",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "education",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glenellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "govpatquinn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "graduation",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "higher",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "pecenter",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "program",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "students",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          }
+        ],
+        "attribution": "\"College of DuPage 2014 Commencement Ceremony 167\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "1eefae09-af2a-4978-bd63-375313abf728",
+        "title": "Career Fair at College of DuPage 2014 53",
+        "source": "https://www.flickr.com/photos/41431665@N07/12438593533",
+        "imageURL": "https://live.staticflickr.com/5482/12438593533_28811ae495_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 682,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "administration",
+            "accuracy": 0.97961,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "adult",
+            "accuracy": 0.96585,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "business",
+            "accuracy": 0.9059,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "chair",
+            "accuracy": 0.91584,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "Congress",
+            "accuracy": 0.94672,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "democracy",
+            "accuracy": 0.92108,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "education",
+            "accuracy": 0.96064,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "election",
+            "accuracy": 0.97119,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "group",
+            "accuracy": 0.96644,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "leader",
+            "accuracy": 0.97052,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "league",
+            "accuracy": 0.93132,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "man",
+            "accuracy": 0.93882,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "meeting",
+            "accuracy": 0.93578,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "parliament",
+            "accuracy": 0.91316,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "people",
+            "accuracy": 0.96895,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "politician",
+            "accuracy": 0.94077,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "room",
+            "accuracy": 0.92634,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "school",
+            "accuracy": 0.92184,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "woman",
+            "accuracy": 0.95024,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 53\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      },
+      {
+        "id": "2ad44e5f-cfec-4bcc-b61e-4ab11db624a8",
+        "title": "Career Fair at College of DuPage 2014 14",
+        "source": "https://www.flickr.com/photos/41431665@N07/12439343164",
+        "imageURL": "https://live.staticflickr.com/7347/12439343164_52b250e154_b.jpg",
+        "creator": "COD Newsroom",
+        "creatorURL": "https://www.flickr.com/photos/41431665@N07",
+        "license": "by",
+        "licenseVersion": "2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+        "width": 1024,
+        "height": 682,
+        "tags": [
+          {
+            "name": "campus",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "career",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "center",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "chicagotribune",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "college",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "collegeofdupage",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "community",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "ellyn",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "employment",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "glen",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "illinois",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "interview",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "job",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resource",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "resumes",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "search",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "seekers",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "student",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "university",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "usa",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "workshop",
+            "accuracy": null,
+            "unstable__provider": "flickr"
+          },
+          {
+            "name": "achievement",
+            "accuracy": 0.93602,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "business",
+            "accuracy": 0.9928,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "composition",
+            "accuracy": 0.98634,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "data",
+            "accuracy": 0.95514,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "document",
+            "accuracy": 0.97372,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "finance",
+            "accuracy": 0.97264,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "financial",
+            "accuracy": 0.94148,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "growth",
+            "accuracy": 0.93284,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "income",
+            "accuracy": 0.92443,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "law",
+            "accuracy": 0.9252,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "money",
+            "accuracy": 0.98016,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "paper",
+            "accuracy": 0.98726,
+            "unstable__provider": "clarifai"
+          },
+          {
+            "name": "statistics",
+            "accuracy": 0.91274,
+            "unstable__provider": "clarifai"
+          }
+        ],
+        "attribution": "\"Career Fair at College of DuPage 2014 14\" by COD Newsroom is licensed under CC BY 2.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/2.0/."
+      }
+    ]
+  },
+  "lussok-crystal-cave": {
+    "query": "Lussok Luna",
+    "apiURL": "https://api.openverse.org/v1/images/?q=Lussok+Luna&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:33:59.729Z",
+    "resultCount": 0,
+    "candidates": []
+  },
+  "balbalasang": {
+    "query": "Balbalasang",
+    "apiURL": "https://api.openverse.org/v1/images/?q=Balbalasang&page_size=12&license=by%2Cby-sa%2Ccc0%2Cpdm",
+    "retrievedAt": "2026-11-07T01:34:02.734Z",
+    "resultCount": 1,
+    "candidates": [
+      {
+        "id": "8bfb963e-e492-496c-b84a-fa3b0e174eb6",
+        "title": "Balbalasang-Balbalan National Park",
+        "source": "https://commons.wikimedia.org/w/index.php?curid=119798333",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/41/Balbalasang-Balbalan_National_Park.jpg",
+        "creator": "Jsinglador",
+        "creatorURL": "https://commons.wikimedia.org/w/index.php?title=User:Jsinglador&action=edit&redlink=1",
+        "license": "by-sa",
+        "licenseVersion": "4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "width": 4928,
+        "height": 3264,
+        "tags": [],
+        "attribution": "\"Balbalasang-Balbalan National Park\" by Jsinglador is licensed under CC BY-SA 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/."
+      }
+    ]
+  }
+}

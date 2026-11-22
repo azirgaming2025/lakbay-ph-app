@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-06",
+  "deployment": "Not deployed; authorization required",
+  "totalDestinations": 270,
+  "improved": 20,
+  "newlyReady": 20,
+  "ready": 168,
+  "pending": 102,
+  "previousBlocker": {
+    "id": "balbalasang",
+    "checkedDate": "2026-11-06",
+    "recovered": false,
+    "reason": "The existing licensed river-gorge photograph identifies Balbalasang-Balbalan National Park, not the eco-village. No replacement with both verified village depiction and documented reuse permission was found.",
+    "evidenceFile": "recovery-photo.json",
+    "action": "Retain the existing qualified regional-context image, keep the village outside the sitemap, and preserve its current route/content/indexing directive. Do not substitute a different village or infer rights from a government or archival website."
+  },
+  "sitemap": {
+    "total": 260,
+    "categories": {
+      "homepage": 1,
+      "directory": 2,
+      "utility": 2,
+      "destination": 168,
+      "province-or-area-guide": 87
+    },
+    "failed": 0,
+    "location": "https://lakbay.online/sitemap.xml",
+    "locationScope": "Intended production URL; updated file exists locally only"
+  },
+  "tests": {
+    "passed": 46,
+    "failed": 0,
+    "retained": 38,
+    "added": 8,
+    "evidence": "test-run.txt"
+  },
+  "brokenInternalLinksOrAssets": 0,
+  "uniqueSourceURLs": 31,
+  "newlyAddedTransportNotes": 6,
+  "newlyAddedPublishedFees": 1,
+  "newlyAddedPublishedHours": 1,
+  "newlyAddedSeasonalGuidance": 1,
+  "provinceGuidesAudited": 87,
+  "provinceGuideErrors": 0,
+  "overlappingProvinceCoveragePairs": 9,
+  "singleDestinationGuides": 21,
+  "browserQA": {
+    "destination": "Fort Santiago",
+    "mobileViewport": {
+      "width": 390,
+      "height": 844
+    },
+    "horizontalOverflow": false,
+    "plannerHandoff": "Destination detail opened correctly",
+    "screenshots": [
+      "fort-santiago-preview.png",
+      "fort-santiago-mobile.png"
+    ]
+  },
+  "searchPerformanceData": "Unavailable; unknown, no invented search volumes",
+  "unchangedOtherDestinationPages": 250,
+  "indexingScope": "Readiness and sitemap eligibility, not confirmation of Google indexing; existing indexing directives preserved."
+}

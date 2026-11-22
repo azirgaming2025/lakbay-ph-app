@@ -1,0 +1,108 @@
+[
+  {
+    "id": "punta-cruz-watchtower",
+    "name": "Punta Cruz Watchtower",
+    "province": "Bohol",
+    "municipality": "Maribojoc",
+    "region": "Visayas",
+    "adminRegion": "Central Visayas",
+    "category": "Culture & Heritage",
+    "summary": "See a Spanish-era coral-stone lookout above the coast of western Bohol.",
+    "description": "Punta Cruz Watchtower stands on a headland in Maribojoc. Built in 1796 under the patronage of San Vicente Ferrer, the lookout has a triangular lower level and a hexagonal upper level. The National Historical Commission of the Philippines recognizes it as a National Historical Landmark.",
+    "access": "From Tagbilaran City, travel by road to Barangay Punta Cruz in Maribojoc. Use the watchtower as the destination for your driver. If relying on public transport, ask the local tourism office about the nearest drop-off and how to arrange the return trip.",
+    "tip": "Visit during daylight to see the masonry and shoreline. Ask Maribojoc Tourism about current park access, fees and whether the tower interior is open.",
+    "duration": "Short stop on a western Bohol outing",
+    "highlights": [
+      "Triangular coral-stone base",
+      "Historic marker and entrance inscription",
+      "Coastal setting on uplifted ground"
+    ],
+    "editorial": {
+      "overview": "Walk around the permitted grounds to see how the upper lookout sits on a triangular base. The headland tells a second story: Bohol’s tourism office documents how the 2013 earthquake lifted the coastal terrace near the tower. The watchtower and terrace are both featured in the province’s UNESCO Global Geopark guide.",
+      "location": "Barangay Punta Cruz, Maribojoc, Bohol, Central Visayas.",
+      "transport": "Use Tagbilaran as a starting point and arrange road transport to Punta Cruz. Ask your driver or Maribojoc Tourism where passengers can be dropped off nearest the grounds.",
+      "activities": [
+        "Read the historical marker and look for the inscription over the entrance.",
+        "View the uplifted shoreline from permitted areas.",
+        "Pair the stop with Holy Cross Parish Church in Maribojoc town center."
+      ],
+      "tips": [
+        "Check the provincial tourism listing for the municipal office’s contact details before traveling.",
+        "Ask about park hours, any entrance fee and interior access separately.",
+        "Allow daylight for the exterior and shoreline views."
+      ],
+      "verificationGaps": [
+        "Current entrance charges, operating hours, tower interior access and local transport schedules require confirmation."
+      ],
+      "heroAlt": "Coral-stone front of Punta Cruz Watchtower, with steps leading to its arched entrance and a red roof above",
+      "heroCaption": "Punta Cruz Watchtower in Maribojoc, photographed in April 2025.",
+      "sources": [
+        {
+          "url": "https://tourism.bohol.gov.ph/visitbohol-maribojoc/",
+          "title": "Maribojoc visitor guide",
+          "publisher": "Bohol Provincial Tourism Office",
+          "verifiedClaims": [
+            "The watchtower is in Barangay Punta Cruz, Maribojoc.",
+            "The 2013 earthquake raised the coastal terrace near the site.",
+            "Maribojoc tourism contact information and Holy Cross Parish Church are listed."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        },
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/bantayan-ng-punta-cruz/",
+          "title": "Bantayan ng Punta Cruz historical registry",
+          "publisher": "National Historical Commission of the Philippines",
+          "verifiedClaims": [
+            "The watchtower dates to 1796 and has a coral-stone triangular lower floor and hexagonal upper floor.",
+            "The site has National Historical Landmark status."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        },
+        {
+          "url": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+          "title": "Bohol Island UNESCO Global Geopark",
+          "publisher": "Bohol Provincial Tourism Office",
+          "verifiedClaims": [
+            "The provincial geopark guide lists the watchtower and the uplifted marine terrace."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        },
+        {
+          "url": "https://maribojoc.gov.ph/tourism/punta-cruz-historical-watchtower",
+          "title": "Punta Cruz Historical Watchtower",
+          "publisher": "Municipality of Maribojoc",
+          "verifiedClaims": [
+            "The site is at the western tip of Maribojoc and has a historic entrance inscription."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        },
+        {
+          "url": "https://maribojoc.gov.ph/municipal-ordinance-no-35-series-of-2005.html",
+          "title": "Maribojoc traffic ordinance",
+          "publisher": "Municipality of Maribojoc",
+          "verifiedClaims": [
+            "The ordinance documents the Tagbilaran–Maribojoc road transport corridor; current schedules and fares are not inferred."
+          ],
+          "checkedDate": "2026-11-15",
+          "verificationMethod": "Read the official publication."
+        }
+      ]
+    },
+    "photo": {
+      "localPreview": "audits/expansion-evidence/punta-cruz-watchtower.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Punta_Cruz_Watchtower,_Maribojoc,_Bohol_in_2025.jpg",
+      "imageURL": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Punta_Cruz_Watchtower,_Maribojoc,_Bohol_in_2025.jpg",
+      "title": "Punta Cruz Watchtower, Maribojoc, Bohol in 2025.jpg",
+      "author": "A.C.T. Alejandre",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "retrieved": "2026-11-15",
+      "rightsProof": "Commons lists A.C.T. Alejandre as the photographer, records self-photographed origin and specifies CC BY-SA 4.0.",
+      "visualReview": "Inspected the downloaded original’s preview against the identified landmark and description. It shows the masonry facade, entrance staircase, historical marker and tiled upper lookout."
+    }
+  }
+]

@@ -1,0 +1,8 @@
+const fs=require('fs'),vm=require('vm');const c=vm.createContext({});for(const f of ['data.js','destinations-catalog.js','photos.js','photos-extra.js','stays.js','stays-catalog.js','lodging-directory.js','stay-photos.js'])vm.runInContext(fs.readFileSync('public/'+f,'utf8'),c);
+const d=vm.runInContext('({places:DESTINATIONS,photos:DESTINATION_PHOTOS,properties:LODGING_PROPERTIES,stayPhotos:STAY_PHOTOS,assignments:LODGING_ASSIGNMENTS})',c);
+const rows=[...d.places.map(p=>({id:p.id,kind:'destination',details:{...p,photo:d.photos[p.id],stays:d.assignments[p.id]||[]}})),...d.properties.map(p=>({id:p.id,kind:'property',details:{...p,photo:d.stayPhotos[p.id]||null}}))];
+const quote=s=>"'"+String(s).replaceAll("'","''")+"'";
+fs.mkdirSync('supabase/seeds',{recursive:true});for(let i=0;i<rows.length;i+=80){const batch=rows.slice(i,i+80);fs.writeFileSync('supabase/seeds/catalogue-'+String(i/80+1).padStart(2,'0')+'.sql','insert into public.lakbay_catalogue(id,kind,details) values\n'+batch.map(r=>'('+quote(r.id)+','+quote(r.kind)+','+quote(JSON.stringify(r.details))+'::jsonb)').join(',\n')+'\non conflict(kind,id) do update set details=excluded.details,updated_at=now();\n');}
+console.log('Exported '+rows.length+' public catalogue records. No private account data included.');
+const recent=rows.filter(r=>r.details.added==='2026-11-05'||r.id==='expansion-kasili-mainit');
+fs.writeFileSync('supabase/seeds/recent-additions.sql','insert into public.lakbay_catalogue(id,kind,details) values\n'+recent.map(r=>'('+quote(r.id)+','+quote(r.kind)+','+quote(JSON.stringify(r.details))+'::jsonb)').join(',\n')+'\non conflict(kind,id) do update set details=excluded.details,updated_at=now();\n');

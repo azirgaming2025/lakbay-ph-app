@@ -1,0 +1,181 @@
+{
+  "targetNewPages": 2000,
+  "proseWordsPerPage": 2500,
+  "targetProseWords": 5000000,
+  "existingArticlesAtStart": 66,
+  "newlyPublished": 10,
+  "preparedArticles": 12,
+  "remainingToPublish": 1990,
+  "unassignedTopics": 1988,
+  "publicationAuthorization": "User requested creation and upload to lakbay.online; publication of reviewed work authorized.",
+  "status": "Partially complete: ten new guides published; two additional reviewed manuscripts prepared locally, not yet published.",
+  "qualityRequirements": [
+    "Distinct useful reader intent",
+    "Traceable facts and explicit verification limits",
+    "Destination-specific licensed photos with credits",
+    "No copied paragraphs or keyword-swapped templates",
+    "Unique canonical metadata and complete HTML",
+    "Passing regression, direct HTTP, sitemap and resource checks",
+    "Fresh production capture and additive deployment with rollback"
+  ],
+  "selectedTopics": [
+    {
+      "id": "moalboal",
+      "slug": "moalboal-sardine-run-snorkelling-diving-guide",
+      "keyword": "Moalboal sardine run",
+      "intent": "Choose an appropriate sardine-focused activity and understand the separate Moalboal experiences.",
+      "status": "Published HTTP 200; canonical HTML, exact 2500 prose words, image credits, sitemap and responsive rendering verified",
+      "keywordVolume": null
+    },
+    {
+      "id": "callao-cave",
+      "slug": "callao-cave-archaeology-homo-luzonensis-guide",
+      "keyword": "Callao Cave archaeology",
+      "intent": "Interpret the archaeological evidence, research chronology and heritage status without confusing them with public cave access.",
+      "status": "Published HTTP 200; canonical HTML, exact 2500 prose words, image credits, sitemap and responsive rendering verified",
+      "keywordVolume": null
+    },
+    {
+      "id": "siargao",
+      "slug": "siargao-non-surfers-lagoons-tides-guide",
+      "keyword": "Siargao for non surfers",
+      "intent": "Choose between distinct non-surfing landscapes and organise a base and outing sequence around real constraints.",
+      "status": "Published HTTP 200; canonical HTML, exact 2500 prose words, image credits, sitemap and responsive rendering verified",
+      "keywordVolume": null
+    },
+    {
+      "id": "sagada",
+      "slug": "sagada-without-caving-town-landscape-guide",
+      "keyword": "Sagada without caving",
+      "intent": "Plan an intentional non-caving trip around craft learning, selective authorised visits and a slower pace.",
+      "status": "Published HTTP 200; canonical HTML, exact 2500 prose words, image credits, sitemap and responsive rendering verified",
+      "keywordVolume": null
+    },
+    {
+      "id": "monfort-bat-sanctuary",
+      "slug": "monfort-bat-sanctuary-responsible-roost-viewing",
+      "keyword": "Monfort Bat Sanctuary guide",
+      "intent": "Understand roost observation, dated population estimates and wildlife-conscious visitor choices.",
+      "status": "Published HTTP 200; canonical HTML, exact 2500 prose words, image credits, sitemap and responsive rendering verified",
+      "keywordVolume": null
+    },
+    {
+      "id": "puerto-princesa",
+      "slug": "puerto-princesa-underground-river-karst-visitor-guide",
+      "keyword": "Puerto Princesa underground river guide",
+      "intent": "Interpret the national park’s connected landscape and plan an authorised river visit; distinct from the Palawan destination comparison.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, licensed images, sitemap and responsive checks passed",
+      "release": 2
+    },
+    {
+      "id": "hungduan-terraces",
+      "slug": "hungduan-rice-terraces-water-forest-living-heritage",
+      "keyword": "Hungduan rice terraces guide",
+      "intent": "Read the field–forest–water system and respect working-landscape access; distinct from the existing Batad walking article.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, licensed images, sitemap and responsive checks passed",
+      "release": 2
+    },
+    {
+      "id": "camiguin",
+      "slug": "camiguin-inland-waterfalls-forest-landscape-guide",
+      "keyword": "Camiguin inland itinerary",
+      "intent": "Choose an inland landscape visit and interpret watershed and historical connections; existing White Island and Sunken Cemetery articles remain distinct.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, licensed images, sitemap and responsive checks passed",
+      "release": 2
+    },
+    {
+      "id": "iloilo",
+      "slug": "iloilo-food-heritage-batchoy-molo-kbl-guide",
+      "keyword": "Iloilo food heritage guide",
+      "intent": "Understand different dishes and their urban context without invented restaurant reviews or rankings.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, licensed images, sitemap and responsive checks passed",
+      "release": 2
+    },
+    {
+      "id": "aguinaldo-shrine",
+      "slug": "aguinaldo-shrine-kawit-independence-house-museum-guide",
+      "keyword": "Aguinaldo Shrine Kawit guide",
+      "intent": "Distinguish the proclamation, building alterations, museum interpretation and commemoration through identified evidence.",
+      "keywordVolume": null,
+      "status": "Published HTTP 200; exact 2500 prose words, canonical HTML, licensed images, sitemap and responsive checks passed",
+      "release": 2
+    },
+    {
+      "id": "basilica-santo-nino-cebu",
+      "slug": "santo-nino-cebu-basilica-pilgrimage-museum-markers-guide",
+      "keyword": "Santo Niño Cebu basilica guide",
+      "intent": "Understand the different purposes of the chapel, museum and historical markers; plan a worship-sensitive visit rather than repeat the Cebu museum circuit.",
+      "keywordVolume": null,
+      "status": "Reviewed 2500-word manuscript prepared; local validation and publication pending",
+      "release": 3
+    },
+    {
+      "id": "mount-samat-shrine",
+      "slug": "mount-samat-bataan-memorial-colonnade-museum-guide",
+      "keyword": "Mount Samat National Shrine guide",
+      "intent": "Interpret the memorial landscape and distinguish wartime history, memorial construction and dated museum announcements without promising current facility access.",
+      "keywordVolume": null,
+      "status": "Reviewed 2500-word manuscript prepared; local validation and publication pending",
+      "release": 3
+    }
+  ],
+  "sourceReport": "source-review.json",
+  "unresolvedResearchCandidates": [
+    "kaparkan-falls"
+  ],
+  "note": "No empty routes or placeholder articles generated for unassigned topics. Written, GitHub-saved and production-published counts are separate. Publication is not evidence of Google indexing or ranking.",
+  "lastCheckpoint": "2026-11-21T15:25:16.667Z",
+  "completedProseWords": 30000,
+  "remainingProseWords": 4970000,
+  "existingArticlesNow": 76,
+  "productionSitemapURLs": 559,
+  "productionSitemapCategories": {
+    "other": 9,
+    "articles": 76,
+    "destinations": 284,
+    "provinceAndAreaGuides": 87,
+    "itineraries": 103
+  },
+  "validation": {
+    "testsPassed": 132,
+    "testsFailed": 0,
+    "localHTMLPagesChecked": 562,
+    "brokenLocalLinksOrAssets": 0,
+    "liveInternalResourcesChecked": 266,
+    "liveErrors": 0,
+    "desktopAndMobilePages": 5,
+    "previousSitemapURLsRetained": 554
+  },
+  "nextAction": "Continue commissioning distinct topics, researching, writing and validating further releases. No background content generation or Search Console indexing submission scheduled.",
+  "currentRelease": "audits/seo-expansion-002-20261121",
+  "releases": [
+    {
+      "release": 1,
+      "newArticles": 5,
+      "report": "audits/seo-expansion-2000-20261121/REPORT.md"
+    },
+    {
+      "release": 2,
+      "newArticles": 5,
+      "verifiedAt": "2026-11-21T14:53:12.759Z",
+      "report": "audits/seo-expansion-002-20261121/REPORT.md"
+    }
+  ],
+  "currentWork": "audits/seo-expansion-003-20261121",
+  "localArticles": 78,
+  "githubRepository": "https://github.com/azirgaming2025/lakbay-ph-app",
+  "githubBranch": "content/researched-guides-20261121",
+  "currentWorkValidation": {
+    "testsPassed": 140,
+    "testsFailed": 0,
+    "localHTMLPagesChecked": 564,
+    "localSitemapURLs": 555,
+    "uniqueResourceTargets": 1139,
+    "brokenLocalLinksOrAssets": 0,
+    "productionChanged": false
+  }
+}

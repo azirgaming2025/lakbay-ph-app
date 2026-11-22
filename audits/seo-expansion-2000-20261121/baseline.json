@@ -1,0 +1,2282 @@
+{
+  "capturedAt": "2026-11-21T13:55:42.255Z",
+  "articleSlugs": [
+    "fort-santiago-rizal-history",
+    "loboc-river-cruise-planning",
+    "bakhawan-ecopark-mangrove-walk",
+    "paoay-church-earthquake-baroque",
+    "miagao-church-facade-carvings",
+    "cagsawa-ruins-beyond-bell-tower",
+    "manila-spoliarium-hall-guide",
+    "capul-lighthouse-san-bernardino-strait",
+    "tubbataha-liveaboard-permit-planning",
+    "casa-manila-rooms-courtyard",
+    "butuan-balangay-boat-site-museum",
+    "national-museum-cebu-aduana-building",
+    "dapitan-rizal-shrine-plaza-history",
+    "lazi-church-convent-siquijor-history",
+    "white-island-camiguin-sandbar-visit",
+    "baybayin-gallery-manila-what-to-see",
+    "san-sebastian-basilica-steel-and-stained-glass",
+    "batad-rice-terraces-walking-guide",
+    "vigan-heritage-walk-plazas-calle-crisologo",
+    "fort-san-pedro-cebu-triangle-and-bastions",
+    "habol-panay-gallery-iloilo-textile-guide",
+    "mount-hamiguitan-pygmy-forest-and-visitor-access",
+    "fort-pilar-zamboanga-shrine-and-museum",
+    "hundred-islands-lucap-wharf-day-tour",
+    "chocolate-hills-carmen-viewpoint-guide",
+    "macarthur-landing-memorial-palo-guide",
+    "guiuan-church-shell-ornament-and-restoration",
+    "apo-island-snorkeling-boat-and-reef-guide",
+    "biri-rock-formations-tide-and-shore-walk",
+    "philippine-eagle-center-malagos-visitor-guide",
+    "lake-sebu-tnalak-weaving-visitor-guide",
+    "tabon-caves-quezon-palawan-archaeology-visit",
+    "manila-natural-history-lolong-tree-of-life",
+    "cape-bojeador-lighthouse-burgos-architecture",
+    "santa-maria-church-ilocos-sur-hilltop-layout",
+    "balinsasayao-twin-lakes-viewpoints-visit",
+    "hinagdanan-cave-dauis-light-lagoon",
+    "boac-marinduque-museum-moryonan-masks",
+    "camiguin-sunken-cemetery-shore-visit",
+    "boracay-white-beach-stations-walking-guide",
+    "patar-beach-bolinao-day-trip-access",
+    "saud-beach-pagudpud-stay-and-coastal-walk",
+    "bantayan-island-beaches-ferry-and-base",
+    "sabang-beach-baler-first-surf-lesson",
+    "bonbon-beach-romblon-sandbar-visit",
+    "dahican-beach-mati-skimboarding-turtles",
+    "cagwait-white-beach-cove-day-guide",
+    "palawan-el-nido-coron-puerto-princesa-comparison",
+    "philippines-world-heritage-cultural-trip-planning",
+    "bohol-geopark-landscape-guide",
+    "national-museum-manila-three-museums-guide",
+    "intramuros-walls-gates-heritage-walk",
+    "batanes-ivatan-houses-landscape-travel-guide",
+    "mount-pulag-first-trek-forests-grassland-planning",
+    "donsol-whale-shark-responsible-encounter-guide",
+    "bulusan-lake-forest-water-landscape-guide",
+    "apo-reef-sablayan-marine-trip-planning",
+    "las-pinas-bamboo-organ-listening-heritage-guide",
+    "capisaan-cave-kasibu-guided-visit-guide",
+    "pinatubo-crater-lake-capas-landscape-guide",
+    "rizal-calamba-house-museum-history-guide",
+    "molo-iloilo-church-plaza-heritage-guide",
+    "bojo-river-aloguinsan-community-ecotourism-guide",
+    "makiling-forest-botanic-gardens-learning-guide",
+    "baguio-crafts-folk-art-creative-city-guide",
+    "national-museum-davao-nature-textiles-art-guide"
+  ],
+  "pages": [
+    {
+      "file": "dist/404.html",
+      "hash": "bd70d32cac1a48d1b695e78e6869d1b2f2b80466dcbf864852b20bb8b6f67682"
+    },
+    {
+      "file": "dist/accommodation-directory.html",
+      "hash": "5bab958b9ac6d85e54b9f65fae1d1381875efc86d54f893762856bb8730c4d72"
+    },
+    {
+      "file": "dist/admin.html",
+      "hash": "eadb5c4308ccc4de4aa1d2acb4182f64331a2863692edb88302c9f1d7c79052f"
+    },
+    {
+      "file": "dist/destination-sources.html",
+      "hash": "adf9fbf8d63e0bdce60b20e7d47c8a9c1fd90a8e5c2d5a7f53c47b65bf6f18c5"
+    },
+    {
+      "file": "dist/index.html",
+      "hash": "058d55f303826d679a5c13546459b3552e964c502da7c320791aba497f2991a0"
+    },
+    {
+      "file": "dist/map.html",
+      "hash": "425c67428b72c5d13021321859dfb6e326cfb1c66ac16ffb3f4a0d1714c7bdee"
+    },
+    {
+      "file": "dist/photo-credits.html",
+      "hash": "93b3a333b47821cb940b2cf437753634b28d43cae90bf85789aaa2bdfcff9006"
+    },
+    {
+      "file": "dist/property-photo-sources.html",
+      "hash": "c2ec6227ea176f8c655463ff16497880df90ca48135432f5ebe5cad1da072278"
+    },
+    {
+      "file": "dist/shared-trip.html",
+      "hash": "62194c46c18ecda625b46dede1ea6c23b383afa0f2ae33ffcfbee88ad6072164"
+    },
+    {
+      "file": "dist/travel-guides.html",
+      "hash": "f01aca29cb9ebeafa1f65e8bf338c7a1f652eafac1c50a04c69435e3cf45f62c"
+    },
+    {
+      "file": "dist/articles/apo-island-snorkeling-boat-and-reef-guide.html",
+      "hash": "093a72de89d24422e989f66ea2c936dfe99c4c1d12a2a7e38c7aa4ada7ed2687"
+    },
+    {
+      "file": "dist/articles/apo-reef-sablayan-marine-trip-planning.html",
+      "hash": "59b21a7080865224de0b4feecefa99d881f34cec098b2ecf6b59a6fce838bc07"
+    },
+    {
+      "file": "dist/articles/baguio-crafts-folk-art-creative-city-guide.html",
+      "hash": "4058c2e870f00c2fd0619bdc3cf72276fb79c2a6a41bed7147dca496cc97c357"
+    },
+    {
+      "file": "dist/articles/bakhawan-ecopark-mangrove-walk.html",
+      "hash": "c3c77faeb4ee58af66943491ed3d779d8ac8babf887aa92a4b8540bd0b6c1db9"
+    },
+    {
+      "file": "dist/articles/balinsasayao-twin-lakes-viewpoints-visit.html",
+      "hash": "6a0ea148ba5bc24171d0c524dce045ec47470e30b728fefa4ba6c124ba844234"
+    },
+    {
+      "file": "dist/articles/bantayan-island-beaches-ferry-and-base.html",
+      "hash": "5f83a5d05bdf13d23ab5a57264661edec87a7788aae1182223fd986b5d9a20c8"
+    },
+    {
+      "file": "dist/articles/batad-rice-terraces-walking-guide.html",
+      "hash": "d91cac176a8b30653674b8d6dbdbe23b751f1eff65705dfe688846c576cd4391"
+    },
+    {
+      "file": "dist/articles/batanes-ivatan-houses-landscape-travel-guide.html",
+      "hash": "b63e4cf8971197ced8bc9fb065515c1ac8f2867200ef59cef24a610ca0784dd7"
+    },
+    {
+      "file": "dist/articles/baybayin-gallery-manila-what-to-see.html",
+      "hash": "76d0f31e5256c3b65db799de0a849b32abc582a486538e31176199e6f0bfd196"
+    },
+    {
+      "file": "dist/articles/biri-rock-formations-tide-and-shore-walk.html",
+      "hash": "8e3070d5217fe46c97f6d38af93ab7f7fec629e864e884abdd949dd01aafc336"
+    },
+    {
+      "file": "dist/articles/boac-marinduque-museum-moryonan-masks.html",
+      "hash": "3255177edd99442a5106940c3be408adbc4fb8a74df54adb76a45c0031931807"
+    },
+    {
+      "file": "dist/articles/bohol-geopark-landscape-guide.html",
+      "hash": "37226fa8f001946adf2f0c01d65bf1757af17cddd83ca349df1f1fb4ef81d4b0"
+    },
+    {
+      "file": "dist/articles/bojo-river-aloguinsan-community-ecotourism-guide.html",
+      "hash": "ca334f82c1a16f79177644c5bf982d31a9f5546dd01eac3429a0e8a2559c71fd"
+    },
+    {
+      "file": "dist/articles/bonbon-beach-romblon-sandbar-visit.html",
+      "hash": "1ba9c50f07a168cc53ffb31b9b01fe6aa801df59205ae1eaea844d105db34375"
+    },
+    {
+      "file": "dist/articles/boracay-white-beach-stations-walking-guide.html",
+      "hash": "81e7965e29b421f4d24579b5de06a12e820475c274cff9e4b7366adf6e665e08"
+    },
+    {
+      "file": "dist/articles/bulusan-lake-forest-water-landscape-guide.html",
+      "hash": "06bb97afa3f447d3de45f621ff5329b5e705e68ae08322ae980002f28a3e850e"
+    },
+    {
+      "file": "dist/articles/butuan-balangay-boat-site-museum.html",
+      "hash": "68667dfd24520e338c81942fb9b301d97aea3017d3c2aa3d37ed867341d98d4e"
+    },
+    {
+      "file": "dist/articles/cagsawa-ruins-beyond-bell-tower.html",
+      "hash": "d0a89d672bf9c2d4cb6660e4d32214ed4ebcc9b6c7070f91e8eba1546adacd85"
+    },
+    {
+      "file": "dist/articles/cagwait-white-beach-cove-day-guide.html",
+      "hash": "182c236427fbaaca6fb5ceb6e31266cdc2db410e5521f8823aba24d173bd47a8"
+    },
+    {
+      "file": "dist/articles/camiguin-sunken-cemetery-shore-visit.html",
+      "hash": "aead848d448824bec06ec6edc29fc02ae83666f526c240a63d53c82b986c79aa"
+    },
+    {
+      "file": "dist/articles/cape-bojeador-lighthouse-burgos-architecture.html",
+      "hash": "997bd83435ecf0ad3ca3ba0a955c16f6e14c3e9d0fd5f347e2f64257b25e49f1"
+    },
+    {
+      "file": "dist/articles/capisaan-cave-kasibu-guided-visit-guide.html",
+      "hash": "c676748d8a1877ff574a603334005f307f25901f3b3776472a39e7d12075795f"
+    },
+    {
+      "file": "dist/articles/capul-lighthouse-san-bernardino-strait.html",
+      "hash": "0e359f8c9a7e2e23b8f9f6dfc53fa3d1ed2d7b3cb84c9d9f65fab1e32582014b"
+    },
+    {
+      "file": "dist/articles/casa-manila-rooms-courtyard.html",
+      "hash": "d8541b65c372c95e19cb7c450ca2f22210d1c1642474844bb980ab9addb2b78d"
+    },
+    {
+      "file": "dist/articles/chocolate-hills-carmen-viewpoint-guide.html",
+      "hash": "7ad69391491a1fdafaf0377ca4de9a0a410dec7f68023b3cf2924d796991e803"
+    },
+    {
+      "file": "dist/articles/dahican-beach-mati-skimboarding-turtles.html",
+      "hash": "d8f201d62185db0e1ddde9216bc219ee30223d1f896479b0b2f7ca3cd05543ed"
+    },
+    {
+      "file": "dist/articles/dapitan-rizal-shrine-plaza-history.html",
+      "hash": "61b3545f9d1633171010e37145f32e1de189f0fbacfdf4a18cb7e80118ca615a"
+    },
+    {
+      "file": "dist/articles/donsol-whale-shark-responsible-encounter-guide.html",
+      "hash": "2792b149e00e3d782f665aed9549bbcf8adb62db68894343b97c9f9d391141c4"
+    },
+    {
+      "file": "dist/articles/fort-pilar-zamboanga-shrine-and-museum.html",
+      "hash": "e41d03436b4e57a57c0dbfbb556092c044ce2cd505ffe569cce0efdc442b764f"
+    },
+    {
+      "file": "dist/articles/fort-san-pedro-cebu-triangle-and-bastions.html",
+      "hash": "7361fae4b19cb468576af78a954c60ac92d0cc493806f722f420ac7afb3ba98f"
+    },
+    {
+      "file": "dist/articles/fort-santiago-rizal-history.html",
+      "hash": "ad8a319719ea029f63887c2457283563fcad99152027ff023d7b13dc2eb6da65"
+    },
+    {
+      "file": "dist/articles/guiuan-church-shell-ornament-and-restoration.html",
+      "hash": "35040bffa3c521f39be6d7f09875f5655db38a5d668084863721197b397c7898"
+    },
+    {
+      "file": "dist/articles/habol-panay-gallery-iloilo-textile-guide.html",
+      "hash": "6ef24127db09b4c589bf1d5ab867a9f8c13d765e1eb2bc3140d528bb7ebebe15"
+    },
+    {
+      "file": "dist/articles/hinagdanan-cave-dauis-light-lagoon.html",
+      "hash": "028d0b2337b3a7e8fb96c80bdaa51dcd28d1938fdd2d33dcc7325bcce00a827c"
+    },
+    {
+      "file": "dist/articles/hundred-islands-lucap-wharf-day-tour.html",
+      "hash": "d57cf7818e5884b60bc55828eb721c1c9a4389aa142ca296703acf0b97de4d2d"
+    },
+    {
+      "file": "dist/articles/intramuros-walls-gates-heritage-walk.html",
+      "hash": "7786e1d59129e6c105fdea1c2b596a5e3a0730354d1f71f402d7eab72eeda61a"
+    },
+    {
+      "file": "dist/articles/lake-sebu-tnalak-weaving-visitor-guide.html",
+      "hash": "f0889d7808f598bd3fdda64c7dc73711f7c97f669a0b6c9987b590ba9814b267"
+    },
+    {
+      "file": "dist/articles/las-pinas-bamboo-organ-listening-heritage-guide.html",
+      "hash": "394940dd12e23c9b6b216c61251332644aeabcf25950412431a697902662f02b"
+    },
+    {
+      "file": "dist/articles/lazi-church-convent-siquijor-history.html",
+      "hash": "365799a133a8b71ac324f5783b6d432fabac0bd5279bf9cf9b1524fd77fd1ffc"
+    },
+    {
+      "file": "dist/articles/loboc-river-cruise-planning.html",
+      "hash": "f344004ce465a1e79b13c6d037429040394051663711794653771f259626088c"
+    },
+    {
+      "file": "dist/articles/macarthur-landing-memorial-palo-guide.html",
+      "hash": "ac24dc5361cba2c4e0d3cf0e4750f3c48e7a8587eca0f6be7d077502ed7b2851"
+    },
+    {
+      "file": "dist/articles/makiling-forest-botanic-gardens-learning-guide.html",
+      "hash": "1f3beb2a042b24acdceabcf765e0c8d8a5a75a7e56aaa40720bdc0908d0ec038"
+    },
+    {
+      "file": "dist/articles/manila-natural-history-lolong-tree-of-life.html",
+      "hash": "caa7b41b0d708ca3eab1c50f72e7cb11c88e63f2c74e435420d0b679c4d35d57"
+    },
+    {
+      "file": "dist/articles/manila-spoliarium-hall-guide.html",
+      "hash": "8bc36fa085af1253099b1b6944efecbe1174c125c3a1ac48ea87690255652106"
+    },
+    {
+      "file": "dist/articles/miagao-church-facade-carvings.html",
+      "hash": "90142880c79d7ac74540a8a244a955bdbaacace1a4daed63f07f638f0bc9586c"
+    },
+    {
+      "file": "dist/articles/molo-iloilo-church-plaza-heritage-guide.html",
+      "hash": "dc7256bacaae8390304a2ca08e78b638314f0f2ff51d36e4e142c7226c7c2e5c"
+    },
+    {
+      "file": "dist/articles/mount-hamiguitan-pygmy-forest-and-visitor-access.html",
+      "hash": "58674193090a273fd255830e56b99ff998284a29c1dace183e5784c659f502b3"
+    },
+    {
+      "file": "dist/articles/mount-pulag-first-trek-forests-grassland-planning.html",
+      "hash": "054719b42b25e0d178a69ee773eaac8310e64de93af1da4f3afbf9e5094662b7"
+    },
+    {
+      "file": "dist/articles/national-museum-cebu-aduana-building.html",
+      "hash": "6c74c21e83fc36d7b754ecbb639b0009fcbb8507f2cc23f215b0128a1bd83bfe"
+    },
+    {
+      "file": "dist/articles/national-museum-davao-nature-textiles-art-guide.html",
+      "hash": "9741031e01b7a4cd177b4a02868b5a6b240f604e3c2c766316d078bfecc28a49"
+    },
+    {
+      "file": "dist/articles/national-museum-manila-three-museums-guide.html",
+      "hash": "ff2bc84c676da3eed6c40a00f30a3e6f3cd69060cf9f97ce92af9275527e24f4"
+    },
+    {
+      "file": "dist/articles/palawan-el-nido-coron-puerto-princesa-comparison.html",
+      "hash": "17ab265b6630e66bfe1069fda1e0dd0f950464529e003bd44205c13a59b0a925"
+    },
+    {
+      "file": "dist/articles/paoay-church-earthquake-baroque.html",
+      "hash": "5417fc5efd6266b6ff17d1af3414594133498439122e6109458d7fdba898c040"
+    },
+    {
+      "file": "dist/articles/patar-beach-bolinao-day-trip-access.html",
+      "hash": "f70e1eeb5d7769c3f21c176224ac01ef8698e374798a0a31b0fdbef0e5c4fa45"
+    },
+    {
+      "file": "dist/articles/philippine-eagle-center-malagos-visitor-guide.html",
+      "hash": "17d609b7a6c4d44229d08c6473cb9aa4f3f2cad4b931794af6d644fddbf7ddab"
+    },
+    {
+      "file": "dist/articles/philippines-world-heritage-cultural-trip-planning.html",
+      "hash": "4d35dc5d5500d61b2784bb1298a9e18d0d3b38f0348ec37eef8fac87db54760f"
+    },
+    {
+      "file": "dist/articles/pinatubo-crater-lake-capas-landscape-guide.html",
+      "hash": "d46ed095d334f0e8de08737077a84e558f063c1ed1a27a1b629c09266ef4df58"
+    },
+    {
+      "file": "dist/articles/rizal-calamba-house-museum-history-guide.html",
+      "hash": "e4f2871dcddfe3dd5d1207ca920847a9eaef87fa7f1f7e5dd2c04309b76cad99"
+    },
+    {
+      "file": "dist/articles/sabang-beach-baler-first-surf-lesson.html",
+      "hash": "d405ef3c2636dbe26ef5696e6317d8070d38415799d75aba02e3f2856e54a2a7"
+    },
+    {
+      "file": "dist/articles/san-sebastian-basilica-steel-and-stained-glass.html",
+      "hash": "42e5526f7715446060184066ee714cf53596c82d90c8cd08113326689f20e252"
+    },
+    {
+      "file": "dist/articles/santa-maria-church-ilocos-sur-hilltop-layout.html",
+      "hash": "887b55e32921cf254cabfa4b847a23806f216b63415dd07caffddf5027a0a6dc"
+    },
+    {
+      "file": "dist/articles/saud-beach-pagudpud-stay-and-coastal-walk.html",
+      "hash": "34c6897b7890c79eb60a49eb753a71174e2c106a1c8a9df046b2567c9fc6fc36"
+    },
+    {
+      "file": "dist/articles/tabon-caves-quezon-palawan-archaeology-visit.html",
+      "hash": "e2c11b4c9ef4e7d524ed7d20195cdf28aef9f675f92e8f94515f5379ece2561d"
+    },
+    {
+      "file": "dist/articles/tubbataha-liveaboard-permit-planning.html",
+      "hash": "d15a63db4286f5739e0a31140c5c44fab4a67cf0aa3eafc6cf240349ad0fdbc6"
+    },
+    {
+      "file": "dist/articles/vigan-heritage-walk-plazas-calle-crisologo.html",
+      "hash": "26fbeca6551fb113f2d1e2c8338e0cd5d27ae22ed1986c8faef59b6844679564"
+    },
+    {
+      "file": "dist/articles/white-island-camiguin-sandbar-visit.html",
+      "hash": "536549ad74cedbc00a404f84cfe7886e7a019aebc97f1f8073a8ff5f1672a409"
+    },
+    {
+      "file": "dist/destinations/index.html",
+      "hash": "7152c87f875e50441e5bc20d63ccaf0571844312f917e2e2233043618f66eac2"
+    },
+    {
+      "file": "dist/provinces/index.html",
+      "hash": "109dff64e87599a08aa92342b354a21100aceec8996ad25e7e626ef4cdff05e5"
+    },
+    {
+      "file": "dist/travel-guides/aklan-beyond-boracay.html",
+      "hash": "40f82d91840fba753029012bcef983e6ff94ba6fd95e9e14100128f625516259"
+    },
+    {
+      "file": "dist/travel-guides/aklan-mainland-family-outings.html",
+      "hash": "d86e2c85896ff8097280ae6f3af02e5b21509068e2caa4f98c9759700e2c8731"
+    },
+    {
+      "file": "dist/travel-guides/aloguinsan-or-moalboal.html",
+      "hash": "f6062039bd848d2cefbc44a87a161401624df9920f5c778550831cb7ebf0cc42"
+    },
+    {
+      "file": "dist/travel-guides/anda-bohol-geology-day.html",
+      "hash": "8cb4a7a3062e52652db0b17af4e1b628011ce0b8ac84e5258e83b7746fc6bb6b"
+    },
+    {
+      "file": "dist/travel-guides/antique-islands-or-falls.html",
+      "hash": "c21f799bf458688c71f7c348524349bd52379cd4a5cd5eb06aafbce6ac8ad08f"
+    },
+    {
+      "file": "dist/travel-guides/bacolod-talisay-silay-heritage.html",
+      "hash": "219501469e4680b6a9ff97ef297ab1bac3a5fd90550fc608d32e6969a42849bc"
+    },
+    {
+      "file": "dist/travel-guides/baguio-la-trinidad-day.html",
+      "hash": "a31e0604ae7dd45d147637f29938cf8c21b7ff6f6de594bd6f97964d9004c7db"
+    },
+    {
+      "file": "dist/travel-guides/baler-beach-or-ditumabo.html",
+      "hash": "5fa4eb31a683bc9b5b36f7430c1cc71c03ac3e220bb65d73d4eb59b18fac3ff8"
+    },
+    {
+      "file": "dist/travel-guides/baler-town-and-sabang.html",
+      "hash": "6dad4091aa8c0f60b4eb438ad73fc62041644e607fc520920bdbe430459e2f52"
+    },
+    {
+      "file": "dist/travel-guides/banaue-batad-bangaan.html",
+      "hash": "bc823d328deec32b744fbc9fed3d0e9806ab144fb54ea746a3423b4c29c2a30f"
+    },
+    {
+      "file": "dist/travel-guides/bantayan-or-malapascua.html",
+      "hash": "2198eff365d47143e3fb9650020ff57860a6515abf3b5760c63267a6c934d7a3"
+    },
+    {
+      "file": "dist/travel-guides/benguet-flowers-or-hike.html",
+      "hash": "4db79da20a08390bcbeb0fcf48ee7e706a248b837db268d9e835ab6293c3ca41"
+    },
+    {
+      "file": "dist/travel-guides/biliran-island-choice.html",
+      "hash": "3968700dc0bf6cdaba0b2e93613db967ea10d398729c427ac85ec3a36dab63cf"
+    },
+    {
+      "file": "dist/travel-guides/biliran-waterfall-day.html",
+      "hash": "cfa185ed989eef4be017304b7d59883c28e236cb974d50517312799ce9ab1a53"
+    },
+    {
+      "file": "dist/travel-guides/bohol-baclayon-and-loboc.html",
+      "hash": "94d69deae173c84c240c3d701612b198138482a40eb48eaa4bd60aefb229a470"
+    },
+    {
+      "file": "dist/travel-guides/bohol-geopark-itinerary.html",
+      "hash": "b9774fdf69af985a8656ccf5e77c9e299c6185215abd83ddc771a4fde9829463"
+    },
+    {
+      "file": "dist/travel-guides/bolinao-beach-lighthouse-day.html",
+      "hash": "d6f4645a3f8a9805ca0120510d0bd1a777de11b414ca1027fdbdaf8e37d79a8e"
+    },
+    {
+      "file": "dist/travel-guides/bukidnon-kitanglad-or-dahilayan.html",
+      "hash": "d08fca67ee7add11fe6143046cfdefc808748e6e5e3b5714503b854f249041c8"
+    },
+    {
+      "file": "dist/travel-guides/bulacan-history-day.html",
+      "hash": "4b8d9a85454d42ec0252176cbab33c2aa448296fc7241fd95a714a286b942e94"
+    },
+    {
+      "file": "dist/travel-guides/burgos-bangui-coast-road-trip.html",
+      "hash": "ab4fdd2a9b7465fbd0fc6b3954f24a314fbef015edffba6faca240d453dfb540"
+    },
+    {
+      "file": "dist/travel-guides/cagayan-callao-palaui-itinerary.html",
+      "hash": "83f42202e82a8fd25c91bb8a98f6d2bf407f35b6461738469ae6bef6424ac13d"
+    },
+    {
+      "file": "dist/travel-guides/camarines-norte-beach-choice.html",
+      "hash": "92762d845dfbddf78b8e567f3e3028704ad79580bc747255992bae3720b9d3ec"
+    },
+    {
+      "file": "dist/travel-guides/camiguin-land-itinerary.html",
+      "hash": "ad647004068a5bd70dff484e963c9029576efda94d7d1c134dce132c016cf5f2"
+    },
+    {
+      "file": "dist/travel-guides/camiguin-white-or-mantigue.html",
+      "hash": "1a44bae9db58a1dbb819a776add2718e01c552333ffb3b1767f1d09b12f2d80d"
+    },
+    {
+      "file": "dist/travel-guides/capiz-panay-or-suhot.html",
+      "hash": "7caf532e8f6e036c95243a49d2b93c53f85ea5d3f851d6b333d325ab8fd56995"
+    },
+    {
+      "file": "dist/travel-guides/capul-heritage-day.html",
+      "hash": "77adc588a259f6b3b0184ec584df986fb12b955fb1a62b38a151aba2ae1165b5"
+    },
+    {
+      "file": "dist/travel-guides/caramoan-islands-or-gota.html",
+      "hash": "df724761b6863513db9813988c78962cca96fcc61d40a7a5b4e8fe1c3d5ea028"
+    },
+    {
+      "file": "dist/travel-guides/cavite-heritage-church-pair.html",
+      "hash": "4386f887fdcceb213ddc5bc0dc8eab3124d5545851c1f6fc99feaa442abe3d1d"
+    },
+    {
+      "file": "dist/travel-guides/cebu-city-historic-core-walk.html",
+      "hash": "c2a908d6564f4e3ae71ab830c09c410cd72fb3d6e2e0174941c049292c2e032c"
+    },
+    {
+      "file": "dist/travel-guides/cebu-museum-harbor-day.html",
+      "hash": "96be6ca6c28fcc341a61f62ab7fcfa51ddc88c38ef9aa8b1914d1c3c29e25dea"
+    },
+    {
+      "file": "dist/travel-guides/cebu-southern-churches.html",
+      "hash": "51895aec5f6bffc2f531527eae8f2ca54d1917e37c0294a9fe8e0cc55b659de9"
+    },
+    {
+      "file": "dist/travel-guides/coron-lake-or-hot-spring.html",
+      "hash": "15db35720372b1e3e824dbf5d96f71f1c5f7f19ad63281abc3a7e02e1416821a"
+    },
+    {
+      "file": "dist/travel-guides/daet-beach-history-day.html",
+      "hash": "d6e5f03d8a165ad0971e895c93fbd9174b1d96f8961ead5e6922604ef3827edf"
+    },
+    {
+      "file": "dist/travel-guides/dapitan-culture-or-island.html",
+      "hash": "5680e687f84f0d5fc5587a5ddc921833a153dfa729027fa677f497ca3e09b2cb"
+    },
+    {
+      "file": "dist/travel-guides/daraga-mayon-heritage.html",
+      "hash": "242bcd7d5eaf4a10c69e2070878130e8a8366f68cc7b36981f6706e9fe33366b"
+    },
+    {
+      "file": "dist/travel-guides/davao-malagos-visit-plan.html",
+      "hash": "ccd55ff703687a69b8e947ba5a7f6d947a46a71bcf574d2241c76f9302a07a57"
+    },
+    {
+      "file": "dist/travel-guides/davao-museum-or-eagle-center.html",
+      "hash": "1a9d39420d2fc51c5492a79116dc3e520a73810b21e49edc2c98a0b021f429ed"
+    },
+    {
+      "file": "dist/travel-guides/davao-oriental-heritage-and-nature.html",
+      "hash": "3baf9c3d17d3ce93db38a4a3aafb7f3f2312e6aca09a2e21665ba288a5f8abad"
+    },
+    {
+      "file": "dist/travel-guides/dumaguete-land-or-sea.html",
+      "hash": "5013242690214bfde6966ebd10baf214ca80a556374162d0f0c556826a47b6e3"
+    },
+    {
+      "file": "dist/travel-guides/east-bohol-outdoors-alicia-anda.html",
+      "hash": "b79ef6dbd31f7ea5808cae7f0d1d081e352974d071878502d57685897bcd4c75"
+    },
+    {
+      "file": "dist/travel-guides/guimaras-heritage-itinerary.html",
+      "hash": "c365d6864ee5bd299f4edc65d4f747a8658724e005ed5165d61cc408443c62e3"
+    },
+    {
+      "file": "dist/travel-guides/guiuan-calicoan-heritage-coast.html",
+      "hash": "5879dec3ecf4cc544093ab55ffde2142ff09431881235ae20ef82abcce963a21"
+    },
+    {
+      "file": "dist/travel-guides/ifugao-rice-terrace-west.html",
+      "hash": "79a7fac6e77dd83728f08588b84bf565013b2afea7be8d4269449d05f5f028d9"
+    },
+    {
+      "file": "dist/travel-guides/ifugao-terrace-overnight-choice.html",
+      "hash": "0a0c0effb4555941a81cb0977f5b86dc5e4dcd3e87895349984701a4309c1965"
+    },
+    {
+      "file": "dist/travel-guides/iligan-falls-and-springs-day.html",
+      "hash": "5264854f1a34fe06e6d54adb92027b5b7ee3a3947e6ee06056a8a05aa364631c"
+    },
+    {
+      "file": "dist/travel-guides/ilocos-norte-church-route.html",
+      "hash": "4cbb8549d516750fa4bad0deb33aad18b8b031287da659225b04408b2c5807e5"
+    },
+    {
+      "file": "dist/travel-guides/ilocos-sur-heritage-two-stops.html",
+      "hash": "d3b777292d13bf9d51ee20a87278b5b3e971bd74e22b488d8947841018b27ccb"
+    },
+    {
+      "file": "dist/travel-guides/ilocos-sur-history-bessang-pass.html",
+      "hash": "711935bf4b73e06602810f2cc7237e695b21de7a396998bbf8d9c93143d8f342"
+    },
+    {
+      "file": "dist/travel-guides/iloilo-city-heritage-day.html",
+      "hash": "d9b390d18509792d3c0f9d142ad079b23bdbd3cff4af26ec0dbb2be1fc580d4d"
+    },
+    {
+      "file": "dist/travel-guides/iloilo-gigantes-or-bucari.html",
+      "hash": "7747271d5a9d7f92eab02f8fec96be9d7876040a2073d8e449f5be1ddb7d6694"
+    },
+    {
+      "file": "dist/travel-guides/intramuros-half-day-walk.html",
+      "hash": "b45608f73b41766f3ce70c05a670cffd1b7190f428eb20726bf5d23dbddd215a"
+    },
+    {
+      "file": "dist/travel-guides/isabela-history-itinerary.html",
+      "hash": "4be226b68f3d57f99b0b735c8615b39981a2d852f3fe112f4550567ce9115e9a"
+    },
+    {
+      "file": "dist/travel-guides/kawit-maragondon-revolution-itinerary.html",
+      "hash": "644e1ae31d18d232efc7a07995ead97481e70719f10ec147fcdf9da62f85e5cd"
+    },
+    {
+      "file": "dist/travel-guides/laguna-culture-and-lakes.html",
+      "hash": "0656b00150d576cb982b235802f0d0d51ec66f24d3ead4b1e44bf77947aad78c"
+    },
+    {
+      "file": "dist/travel-guides/laguna-nature-choose-your-outing.html",
+      "hash": "883da02d4c88cbb1336cb847de1d225dd011736e664cc93bc3f4666f6ed524c1"
+    },
+    {
+      "file": "dist/travel-guides/lake-sebu-culture-or-falls.html",
+      "hash": "831fd658a6da687d6967e20ae2a0ac26ae0fb08293e61de3a6a161e14c11500a"
+    },
+    {
+      "file": "dist/travel-guides/lazi-siquijor-waterfall-heritage.html",
+      "hash": "d9c65fe106b8e87a890066dc95024c235fce835bab843d7db51791da492118a9"
+    },
+    {
+      "file": "dist/travel-guides/leyte-island-day-choice.html",
+      "hash": "a0722edeac0147d38103ff7dcb93861749c405c41da888305e23e9a172c71c84"
+    },
+    {
+      "file": "dist/travel-guides/leyte-palo-tacloban-landmarks.html",
+      "hash": "e5f15c6532a7eba92153aa03d999309bfb1fb9ee23b714db8d4111dee7524203"
+    },
+    {
+      "file": "dist/travel-guides/manila-historic-church-architecture.html",
+      "hash": "9d90f116c449b42a98d9b2068a64f01bf2500fb4a1cca7ebb202c96d9f57d75d"
+    },
+    {
+      "file": "dist/travel-guides/manila-national-museum-day.html",
+      "hash": "fb0679b3738ab7cbd79369a9f55f9d04690b245860589a84b17b6fa92dc18398"
+    },
+    {
+      "file": "dist/travel-guides/manjuyod-or-mabinay.html",
+      "hash": "02f3231b34c491c1ac85bce55c8ea3e0a85704d044c3720b2c41f43a19befffe"
+    },
+    {
+      "file": "dist/travel-guides/marinduque-land-or-island.html",
+      "hash": "1cef71c29f5510f034c9cfce986cde00aae573ff51df95a851a7672158dcf870"
+    },
+    {
+      "file": "dist/travel-guides/mati-dahican-pujada.html",
+      "hash": "4add54eaf935b32f89b7fec9e6ff8d28277d56cbb3a3249c59001c1249784b6b"
+    },
+    {
+      "file": "dist/travel-guides/negros-occidental-nature-options.html",
+      "hash": "0e4cfee9d8d8b4fa72b92648d7887b6b9b6584f984c4be9cad498957f97473e9"
+    },
+    {
+      "file": "dist/travel-guides/negros-oriental-falls-or-lake.html",
+      "hash": "1844b5cb209bed7b6700d025f442d86ae5da82295d0a75038680deebcf9ce104"
+    },
+    {
+      "file": "dist/travel-guides/northern-samar-island-choice.html",
+      "hash": "6ef50c60943265d800ddc78e04e99d4207bb6a0ae92a33bcb3475236a0f88276"
+    },
+    {
+      "file": "dist/travel-guides/nueva-valencia-guimaras-day-trip.html",
+      "hash": "958f2348d0252fccd988c801bf048d216a7d1c9904abf20c2ff339090d3fe001"
+    },
+    {
+      "file": "dist/travel-guides/nueva-vizcaya-history-and-caves.html",
+      "hash": "1e8e0b400b78c93bcf01146cf76c43a10960a514f84399e463eb8a14330bd370"
+    },
+    {
+      "file": "dist/travel-guides/oriental-mindoro-falls-or-islands.html",
+      "hash": "2f9158b55ab18c3e62192b00350bcf162888a307b819d93f90df911fe2743162"
+    },
+    {
+      "file": "dist/travel-guides/ormoc-lake-or-island.html",
+      "hash": "54fa1545e4c34dbb1009cb2130834458645c4e3db71586969bf65b72ea1d830f"
+    },
+    {
+      "file": "dist/travel-guides/pagudpud-and-bangui-weekend.html",
+      "hash": "bcfe89d8207696a3ef4f2f64d11b42205298f47d59ef5d37cea2bbaac5c34229"
+    },
+    {
+      "file": "dist/travel-guides/palawan-el-nido-or-coron.html",
+      "hash": "04c1975456a1f59a43b3bdeb99f6ea7d51cbd759a98087e70f69d2f9b6fe6b1d"
+    },
+    {
+      "file": "dist/travel-guides/palawan-underground-river-or-tabon.html",
+      "hash": "fd9bb4362719ae655282d9ffcf6f9b292626c4defdc689c391309765e8a4327d"
+    },
+    {
+      "file": "dist/travel-guides/pampanga-heritage-church-itinerary.html",
+      "hash": "79100cb83695d66d41c5098a0340960b238460c95c8cc6b24602a01458146222"
+    },
+    {
+      "file": "dist/travel-guides/pandan-antique-river-spring.html",
+      "hash": "21a6f86da9c9142486f8827e843cf893692728bad991dc9c42d8946c86e795f7"
+    },
+    {
+      "file": "dist/travel-guides/pangasinan-islands-or-beach.html",
+      "hash": "cf32bb18f88ecf3947a8caee3a570fa95488b1cb084d680b3bbe7f5aafde31cd"
+    },
+    {
+      "file": "dist/travel-guides/panglao-dauis-cave-and-church.html",
+      "hash": "cfb92821db5577384b6ff16b36aa592543f4e3625132d2540b74fbb17b6ec22b"
+    },
+    {
+      "file": "dist/travel-guides/pinatubo-or-tarlac-heritage.html",
+      "hash": "64691bf4a5665b2c319eccc4496ac641962a02b06184db45544c431fa995c788"
+    },
+    {
+      "file": "dist/travel-guides/rizal-park-paco-park-itinerary.html",
+      "hash": "0f650c0abb162aab065cfee3697042a60cdd80c4c538244c39556e0aeb6b7b74"
+    },
+    {
+      "file": "dist/travel-guides/romblon-island-base-choice.html",
+      "hash": "87683d1da59456cad708755c2ee149b574d4b29cff695e6221f9aad00198470d"
+    },
+    {
+      "file": "dist/travel-guides/roxas-city-museum-and-baybay.html",
+      "hash": "98b9f18cca67ca12f05b350d2e645a5309c1e4cacf76d2a2013d6dc14dc566ca"
+    },
+    {
+      "file": "dist/travel-guides/sagada-cave-or-town.html",
+      "hash": "c045506353546a6d976b058233d4bd5a76325a1f46d502bd5940616f63d702f1"
+    },
+    {
+      "file": "dist/travel-guides/samar-cave-choice.html",
+      "hash": "87d7eab830b8182622ae969467582a48588b12861a67379ede984399107f80b8"
+    },
+    {
+      "file": "dist/travel-guides/samar-waterfall-or-coast.html",
+      "hash": "71ac0c7fa969138b0a5b923537bfb7fc8b0b373721d22444b156821ba00c26a5"
+    },
+    {
+      "file": "dist/travel-guides/siargao-cloud-nine-or-sugba.html",
+      "hash": "8caf70800e659e49ab8e6d7af69800f2386f62fd31540a88ce169b275c94be30"
+    },
+    {
+      "file": "dist/travel-guides/siargao-tides-or-sohoton.html",
+      "hash": "e3fc57a2ef15e567be24e5507aeca841bba2480b3c3d8fe7b2764143e7bdfd41"
+    },
+    {
+      "file": "dist/travel-guides/siquijor-cantabon-or-salagdoong.html",
+      "hash": "a5a7b686466bc7fb2da3bcebdbd3c00e101b3b044f40b605b291e80dee9873f0"
+    },
+    {
+      "file": "dist/travel-guides/sorsogon-lake-whale-shark-trip.html",
+      "hash": "bd91736c9df4d8898ae890163760b6e4785f70b90f1522065d654b1a4476b563"
+    },
+    {
+      "file": "dist/travel-guides/south-cebu-hike-or-waterfall.html",
+      "hash": "7f66f686c43117b34c3f88cae9ab009567ca7faf66dba3b429766e8d4518dcf4"
+    },
+    {
+      "file": "dist/travel-guides/south-cotabato-lake-holon-or-sebu.html",
+      "hash": "78e80c5c424546fe0ac87c4e8d40be3e600301045606ede90df9d62c58443d89"
+    },
+    {
+      "file": "dist/travel-guides/southern-iloilo-churches.html",
+      "hash": "fdcbdf607c193523a1af1b0e64da30d17d5967f148a16c8097b070044b773dac"
+    },
+    {
+      "file": "dist/travel-guides/southern-leyte-bridge-or-islands.html",
+      "hash": "d2b31c94d500279368c21a243a4efd6c829f09e3b6c3da31dadb5017963799d1"
+    },
+    {
+      "file": "dist/travel-guides/southern-leyte-limasawa-or-napantao.html",
+      "hash": "5235383a4c91882bce119a2b3d30624979ecd91f1c4590d4bc65c9e7309fa3f4"
+    },
+    {
+      "file": "dist/travel-guides/southwest-cebu-sea-or-falls.html",
+      "hash": "01fa039d9f9e2aa76c4be923f4fa17959d0ace390e24c0eeb12b348683304fb6"
+    },
+    {
+      "file": "dist/travel-guides/surigao-del-sur-coast-choices.html",
+      "hash": "4d86ddaf8d79661bb10e816dd131297bb3797bae364ee19bbfd6a2969e7efcee"
+    },
+    {
+      "file": "dist/travel-guides/surigao-del-sur-river-or-falls.html",
+      "hash": "fa91e0eee4b7870ea387d4e3336ecb3634c88ac6598dcd985f7bb4eb1e1fb2b6"
+    },
+    {
+      "file": "dist/travel-guides/tanay-pililla-day-trip.html",
+      "hash": "1c2942ad7030590b2f1b9fa8473b23ea994f28508803bc167e7275f9a6f3e45a"
+    },
+    {
+      "file": "dist/travel-guides/tarlac-heritage-and-monastery.html",
+      "hash": "dfdbeb34fdb495ad04459d9312c38fd1bd55983a42113c313ebadee2a7442c3c"
+    },
+    {
+      "file": "dist/travel-guides/tawi-tawi-land-or-island.html",
+      "hash": "0e1ebce9a3410edfe924f4322ccc39cc315622eb0d5d7b6274af0ce78afc71f5"
+    },
+    {
+      "file": "dist/travel-guides/zambales-cove-comparison.html",
+      "hash": "e171a6f7d8f7e09660927621a54585def07dd758a3dd6a51d11216260ae8ff24"
+    },
+    {
+      "file": "dist/travel-guides/zamboanga-city-history-and-nature.html",
+      "hash": "3cc010130210376ecdb38a609a5798c56015b5fe4ef2c0589cdb62180d793c8a"
+    },
+    {
+      "file": "dist/travel-guides/zamboanga-island-choices.html",
+      "hash": "51179ab2d94902b92e8ebdaee036e576f3670f88ea63504cdd93efc4e7c0611f"
+    },
+    {
+      "file": "dist/destinations/agas-agas-bridge/index.html",
+      "hash": "9afda89cd0d788c24855d1c4d2d05e30e6af3010d94bc433a74492f7865c5475"
+    },
+    {
+      "file": "dist/destinations/aguinaldo-shrine/index.html",
+      "hash": "84c19234bf633e043605a8a4a7e4d3a343c77c69d6b30f0780d8256f68461746"
+    },
+    {
+      "file": "dist/destinations/alicia-panoramic-park/index.html",
+      "hash": "d552b4cd9789b92be7cd09180a192c719d459c93da3832aea2442ffc9340078e"
+    },
+    {
+      "file": "dist/destinations/aliguay-island/index.html",
+      "hash": "1b74eedd40abb3584379cf8272ec557edb6b2343e34b6ad0038f983edf321149"
+    },
+    {
+      "file": "dist/destinations/aliwagwag-falls/index.html",
+      "hash": "cfbf4b3c6bacbec70b16dc86fb9cd69b1c84ac55590f2e3f7b17469ab8a569d0"
+    },
+    {
+      "file": "dist/destinations/alubihod-beach/index.html",
+      "hash": "3160222c03c2838b4c6f5536ca5c69de4357835457d381e1059050ca7f10d7a3"
+    },
+    {
+      "file": "dist/destinations/anawangin-cove/index.html",
+      "hash": "29d330a8cf76351ec405cda6a7e91395127f07920573ab9a069ccb04ebdaeb95"
+    },
+    {
+      "file": "dist/destinations/apo-island/index.html",
+      "hash": "314e0eae512a3bba606fa5716190c17f96054e76f4ebfe651059917e7075fbf2"
+    },
+    {
+      "file": "dist/destinations/apo-reef/index.html",
+      "hash": "8c41c6c1469720c7efdafbc112c2ca90be56016ddeb8858a3b29d4de855a9dfb"
+    },
+    {
+      "file": "dist/destinations/argao-church/index.html",
+      "hash": "21bb4a5405b03d15fc8776cca66c8012a4852e61cd6d9a86482f4c23c39ec13c"
+    },
+    {
+      "file": "dist/destinations/asik-asik-falls/index.html",
+      "hash": "06c746e23aa9091b3ada404ad6b56d7fae7a75c31e847060f5fae672189540ba"
+    },
+    {
+      "file": "dist/destinations/aslom-island/index.html",
+      "hash": "9400f9335492722b3127d9b4bf0310c4d02d8a1d1917a87b8cc1c6a1161fe570"
+    },
+    {
+      "file": "dist/destinations/bacarra-church/index.html",
+      "hash": "3d24870745adc787e1f6c678f1fa96335ba2bd71adb57916738ce3f7ddd752c2"
+    },
+    {
+      "file": "dist/destinations/baclayon-church/index.html",
+      "hash": "f18561c4b0f18c013037b03b4a7ea5d39c136956b64049e2302023c9db7e596e"
+    },
+    {
+      "file": "dist/destinations/bagasbas-beach/index.html",
+      "hash": "0f09dec0e930b00cd1d52e4450d36c0c09fc49f35634ffd20f5b68780fef6aae"
+    },
+    {
+      "file": "dist/destinations/baguio/index.html",
+      "hash": "4370b843aea677d625537c98dd258e415215c90c57d9387a17ceca2a12e8d6c2"
+    },
+    {
+      "file": "dist/destinations/bakhawan-ecopark/index.html",
+      "hash": "8c4bea75fde1c5538d71fbe1e8d33d4a071d1df320e2ce850464e8fc04cccbe6"
+    },
+    {
+      "file": "dist/destinations/balangay-dig-site/index.html",
+      "hash": "bc028eec8f15ead16b80b37ebd6d6d89c03502c96160021da3d3e0368d0f9dd4"
+    },
+    {
+      "file": "dist/destinations/balay-negrense/index.html",
+      "hash": "2656fa2bbd47024dcd4e15c7a910d93c7e3f21d1f7dae077e7b0e9afba955961"
+    },
+    {
+      "file": "dist/destinations/balbalasang/index.html",
+      "hash": "be682f73d0068d4c33f09972a9f6f6380c6c1e36553a8be2b14d439a14fe05fc"
+    },
+    {
+      "file": "dist/destinations/balete-pass/index.html",
+      "hash": "9b970456c68c78c581b89e76f113d25b8900f76322fbd37dd904573e47a15ea8"
+    },
+    {
+      "file": "dist/destinations/balinsasayao-twin-lakes/index.html",
+      "hash": "4d02c72de526f23c799c75cd662e001a29b2f99deac36b95df0dbab5e1fe9bf3"
+    },
+    {
+      "file": "dist/destinations/baluarte-san-diego/index.html",
+      "hash": "eabd60b8a131881c5da4872394c15a5fce76126f8051ec65b1f305c13fb73f2d"
+    },
+    {
+      "file": "dist/destinations/balut-island/index.html",
+      "hash": "c467f24edd23038de99d3f6f9900c4181279879a78d5f0fb40b9d7560a089dff"
+    },
+    {
+      "file": "dist/destinations/bangaan-terraces/index.html",
+      "hash": "2d4af3bd103d84b50b75582cd90d5e7fc5ee83830a5ec23a28286a34de7f266f"
+    },
+    {
+      "file": "dist/destinations/bangui-wind-farm/index.html",
+      "hash": "ec6b447721c4f15c5e6692463d4b9f6635a241a8dbf1694d6b0fb1d803bdcbc3"
+    },
+    {
+      "file": "dist/destinations/bantayan/index.html",
+      "hash": "8bf319bb1f08d6f831a691e4379227a3a27801d97581f96486dc608754fc93f4"
+    },
+    {
+      "file": "dist/destinations/baras-bird-sanctuary/index.html",
+      "hash": "ed2e21d68f45f0fb3856516452603c945c97016cd55f04536985efef555ecdb9"
+    },
+    {
+      "file": "dist/destinations/barasoain-church/index.html",
+      "hash": "eaac2d5fb47a8262986f73bcac784cbf86fe5751cbf01b1f0aa6356e288901bb"
+    },
+    {
+      "file": "dist/destinations/barracuda-lake/index.html",
+      "hash": "8794aaa3ed384f99dfb3d6530f5f2e3867501117bae9643fd24865168ba0ba6a"
+    },
+    {
+      "file": "dist/destinations/basilica-santo-nino-cebu/index.html",
+      "hash": "48eb66f899c21af8866a1de37da3122c1b1ef53a9e9b201aa7054ad0f7e5ef1e"
+    },
+    {
+      "file": "dist/destinations/batad/index.html",
+      "hash": "1807737a054a6006540d4290d54aaaf3f56197c8a7d418ca7d4cf9399d0b0f36"
+    },
+    {
+      "file": "dist/destinations/batanes/index.html",
+      "hash": "8be53ea21fbd278eadff608e4fd0cbd4c1fc4eeecfb68ad0610ce755ed9c952c"
+    },
+    {
+      "file": "dist/destinations/baybay-beach-roxas/index.html",
+      "hash": "b45fc2992ce35336373da309ff96c393d73e6c97d6480420406e0686cc7eebba"
+    },
+    {
+      "file": "dist/destinations/bayombong-cathedral/index.html",
+      "hash": "12c264a582388a3f6b6c0ad610ed6105fedb562cce109d762ba6226bb1abd85e"
+    },
+    {
+      "file": "dist/destinations/bega-falls/index.html",
+      "hash": "37ac4eefb205ffc9e8566ba1c1e67dfef174edf8a3dd7dcfade6a1b49785859a"
+    },
+    {
+      "file": "dist/destinations/bessang-pass-memorial/index.html",
+      "hash": "6db6c3c4e2f5939337247400492a9c47ceb9a06e20d495d64383cb302f95b869"
+    },
+    {
+      "file": "dist/destinations/betis-church/index.html",
+      "hash": "87bb09be9a0b6a355c5a43b1241c77411e12d8149664b03f66631ff80e1541f3"
+    },
+    {
+      "file": "dist/destinations/biak-na-bato/index.html",
+      "hash": "9bd4626b263a3a87a82b71eb486856d29d80abd827ad23e6655473a7e8b9ad6e"
+    },
+    {
+      "file": "dist/destinations/biri-rock-formations/index.html",
+      "hash": "9853e89d13c02139ae2a8d434d662a403e9ee53795d9755f845dc346731747cc"
+    },
+    {
+      "file": "dist/destinations/bitaog-beach/index.html",
+      "hash": "cf10033c634057ce922e9432dfd8c6dfa4e202b4abc8e93301e5d856c5bc31cd"
+    },
+    {
+      "file": "dist/destinations/blue-lagoon-dos/index.html",
+      "hash": "2ac3d686224aca7f24c8b32a55ad2e2f63ea96c76c6ccd02305603c985938e69"
+    },
+    {
+      "file": "dist/destinations/bohol/index.html",
+      "hash": "061f13a08f7e362689b173422949cd4d70ff56514cab5f4c9ae23a90a6277618"
+    },
+    {
+      "file": "dist/destinations/bojo-river-aloguinsan/index.html",
+      "hash": "1a81b78b600bf5a74c153af4d33b7c239b8febfa63c355032642cb054c607f2c"
+    },
+    {
+      "file": "dist/destinations/bolinao-falls/index.html",
+      "hash": "6d335303a10e57b8dcbe117d1a0335ce2114bed657fdba9e4ee580b7a8758649"
+    },
+    {
+      "file": "dist/destinations/boljoon-church/index.html",
+      "hash": "205552da2d597ec8f7008164b2a554676b6975563234d98ad02f71e33979e9d8"
+    },
+    {
+      "file": "dist/destinations/bonbon-beach/index.html",
+      "hash": "79114c15863a9fb083288e4909ab2da3dfb262bb22f7aff77330a59462f64a09"
+    },
+    {
+      "file": "dist/destinations/bonifacio-trial-house/index.html",
+      "hash": "d89534861be795f4dc088f769f239deaebe981787e7c8baf89370de927b14fe4"
+    },
+    {
+      "file": "dist/destinations/boracay/index.html",
+      "hash": "be3a4ec5c3d3f4635038c0b89fe82819104733ac17c193dc88c9022f563ca094"
+    },
+    {
+      "file": "dist/destinations/borobangcaso/index.html",
+      "hash": "ec4199e8e1838ee7bff3cafec16bc8890a0546b01f62e2e55179d8eb898e5858"
+    },
+    {
+      "file": "dist/destinations/britania-islands/index.html",
+      "hash": "d43b9693766d4bc70790e8b0dbded760f12375118154d5706fcd4e2a71bf3189"
+    },
+    {
+      "file": "dist/destinations/bucari-leon/index.html",
+      "hash": "fbbfa48c611dd0eec54aacabacfec0a9d78a1df412b7198d44d60d5c60d324ce"
+    },
+    {
+      "file": "dist/destinations/bud-bongao/index.html",
+      "hash": "041d9c90e554a8809a5cca1818b6195bb409b9879e0af94141ef2730d6aa2d2b"
+    },
+    {
+      "file": "dist/destinations/bugang-river/index.html",
+      "hash": "b8c87d97c9feb32e0dd09839a3ed3621d4be85ab80ee3b166f16dd6c7e2f0d67"
+    },
+    {
+      "file": "dist/destinations/bugtong-bato-falls/index.html",
+      "hash": "81e58052774a92132871549d11f1e25c9b9904c97ef9233971dcf70656688859"
+    },
+    {
+      "file": "dist/destinations/bulingan-falls/index.html",
+      "hash": "8bbdc03b543d51db2a6aa264582f691a04c66ce1a607a8b05c0c3f9e35101f3c"
+    },
+    {
+      "file": "dist/destinations/buluan-island/index.html",
+      "hash": "1f8b4b9ee4919ed551dda478330e99e664ff9e9886deb3f20315a1c0cf810381"
+    },
+    {
+      "file": "dist/destinations/bulusan-lake/index.html",
+      "hash": "90648726b6eb81e54519413fa0697d207f52908c67dc8b53f20f0269a8a8ff13"
+    },
+    {
+      "file": "dist/destinations/buntod-reef/index.html",
+      "hash": "8718e639ddfa8ee5d689cf03d02273a3914ad054a5d5dfa55f5392dbc4f5cb7c"
+    },
+    {
+      "file": "dist/destinations/cabagnow-cave-pool/index.html",
+      "hash": "266013bd896948ed9e74e38a940f4dde680073e2b2fe93500309d7aa945efaf3"
+    },
+    {
+      "file": "dist/destinations/cagbalete-island/index.html",
+      "hash": "da5185621e8943573a7b0d867f360c17f9dc1193e518bead6ff5c52c1dd2e8b8"
+    },
+    {
+      "file": "dist/destinations/cagsawa-ruins/index.html",
+      "hash": "ad973f22ed89a55231db6d9906afc1b48b0468abc3792574cc02c99764ef32a8"
+    },
+    {
+      "file": "dist/destinations/cagwait-white-beach/index.html",
+      "hash": "cb3dc783d0a0c356759f05eec9171258ffee4af6197d664332e95116de0c3135"
+    },
+    {
+      "file": "dist/destinations/calaguas-islands/index.html",
+      "hash": "bf2402df6ce6d481779a5c4ba0a486816c37160833436d45003bc38b48bda854"
+    },
+    {
+      "file": "dist/destinations/calicoan-island/index.html",
+      "hash": "371dbd70ed8606f4e3dacc1c627528688974a41f3b6e1d9625cd8311bec66cbd"
+    },
+    {
+      "file": "dist/destinations/calinawan-cave/index.html",
+      "hash": "97bde8db5ebf345502fe2f97e0e997fdccf5cb1528c5e12d661b52a93c556765"
+    },
+    {
+      "file": "dist/destinations/callao-cave/index.html",
+      "hash": "b252b5ba5ba4481b2947df14ac89b42bf33c80bb5b204ac740b1a458f32fc2ca"
+    },
+    {
+      "file": "dist/destinations/cambugahay-falls/index.html",
+      "hash": "75f010a0e3d0c69bef13073e23ad3a3abbebde4e1b5484c8f485ba6736f4bc5d"
+    },
+    {
+      "file": "dist/destinations/camiguin/index.html",
+      "hash": "542faca9cafb17aef4acc4c4420ec13147079e401ed61fc30e8efdd7df8e9525"
+    },
+    {
+      "file": "dist/destinations/canigao-island/index.html",
+      "hash": "2080800fc2ee1814cc684088d9fac64e0a67bf0542968584890834daa6677064"
+    },
+    {
+      "file": "dist/destinations/cantabon-cave/index.html",
+      "hash": "e1abc9ef4d3ddfac13ee12ef35d1444777f51c0581eafe446197cc90d47c6402"
+    },
+    {
+      "file": "dist/destinations/capas-national-shrine/index.html",
+      "hash": "a1bb9a655881811ca8b81b8c100cb3c45e156317f48afc6cf0e4d4ae6f686afd"
+    },
+    {
+      "file": "dist/destinations/cape-bojeador-lighthouse/index.html",
+      "hash": "af86ed5abe71e1ec5b071ea945a09e761e48d2c231c457623172f8a013c49971"
+    },
+    {
+      "file": "dist/destinations/cape-bolinao-lighthouse/index.html",
+      "hash": "58624a9d5b7df3d917b64bfe0b869e105f2517569264ac8fc0f9c7029d7e3679"
+    },
+    {
+      "file": "dist/destinations/cape-engano-lighthouse/index.html",
+      "hash": "54ac0313d49314cd28941414d9a4c804549b3db182308557f7126efc057e961b"
+    },
+    {
+      "file": "dist/destinations/cape-san-agustin/index.html",
+      "hash": "fe04ff12dfffbc296eadeca1c71dece1c24cbb6180c7c3b7763a3fbf692b3092"
+    },
+    {
+      "file": "dist/destinations/capisaan-cave-system/index.html",
+      "hash": "784905c44d4b5aaeb15e9a9dd02148fa542c6be33c3af28b3d231e8f81efcf8f"
+    },
+    {
+      "file": "dist/destinations/capones-island/index.html",
+      "hash": "198890f115072174814b65778013226002cf54c4ed7f31afeb3687b01b64fde2"
+    },
+    {
+      "file": "dist/destinations/capul-church-fortress/index.html",
+      "hash": "2cc698ea3e008581f3d187c273afed7745afa44d4bf6d172b33d77343b104b24"
+    },
+    {
+      "file": "dist/destinations/capul-lighthouse/index.html",
+      "hash": "bab2e606ed72676c3fafa12195a28a1a3a9df16c91bea5b59c9e7aa214c4d1c1"
+    },
+    {
+      "file": "dist/destinations/caramoan-islands/index.html",
+      "hash": "4f6167fc8ae0ccf7501d5ddf8de470863a138ff52b35202e5c98a5b1fa8ae099"
+    },
+    {
+      "file": "dist/destinations/casa-manila/index.html",
+      "hash": "d552dfa374b000e1ecae0f1fdb32b21f7c731beef9d3a5d68c284ef1a8fcf1c8"
+    },
+    {
+      "file": "dist/destinations/casaroro-falls/index.html",
+      "hash": "e6a826f428f0624a053cb22709c25c1ce21f41e9213716b3c872c233525a51d7"
+    },
+    {
+      "file": "dist/destinations/catandayagan-falls/index.html",
+      "hash": "018e5d72543d91956b7468e8015123583b99004453578dadb2b25ab80c569c8f"
+    },
+    {
+      "file": "dist/destinations/chico-river-rafting/index.html",
+      "hash": "cf47736dddb2c95cd88b961b411655df30199c7db0c4fe3288a8356b8a6befec"
+    },
+    {
+      "file": "dist/destinations/cloud-nine-siargao/index.html",
+      "hash": "ce855cd4bcc3837a70fe344a1317fcec4596266fc639569b4e4fac3bf7b14b92"
+    },
+    {
+      "file": "dist/destinations/coron/index.html",
+      "hash": "d79215f5938f20bd388c9fa83fa103c6d7392305f429b7c5d50dd7efb3b706d2"
+    },
+    {
+      "file": "dist/destinations/cresta-de-gallo/index.html",
+      "hash": "07745ffaf5ee8154c46b35eba0ebce3769b3828c28ec5b13536780e6e3069c94"
+    },
+    {
+      "file": "dist/destinations/cuatro-islas/index.html",
+      "hash": "bb0b358428dbfac2318062141fa9fb77903837d5853603a7d3c20ddc76befbd9"
+    },
+    {
+      "file": "dist/destinations/dahican/index.html",
+      "hash": "30ee4d51fb0cd8f2cd4d6016e9ca1fb5c3f0e53d48275f0e88daf402439d8281"
+    },
+    {
+      "file": "dist/destinations/dahilayan-adventure-park/index.html",
+      "hash": "62477b4ea45326e7e5d3d62a26d4b042427ba59a995f666703a804912415be25"
+    },
+    {
+      "file": "dist/destinations/dalupiri-san-antonio/index.html",
+      "hash": "714de8728e67dad70e19d36ece1d9afef1c555b0a15228f714535db4f9fcc7a6"
+    },
+    {
+      "file": "dist/destinations/danjugan-island/index.html",
+      "hash": "0b1a7a0011dd46486b026db930eb71d12b8187c7856c2a02f23684cbc13a389e"
+    },
+    {
+      "file": "dist/destinations/daraga-church/index.html",
+      "hash": "808898562dc913588afe783276c9e66e6ee2f2a3fbdb1a0e4878ffc951e9f7bd"
+    },
+    {
+      "file": "dist/destinations/daranak-falls/index.html",
+      "hash": "8bd3270a7d36fae2caea1f6e8a9c25ee0ebeaaa9503b6eea238a3d973b0b66be"
+    },
+    {
+      "file": "dist/destinations/dauis-church/index.html",
+      "hash": "83955127f3d1025edcbfadffe457c3d73e14c33523e6b1b7bb806eadca8babd9"
+    },
+    {
+      "file": "dist/destinations/ditumabo-falls/index.html",
+      "hash": "9c9b435e539203dfac242a7686b5278a81d8386955069a7428b7f3b729a40161"
+    },
+    {
+      "file": "dist/destinations/divinubo-island/index.html",
+      "hash": "fb26763c8351ecac4bf2804361a3707b9a9c5ac78753af698a7468dc4a3b8350"
+    },
+    {
+      "file": "dist/destinations/donsol-whale-sharks/index.html",
+      "hash": "217e881a555fc5f662d820d51bcf9800f8277c841c5005d223104fd02d6823ff"
+    },
+    {
+      "file": "dist/destinations/dupag-rock-formation/index.html",
+      "hash": "bb49ccdf32e95783b4a573a6091d0115975f2a8b1e138e69426541112c865be3"
+    },
+    {
+      "file": "dist/destinations/el-nido/index.html",
+      "hash": "85195da12aa74332e385e54bddae0f873ed4920717fc106d8cd48ab1bd18d016"
+    },
+    {
+      "file": "dist/destinations/enchanted-river/index.html",
+      "hash": "d886d23f909b5bc93aa9f2a37c6e453ae25efc7993c6dde2edcefb04712bfb5a"
+    },
+    {
+      "file": "dist/destinations/first-rizal-monument/index.html",
+      "hash": "099ca0a01f8404532757ba99eb16b8fe1c61c9b6b4f131851e82581cd75c7b32"
+    },
+    {
+      "file": "dist/destinations/fort-pilar/index.html",
+      "hash": "795ede4668459d27cd6cfbadcbb89f1f7563b8fff59f19dbe0843a7cca5290e0"
+    },
+    {
+      "file": "dist/destinations/fort-san-pedro-cebu/index.html",
+      "hash": "1b56d76aafac8479201c028c950b6365bbf74b9836ba35bf2a6853012796a40c"
+    },
+    {
+      "file": "dist/destinations/fort-santiago/index.html",
+      "hash": "fb28b500d132312bd839886f986354a6e8e19b77e6f12d29a775e8eba6d725e0"
+    },
+    {
+      "file": "dist/destinations/garin-farm-san-joaquin/index.html",
+      "hash": "1cffc125735bc6630bf6c79cae2d78da9b92c767a3065b6134bf8076195b6e5a"
+    },
+    {
+      "file": "dist/destinations/gota-beach/index.html",
+      "hash": "121d282a6a2c24e4a0aac8ad17dbd977dbcdd71bb4476dd687b93a06bf5a7549"
+    },
+    {
+      "file": "dist/destinations/governors-rapids/index.html",
+      "hash": "5249beede70207fdb079db12514fa247311619f8d157a1112df701979302222a"
+    },
+    {
+      "file": "dist/destinations/great-santa-cruz-island/index.html",
+      "hash": "d6d472d8c3d1b3ef27f8e6b706332093c0fecfc7804ebcb91b419aef4a035cf6"
+    },
+    {
+      "file": "dist/destinations/guisi-lighthouse/index.html",
+      "hash": "ef6305731321ac8e9e980b0d3191bd61ea0a93bc1464fe67c8cbe7f4f187b2f1"
+    },
+    {
+      "file": "dist/destinations/guiuan-church/index.html",
+      "hash": "47fc69bc17eddd29a0b38b872cf1042991c46f543d5529a58c65057edcb22f05"
+    },
+    {
+      "file": "dist/destinations/gumasa-beach/index.html",
+      "hash": "d34a95462dda79522f5eb66a0ddc91904e978706443c60c4741b63afbb5f0b7b"
+    },
+    {
+      "file": "dist/destinations/halea-nature-park/index.html",
+      "hash": "1436beb6164c340f23324b986706d360fb81027413376329c5c0be086c82d88c"
+    },
+    {
+      "file": "dist/destinations/higatangan-island/index.html",
+      "hash": "d52f48050ae464117d13dd9025290438eb5a889ab6a8ca5f95c902555dbfd46c"
+    },
+    {
+      "file": "dist/destinations/hinagdanan-cave/index.html",
+      "hash": "94b65c3ff8980e4d9e96f740c6257951a05ac8f929ff754cab4bec516adbe7ac"
+    },
+    {
+      "file": "dist/destinations/hinunangan-twin-islands/index.html",
+      "hash": "93237584d9cc532ddd74ae1e181295da0f9aee7843a9363d4630cc13c4384f90"
+    },
+    {
+      "file": "dist/destinations/homonhon-island/index.html",
+      "hash": "12f5cb51fd0c5ecd865e71561b752c5824cfca5e73e3ef1858bf0cb277628c78"
+    },
+    {
+      "file": "dist/destinations/hundred-islands/index.html",
+      "hash": "7b41a82125b74e3086986dba03fd6a093310fbd5c9b49d1af38bce90124dbf13"
+    },
+    {
+      "file": "dist/destinations/hungduan-terraces/index.html",
+      "hash": "63ea341b007040f7ce5aba730c2d9e231103bac586c212a98da35c39ca70263f"
+    },
+    {
+      "file": "dist/destinations/hurom-hurom-spring/index.html",
+      "hash": "43cf6703829dd55ed4c4cb27a0af839ac9c3dd7eef6b93b1bef0c4c0acf83d73"
+    },
+    {
+      "file": "dist/destinations/iglit-baco/index.html",
+      "hash": "574797b2a17230838825f4134fcedae893f6ef85bdef987cc1b9a72804ec70fb"
+    },
+    {
+      "file": "dist/destinations/ilagan-japanese-tunnel/index.html",
+      "hash": "fca54aebd145799e55a8b050c5937ce09c4a0a9ea5c647198a554d1afc708908"
+    },
+    {
+      "file": "dist/destinations/iloilo/index.html",
+      "hash": "757a1f770c55416ce8ae84330c573a205d365281310b9477faeb5286a8b32ca3"
+    },
+    {
+      "file": "dist/destinations/inambakan-falls/index.html",
+      "hash": "87777bd54ae74151f92a6cbf94bdab55d1652024885a226ac3a69be63a939e20"
+    },
+    {
+      "file": "dist/destinations/initao-lasang/index.html",
+      "hash": "7c1323a1c2f0bc3521cade050262acf5395fe0d99715db6b0fcc3bac66e37f21"
+    },
+    {
+      "file": "dist/destinations/intramuros/index.html",
+      "hash": "f32152dbafffdb709854db83f88426a6bd2eace103729d18cd76cb79de91d4a7"
+    },
+    {
+      "file": "dist/destinations/islas-de-gigantes/index.html",
+      "hash": "593e761f03f9595fc02fcef624845ce6edc63c30d9269b39a4d48b2e0d863f68"
+    },
+    {
+      "file": "dist/destinations/jawili-falls/index.html",
+      "hash": "a27cad2d2330ef7c96fd2cead28de7911998dc3bf7f31d79f3b6304911aa1558"
+    },
+    {
+      "file": "dist/destinations/kalanggaman-island/index.html",
+      "hash": "b496f9855c0b255d9ee841d8272a22198d7b5bbfee5bc60dc7e6b0d99dd2e3b2"
+    },
+    {
+      "file": "dist/destinations/kaparkan-falls/index.html",
+      "hash": "c48bed619d452cc411723c653c259b34ed0ebd8278872b16192983ab7af84f2e"
+    },
+    {
+      "file": "dist/destinations/kapurpurawan/index.html",
+      "hash": "ea84012ffa157258f5ed0e4a019a614c396bec555e7b20abd0490d62596525de"
+    },
+    {
+      "file": "dist/destinations/katibawasan-falls/index.html",
+      "hash": "d6c4d1c362559cc3106bbf2f3be9302e3a02161e512697f89034e48236cbc50d"
+    },
+    {
+      "file": "dist/destinations/kawasan-falls-badian/index.html",
+      "hash": "b70bd21bb3f84cecb3cebef8d6556c80bbe64fb72d86f81a93aab7fe476eff98"
+    },
+    {
+      "file": "dist/destinations/kawit-mary-magdalene/index.html",
+      "hash": "5872f7190c6750f6307506838cb1cc7f4667df54648bfb7401ab5e91a13f753d"
+    },
+    {
+      "file": "dist/destinations/kayangan-lake/index.html",
+      "hash": "1d2f02cbdd3d19b080b2d12a34cdbdd89c272f75c141898ed6dc8cd6e99d6888"
+    },
+    {
+      "file": "dist/destinations/kopiat-island/index.html",
+      "hash": "b91941ed58b6d6d2c4937c8b9891836adc1da53a3ee4750df45472795fa4bdd9"
+    },
+    {
+      "file": "dist/destinations/la-trinidad-strawberry-farm/index.html",
+      "hash": "51f4681acb6a5bb527c1abe790c2f54bc921359325bdf3449cf6f8a0afce0b99"
+    },
+    {
+      "file": "dist/destinations/lake-balanan/index.html",
+      "hash": "d7ff6f911f43a1489bf09f4d02bcc87e4f9b85d4127a88860bdfe3f129a2cf3b"
+    },
+    {
+      "file": "dist/destinations/lake-danao-ormoc/index.html",
+      "hash": "aa97f3e54adc8e2b65e0428927dbbebfff4018352203d249f1ccd0c108bbffb7"
+    },
+    {
+      "file": "dist/destinations/lake-holon/index.html",
+      "hash": "04f7562de8f6e3aff56b8ff96c5a336e72fc48f63e18af68a894024a2a99a599"
+    },
+    {
+      "file": "dist/destinations/lake-lanao/index.html",
+      "hash": "ed6ab035e40e726d499f1e4c06c2d49216ecf3891bb3a4adbcb8d81b94de1f0c"
+    },
+    {
+      "file": "dist/destinations/lake-mainit/index.html",
+      "hash": "fdc3ea2324ab41b0af1123ffad07b4ad6c242469b04a8cd63a3d4904fa8305e0"
+    },
+    {
+      "file": "dist/destinations/lake-sebu/index.html",
+      "hash": "d21367d0ab8c662db1bef851c6fe034cca2239464cc643df21a6620b6b183bf0"
+    },
+    {
+      "file": "dist/destinations/lake-wood/index.html",
+      "hash": "7e11606d85741af55d3d46ae8081b2944e44b2f2c10332000e1f2a40279d4263"
+    },
+    {
+      "file": "dist/destinations/lamanok-point/index.html",
+      "hash": "66ef6a6f6693ff319e32fbbcc115dca05d04b27a9d3727f79a87558c0ab1cbb1"
+    },
+    {
+      "file": "dist/destinations/lang-dulay-weaving-center/index.html",
+      "hash": "4132116ba7d857f5da8e47647e25866765d57ef9d990ed25d1d645a04a21a9bd"
+    },
+    {
+      "file": "dist/destinations/langun-gobingob-caves/index.html",
+      "hash": "b5eba8a80e15c3a330c33661af4074ec5aaa91838f49d00c9c3f474feb769bbf"
+    },
+    {
+      "file": "dist/destinations/las-pinas-bamboo-organ/index.html",
+      "hash": "657a49ad7845d2c3055377eae19f25fbaa1e4cdbd2a32c4f7d016be1da29e8ed"
+    },
+    {
+      "file": "dist/destinations/laswitan-lagoon/index.html",
+      "hash": "96fa91d2c115d305660db0c56318c78e530a5c18b4de9773a3526a0641a619c7"
+    },
+    {
+      "file": "dist/destinations/lazi-church-convent/index.html",
+      "hash": "51313cafc0c25b93f24fcf91b6aa3b8627664113e027474d593b76fdedf01b61"
+    },
+    {
+      "file": "dist/destinations/limasawa-island/index.html",
+      "hash": "add10d2e69c9914fceeb97233231841ea04c2bf6b9a6b19f8972cf75296eecb8"
+    },
+    {
+      "file": "dist/destinations/linabo-peak/index.html",
+      "hash": "a25cd82627dbf8f5a450cfe98b1275ee5b9824eddf33bb6a74cc20a931fa720c"
+    },
+    {
+      "file": "dist/destinations/loboc-river/index.html",
+      "hash": "f02c11c4d48652cdbf4e132072aff14c6b52460f3caa935b715d88f7a98efb56"
+    },
+    {
+      "file": "dist/destinations/lulugayan-falls/index.html",
+      "hash": "9188ee27370410781ac3c2d27d3bbdf0cdf10e0885f7404560daa855696bb323"
+    },
+    {
+      "file": "dist/destinations/lussok-crystal-cave/index.html",
+      "hash": "848f722f49eb5f17f042a0d8863f8e4f49e1881b82f51a1c05544e5751aeb9be"
+    },
+    {
+      "file": "dist/destinations/mabinay-caves/index.html",
+      "hash": "2b7af5630f3aac4b1d3aef79c717149b0722dd347ce7d18ed8391d0e899b3559"
+    },
+    {
+      "file": "dist/destinations/macarthur-landing-park/index.html",
+      "hash": "3746c562486598473e2138529a35c832247c045d4d2ee72c0b69be3965c299c5"
+    },
+    {
+      "file": "dist/destinations/mactan-shrine/index.html",
+      "hash": "a50351c1819b809c7ea32db02a0e54e249318128d75e02ce87473b66f9e2da9c"
+    },
+    {
+      "file": "dist/destinations/magellans-cross/index.html",
+      "hash": "d6ef3ec52d0b63ef161cd89c73fc92b492acf413aa3414e3f574948c8195843e"
+    },
+    {
+      "file": "dist/destinations/magpupungko-rock-pools/index.html",
+      "hash": "c08ca8904217711adf2d97a21a60d50a5a01582b7009a6761ff196ab750dbbff"
+    },
+    {
+      "file": "dist/destinations/malagos-chocolate-museum/index.html",
+      "hash": "5bc7a20c2e7c922e0fd704b034519e15f870d8ec6ef57b3bfa25d45d3023120d"
+    },
+    {
+      "file": "dist/destinations/malagos-garden-resort/index.html",
+      "hash": "ec07602ad67ef86c0377623d0d894a61956132b4dcc4bfe33aa3021d0e58619e"
+    },
+    {
+      "file": "dist/destinations/malalison-island/index.html",
+      "hash": "7adf3c5a65cd2c9f6172f8a7541e8b78cd81bbd9d8e14480ccab4188850a370e"
+    },
+    {
+      "file": "dist/destinations/malapascua-island/index.html",
+      "hash": "628f33cf71aef0e7f5ed6dea27d73e492451371d56aa4915e93749cff2b141ef"
+    },
+    {
+      "file": "dist/destinations/malumpati-cold-spring/index.html",
+      "hash": "8ee234943c05e4a5ea4fd71a159d6728c02946ca911a86a17e1b739952d9800f"
+    },
+    {
+      "file": "dist/destinations/mambukal-resort-sanctuary/index.html",
+      "hash": "69dbb2372e4b1eb2b30337cf592bd444d18289cc2fdbc72a09ce5471ffe416b4"
+    },
+    {
+      "file": "dist/destinations/maniwaya-island/index.html",
+      "hash": "f39ffae06dec10545318a4fd28cd0bac1714ae526c2ae903f1505b9a25bf42f6"
+    },
+    {
+      "file": "dist/destinations/manjuyod-sandbar/index.html",
+      "hash": "36d3267d3cf0e4659b86375b776b2ae8ec78b14a620e204402db2815db3418d8"
+    },
+    {
+      "file": "dist/destinations/mantigue-island/index.html",
+      "hash": "608ead6c5bc127fe69f43ce316fa5470e8537eab3fa8aefc6fad91c715161969"
+    },
+    {
+      "file": "dist/destinations/maquinit-hot-spring/index.html",
+      "hash": "6242ee62109abf0ba2789452b5ef01e9b5a1cb44e48d043f848f42b14cb70369"
+    },
+    {
+      "file": "dist/destinations/marabut-rock-formations/index.html",
+      "hash": "94891b6af496fec422c4ff0f334ec44003705a16070d400aac2538d81d58ad76"
+    },
+    {
+      "file": "dist/destinations/maragondon-church/index.html",
+      "hash": "a252f65853d09e1740ce5d6339f78e61cc3b45250962ab592864c2c3232913eb"
+    },
+    {
+      "file": "dist/destinations/maria-cristina-falls/index.html",
+      "hash": "ac1d964f1baef9ccb4eb88e423ba1b6425c6f6e7c5c75a167ba1fa7c23b11ee9"
+    },
+    {
+      "file": "dist/destinations/marinduque-national-museum/index.html",
+      "hash": "c0e5847dcfad5b7179549c1f605d5b6381acd76347a6acfec0a4152b574d7891"
+    },
+    {
+      "file": "dist/destinations/masjid-dimaukom/index.html",
+      "hash": "7e66fab53d1041591d22c9769793bccafca008c99fc19ecf956e8f7b2af8b8c9"
+    },
+    {
+      "file": "dist/destinations/mauboh-beach/index.html",
+      "hash": "e04bbfddc6d2e6ac37066b4872dbcb3c7da23ec1a4a1a512842b643875cbad17"
+    },
+    {
+      "file": "dist/destinations/mayon/index.html",
+      "hash": "35bc64d305423473bb5fccd00e6e0f676932d9a54a9f1637f7adf16e9b5664af"
+    },
+    {
+      "file": "dist/destinations/mayoyao-terraces/index.html",
+      "hash": "cb633c06fbb4f0330ecf3b92c02e75788469bd2cdc911d6a1dc724ab62eb1d58"
+    },
+    {
+      "file": "dist/destinations/merloquet-falls/index.html",
+      "hash": "611ce37a6ba233d9ad67220c5b8dccd7292dcf990636b10ca58b12d3bb80af8f"
+    },
+    {
+      "file": "dist/destinations/miagao-church/index.html",
+      "hash": "444c02493505436a1933db6a186d555e213bd26ec7f483a5f9819f58341ba627"
+    },
+    {
+      "file": "dist/destinations/mimbalot-falls/index.html",
+      "hash": "a089742e5ef1195231566804af4f4693e2536db0561b1d35ac715ac2870973ae"
+    },
+    {
+      "file": "dist/destinations/minalungao/index.html",
+      "hash": "31e2c4874373ab0e756f0b7bcd30a2dc4382d1ed119a5541ac96004a4b00b32f"
+    },
+    {
+      "file": "dist/destinations/moalboal/index.html",
+      "hash": "47e128dce6cbff60dc2e691d54471219e24a717c3ebfbb8377e9b5ddc6f57354"
+    },
+    {
+      "file": "dist/destinations/molo-church/index.html",
+      "hash": "171c418c0d9c0b02479425986f955fad01b3a18cb89fa01793f5228aac3dd600"
+    },
+    {
+      "file": "dist/destinations/monasterio-de-tarlac/index.html",
+      "hash": "3be854df284232481b7937b844a900cdc822fc050ef6c5a12e3cd963ab03f0db"
+    },
+    {
+      "file": "dist/destinations/monfort-bat-sanctuary/index.html",
+      "hash": "e04288bfaa38cf544b44a71c154bbaa0d6a85ad7ff1bfc9af43cee3a99f270e2"
+    },
+    {
+      "file": "dist/destinations/mount-apo-natural-park/index.html",
+      "hash": "81368691acc428eb5f19910942fee47d7f7300d6e9a38bd05932e6b770e2e2f7"
+    },
+    {
+      "file": "dist/destinations/mount-hamiguitan-range-wildlife-sanctuary/index.html",
+      "hash": "b34264a11c516daa491a1f945e1cea9c941c53c0699af2d00a33890850b63c6b"
+    },
+    {
+      "file": "dist/destinations/mount-isarog/index.html",
+      "hash": "1c76386bd6f3ab29b7d8e9c668adf0cb00794c9aa49951875b224e79a5683340"
+    },
+    {
+      "file": "dist/destinations/mount-kitanglad-range-natural-park/index.html",
+      "hash": "a456e4967204386fd428a0300e3866ea2916f654c70ad940be5fa2d8ac8d0578"
+    },
+    {
+      "file": "dist/destinations/mount-makiling/index.html",
+      "hash": "6f051d1b76971fd61c93f12a3f53207fdaa4d28e632e66b720f52b3da3f784d5"
+    },
+    {
+      "file": "dist/destinations/mount-malindig/index.html",
+      "hash": "b59f6ed81772740469e88410fb985e2f08eb3943857a4a9a2f5f89ed7102a476"
+    },
+    {
+      "file": "dist/destinations/mount-matutum-protected-landscape/index.html",
+      "hash": "33e0736cc23cf254a58c3b7d37540aa09550e9335f4bb5f8bc8d71528d36eeef"
+    },
+    {
+      "file": "dist/destinations/mount-minandar/index.html",
+      "hash": "0e5cdbb75324dc078a6cd1716bed72250cba0226edd3bed19fe73ccb5a32e534"
+    },
+    {
+      "file": "dist/destinations/mount-pinatubo/index.html",
+      "hash": "c19e6858fc0fdf366046af7aa64eb7ce2de085281c2e7af77c696286729d24a5"
+    },
+    {
+      "file": "dist/destinations/mount-pulag/index.html",
+      "hash": "f27a8e4bce5ed4789655dfa3ef03a8df1037e6809c9a9d347e64d3c805acdf69"
+    },
+    {
+      "file": "dist/destinations/mount-samat-shrine/index.html",
+      "hash": "096f37c387e60d47a367286db44fbf6896ff2fa42988755c0acc2038fafae221"
+    },
+    {
+      "file": "dist/destinations/mount-ulap/index.html",
+      "hash": "33f1064e67d973fb7fe0dc133d36b787c66cdbedf190a6d0e8c829d32049a0cb"
+    },
+    {
+      "file": "dist/destinations/museo-de-baler/index.html",
+      "hash": "24f80fac4ff2f6eb841a7e82c51164c42fa9464eb271c62ddcf5cec0677d5995"
+    },
+    {
+      "file": "dist/destinations/nagacadan-terraces/index.html",
+      "hash": "70577846148f0758d03dca8d1f65dc12ed16cc012c9b3b3f0c7ab1817c81d1e7"
+    },
+    {
+      "file": "dist/destinations/nagsasa-cove/index.html",
+      "hash": "9616807e3ff479d90e51050ecc3435e2736c0a7ccf0a80baec41e12d7a538d21"
+    },
+    {
+      "file": "dist/destinations/napantao-dive-site/index.html",
+      "hash": "1711b2e72828a90e910450fbdef0c41e333fbf2bd66f74ed46aabaebd796d35a"
+    },
+    {
+      "file": "dist/destinations/national-museum-anthropology/index.html",
+      "hash": "ed82f6f9c64bad7036bfa9362f21c2dde082ca6f62b6336c34c4759df66b4f0a"
+    },
+    {
+      "file": "dist/destinations/national-museum-cebu/index.html",
+      "hash": "bae6a0ac78a7819e4d0b1789ebad97bfdcb9945f42e44b31fdb44e5c10efd985"
+    },
+    {
+      "file": "dist/destinations/national-museum-davao/index.html",
+      "hash": "bd18e538cc9325214cbf2d976ed28831c08234a25a4c98ecf4ba92dbd70ffd18"
+    },
+    {
+      "file": "dist/destinations/national-museum-fine-arts/index.html",
+      "hash": "12e11dc9fc002c0b876f5affb843ffd5944cb2e23a42f46702667cf54e9d1fde"
+    },
+    {
+      "file": "dist/destinations/national-museum-iloilo/index.html",
+      "hash": "a334752b762c319f18f036cc51662d4dd59ab1f39d802312e0d47d0bd2823b08"
+    },
+    {
+      "file": "dist/destinations/national-museum-natural-history/index.html",
+      "hash": "ff1b3cec717d5f3914a4b93ffd6efa2fde0da1abd736e58cbd39b98231a6b13a"
+    },
+    {
+      "file": "dist/destinations/northern-blossom/index.html",
+      "hash": "18e03fab678084af5fc5aa2693605ee7aae67d7bc47a89cef0a4e79017d22de6"
+    },
+    {
+      "file": "dist/destinations/once-islas/index.html",
+      "hash": "1fc3f15c7b76e91407d582d10bfcfbc287a45bfd55c3d21e16b1308e65a9de76"
+    },
+    {
+      "file": "dist/destinations/osmena-peak/index.html",
+      "hash": "43bca0b20a439f29520ac492df23c142eebbc333f4cbba26d2fe0091a2d52b11"
+    },
+    {
+      "file": "dist/destinations/paco-park/index.html",
+      "hash": "37cda9e8b74865bce471ef56d951cce8680c5a0d98cc29f1303ebab5039199b9"
+    },
+    {
+      "file": "dist/destinations/pagsanjan-falls/index.html",
+      "hash": "512596e26039c60c00959b1588ccda718c80e6025bb72f10cdf763ec9baeee8b"
+    },
+    {
+      "file": "dist/destinations/palaui-island/index.html",
+      "hash": "42059182f86e57a95976ecf2e53c3e0cb9770ca2059a9260ff7edfb0dce03c45"
+    },
+    {
+      "file": "dist/destinations/panampangan-island/index.html",
+      "hash": "8fba0373b3d5c36625eb01e7980613a3c7030192ed07288b6676cf7636fe039a"
+    },
+    {
+      "file": "dist/destinations/panay-church/index.html",
+      "hash": "481d34e0a93dbdb63bf23dc73708902e9e30ebed2a37d5758db33f69493d770c"
+    },
+    {
+      "file": "dist/destinations/pangabangan-tidal-pool/index.html",
+      "hash": "a503f0eb2af096e97c8ac7de904d3adaf3cbd4d3e5a7382c9d68fe140e36c244"
+    },
+    {
+      "file": "dist/destinations/panublion-museum/index.html",
+      "hash": "5bfe77fdae0f6f5a32213207f106ece0e631168c711ce7cbad990f6921e2759d"
+    },
+    {
+      "file": "dist/destinations/paoay-church/index.html",
+      "hash": "b15172623771968a982aaf8a5906b1d2dec24c9aa922e1a2dc1521035565d822"
+    },
+    {
+      "file": "dist/destinations/pasonanca-natural-park/index.html",
+      "hash": "aa67fa1f3cfaf48c2c4d65c1a902f37ff51fb333cc373f64e250fb4cb961f141"
+    },
+    {
+      "file": "dist/destinations/patar-beach/index.html",
+      "hash": "b7f1e81b48da8f56c42e75d6664d2a046d42cf49ac6afb06eb83bcf844512cb9"
+    },
+    {
+      "file": "dist/destinations/philippine-eagle-center/index.html",
+      "hash": "d5074eed2a52a36aa66b6ce25b2a7978c54a7ca72e7710fa9589298667385cd7"
+    },
+    {
+      "file": "dist/destinations/pililla-wind-farm/index.html",
+      "hash": "85354f75fbec5a6edb47a40f165f3bfd3247be000f685c31f0cad59684fb272f"
+    },
+    {
+      "file": "dist/destinations/pinipisakan-falls-las-navas/index.html",
+      "hash": "382e83ec3d8b5a079039dd2e8ab43ad37e152e5d1db13ad1783e2402ed171987"
+    },
+    {
+      "file": "dist/destinations/puerto-princesa/index.html",
+      "hash": "f34bf57aa36e38da7ab22da825e2c87c9e00845c15bd22f0706618f0d6435e9c"
+    },
+    {
+      "file": "dist/destinations/pujada-bay/index.html",
+      "hash": "296199fdbd472ae63824f5af2a4691ef5894eab817fb62e0a985ae7942140979"
+    },
+    {
+      "file": "dist/destinations/punta-bulata-beach/index.html",
+      "hash": "d463b227f4fe985f194544bf034cc6d319194805c7fc1611f94f37aea212be15"
+    },
+    {
+      "file": "dist/destinations/punta-cruz-watchtower/index.html",
+      "hash": "ce311427c48ea1e0787d48eeb4bf439ddcc543a752d7308e5b8aa41748fde202"
+    },
+    {
+      "file": "dist/destinations/puraran-beach/index.html",
+      "hash": "28918696130f72ece199620b367d044efe261b140ec425b9ad5dd0269a97c662"
+    },
+    {
+      "file": "dist/destinations/rizal-boulevard-dumaguete/index.html",
+      "hash": "e4cbe555f22ab404b98254a86f91709bb924da19db014b3914b44d2fc469f12d"
+    },
+    {
+      "file": "dist/destinations/rizal-park-luneta/index.html",
+      "hash": "758ea0115a307f77d394bd2c536dcf86b141b7d6aa5b90b17029eaf45cb43bc8"
+    },
+    {
+      "file": "dist/destinations/rizal-shrine-calamba/index.html",
+      "hash": "3755b4e91d2026c3d5278f10f5475b63f1bb2b80fef5edc26560ad31cf39f4c0"
+    },
+    {
+      "file": "dist/destinations/rizal-shrine-dapitan/index.html",
+      "hash": "824c0dd3f849f1961878d60f8926d2bc79dfcc59ec8ef77c4f8974858e3fa73d"
+    },
+    {
+      "file": "dist/destinations/roca-encantada/index.html",
+      "hash": "a07ee1749dd36d9b9d1990e37e666aaa49f18f54c4170fc8e025c605373e8b0b"
+    },
+    {
+      "file": "dist/destinations/sabang-beach-baler/index.html",
+      "hash": "06dc61e48f2b57fb48a97f356823a8c25e019cc1fd5dce03fee4dcc461365b3a"
+    },
+    {
+      "file": "dist/destinations/sagada/index.html",
+      "hash": "13225e9f731137c9440e6b7c56cc3d94f371cef4d43935fe92b9bd9dade56bfd"
+    },
+    {
+      "file": "dist/destinations/salagdoong-beach/index.html",
+      "hash": "801389b6db6379582f7249a31677629a344e142de331a6d5da310de4cc5226ea"
+    },
+    {
+      "file": "dist/destinations/samal/index.html",
+      "hash": "ac9ddb5084ade2b6e776c021e030f266eb8fa197026dfa952842b3c8c8952e07"
+    },
+    {
+      "file": "dist/destinations/sambawan-island/index.html",
+      "hash": "8c8ec19dacaa48cb4802b93f246beab4b229c0d691cc509f939170b74f7eeed0"
+    },
+    {
+      "file": "dist/destinations/sampaloc-lake/index.html",
+      "hash": "f00dfb09281f6766464be2b5419d8e03d7803ccb551f12adec7028dddeb58c38"
+    },
+    {
+      "file": "dist/destinations/san-agustin-manila/index.html",
+      "hash": "9395532ab0c1cb072cccccfe595ed3f68a9dcfdc9218e7a213c2b97d9362898f"
+    },
+    {
+      "file": "dist/destinations/san-guillermo-bacolor/index.html",
+      "hash": "47f351d803ea4b5850426ceb927d95d5c822391bf784e4c29976477a916bf521"
+    },
+    {
+      "file": "dist/destinations/san-joaquin-church/index.html",
+      "hash": "623430df121a2a7c85fbe9d0a895bff3478e244bc50763651ee21ebfcc0b8ba8"
+    },
+    {
+      "file": "dist/destinations/san-juanico-bridge/index.html",
+      "hash": "4de86ff4ad7e1556c5ea6ca3104d7d18d5ae22cc5e51a78af8dd22cac09797db"
+    },
+    {
+      "file": "dist/destinations/san-sebastian-basilica-manila/index.html",
+      "hash": "1f9bedd64511c67f038b4e1a6d22ccd5262d6e0045337e58111d587437a1cd5d"
+    },
+    {
+      "file": "dist/destinations/santa-maria-church/index.html",
+      "hash": "2f7093459b3cc8a29cc36a321c6e668aca3edb67f7db9af0a47caf893baa7b9c"
+    },
+    {
+      "file": "dist/destinations/santa-rita-church/index.html",
+      "hash": "93acc5d46719a31e7bfe7b846f56f832cd702470eb9d14da21c6c386ce5f43fe"
+    },
+    {
+      "file": "dist/destinations/sapang-dalaga-falls/index.html",
+      "hash": "52638e36e040f7554131c5ee698982bccc2024449cea1dc1d5a3a7c25026ccce"
+    },
+    {
+      "file": "dist/destinations/saud-beach/index.html",
+      "hash": "28df2ecd12e551239910d68d7b1277754bf11cc4898823832121c600d00fd57e"
+    },
+    {
+      "file": "dist/destinations/seco-island/index.html",
+      "hash": "7b04a51533471796b673d4896d7c0f55d07b22d5176d91a78fda684c8405e09d"
+    },
+    {
+      "file": "dist/destinations/seven-falls-lake-sebu/index.html",
+      "hash": "300f4b090427d1ddffb7e18473e4dd11e26c79b212d9b95792e0438739e10cb5"
+    },
+    {
+      "file": "dist/destinations/sheikh-karimul-makhdum-mosque/index.html",
+      "hash": "b9da1d36b07fd1ce2099e6364954df70bc64a29438faafe2c17be198857db8b8"
+    },
+    {
+      "file": "dist/destinations/siargao/index.html",
+      "hash": "f701c6fe7b1027f1fdf81e40cfb347025b3e0c514c93e23e886e83b9d1493636"
+    },
+    {
+      "file": "dist/destinations/siquijor/index.html",
+      "hash": "7ef3e4d78810867f5a2a35f316b878549cdeb7d56d0ddae3a13c6ee0cf316269"
+    },
+    {
+      "file": "dist/destinations/sohoton-caves-basey/index.html",
+      "hash": "322c3a56aae7ab9a9ae2476f65485f16cb4eb651970f82f685f5c95dc993bf12"
+    },
+    {
+      "file": "dist/destinations/sohoton-cove/index.html",
+      "hash": "d2e14dec8686bdfd179d9e4c6cbbc52454d59ad157dea58ac888834c186556e9"
+    },
+    {
+      "file": "dist/destinations/stobosa/index.html",
+      "hash": "f3f61ca8d82cd6e85e813616d8902af381a237707aa2f1b73487811b69365ccf"
+    },
+    {
+      "file": "dist/destinations/sugba-lagoon/index.html",
+      "hash": "491701f4192d6662b4f133276ff6cea40118b1b99e900d3c2dc4c4972357a150"
+    },
+    {
+      "file": "dist/destinations/suguicay-island/index.html",
+      "hash": "a8ddc562c6dd681091d221e5c65cb1454fda4c33118e9cd062774c14910b56f0"
+    },
+    {
+      "file": "dist/destinations/suhot-cave-spring/index.html",
+      "hash": "aa0e1aa686ba2351d49d5fce59d76bfe0f71f2fca6905d2b55b37d72ab13effc"
+    },
+    {
+      "file": "dist/destinations/sulangan-church/index.html",
+      "hash": "a0456e572c35548bdde452ff54aadc4a8123da46c834d31be2ee47c2b7689390"
+    },
+    {
+      "file": "dist/destinations/sultan-haji-hassanal-bolkiah-mosque/index.html",
+      "hash": "eb4dca8a9f9cc75e65f656de5e39df18175484380e82ffb58a42d65667c59ca7"
+    },
+    {
+      "file": "dist/destinations/sumaguing-cave/index.html",
+      "hash": "ffe9c326a9422e61ecf88e8b893d8d78cca12a79db4139959050530ebca331b9"
+    },
+    {
+      "file": "dist/destinations/sunken-cemetery/index.html",
+      "hash": "df4647342b5ac8f2a29ff76a1ced1a02f9d410e8b3531304530201fd0eb8dd6f"
+    },
+    {
+      "file": "dist/destinations/taal-basilica/index.html",
+      "hash": "c95f03c6519c429d2d6abbd6a1a0b3180db571627502fab850426472215f693d"
+    },
+    {
+      "file": "dist/destinations/tabon-caves/index.html",
+      "hash": "ac8221838c29bb3116a15ffb3a6365be1b661360b3c24b4fb7c6d4a6f36c785a"
+    },
+    {
+      "file": "dist/destinations/taklong-marine-reserve/index.html",
+      "hash": "832a040f9ef77fee6eebc10fe0ff778eed3ef0d66eff246e28ba042481fe0543"
+    },
+    {
+      "file": "dist/destinations/tangadan-falls/index.html",
+      "hash": "f9469df06b7b826348c41382d093b05e92d767a1dc66d24b375454b7b3f94e7d"
+    },
+    {
+      "file": "dist/destinations/tarangban-falls/index.html",
+      "hash": "9b712036bdab256504b4a711c150e0043cef5fe9073134bad152a7e0dba43241"
+    },
+    {
+      "file": "dist/destinations/tayum-church/index.html",
+      "hash": "f47c7455d312a120f2e7b6b82db9fb7a8da2c82ee30b2866d61219d451615570"
+    },
+    {
+      "file": "dist/destinations/the-ruins-talisay/index.html",
+      "hash": "cbdf935b005504aa9e910b44cb1f512456bb51a2ee43fc34781c2dca612460e0"
+    },
+    {
+      "file": "dist/destinations/timoga-cold-springs/index.html",
+      "hash": "780ca4c03b327433a23a86b896a6a5e1bfce247458ab30eb955538ab11b33edf"
+    },
+    {
+      "file": "dist/destinations/tinago-falls/index.html",
+      "hash": "14792524475d9657bc52f177e4435714b8f04a704f03b81388dde4f8f3a7d490"
+    },
+    {
+      "file": "dist/destinations/tinago-falls-biliran/index.html",
+      "hash": "873d9462b00a9a77907cbb850527ad7c92b84b15c4aeec6767b32e3da4068de7"
+    },
+    {
+      "file": "dist/destinations/tinuy-an-falls/index.html",
+      "hash": "b64a19be60230646aa6698cef9ed766980b53e5c7062f13b5447e7443a8bad8c"
+    },
+    {
+      "file": "dist/destinations/tubbataha-reefs/index.html",
+      "hash": "fcee8c817dda2f5dbe791ee168031a45db9bc37e54a20e9f1c1dacd3ca892dff"
+    },
+    {
+      "file": "dist/destinations/tugonan-falls/index.html",
+      "hash": "cd2390d037f792273ac14c4f3d52c0a88d15e93259098cee049353588acf0572"
+    },
+    {
+      "file": "dist/destinations/tukuran-falls/index.html",
+      "hash": "a6b20bdbc700d766e4d852c1d7bb6933240f95ae2f15cc662875acbfd4f3040c"
+    },
+    {
+      "file": "dist/destinations/tumauini-church/index.html",
+      "hash": "1c8baef43f00240d051751539aa1948a6ae463e84413b8af4954b19243ef1f97"
+    },
+    {
+      "file": "dist/destinations/ulan-ulan-falls/index.html",
+      "hash": "cb2169f07efe65614a319d3a9498236cd169afd2aa3aef2f7784a8e8865c73f6"
+    },
+    {
+      "file": "dist/destinations/vigan/index.html",
+      "hash": "830b8c28ec53799043d5be823f770dba7120250ade16355292a3dcf15175cd69"
+    },
+    {
+      "file": "dist/destinations/white-island-camiguin/index.html",
+      "hash": "2140351aea422b7ecf33790a888890667cad0abb15ebcd8eb3419a9fb50157b6"
+    },
+    {
+      "file": "dist/destinations/zamboanga/index.html",
+      "hash": "b048804265bbbad4f1ecc07f5387139f928ef412a18826b2c3ba246817890817"
+    },
+    {
+      "file": "dist/provinces/abra/index.html",
+      "hash": "b2af4931e7127c2298b13f1ea81716bf4b4b57153533aee20af1609220f15c66"
+    },
+    {
+      "file": "dist/provinces/agusan-del-norte/index.html",
+      "hash": "bd42f264b986e040b1d95bb6e5667af68522b261a7a193077da427a862f06a66"
+    },
+    {
+      "file": "dist/provinces/agusan-del-sur/index.html",
+      "hash": "0f422dd81d48e2ea3138d43659e8a4614328be19bd1d8d29de9e4024a5822b9b"
+    },
+    {
+      "file": "dist/provinces/aklan/index.html",
+      "hash": "12c11820122dd87c516ad096e97cd5ff811c42c080c8dce9a77c10f9e4391cf2"
+    },
+    {
+      "file": "dist/provinces/albay/index.html",
+      "hash": "4988fb32b1b2fa196ca1db2bdab0beb5a51447293b96433bd65100fb3588c296"
+    },
+    {
+      "file": "dist/provinces/antique/index.html",
+      "hash": "0e8ae969d193798e12d14400f488255ed0e9df1207a182060e24b770d2d576c2"
+    },
+    {
+      "file": "dist/provinces/apayao/index.html",
+      "hash": "9bb823b24cae2a257740d53e8fd20d599cd76032d3079d930886989105dd8406"
+    },
+    {
+      "file": "dist/provinces/aurora/index.html",
+      "hash": "c2c4e8c1c5ef6f02105780e9088074d69f478bf50ba9a728ab78f241ff29538c"
+    },
+    {
+      "file": "dist/provinces/basilan/index.html",
+      "hash": "868338576d3a265a97a3dade023be3b5c0cef4ec28726088ef6ce91008f67091"
+    },
+    {
+      "file": "dist/provinces/bataan/index.html",
+      "hash": "606f36f6e9d3b5e9640a0a1b9370a6e841e9eb50e89e2c0d36f7433aabeb55c3"
+    },
+    {
+      "file": "dist/provinces/batanes/index.html",
+      "hash": "5d5107fb1e5bcd76b807533c6da732c0f664ce347955b5e70c159fa06330ef61"
+    },
+    {
+      "file": "dist/provinces/batangas/index.html",
+      "hash": "c4d4fa30e8f25634fc80c743faf95938bcfa7e3368f0a94b1078dc0556af7648"
+    },
+    {
+      "file": "dist/provinces/benguet/index.html",
+      "hash": "5dbd621956f24a5a0078977e930c8d762c67459bb0e7495cb354b29423b2d5cc"
+    },
+    {
+      "file": "dist/provinces/biliran/index.html",
+      "hash": "32a4ea4151a14fa8d3ced16b39332b66cfb823485cb5a4c60bf07ecdb1ad8871"
+    },
+    {
+      "file": "dist/provinces/bohol/index.html",
+      "hash": "d77b642863396756fc9c071175e10b05262a3e7e9369e146881fc2f8ac173631"
+    },
+    {
+      "file": "dist/provinces/bukidnon/index.html",
+      "hash": "d6f59023098158b21e934baee5e5007232bc65d4856a87cfdce3cae0e4a2d8cc"
+    },
+    {
+      "file": "dist/provinces/bulacan/index.html",
+      "hash": "6afe76bac84036dc60d310a6704361c80e8ea2ca2a772d9e19317efa99a84707"
+    },
+    {
+      "file": "dist/provinces/cagayan/index.html",
+      "hash": "92d87760ffbe29ac143ad3ea992792f74a045c4f972e6947460a797143fc2b23"
+    },
+    {
+      "file": "dist/provinces/camarines-norte/index.html",
+      "hash": "8ee79ee4ded38a02e225901049362e32a123d5318acb60608a15abb91759386d"
+    },
+    {
+      "file": "dist/provinces/camarines-sur/index.html",
+      "hash": "7fb4e51ab587319f87dac3752229d0b5b52ea78b6cc168194d343cd2bf4c0436"
+    },
+    {
+      "file": "dist/provinces/camiguin/index.html",
+      "hash": "afecbdbe924db3f1b9f4595238925d6250c8bd7f17e6ace44992d0f01ac91565"
+    },
+    {
+      "file": "dist/provinces/capiz/index.html",
+      "hash": "453bf82db722e46e087324f34f08eb6018fbdb9b903188dd43bf623f2f6358d9"
+    },
+    {
+      "file": "dist/provinces/catanduanes/index.html",
+      "hash": "cb9b93db8b84399d2876f115c3bbd4f2febc6640ea03ee625bf058088a2daeef"
+    },
+    {
+      "file": "dist/provinces/cavite/index.html",
+      "hash": "fcb1fe7d00f1f807aaa55b84af1a3d2a6c174f0f1ed00b9844cc179665220e7e"
+    },
+    {
+      "file": "dist/provinces/cebu/index.html",
+      "hash": "3cd5cab2272beacd06408024195ae77fef75c7127919a9ccd29d5705d4205d21"
+    },
+    {
+      "file": "dist/provinces/cotabato/index.html",
+      "hash": "d7bdb87c8b48ce77b35f9c86c733e7ef8c324a4d188d5c67e660fb40bd8c3bc4"
+    },
+    {
+      "file": "dist/provinces/cotabato-city/index.html",
+      "hash": "56f856256a9628934dec37d3f1b1cfd5fde7cd9005ff827859cb5dfbc26b1c44"
+    },
+    {
+      "file": "dist/provinces/davao-city/index.html",
+      "hash": "c9f9cc7204a58eea0124bff60e0d2a322c336bad425fb7c0d6498708d758acda"
+    },
+    {
+      "file": "dist/provinces/davao-de-oro/index.html",
+      "hash": "5e58f20f00967173b7658cdbb484749fe1546fde6f4383dc1bccd3cb648e0891"
+    },
+    {
+      "file": "dist/provinces/davao-del-norte/index.html",
+      "hash": "ad5338782a4eae00f2842f880703d91646fdfdfe83a2689ca093fa1eb0a58c52"
+    },
+    {
+      "file": "dist/provinces/davao-del-sur/index.html",
+      "hash": "277681ea9c97445f9f6f1a6bc6b384ec940e7e027030827b37d8294ed832602f"
+    },
+    {
+      "file": "dist/provinces/davao-occidental/index.html",
+      "hash": "9ff032d35aa4e1304e95519e690d62c5367df38ae05d3567e11194bd31a5070f"
+    },
+    {
+      "file": "dist/provinces/davao-oriental/index.html",
+      "hash": "b4c7c65e8c2e2a21bd607f48b7dfb1a81b01c8ca6d6fde7e6c0c6cb86f9a4de1"
+    },
+    {
+      "file": "dist/provinces/dinagat-islands/index.html",
+      "hash": "72cbaafb324d5cec2249f3c1aa96483bd9274c1b0a28559a2977b7c6f6df05c0"
+    },
+    {
+      "file": "dist/provinces/eastern-samar/index.html",
+      "hash": "c35bd7125e45834d7020dbc2057aac72ebc82ae7f86dde7ebf1dcd29750c25c2"
+    },
+    {
+      "file": "dist/provinces/guimaras/index.html",
+      "hash": "ec2d663f6097839bb6868981d1ba68b1d7105c057934ef8e215bc5e3165ef418"
+    },
+    {
+      "file": "dist/provinces/ifugao/index.html",
+      "hash": "9b24f479a138325295fe322c5345759a7d27b06d0e394ae4baa1f8dd1d30f7b2"
+    },
+    {
+      "file": "dist/provinces/iligan-city/index.html",
+      "hash": "489b5c87258893174b74ea41226880a42e9c27a33372e2ed51b83ba0847b3310"
+    },
+    {
+      "file": "dist/provinces/ilocos-norte/index.html",
+      "hash": "c6ac7743869d1af453f480f26cd8817bee3778b8aa57a72acf8f8d0578aa691b"
+    },
+    {
+      "file": "dist/provinces/ilocos-sur/index.html",
+      "hash": "b8af3141503a0d9c5ec49f6f49574ce2f8274e5da119bf23493d464c54d51d2c"
+    },
+    {
+      "file": "dist/provinces/iloilo/index.html",
+      "hash": "e5b6c2e28488dff6012fb1687354443c5b36c22324c0690926c2635291bce575"
+    },
+    {
+      "file": "dist/provinces/isabela/index.html",
+      "hash": "664c0930b7e4ff4ee650d2ad72573583af019436087247e212bb0c0961f3c559"
+    },
+    {
+      "file": "dist/provinces/kalinga/index.html",
+      "hash": "34c392b539203819aa7dff03f1e3f95cf4105995ccab6b687ebe7a4355c37c81"
+    },
+    {
+      "file": "dist/provinces/la-union/index.html",
+      "hash": "5e76df68004ab6594ac44fe320ab9aff8eba6677f1b518d94c9c67839381b1da"
+    },
+    {
+      "file": "dist/provinces/laguna/index.html",
+      "hash": "3a27b1b97b92137ad2f090762084de3c503babdfbf9a8f31995c66138aac0d18"
+    },
+    {
+      "file": "dist/provinces/lanao-del-norte/index.html",
+      "hash": "f1d28ac974198f3c158568c468c27e24d8872f2d1bc264884283d79b72e6a881"
+    },
+    {
+      "file": "dist/provinces/lanao-del-sur/index.html",
+      "hash": "110b6e84a7acb88a2fb7e69e255b18d815c848683ac5062f90dae733186c55e8"
+    },
+    {
+      "file": "dist/provinces/leyte/index.html",
+      "hash": "7efa24979c0e841864640518659efd7824029393393d14ece0cbe18d3a33fcec"
+    },
+    {
+      "file": "dist/provinces/maguindanao-del-norte/index.html",
+      "hash": "cd16aadcdd10c9ca41b3219e771c7799df18eb2093aa1f89fd06642bc98ebd42"
+    },
+    {
+      "file": "dist/provinces/maguindanao-del-sur/index.html",
+      "hash": "224f0696a564167ad3ad5fd5c172cca11e3f0f6a8a4b49e9580eeaed5d7c55a6"
+    },
+    {
+      "file": "dist/provinces/marinduque/index.html",
+      "hash": "baecf956cb8a40ea167c23d1e1e0ca3bde6b877b16f7e1737d48806603bca043"
+    },
+    {
+      "file": "dist/provinces/masbate/index.html",
+      "hash": "87cd78414e6c50e019e9f3f629054fc87a0be84738f85af9ea986b08b4d18ff3"
+    },
+    {
+      "file": "dist/provinces/metro-manila/index.html",
+      "hash": "dc8e6c3cdea90b9465719e25c8575ac0247c0dacaf72679b83503a079c901060"
+    },
+    {
+      "file": "dist/provinces/misamis-occidental/index.html",
+      "hash": "90ccf54e31dc545d299def74d3e9cd74cbe47a7dbc82d3c9613a40c3cf99abc8"
+    },
+    {
+      "file": "dist/provinces/misamis-oriental/index.html",
+      "hash": "644726f3462e123d80f964dd87fba1f1d1ed26cb482c499a5f8f9b73f4e8e048"
+    },
+    {
+      "file": "dist/provinces/mountain-province/index.html",
+      "hash": "03746df0c1505a83a3ec4192fc4d8a8cf9879df3cb6046e93b57e76c8dbe222f"
+    },
+    {
+      "file": "dist/provinces/negros-occidental/index.html",
+      "hash": "4d339ab58c143d88973ad83f04f1c2dab70009f80c57ce46e6b6c3038d35b885"
+    },
+    {
+      "file": "dist/provinces/negros-oriental/index.html",
+      "hash": "429142e88a83b3e2035a379cbef11eec8cf6cb01a15fbcd2c5c0bca7c3760bba"
+    },
+    {
+      "file": "dist/provinces/northern-samar/index.html",
+      "hash": "7813b10e56b1a3ad449d3cd5feca26705f1fcab4de5cc2dde1acfb9a6a80b925"
+    },
+    {
+      "file": "dist/provinces/nueva-ecija/index.html",
+      "hash": "12d2a409a0545a52bead44c1dda98afaa733db475892e9145a915b3c9c1cf36f"
+    },
+    {
+      "file": "dist/provinces/nueva-vizcaya/index.html",
+      "hash": "2ad7a60eb25ae48bf782ad680b6cf4088541df9f73ef8efb43900845a9c344df"
+    },
+    {
+      "file": "dist/provinces/occidental-mindoro/index.html",
+      "hash": "f45b5871fdbf892c3a3fbafd8278a99582408cfbb6bafb4ee0272c8e58b517d4"
+    },
+    {
+      "file": "dist/provinces/oriental-mindoro/index.html",
+      "hash": "bf7d9ad57c2b7fd9cfc1e4a3a22a2fe0c9224c8550942cc7c4feb5239e0ffdbf"
+    },
+    {
+      "file": "dist/provinces/palawan/index.html",
+      "hash": "d0c637a24394d0a4e901099e1ac8f18a9f20f7b2881a3512ad31c41a0d9f1995"
+    },
+    {
+      "file": "dist/provinces/pampanga/index.html",
+      "hash": "9c4fbbb250eac33fef61bcd45c8fc040760863fe33a31595a23419fce6c5d229"
+    },
+    {
+      "file": "dist/provinces/pangasinan/index.html",
+      "hash": "2ee7f39fdddcd68f4c97fd0336d5eb3f9634e2c12e06e42660bce14be643cacc"
+    },
+    {
+      "file": "dist/provinces/quezon/index.html",
+      "hash": "5f8433c760dd2e55433c10381cb60efbece1bedc4b455eaf845931b4ccbfadfa"
+    },
+    {
+      "file": "dist/provinces/quirino/index.html",
+      "hash": "73b5aa2cfef91b0f126cfd2fee5036781c2ad318cb83be297eb5e5544fe85eef"
+    },
+    {
+      "file": "dist/provinces/rizal/index.html",
+      "hash": "52c969f7f2920d2bdff87b9a35c7c0ee18fe77730badacbe761340bcac7a4a2f"
+    },
+    {
+      "file": "dist/provinces/romblon/index.html",
+      "hash": "4e530d91ef92ab2854d387ad04d02b496af0fbfd3373185cdb7d7276b4eda626"
+    },
+    {
+      "file": "dist/provinces/samar/index.html",
+      "hash": "df0e4931d0352d0761c6a9ac02843343ca11e508c92c3352bf18608e3bafe16c"
+    },
+    {
+      "file": "dist/provinces/sarangani/index.html",
+      "hash": "7aa715fea42175c8bbb2c360f22fb0053215f9ad5f7ca8138f55615833fd89c9"
+    },
+    {
+      "file": "dist/provinces/siquijor/index.html",
+      "hash": "ae8916b1b753f9834ad814334f22830e42e25f9a066bda75fcbfa6f0528a5b3f"
+    },
+    {
+      "file": "dist/provinces/sorsogon/index.html",
+      "hash": "6aa178547564b55fea0f7849816bb536f80a824bf07f8daf819807604cad8334"
+    },
+    {
+      "file": "dist/provinces/south-cotabato/index.html",
+      "hash": "f2a72a80bce16bd7b5821e428ba66101abe34414c78011791320023075c04a3c"
+    },
+    {
+      "file": "dist/provinces/southern-leyte/index.html",
+      "hash": "28ab5b8f01d091383a69240980e308206c91a45a2b2a3a85e02eb0fb4eeb4a73"
+    },
+    {
+      "file": "dist/provinces/sultan-kudarat/index.html",
+      "hash": "3f2d3d2ab8c3f850d295b374e5c594d40140690dc78beac6167732d55002b147"
+    },
+    {
+      "file": "dist/provinces/sulu/index.html",
+      "hash": "f3fae51fbd9e9cf7fd606b79528a4191dda5fb54d4a17a8e0861be2975767555"
+    },
+    {
+      "file": "dist/provinces/surigao-del-norte/index.html",
+      "hash": "44a4a6a0ef3d1b9dd07c146c08b638c8bed220bf6d899015ea1972a601a4a1a6"
+    },
+    {
+      "file": "dist/provinces/surigao-del-sur/index.html",
+      "hash": "f3c47413f5662eba4a0fce9f8ae396a376b19455cf324887ae45fcfb62a8de6a"
+    },
+    {
+      "file": "dist/provinces/tarlac/index.html",
+      "hash": "5972aff31b7f0b374194b1fa7f3247180488fdea45e8c14fdaa9248063087013"
+    },
+    {
+      "file": "dist/provinces/tawi-tawi/index.html",
+      "hash": "6bae2a7a4757108f17ee4d93fad4bb31b261839f9b562aa950239b6999dc8b14"
+    },
+    {
+      "file": "dist/provinces/zambales/index.html",
+      "hash": "51c8e581fc13e6a2880aae7b6c82ee34fd274a652b91c0723ad102d67c07d44c"
+    },
+    {
+      "file": "dist/provinces/zamboanga-city/index.html",
+      "hash": "968634ce9fd8db1db44e69b47bdc219a4fa735a2920e548c75826473a449dd03"
+    },
+    {
+      "file": "dist/provinces/zamboanga-del-norte/index.html",
+      "hash": "525f163d18f492980ea7676cae9fb2c5ad1604d4066de2f96ce2ed5a5d981ed4"
+    },
+    {
+      "file": "dist/provinces/zamboanga-del-sur/index.html",
+      "hash": "1401c70a901cbd763e39628631cb1985c59816459a7a0a05a996fa13d6c692c3"
+    },
+    {
+      "file": "dist/provinces/zamboanga-sibugay/index.html",
+      "hash": "0b7a57a214bd5f1204f5a17ca697d679fe37699d97e5f0ceae042276202bb57c"
+    }
+  ],
+  "sitemap": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\">\n<url><loc>https://lakbay.online/</loc></url>\n<url><loc>https://lakbay.online/destinations/</loc></url>\n<url><loc>https://lakbay.online/provinces/</loc></url>\n<url><loc>https://lakbay.online/map.html</loc></url>\n<url><loc>https://lakbay.online/accommodation-directory.html</loc></url>\n<url><loc>https://lakbay.online/destinations/el-nido/</loc><image:image><image:loc>https://lakbay.online/images/el-nido.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/coron/</loc><image:image><image:loc>https://lakbay.online/images/coron.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/boracay/</loc><image:image><image:loc>https://lakbay.online/images/boracay.png</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/siargao/</loc><image:image><image:loc>https://lakbay.online/images/siargao.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bohol/</loc><image:image><image:loc>https://lakbay.online/images/bohol.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/batad/</loc><image:image><image:loc>https://lakbay.online/images/batad.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/vigan/</loc><image:image><image:loc>https://lakbay.online/images/vigan.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/intramuros/</loc><image:image><image:loc>https://lakbay.online/images/intramuros.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sagada/</loc><image:image><image:loc>https://lakbay.online/images/sagada.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/batanes/</loc><image:image><image:loc>https://lakbay.online/images/batanes.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/puerto-princesa/</loc><image:image><image:loc>https://lakbay.online/images/puerto-princesa.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mayon/</loc><image:image><image:loc>https://lakbay.online/images/mayon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/baguio/</loc><image:image><image:loc>https://lakbay.online/images/baguio.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/moalboal/</loc><image:image><image:loc>https://lakbay.online/images/moalboal.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/siquijor/</loc><image:image><image:loc>https://lakbay.online/images/siquijor.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/apo-island/</loc><image:image><image:loc>https://lakbay.online/images/apo-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bantayan/</loc><image:image><image:loc>https://lakbay.online/images/bantayan.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/iloilo/</loc><image:image><image:loc>https://lakbay.online/images/iloilo.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/camiguin/</loc><image:image><image:loc>https://lakbay.online/images/camiguin.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/samal/</loc><image:image><image:loc>https://lakbay.online/images/samal.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lake-sebu/</loc><image:image><image:loc>https://lakbay.online/images/lake-sebu.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/enchanted-river/</loc><image:image><image:loc>https://lakbay.online/images/enchanted-river.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/dahican/</loc><image:image><image:loc>https://lakbay.online/images/dahican.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/zamboanga/</loc><image:image><image:loc>https://lakbay.online/images/zamboanga.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/fort-santiago/</loc><image:image><image:loc>https://lakbay.online/images/fort-santiago.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/casa-manila/</loc><image:image><image:loc>https://lakbay.online/images/casa-manila.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/baluarte-san-diego/</loc><image:image><image:loc>https://lakbay.online/images/baluarte-san-diego.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/san-agustin-manila/</loc><image:image><image:loc>https://lakbay.online/images/san-agustin-manila.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/national-museum-fine-arts/</loc><image:image><image:loc>https://lakbay.online/images/national-museum-fine-arts.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/national-museum-anthropology/</loc><image:image><image:loc>https://lakbay.online/images/national-museum-anthropology.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/national-museum-natural-history/</loc><image:image><image:loc>https://lakbay.online/images/national-museum-natural-history.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/paoay-church/</loc><image:image><image:loc>https://lakbay.online/images/paoay-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/santa-maria-church/</loc><image:image><image:loc>https://lakbay.online/images/santa-maria-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/saud-beach/</loc><image:image><image:loc>https://lakbay.online/images/saud-beach-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/kapurpurawan/</loc><image:image><image:loc>https://lakbay.online/images/kapurpurawan.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bangui-wind-farm/</loc><image:image><image:loc>https://lakbay.online/images/bangui-wind-farm.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tangadan-falls/</loc><image:image><image:loc>https://lakbay.online/images/tangadan-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/hundred-islands/</loc><image:image><image:loc>https://lakbay.online/images/hundred-islands.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/patar-beach/</loc><image:image><image:loc>https://lakbay.online/images/patar-beach.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-pulag/</loc><image:image><image:loc>https://lakbay.online/images/mount-pulag.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-ulap/</loc><image:image><image:loc>https://lakbay.online/images/mount-ulap.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/northern-blossom/</loc><image:image><image:loc>https://lakbay.online/images/northern-blossom.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/la-trinidad-strawberry-farm/</loc><image:image><image:loc>https://lakbay.online/images/la-trinidad-strawberry-farm.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/stobosa/</loc><image:image><image:loc>https://lakbay.online/images/stobosa.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/hungduan-terraces/</loc><image:image><image:loc>https://lakbay.online/images/hungduan-terraces.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bangaan-terraces/</loc><image:image><image:loc>https://lakbay.online/images/bangaan-terraces.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/callao-cave/</loc><image:image><image:loc>https://lakbay.online/images/callao-cave.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/palaui-island/</loc><image:image><image:loc>https://lakbay.online/images/palaui-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cape-engano-lighthouse/</loc><image:image><image:loc>https://lakbay.online/images/cape-engano-lighthouse.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/ilagan-japanese-tunnel/</loc><image:image><image:loc>https://lakbay.online/images/ilagan-japanese-tunnel.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/balete-pass/</loc><image:image><image:loc>https://lakbay.online/images/balete-pass.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bayombong-cathedral/</loc><image:image><image:loc>https://lakbay.online/images/bayombong-cathedral.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/governors-rapids/</loc></url>\n<url><loc>https://lakbay.online/destinations/anawangin-cove/</loc><image:image><image:loc>https://lakbay.online/images/anawangin-cove.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/nagsasa-cove/</loc><image:image><image:loc>https://lakbay.online/images/nagsasa-cove.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/capones-island/</loc><image:image><image:loc>https://lakbay.online/images/capones-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-samat-shrine/</loc><image:image><image:loc>https://lakbay.online/images/mount-samat-shrine.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/biak-na-bato/</loc><image:image><image:loc>https://lakbay.online/images/biak-na-bato.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/barasoain-church/</loc><image:image><image:loc>https://lakbay.online/images/barasoain-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/minalungao/</loc><image:image><image:loc>https://lakbay.online/images/minalungao.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/museo-de-baler/</loc><image:image><image:loc>https://lakbay.online/images/museo-de-baler.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sabang-beach-baler/</loc><image:image><image:loc>https://lakbay.online/images/sabang-beach-baler.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/pagsanjan-falls/</loc><image:image><image:loc>https://lakbay.online/images/pagsanjan-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/rizal-shrine-calamba/</loc><image:image><image:loc>https://lakbay.online/images/rizal-shrine-calamba.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-makiling/</loc><image:image><image:loc>https://lakbay.online/images/mount-makiling.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/taal-basilica/</loc><image:image><image:loc>https://lakbay.online/images/taal-basilica.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/aguinaldo-shrine/</loc><image:image><image:loc>https://lakbay.online/images/aguinaldo-shrine.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/kawit-mary-magdalene/</loc><image:image><image:loc>https://lakbay.online/images/kawit-mary-magdalene.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bonifacio-trial-house/</loc><image:image><image:loc>https://lakbay.online/images/bonifacio-trial-house.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/maragondon-church/</loc><image:image><image:loc>https://lakbay.online/images/maragondon-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sampaloc-lake/</loc><image:image><image:loc>https://lakbay.online/images/sampaloc-lake.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cagbalete-island/</loc><image:image><image:loc>https://lakbay.online/images/cagbalete-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/apo-reef/</loc><image:image><image:loc>https://lakbay.online/images/apo-reef.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tabon-caves/</loc><image:image><image:loc>https://lakbay.online/images/tabon-caves.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tubbataha-reefs/</loc><image:image><image:loc>https://lakbay.online/images/tubbataha-reefs.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/kayangan-lake/</loc><image:image><image:loc>https://lakbay.online/images/kayangan-lake.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/barracuda-lake/</loc><image:image><image:loc>https://lakbay.online/images/barracuda-lake.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/maquinit-hot-spring/</loc><image:image><image:loc>https://lakbay.online/images/maquinit-hot-spring.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bonbon-beach/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/bonbon-beach.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cresta-de-gallo/</loc></url>\n<url><loc>https://lakbay.online/destinations/maniwaya-island/</loc><image:image><image:loc>https://lakbay.online/images/maniwaya-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/iglit-baco/</loc><image:image><image:loc>https://lakbay.online/images/iglit-baco.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-malindig/</loc><image:image><image:loc>https://lakbay.online/images/mount-malindig.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bagasbas-beach/</loc><image:image><image:loc>https://lakbay.online/images/bagasbas-beach-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/puraran-beach/</loc><image:image><image:loc>https://lakbay.online/images/puraran-beach-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/calaguas-islands/</loc><image:image><image:loc>https://lakbay.online/images/calaguas-islands-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/caramoan-islands/</loc><image:image><image:loc>https://lakbay.online/images/caramoan-islands-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/gota-beach/</loc><image:image><image:loc>https://lakbay.online/images/gota-beach-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-isarog/</loc><image:image><image:loc>https://lakbay.online/images/mount-isarog-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bulusan-lake/</loc><image:image><image:loc>https://lakbay.online/images/bulusan-lake.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/donsol-whale-sharks/</loc><image:image><image:loc>https://lakbay.online/images/donsol-whale-sharks-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cagsawa-ruins/</loc><image:image><image:loc>https://lakbay.online/images/cagsawa-ruins-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/daraga-church/</loc><image:image><image:loc>https://lakbay.online/images/daraga-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/first-rizal-monument/</loc><image:image><image:loc>https://lakbay.online/images/first-rizal-monument-luzon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/magellans-cross/</loc><image:image><image:loc>https://lakbay.online/images/magellans-cross.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/basilica-santo-nino-cebu/</loc><image:image><image:loc>https://lakbay.online/images/basilica-santo-nino-cebu.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/fort-san-pedro-cebu/</loc><image:image><image:loc>https://lakbay.online/images/fort-san-pedro-cebu.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/osmena-peak/</loc><image:image><image:loc>https://lakbay.online/images/osmena-peak.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/kawasan-falls-badian/</loc><image:image><image:loc>https://lakbay.online/images/kawasan-falls-badian-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/malapascua-island/</loc><image:image><image:loc>https://lakbay.online/images/malapascua-island-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/baclayon-church/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/baclayon-church.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/loboc-river/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/loboc-river.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/hinagdanan-cave/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/hinagdanan-cave.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/alicia-panoramic-park/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/alicia-panoramic-park.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lamanok-point/</loc></url>\n<url><loc>https://lakbay.online/destinations/the-ruins-talisay/</loc><image:image><image:loc>https://lakbay.online/images/the-ruins-talisay.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mambukal-resort-sanctuary/</loc><image:image><image:loc>https://lakbay.online/images/mambukal-resort-sanctuary.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/danjugan-island/</loc></url>\n<url><loc>https://lakbay.online/destinations/balinsasayao-twin-lakes/</loc><image:image><image:loc>https://lakbay.online/images/balinsasayao-twin-lakes.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/rizal-boulevard-dumaguete/</loc><image:image><image:loc>https://lakbay.online/images/rizal-boulevard-dumaguete.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/casaroro-falls/</loc><image:image><image:loc>https://lakbay.online/images/casaroro-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/manjuyod-sandbar/</loc><image:image><image:loc>https://lakbay.online/images/manjuyod-sandbar.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cambugahay-falls/</loc><image:image><image:loc>https://lakbay.online/images/cambugahay-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lazi-church-convent/</loc><image:image><image:loc>https://lakbay.online/images/lazi-church-convent-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cantabon-cave/</loc></url>\n<url><loc>https://lakbay.online/destinations/miagao-church/</loc><image:image><image:loc>https://lakbay.online/images/miagao-church-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/molo-church/</loc><image:image><image:loc>https://lakbay.online/images/molo-church-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/islas-de-gigantes/</loc><image:image><image:loc>https://lakbay.online/images/islas-de-gigantes-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bucari-leon/</loc><image:image><image:loc>https://lakbay.online/images/bucari-leon-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/alubihod-beach/</loc></url>\n<url><loc>https://lakbay.online/destinations/guisi-lighthouse/</loc><image:image><image:loc>https://lakbay.online/images/guisi-lighthouse.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/taklong-marine-reserve/</loc><image:image><image:loc>https://lakbay.online/images/taklong-marine-reserve.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/malalison-island/</loc><image:image><image:loc>https://lakbay.online/images/malalison-island-final.png</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/seco-island/</loc><image:image><image:loc>https://lakbay.online/images/seco-island-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bugang-river/</loc></url>\n<url><loc>https://lakbay.online/destinations/bakhawan-ecopark/</loc><image:image><image:loc>https://lakbay.online/images/bakhawan-ecopark.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/jawili-falls/</loc><image:image><image:loc>https://lakbay.online/images/jawili-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/panay-church/</loc><image:image><image:loc>https://lakbay.online/images/panay-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/baybay-beach-roxas/</loc><image:image><image:loc>https://lakbay.online/images/baybay-beach-roxas.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/panublion-museum/</loc></url>\n<url><loc>https://lakbay.online/destinations/san-juanico-bridge/</loc><image:image><image:loc>https://lakbay.online/images/san-juanico-bridge.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/macarthur-landing-park/</loc><image:image><image:loc>https://lakbay.online/images/macarthur-landing-park.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/kalanggaman-island/</loc><image:image><image:loc>https://lakbay.online/images/kalanggaman-island-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lake-danao-ormoc/</loc><image:image><image:loc>https://lakbay.online/images/lake-danao-ormoc-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cuatro-islas/</loc><image:image><image:loc>https://lakbay.online/images/cuatro-islas-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/limasawa-island/</loc><image:image><image:loc>https://lakbay.online/images/limasawa-island-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/napantao-dive-site/</loc><image:image><image:loc>https://lakbay.online/images/napantao-dive-site-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/agas-agas-bridge/</loc><image:image><image:loc>https://lakbay.online/images/agas-agas-bridge-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sambawan-island/</loc><image:image><image:loc>https://lakbay.online/images/sambawan-island-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tinago-falls-biliran/</loc><image:image><image:loc>https://lakbay.online/images/tinago-falls-biliran-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/higatangan-island/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/higatangan-island.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sohoton-caves-basey/</loc><image:image><image:loc>https://lakbay.online/images/sohoton-caves-basey.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/langun-gobingob-caves/</loc><image:image><image:loc>https://lakbay.online/images/langun-gobingob-caves.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lulugayan-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/tarangban-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/homonhon-island/</loc><image:image><image:loc>https://lakbay.online/images/homonhon-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/calicoan-island/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/calicoan-island.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/divinubo-island/</loc></url>\n<url><loc>https://lakbay.online/destinations/guiuan-church/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/guiuan-church.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/biri-rock-formations/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/biri-rock-formations.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/capul-lighthouse/</loc><image:image><image:loc>https://lakbay.online/images/capul-lighthouse-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/capul-church-fortress/</loc><image:image><image:loc>https://lakbay.online/images/capul-church-fortress-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/pinipisakan-falls-las-navas/</loc></url>\n<url><loc>https://lakbay.online/destinations/fort-pilar/</loc><image:image><image:loc>https://lakbay.online/images/fort-pilar-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/great-santa-cruz-island/</loc><image:image><image:loc>https://lakbay.online/images/great-santa-cruz-island-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/once-islas/</loc><image:image><image:loc>https://lakbay.online/images/once-islas-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/merloquet-falls/</loc><image:image><image:loc>https://lakbay.online/images/merloquet-falls-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/pasonanca-natural-park/</loc><image:image><image:loc>https://lakbay.online/images/pasonanca-natural-park.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/rizal-shrine-dapitan/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/rizal-shrine-dapitan.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/aliguay-island/</loc><image:image><image:loc>https://lakbay.online/images/aliguay-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/linabo-peak/</loc><image:image><image:loc>https://lakbay.online/images/linabo-peak.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tinago-falls/</loc><image:image><image:loc>https://lakbay.online/images/tinago-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mimbalot-falls/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/mimbalot-falls.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/timoga-cold-springs/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/timoga-cold-springs.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/white-island-camiguin/</loc><image:image><image:loc>https://lakbay.online/images/white-island-camiguin-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mantigue-island/</loc><image:image><image:loc>https://lakbay.online/images/mantigue-island-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sunken-cemetery/</loc><image:image><image:loc>https://lakbay.online/images/sunken-cemetery-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/katibawasan-falls/</loc><image:image><image:loc>https://lakbay.online/images/katibawasan-falls-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-kitanglad-range-natural-park/</loc><image:image><image:loc>https://lakbay.online/images/mount-kitanglad-range-natural-park-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/dahilayan-adventure-park/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/dahilayan-adventure-park.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-apo-natural-park/</loc><image:image><image:loc>https://lakbay.online/images/mount-apo-natural-park-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/philippine-eagle-center/</loc><image:image><image:loc>https://lakbay.online/images/philippine-eagle-center-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/malagos-garden-resort/</loc><image:image><image:loc>https://lakbay.online/images/malagos-garden-resort.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/malagos-chocolate-museum/</loc><image:image><image:loc>https://lakbay.online/images/phase13/malagos-chocolate-museum.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/national-museum-davao/</loc><image:image><image:loc>https://lakbay.online/images/national-museum-davao.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/monfort-bat-sanctuary/</loc><image:image><image:loc>https://lakbay.online/images/monfort-bat-sanctuary.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-hamiguitan-range-wildlife-sanctuary/</loc><image:image><image:loc>https://lakbay.online/images/mount-hamiguitan-range-wildlife-sanctuary.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/aliwagwag-falls/</loc><image:image><image:loc>https://lakbay.online/images/aliwagwag-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cape-san-agustin/</loc><image:image><image:loc>https://lakbay.online/images/cape-san-agustin.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/pujada-bay/</loc><image:image><image:loc>https://lakbay.online/images/pujada-bay.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/seven-falls-lake-sebu/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/seven-falls-lake-sebu.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/gumasa-beach/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/gumasa-beach.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/baras-bird-sanctuary/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/baras-bird-sanctuary.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/asik-asik-falls/</loc><image:image><image:loc>https://lakbay.online/images/asik-asik-falls-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lang-dulay-weaving-center/</loc></url>\n<url><loc>https://lakbay.online/destinations/mount-matutum-protected-landscape/</loc><image:image><image:loc>https://lakbay.online/images/mount-matutum-protected-landscape-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tinuy-an-falls/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/tinuy-an-falls.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/britania-islands/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/britania-islands.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cagwait-white-beach/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/cagwait-white-beach.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/laswitan-lagoon/</loc></url>\n<url><loc>https://lakbay.online/destinations/sohoton-cove/</loc><image:image><image:loc>https://lakbay.online/images/phase13/sohoton-cove.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/magpupungko-rock-pools/</loc><image:image><image:loc>https://lakbay.online/images/magpupungko-rock-pools.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sugba-lagoon/</loc><image:image><image:loc>https://lakbay.online/images/sugba-lagoon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cloud-nine-siargao/</loc><image:image><image:loc>https://lakbay.online/images/cloud-nine-siargao.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/balangay-dig-site/</loc><image:image><image:loc>https://lakbay.online/images/balangay-dig-site-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sultan-haji-hassanal-bolkiah-mosque/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/sultan-haji-hassanal-bolkiah-mosque.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/masjid-dimaukom/</loc><image:image><image:loc>https://lakbay.online/images/phase13/masjid-dimaukom.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lake-lanao/</loc><image:image><image:loc>https://lakbay.online/images/lake-lanao-final.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bud-bongao/</loc><image:image><image:loc>https://lakbay.online/images/bud-bongao-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/panampangan-island/</loc><image:image><image:loc>https://lakbay.online/images/panampangan-island-remaining.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sheikh-karimul-makhdum-mosque/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/sheikh-karimul-makhdum-mosque.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tayum-church/</loc><image:image><image:loc>https://lakbay.online/images/provinces/tayum-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/kaparkan-falls/</loc><image:image><image:loc>https://lakbay.online/images/phase13/kaparkan-falls.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/dupag-rock-formation/</loc></url>\n<url><loc>https://lakbay.online/destinations/lussok-crystal-cave/</loc></url>\n<url><loc>https://lakbay.online/destinations/balbalasang/</loc></url>\n<url><loc>https://lakbay.online/destinations/chico-river-rafting/</loc><image:image><image:loc>https://lakbay.online/images/provinces/chico-river-rafting.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/betis-church/</loc><image:image><image:loc>https://lakbay.online/images/provinces/betis-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/san-guillermo-bacolor/</loc><image:image><image:loc>https://lakbay.online/images/provinces/san-guillermo-bacolor.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/santa-rita-church/</loc><image:image><image:loc>https://lakbay.online/images/provinces/santa-rita-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/capas-national-shrine/</loc><image:image><image:loc>https://lakbay.online/images/provinces/capas-national-shrine.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/monasterio-de-tarlac/</loc><image:image><image:loc>https://lakbay.online/images/provinces/monasterio-de-tarlac.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/daranak-falls/</loc><image:image><image:loc>https://lakbay.online/images/provinces/daranak-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/calinawan-cave/</loc></url>\n<url><loc>https://lakbay.online/destinations/pililla-wind-farm/</loc><image:image><image:loc>https://lakbay.online/images/provinces/pililla-wind-farm.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/catandayagan-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/halea-nature-park/</loc></url>\n<url><loc>https://lakbay.online/destinations/borobangcaso/</loc></url>\n<url><loc>https://lakbay.online/destinations/tukuran-falls/</loc><image:image><image:loc>https://lakbay.online/images/phase13/tukuran-falls.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/aslom-island/</loc></url>\n<url><loc>https://lakbay.online/destinations/suguicay-island/</loc></url>\n<url><loc>https://lakbay.online/destinations/hurom-hurom-spring/</loc></url>\n<url><loc>https://lakbay.online/destinations/malumpati-cold-spring/</loc><image:image><image:loc>https://lakbay.online/images/provinces/malumpati-cold-spring.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/suhot-cave-spring/</loc></url>\n<url><loc>https://lakbay.online/destinations/garin-farm-san-joaquin/</loc><image:image><image:loc>https://lakbay.online/images/phase11/garin-farm-san-joaquin.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/roca-encantada/</loc><image:image><image:loc>https://lakbay.online/images/provinces/roca-encantada.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bojo-river-aloguinsan/</loc><image:image><image:loc>https://lakbay.online/images/provinces/bojo-river-aloguinsan.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cabagnow-cave-pool/</loc></url>\n<url><loc>https://lakbay.online/destinations/punta-bulata-beach/</loc><image:image><image:loc>https://lakbay.online/images/provinces/punta-bulata-beach.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mabinay-caves/</loc><image:image><image:loc>https://lakbay.online/images/provinces/mabinay-caves.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/canigao-island/</loc><image:image><image:loc>https://lakbay.online/images/provinces/canigao-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/hinunangan-twin-islands/</loc><image:image><image:loc>https://lakbay.online/images/provinces/hinunangan-twin-islands.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/ulan-ulan-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/marabut-rock-formations/</loc><image:image><image:loc>https://lakbay.online/images/provinces/marabut-rock-formations.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/dalupiri-san-antonio/</loc><image:image><image:loc>https://lakbay.online/images/provinces/dalupiri-san-antonio.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sulangan-church/</loc><image:image><image:loc>https://lakbay.online/images/provinces/sulangan-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/salagdoong-beach/</loc><image:image><image:loc>https://lakbay.online/images/provinces/salagdoong-beach.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bega-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/tugonan-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/bulingan-falls/</loc><image:image><image:loc>https://lakbay.online/images/provinces/bulingan-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/kopiat-island/</loc></url>\n<url><loc>https://lakbay.online/destinations/balut-island/</loc><image:image><image:loc>https://lakbay.online/images/phase13/balut-island.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bitaog-beach/</loc></url>\n<url><loc>https://lakbay.online/destinations/pangabangan-tidal-pool/</loc></url>\n<url><loc>https://lakbay.online/destinations/sapang-dalaga-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/initao-lasang/</loc><image:image><image:loc>https://lakbay.online/images/provinces/initao-lasang-small.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-minandar/</loc></url>\n<url><loc>https://lakbay.online/destinations/blue-lagoon-dos/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/blue-lagoon-dos.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mauboh-beach/</loc></url>\n<url><loc>https://lakbay.online/destinations/buluan-island/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/buluan-island.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lake-wood/</loc><image:image><image:loc>https://lakbay.online/images/provinces/lake-wood.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cape-bolinao-lighthouse/</loc><image:image><image:loc>https://lakbay.online/images/expansion/cape-bolinao-lighthouse.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bolinao-falls/</loc><image:image><image:loc>https://lakbay.online/images/expansion/bolinao-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bacarra-church/</loc><image:image><image:loc>https://lakbay.online/images/expansion/bacarra-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/ditumabo-falls/</loc><image:image><image:loc>https://lakbay.online/images/expansion/ditumabo-falls.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/nagacadan-terraces/</loc><image:image><image:loc>https://lakbay.online/images/expansion/nagacadan-terraces.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mayoyao-terraces/</loc><image:image><image:loc>https://lakbay.online/images/expansion/mayoyao-terraces.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sumaguing-cave/</loc><image:image><image:loc>https://lakbay.online/images/expansion/sumaguing-cave.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/tumauini-church/</loc><image:image><image:loc>https://lakbay.online/images/expansion/tumauini-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lake-mainit/</loc><image:image><image:loc>https://lakbay.online/images/expansion/lake-mainit.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lake-balanan/</loc><image:image><image:loc>https://lakbay.online/images/expansion/lake-balanan.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/inambakan-falls/</loc><image:image><image:loc>https://lakbay.online/images/editorial-completion/inambakan-falls.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bugtong-bato-falls/</loc></url>\n<url><loc>https://lakbay.online/destinations/boljoon-church/</loc><image:image><image:loc>https://lakbay.online/images/expansion/boljoon-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/argao-church/</loc><image:image><image:loc>https://lakbay.online/images/expansion/argao-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/dauis-church/</loc><image:image><image:loc>https://lakbay.online/images/expansion/dauis-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/san-joaquin-church/</loc><image:image><image:loc>https://lakbay.online/images/expansion/san-joaquin-church.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/las-pinas-bamboo-organ/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/las-pinas-bamboo-organ.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/san-sebastian-basilica-manila/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/san-sebastian-basilica-manila.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mactan-shrine/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/mactan-shrine.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/buntod-reef/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/buntod-reef.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/national-museum-cebu/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/national-museum-cebu.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/national-museum-iloilo/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/national-museum-iloilo.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/paco-park/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/paco-park.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/rizal-park-luneta/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/rizal-park-luneta.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/capisaan-cave-system/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/capisaan-cave-system.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bessang-pass-memorial/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/bessang-pass-memorial.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/cape-bojeador-lighthouse/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261114/cape-bojeador-lighthouse.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mount-pinatubo/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261115/mount-pinatubo.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/marinduque-national-museum/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261115/marinduque-national-museum.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/punta-cruz-watchtower/</loc><image:image><image:loc>https://lakbay.online/images/expansion-20261115/punta-cruz-watchtower.webp</image:loc></image:image></url>\n<url><loc>https://lakbay.online/provinces/abra/</loc></url>\n<url><loc>https://lakbay.online/provinces/agusan-del-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/agusan-del-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/aklan/</loc></url>\n<url><loc>https://lakbay.online/provinces/albay/</loc></url>\n<url><loc>https://lakbay.online/provinces/antique/</loc></url>\n<url><loc>https://lakbay.online/provinces/apayao/</loc></url>\n<url><loc>https://lakbay.online/provinces/aurora/</loc></url>\n<url><loc>https://lakbay.online/provinces/basilan/</loc></url>\n<url><loc>https://lakbay.online/provinces/bataan/</loc></url>\n<url><loc>https://lakbay.online/provinces/batanes/</loc></url>\n<url><loc>https://lakbay.online/provinces/batangas/</loc></url>\n<url><loc>https://lakbay.online/provinces/benguet/</loc></url>\n<url><loc>https://lakbay.online/provinces/biliran/</loc></url>\n<url><loc>https://lakbay.online/provinces/bohol/</loc></url>\n<url><loc>https://lakbay.online/provinces/bukidnon/</loc></url>\n<url><loc>https://lakbay.online/provinces/bulacan/</loc></url>\n<url><loc>https://lakbay.online/provinces/cagayan/</loc></url>\n<url><loc>https://lakbay.online/provinces/camarines-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/camarines-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/camiguin/</loc></url>\n<url><loc>https://lakbay.online/provinces/capiz/</loc></url>\n<url><loc>https://lakbay.online/provinces/catanduanes/</loc></url>\n<url><loc>https://lakbay.online/provinces/cavite/</loc></url>\n<url><loc>https://lakbay.online/provinces/cebu/</loc></url>\n<url><loc>https://lakbay.online/provinces/cotabato/</loc></url>\n<url><loc>https://lakbay.online/provinces/cotabato-city/</loc></url>\n<url><loc>https://lakbay.online/provinces/davao-city/</loc></url>\n<url><loc>https://lakbay.online/provinces/davao-de-oro/</loc></url>\n<url><loc>https://lakbay.online/provinces/davao-del-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/davao-del-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/davao-occidental/</loc></url>\n<url><loc>https://lakbay.online/provinces/davao-oriental/</loc></url>\n<url><loc>https://lakbay.online/provinces/dinagat-islands/</loc></url>\n<url><loc>https://lakbay.online/provinces/eastern-samar/</loc></url>\n<url><loc>https://lakbay.online/provinces/guimaras/</loc></url>\n<url><loc>https://lakbay.online/provinces/ifugao/</loc></url>\n<url><loc>https://lakbay.online/provinces/iligan-city/</loc></url>\n<url><loc>https://lakbay.online/provinces/ilocos-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/ilocos-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/iloilo/</loc></url>\n<url><loc>https://lakbay.online/provinces/isabela/</loc></url>\n<url><loc>https://lakbay.online/provinces/kalinga/</loc></url>\n<url><loc>https://lakbay.online/provinces/la-union/</loc></url>\n<url><loc>https://lakbay.online/provinces/laguna/</loc></url>\n<url><loc>https://lakbay.online/provinces/lanao-del-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/lanao-del-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/leyte/</loc></url>\n<url><loc>https://lakbay.online/provinces/maguindanao-del-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/maguindanao-del-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/marinduque/</loc></url>\n<url><loc>https://lakbay.online/provinces/masbate/</loc></url>\n<url><loc>https://lakbay.online/provinces/metro-manila/</loc></url>\n<url><loc>https://lakbay.online/provinces/misamis-occidental/</loc></url>\n<url><loc>https://lakbay.online/provinces/misamis-oriental/</loc></url>\n<url><loc>https://lakbay.online/provinces/mountain-province/</loc></url>\n<url><loc>https://lakbay.online/provinces/negros-occidental/</loc></url>\n<url><loc>https://lakbay.online/provinces/negros-oriental/</loc></url>\n<url><loc>https://lakbay.online/provinces/northern-samar/</loc></url>\n<url><loc>https://lakbay.online/provinces/nueva-ecija/</loc></url>\n<url><loc>https://lakbay.online/provinces/nueva-vizcaya/</loc></url>\n<url><loc>https://lakbay.online/provinces/occidental-mindoro/</loc></url>\n<url><loc>https://lakbay.online/provinces/oriental-mindoro/</loc></url>\n<url><loc>https://lakbay.online/provinces/palawan/</loc></url>\n<url><loc>https://lakbay.online/provinces/pampanga/</loc></url>\n<url><loc>https://lakbay.online/provinces/pangasinan/</loc></url>\n<url><loc>https://lakbay.online/provinces/quezon/</loc></url>\n<url><loc>https://lakbay.online/provinces/quirino/</loc></url>\n<url><loc>https://lakbay.online/provinces/rizal/</loc></url>\n<url><loc>https://lakbay.online/provinces/romblon/</loc></url>\n<url><loc>https://lakbay.online/provinces/samar/</loc></url>\n<url><loc>https://lakbay.online/provinces/sarangani/</loc></url>\n<url><loc>https://lakbay.online/provinces/siquijor/</loc></url>\n<url><loc>https://lakbay.online/provinces/sorsogon/</loc></url>\n<url><loc>https://lakbay.online/provinces/south-cotabato/</loc></url>\n<url><loc>https://lakbay.online/provinces/southern-leyte/</loc></url>\n<url><loc>https://lakbay.online/provinces/sultan-kudarat/</loc></url>\n<url><loc>https://lakbay.online/provinces/sulu/</loc></url>\n<url><loc>https://lakbay.online/provinces/surigao-del-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/surigao-del-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/tarlac/</loc></url>\n<url><loc>https://lakbay.online/provinces/tawi-tawi/</loc></url>\n<url><loc>https://lakbay.online/provinces/zambales/</loc></url>\n<url><loc>https://lakbay.online/provinces/zamboanga-city/</loc></url>\n<url><loc>https://lakbay.online/provinces/zamboanga-del-norte/</loc></url>\n<url><loc>https://lakbay.online/provinces/zamboanga-del-sur/</loc></url>\n<url><loc>https://lakbay.online/provinces/zamboanga-sibugay/</loc></url>\n<url><loc>https://lakbay.online/travel-guides.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/aklan-beyond-boracay.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/nueva-valencia-guimaras-day-trip.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/bohol-geopark-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/intramuros-half-day-walk.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/manila-national-museum-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/rizal-park-paco-park-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/manila-historic-church-architecture.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/kawit-maragondon-revolution-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/cavite-heritage-church-pair.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/pampanga-heritage-church-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/tarlac-heritage-and-monastery.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/pinatubo-or-tarlac-heritage.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/bulacan-history-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/tanay-pililla-day-trip.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/laguna-culture-and-lakes.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/laguna-nature-choose-your-outing.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/baler-town-and-sabang.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/baler-beach-or-ditumabo.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/zambales-cove-comparison.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/bolinao-beach-lighthouse-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/pangasinan-islands-or-beach.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/ilocos-norte-church-route.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/burgos-bangui-coast-road-trip.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/pagudpud-and-bangui-weekend.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/ilocos-sur-heritage-two-stops.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/ilocos-sur-history-bessang-pass.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/baguio-la-trinidad-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/benguet-flowers-or-hike.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/banaue-batad-bangaan.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/ifugao-rice-terrace-west.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/ifugao-terrace-overnight-choice.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/sagada-cave-or-town.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/cagayan-callao-palaui-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/isabela-history-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/nueva-vizcaya-history-and-caves.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/daraga-mayon-heritage.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/daet-beach-history-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/camarines-norte-beach-choice.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/caramoan-islands-or-gota.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/sorsogon-lake-whale-shark-trip.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/coron-lake-or-hot-spring.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/palawan-el-nido-or-coron.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/palawan-underground-river-or-tabon.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/romblon-island-base-choice.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/marinduque-land-or-island.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/oriental-mindoro-falls-or-islands.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/aklan-mainland-family-outings.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/guimaras-heritage-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/pandan-antique-river-spring.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/antique-islands-or-falls.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/roxas-city-museum-and-baybay.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/capiz-panay-or-suhot.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/iloilo-city-heritage-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/southern-iloilo-churches.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/iloilo-gigantes-or-bucari.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/bacolod-talisay-silay-heritage.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/negros-occidental-nature-options.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/cebu-city-historic-core-walk.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/cebu-museum-harbor-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/southwest-cebu-sea-or-falls.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/cebu-southern-churches.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/south-cebu-hike-or-waterfall.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/bantayan-or-malapascua.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/aloguinsan-or-moalboal.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/bohol-baclayon-and-loboc.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/panglao-dauis-cave-and-church.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/anda-bohol-geology-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/east-bohol-outdoors-alicia-anda.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/lazi-siquijor-waterfall-heritage.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/siquijor-cantabon-or-salagdoong.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/dumaguete-land-or-sea.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/negros-oriental-falls-or-lake.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/manjuyod-or-mabinay.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/leyte-palo-tacloban-landmarks.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/leyte-island-day-choice.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/ormoc-lake-or-island.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/southern-leyte-limasawa-or-napantao.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/southern-leyte-bridge-or-islands.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/biliran-waterfall-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/biliran-island-choice.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/samar-cave-choice.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/samar-waterfall-or-coast.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/guiuan-calicoan-heritage-coast.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/capul-heritage-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/northern-samar-island-choice.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/siargao-cloud-nine-or-sugba.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/siargao-tides-or-sohoton.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/surigao-del-sur-river-or-falls.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/surigao-del-sur-coast-choices.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/camiguin-white-or-mantigue.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/camiguin-land-itinerary.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/davao-malagos-visit-plan.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/davao-museum-or-eagle-center.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/mati-dahican-pujada.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/davao-oriental-heritage-and-nature.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/lake-sebu-culture-or-falls.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/south-cotabato-lake-holon-or-sebu.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/zamboanga-city-history-and-nature.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/zamboanga-island-choices.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/dapitan-culture-or-island.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/iligan-falls-and-springs-day.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/bukidnon-kitanglad-or-dahilayan.html</loc></url>\n<url><loc>https://lakbay.online/travel-guides/tawi-tawi-land-or-island.html</loc></url>\n<url><loc>https://lakbay.online/articles/fort-santiago-rizal-history.html</loc></url>\n<url><loc>https://lakbay.online/articles/loboc-river-cruise-planning.html</loc></url>\n<url><loc>https://lakbay.online/articles/bakhawan-ecopark-mangrove-walk.html</loc></url>\n<url><loc>https://lakbay.online/articles/paoay-church-earthquake-baroque.html</loc></url>\n<url><loc>https://lakbay.online/articles/miagao-church-facade-carvings.html</loc></url>\n<url><loc>https://lakbay.online/articles/cagsawa-ruins-beyond-bell-tower.html</loc></url>\n<url><loc>https://lakbay.online/articles/manila-spoliarium-hall-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/capul-lighthouse-san-bernardino-strait.html</loc></url>\n<url><loc>https://lakbay.online/articles/tubbataha-liveaboard-permit-planning.html</loc></url>\n<url><loc>https://lakbay.online/articles/casa-manila-rooms-courtyard.html</loc></url>\n<url><loc>https://lakbay.online/articles/butuan-balangay-boat-site-museum.html</loc></url>\n<url><loc>https://lakbay.online/articles/national-museum-cebu-aduana-building.html</loc></url>\n<url><loc>https://lakbay.online/articles/dapitan-rizal-shrine-plaza-history.html</loc></url>\n<url><loc>https://lakbay.online/articles/lazi-church-convent-siquijor-history.html</loc></url>\n<url><loc>https://lakbay.online/articles/white-island-camiguin-sandbar-visit.html</loc></url>\n<url><loc>https://lakbay.online/articles/baybayin-gallery-manila-what-to-see.html</loc></url>\n<url><loc>https://lakbay.online/articles/san-sebastian-basilica-steel-and-stained-glass.html</loc></url>\n<url><loc>https://lakbay.online/articles/batad-rice-terraces-walking-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/vigan-heritage-walk-plazas-calle-crisologo.html</loc></url>\n<url><loc>https://lakbay.online/articles/fort-san-pedro-cebu-triangle-and-bastions.html</loc></url>\n<url><loc>https://lakbay.online/articles/habol-panay-gallery-iloilo-textile-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/mount-hamiguitan-pygmy-forest-and-visitor-access.html</loc></url>\n<url><loc>https://lakbay.online/articles/fort-pilar-zamboanga-shrine-and-museum.html</loc></url>\n<url><loc>https://lakbay.online/articles/hundred-islands-lucap-wharf-day-tour.html</loc></url>\n<url><loc>https://lakbay.online/articles/chocolate-hills-carmen-viewpoint-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/macarthur-landing-memorial-palo-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/guiuan-church-shell-ornament-and-restoration.html</loc></url>\n<url><loc>https://lakbay.online/articles/apo-island-snorkeling-boat-and-reef-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/biri-rock-formations-tide-and-shore-walk.html</loc></url>\n<url><loc>https://lakbay.online/articles/philippine-eagle-center-malagos-visitor-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/lake-sebu-tnalak-weaving-visitor-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/tabon-caves-quezon-palawan-archaeology-visit.html</loc></url>\n<url><loc>https://lakbay.online/articles/manila-natural-history-lolong-tree-of-life.html</loc></url>\n<url><loc>https://lakbay.online/articles/cape-bojeador-lighthouse-burgos-architecture.html</loc></url>\n<url><loc>https://lakbay.online/articles/santa-maria-church-ilocos-sur-hilltop-layout.html</loc></url>\n<url><loc>https://lakbay.online/articles/balinsasayao-twin-lakes-viewpoints-visit.html</loc></url>\n<url><loc>https://lakbay.online/articles/hinagdanan-cave-dauis-light-lagoon.html</loc></url>\n<url><loc>https://lakbay.online/articles/boac-marinduque-museum-moryonan-masks.html</loc></url>\n<url><loc>https://lakbay.online/articles/camiguin-sunken-cemetery-shore-visit.html</loc></url>\n<url><loc>https://lakbay.online/articles/boracay-white-beach-stations-walking-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/patar-beach-bolinao-day-trip-access.html</loc></url>\n<url><loc>https://lakbay.online/articles/saud-beach-pagudpud-stay-and-coastal-walk.html</loc></url>\n<url><loc>https://lakbay.online/articles/bantayan-island-beaches-ferry-and-base.html</loc></url>\n<url><loc>https://lakbay.online/articles/sabang-beach-baler-first-surf-lesson.html</loc></url>\n<url><loc>https://lakbay.online/articles/bonbon-beach-romblon-sandbar-visit.html</loc></url>\n<url><loc>https://lakbay.online/articles/dahican-beach-mati-skimboarding-turtles.html</loc></url>\n<url><loc>https://lakbay.online/articles/cagwait-white-beach-cove-day-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/palawan-el-nido-coron-puerto-princesa-comparison.html</loc></url>\n<url><loc>https://lakbay.online/articles/philippines-world-heritage-cultural-trip-planning.html</loc></url>\n<url><loc>https://lakbay.online/articles/bohol-geopark-landscape-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/national-museum-manila-three-museums-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/intramuros-walls-gates-heritage-walk.html</loc></url>\n<url><loc>https://lakbay.online/articles/batanes-ivatan-houses-landscape-travel-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/mount-pulag-first-trek-forests-grassland-planning.html</loc></url>\n<url><loc>https://lakbay.online/articles/donsol-whale-shark-responsible-encounter-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/bulusan-lake-forest-water-landscape-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/apo-reef-sablayan-marine-trip-planning.html</loc></url>\n<url><loc>https://lakbay.online/articles/las-pinas-bamboo-organ-listening-heritage-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/capisaan-cave-kasibu-guided-visit-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/pinatubo-crater-lake-capas-landscape-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/rizal-calamba-house-museum-history-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/molo-iloilo-church-plaza-heritage-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/bojo-river-aloguinsan-community-ecotourism-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/makiling-forest-botanic-gardens-learning-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/baguio-crafts-folk-art-creative-city-guide.html</loc></url>\n<url><loc>https://lakbay.online/articles/national-museum-davao-nature-textiles-art-guide.html</loc></url>\n</urlset>\n"
+}

@@ -1,0 +1,11 @@
+{
+  "retrievedAt": "2026-11-07T08:07:31.545Z",
+  "checkedDate": "2026-11-07",
+  "url": "https://www.negros-occ.gov.ph/contact-us/",
+  "method": "Actual HTTP200 official contact page and web reader; decoded the publicly displayed data-cfemail email obfuscation.",
+  "verifiedFacts": [
+    "Provincial Capitol contact: govnegocc@gmail.com",
+    "Telephone: (034)4341153"
+  ],
+  "limits": "General capitol contact, for referral to tourism/current museum administrator; not itself a reopening decision."
+}

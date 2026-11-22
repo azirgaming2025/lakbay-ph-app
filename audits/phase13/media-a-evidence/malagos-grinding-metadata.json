@@ -1,0 +1,259 @@
+{
+  "url": "https://www.flickr.com/photos/101561334@N08/49482721153",
+  "status": 200,
+  "metadata": [
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.flickr.com/search?text={search_term_string}&structured=yes",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "Organization",
+          "url": "http://www.flickr.com",
+          "logo": "https://www.flickr.com/images/opensearch-flickr-logo.png"
+        },
+        {
+          "@type": "Person",
+          "name": "Flickr",
+          "url": "https://www.flickr.com",
+          "sameAs": [
+            "https://www.facebook.com/flickr",
+            "https://instagram.com/flickr",
+            "https://flickr.tumblr.com",
+            "https://twitter.com/flickr",
+            "https://www.youtube.com/user/smugmug",
+            "https://www.pinterest.com/flickr"
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "http://schema.org",
+      "@graph": [
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "item": {
+                "@id": "https://www.flickr.com/photos/101561334@N08",
+                "name": "Gary Todd",
+                "image": "https://live.staticflickr.com/3789/buddyicons/101561334@N08.jpg?1382964420#101561334@N08"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "item": {
+                "@id": "https://www.flickr.com/photos/101561334@N08/49482721153",
+                "name": "Grinding Cacao Beans",
+                "image": "https://live.staticflickr.com/65535/49482721153_0b5247c01f_b.jpg"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org/",
+          "@type": "ImageObject",
+          "contentUrl": "https://live.staticflickr.com/65535/49482721153_0b5247c01f_b.jpg",
+          "license": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "acquireLicensePage": "https://www.flickr.com/photos/101561334@N08/49482721153",
+          "author": {
+            "@type": "Person",
+            "name": "Gary Todd",
+            "url": "https://www.flickr.com/photos/101561334@N08",
+            "image": "https://live.staticflickr.com/3789/buddyicons/101561334@N08.jpg?1382964420#101561334@N08"
+          },
+          "creator": {
+            "@type": "Person",
+            "name": "Gary Todd",
+            "url": "https://www.flickr.com/photos/101561334@N08",
+            "image": "https://live.staticflickr.com/3789/buddyicons/101561334@N08.jpg?1382964420#101561334@N08"
+          }
+        }
+      ]
+    }
+  ],
+  "photoModel": {
+    "title": "Grinding Cacao Beans",
+    "description": "Chocolate Museum, Malagos Garden Resort, Davao City, Mindanao, Philippines. Complete indexed photo collection at WorldHistoryPics.com.",
+    "license": 10,
+    "sizes": {
+      "sq": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_s.jpg",
+        "width": 75,
+        "height": 75,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_s.jpg",
+        "key": "sq",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_s.jpg"
+      },
+      "q": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_q.jpg",
+        "width": 150,
+        "height": 150,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_q.jpg",
+        "key": "q",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_q.jpg"
+      },
+      "t": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_t.jpg",
+        "width": 100,
+        "height": 67,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_t.jpg",
+        "key": "t",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_t.jpg"
+      },
+      "s": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_m.jpg",
+        "width": 240,
+        "height": 160,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_m.jpg",
+        "key": "s",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_m.jpg"
+      },
+      "n": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_n.jpg",
+        "width": 320,
+        "height": 213,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_n.jpg",
+        "key": "n",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_n.jpg"
+      },
+      "w": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_w.jpg",
+        "width": 400,
+        "height": 267,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_w.jpg",
+        "key": "w",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_w.jpg"
+      },
+      "m": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f.jpg",
+        "width": 500,
+        "height": 333,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f.jpg",
+        "key": "m",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f.jpg"
+      },
+      "z": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_z.jpg",
+        "width": 640,
+        "height": 427,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_z.jpg",
+        "key": "z",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_z.jpg"
+      },
+      "c": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_c.jpg",
+        "width": 800,
+        "height": 533,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_c.jpg",
+        "key": "c",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_c.jpg"
+      },
+      "l": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0b5247c01f_b.jpg",
+        "width": 1024,
+        "height": 683,
+        "url": "//live.staticflickr.com/65535/49482721153_0b5247c01f_b.jpg",
+        "key": "l",
+        "src": "//live.staticflickr.com/65535/49482721153_0b5247c01f_b.jpg"
+      },
+      "h": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_80146de4c3_h.jpg",
+        "width": 1600,
+        "height": 1067,
+        "url": "//live.staticflickr.com/65535/49482721153_80146de4c3_h.jpg",
+        "key": "h",
+        "src": "//live.staticflickr.com/65535/49482721153_80146de4c3_h.jpg"
+      },
+      "k": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_0f94599d5f_k.jpg",
+        "width": 2048,
+        "height": 1365,
+        "url": "//live.staticflickr.com/65535/49482721153_0f94599d5f_k.jpg",
+        "key": "k",
+        "src": "//live.staticflickr.com/65535/49482721153_0f94599d5f_k.jpg"
+      },
+      "3k": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_1aaf74bfe6_3k.jpg",
+        "width": 3072,
+        "height": 2048,
+        "url": "//live.staticflickr.com/65535/49482721153_1aaf74bfe6_3k.jpg",
+        "key": "3k",
+        "src": "//live.staticflickr.com/65535/49482721153_1aaf74bfe6_3k.jpg"
+      },
+      "4k": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_2aa274ebf4_4k.jpg",
+        "width": 3888,
+        "height": 2592,
+        "url": "//live.staticflickr.com/65535/49482721153_2aa274ebf4_4k.jpg",
+        "key": "4k",
+        "src": "//live.staticflickr.com/65535/49482721153_2aa274ebf4_4k.jpg"
+      },
+      "o": {
+        "displayUrl": "//live.staticflickr.com/65535/49482721153_d97c8b3f9f_o.jpg",
+        "width": 3888,
+        "height": 2592,
+        "url": "//live.staticflickr.com/65535/49482721153_d97c8b3f9f_o.jpg",
+        "key": "o",
+        "src": "//live.staticflickr.com/65535/49482721153_d97c8b3f9f_o.jpg"
+      }
+    },
+    "owner": {
+      "pathAlias": "101561334@N08",
+      "username": "Gary Lee Todd, Ph.D.",
+      "realname": "Gary Todd",
+      "displayname": "Gary Todd",
+      "nsid": "101561334@N08",
+      "url": "/photos/101561334@N08/",
+      "isMe": false,
+      "buddyicon": {
+        "retina": "//live.staticflickr.com/3789/buddyicons/101561334@N08_r.jpg?1382964420#101561334@N08",
+        "large": "//live.staticflickr.com/3789/buddyicons/101561334@N08_l.jpg?1382964420#101561334@N08",
+        "medium": "//live.staticflickr.com/3789/buddyicons/101561334@N08_m.jpg?1382964420#101561334@N08",
+        "small": "//live.staticflickr.com/3789/buddyicons/101561334@N08_s.jpg?1382964420#101561334@N08",
+        "default": "//live.staticflickr.com/3789/buddyicons/101561334@N08.jpg?1382964420#101561334@N08"
+      },
+      "isPro": true,
+      "proBadge": "standard",
+      "isAdFree": false,
+      "isNoAds": true,
+      "dateCreated": "2013-09-09T02:28:16.000Z",
+      "location": "Xinzheng, China",
+      "expiringPartner": false,
+      "uploadCount": null,
+      "uploadLimit": null,
+      "uploadLimitStatus": null,
+      "isCognitoUser": null,
+      "hasAuthorizedMobile": null,
+      "hasInvalidEmail": false,
+      "subscription": {
+        "isPastDue": false,
+        "isPro": false,
+        "isClosed": false
+      },
+      "contactsCacheUrl": false,
+      "segments": [],
+      "isEligibleForGifts": true,
+      "eligibleGifts": [
+        "year",
+        "month",
+        "week"
+      ],
+      "newFlow": true,
+      "marketingPrefsLink": "",
+      "contentRestrictions": null,
+      "id": "101561334@N08"
+    }
+  }
+}

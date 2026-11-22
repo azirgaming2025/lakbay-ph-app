@@ -1,0 +1,59 @@
+{
+  "sourceFiles": [
+    "lib/destination-seo.cjs",
+    "lib/editorial-test-history.cjs",
+    "public/editorial-enrichment.js",
+    "public/photo-credits.html",
+    "public/index.html",
+    "public/map.html",
+    "public/accommodation-directory.html",
+    "public/admin.html",
+    "public/sw.js",
+    "scripts/phase11-indexing-holds.cjs",
+    "scripts/audit-phase11-production.cjs",
+    "scripts/integrate-phase11.cjs",
+    "scripts/report-phase11.cjs",
+    "tests/destination-seo.test.mjs",
+    "tests/phase3-editorial.test.mjs",
+    "tests/phase4-editorial.test.mjs",
+    "tests/completion-editorial.test.mjs",
+    "tests/phase11-seo.test.mjs",
+    "README.md"
+  ],
+  "newPhoto": [
+    "public/images/phase11/garin-farm-san-joaquin.webp"
+  ],
+  "destinationHTML": [
+    "public/destinations/cresta-de-gallo/index.html",
+    "public/destinations/balay-negrense/index.html",
+    "public/destinations/pinipisakan-falls-las-navas/index.html",
+    "public/destinations/maria-cristina-falls/index.html",
+    "public/destinations/lake-holon/index.html",
+    "public/destinations/sohoton-cove/index.html",
+    "public/destinations/balbalasang/index.html",
+    "public/destinations/garin-farm-san-joaquin/index.html",
+    "public/destinations/bugtong-bato-falls/index.html"
+  ],
+  "generated": [
+    "public/sitemap.xml",
+    "public/destinations/index.html",
+    "public/provinces/**/index.html",
+    "dist/**",
+    "audits/phase11/**",
+    "audits/destination-seo-current-audit.json",
+    "audits/destination-seo-manifest.json",
+    "audits/destination-editorial-review.csv",
+    "audits/seo-internal-links.json",
+    "audits/seo-http-tests.json"
+  ],
+  "preserved": [
+    "All223 approved destination HTML outputs byte-identically",
+    "All270 destination routes, titles and meta descriptions",
+    "Previous research/baselines and completed checkpoint reports",
+    "Website design/CSS",
+    "Original destination and practical-data catalogs",
+    "Maps, coordinates, planner and authentication implementations",
+    "Accommodation records and images",
+    "Production files, database, DNS and account settings"
+  ]
+}

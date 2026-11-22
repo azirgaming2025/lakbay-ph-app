@@ -1,0 +1,1111 @@
+{
+  "generated": "2026-11-06T11:04:00.675Z",
+  "batchSize": 20,
+  "records": {
+    "casaroro-falls": {
+      "id": "casaroro-falls",
+      "sources": [
+        {
+          "url": "https://atmosphereresorts.com/experiences/local-excursions/",
+          "title": "Local excursions — The thunderous Casaroro waterfall",
+          "publisher": "Atmosphere Resorts & Spa",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the operator's live excursion page, including its Casaroro section; primary evidence for the excursion it offers, not an official admission tariff.",
+          "verifiedClaims": [
+            "The operator describes Casaroro as a waterfall enclosed by steep rock walls.",
+            "Its approach involves a rainforest and river walk plus a substantial stair descent and return climb."
+          ]
+        },
+        {
+          "url": "https://tejerohighlandresort.com/adventures/",
+          "title": "Adventures",
+          "publisher": "Tejero Highland Resort and Adventure Park",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the resort's live page describing its own Valencia outings.",
+          "verifiedClaims": [
+            "The operator lists Casaroro Falls among Valencia destinations reachable through its arranged outings."
+          ]
+        }
+      ],
+      "overview": "Casaroro Falls is a waterfall excursion in Valencia, Negros Oriental, where the approach is part of the experience. Forest, a river passage and enclosing rock walls distinguish the visit from a roadside viewpoint. Plan for a stair descent and the climb back, and assess the route with a local operator before setting out.",
+      "location": "Valencia, Negros Oriental; do not present Dumaguete as the waterfall's municipality.",
+      "municipality": "Valencia",
+      "transport": "Arrange the Casaroro outing with a Valencia operator and confirm its meeting point and vehicle arrangements. Road access does not remove the final stair and river approach described by the excursion operator.",
+      "activities": [
+        "A locally arranged waterfall walk through forest and the river corridor",
+        "Viewing the cascade and its surrounding rock walls"
+      ],
+      "tips": [
+        "Ask about rainfall, river conditions and the return climb before committing to the walk.",
+        "Wear footwear with grip and keep electronics protected from water.",
+        "Do not assume that an operator's swimming description establishes safe conditions on your visit."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current entrance fee, guide requirement and opening hours need confirmation from the site or municipality.",
+        "No current municipal trail-condition bulletin was obtained.",
+        "The former provincial source could not be retrieved; current detail is supported by operators rather than a fresh LGU inspection.",
+        "Exact stair counts and waterfall-height estimates are deliberately omitted because they are unnecessary and vary between sources."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.negor.gov.ph/tourist-destination/",
+        "reason": "Provincial endpoint failed retrieval; replace the unread source as evidence for this batch with the directly read excursion operator pages, without implying LGU verification."
+      },
+      "phase": 4,
+      "heroAlt": "Casaroro Falls in Valencia, Negros Oriental",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "cloud-nine-siargao": {
+      "id": "cloud-nine-siargao",
+      "sources": [
+        {
+          "url": "https://www.tourismphilippines.com.au/where/siargao",
+          "title": "Siargao",
+          "publisher": "Philippine Department of Tourism Australia and New Zealand",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the DOT destination page and its General Luna, airport and seasonal guidance sections.",
+          "verifiedClaims": [
+            "Cloud 9 is a surfing spot in General Luna, Siargao.",
+            "Sayak Airport is in Del Carmen, a different municipality.",
+            "DOT identifies July to November as a broad surfing season and March to September for non-surfing visits."
+          ]
+        }
+      ],
+      "overview": "Cloud 9 is the named surf destination in General Luna on Siargao. It suits an itinerary focused on the island's surfing landscape, but choosing a place to learn and choosing a surf break are separate decisions. Keep time for watching conditions and ask a qualified local instructor which location matches your ability.",
+      "location": "General Luna, Siargao Island, Surigao del Norte",
+      "municipality": "General Luna",
+      "transport": "Siargao's Sayak Airport is in Del Carmen; arrange onward transport to General Luna and confirm the final Cloud 9 meeting point with your accommodation or activity operator. The source does not establish a current public-transfer timetable.",
+      "activities": [
+        "Watching the local surfing scene from areas currently open to visitors",
+        "Arranging an instructor-assessed surfing session at a suitable break"
+      ],
+      "tips": [
+        "Do not assume the Cloud 9 main break is appropriate for a beginner.",
+        "Check tide, swell, instructor advice and local access before entering the water.",
+        "Confirm boardwalk access separately; this source does not establish its current operating status."
+      ],
+      "season": {
+        "text": "DOT gives July to November as a broad surfing-season guide. This is not a promise of safe conditions or suitable waves on a particular day.",
+        "sourceURL": "https://www.tourismphilippines.com.au/where/siargao",
+        "checkedDate": "2026-11-06"
+      },
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current boardwalk admission, opening hours and access status were not verified.",
+        "Current transport schedules and activity prices were not verified.",
+        "No source-backed beginner-suitability claim is made for the main break."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://surigaodelnorte.gov.ph/general-luna/",
+        "reason": "Provincial page returned an access error; the read DOT Siargao guide provides directly attributable identity and seasonal information."
+      },
+      "phase": 4,
+      "heroAlt": "Cloud 9 tower in General Luna, Siargao",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "cuatro-islas": {
+      "id": "cuatro-islas",
+      "sources": [
+        {
+          "url": "https://lawphil.net/executive/proc/proc2000/proc_270_2000.html",
+          "title": "Proclamation No. 270, s. 2000",
+          "publisher": "Office of the President of the Philippines; text reproduced by the Arellano Law Foundation Lawphil Project",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the proclamation's protected-area designation, location and named islands.",
+          "verifiedClaims": [
+            "The protected landscape and seascape encompasses Digyo, Apid, Mahaba and Himukilan, with surrounding reefs.",
+            "Its coastal municipal scope includes both Inopacan and Hindang in Leyte."
+          ]
+        },
+        {
+          "url": "https://commons.wikimedia.org/wiki/File:Sonnenuntergang_Panorama.jpg",
+          "title": "File:Sonnenuntergang Panorama.jpg",
+          "publisher": "Maximilian Felkel via Wikimedia Commons",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the original photographer's own-work description and licensing statement for the existing catalog image.",
+          "verifiedClaims": [
+            "The uploader identifies the photograph as a sunset from one of the Cuatro Islas islands; it is not an unrelated generic sunset.",
+            "The image is credited to Maximilian Felkel under CC BY-SA 3.0.",
+            "The description does not identify which individual island supplied the viewpoint."
+          ]
+        }
+      ],
+      "overview": "Cuatro Islas is a protected island-and-reef landscape off Leyte, encompassing Digyo, Apid, Mahaba and Himukilan. Its setting spans the coastal municipalities of Inopacan and Hindang. Treat a visit as a choice of island stops and permitted landings, rather than assuming one village or one beach represents the whole group.",
+      "location": "Coastal municipalities of Inopacan and Hindang, Leyte; the group should not be assigned entirely to Inopacan.",
+      "transport": null,
+      "activities": [
+        "Planning locally permitted island stops among the four named islands",
+        "Photographing the island and coastal landscape"
+      ],
+      "tips": [
+        "Confirm the departure point, named island stops and return arrangements with the local tourism office or boat operator.",
+        "Ask about current protected-area permissions before booking.",
+        "Keep away from coral and take all litter back to shore."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "No current official boat schedule, landing tariff, island permit or operating-hours notice was verified.",
+        "The existing photograph can be captioned as a sunset from the Cuatro Islas group, but not as a specific named island.",
+        "Do not infer snorkeling access or unrestricted camping from protected-area status alone."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://leyteprovince.gov.ph/tourism/leyte-tours/",
+        "reason": "Provincial tourism endpoint denied access; the read presidential proclamation verifies island identity and both municipal jurisdictions."
+      },
+      "phase": 4,
+      "heroAlt": "Sunset seen from an island in the Cuatro Islas group, Leyte",
+      "referencePointOnly": true,
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "daranak-falls": {
+      "id": "daranak-falls",
+      "sources": [
+        {
+          "url": "https://rizalprovince.ph/pages/tourism-nature.html",
+          "title": "Tourism — Nature: Daranak Falls",
+          "publisher": "Rizal Provincial Government",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the Daranak Falls entry on the provincial nature-tourism page, including its address and landscape description.",
+          "verifiedClaims": [
+            "The listed address is Daranak Falls Road, Tanay, Rizal.",
+            "The waterfall is at the foot of the Tanay mountain range, with vegetation, streams and cascading water."
+          ]
+        }
+      ],
+      "overview": "Daranak Falls is a nature stop on Daranak Falls Road in Tanay, Rizal. The provincial tourism guide places its cascade at the foot of Tanay's mountain range, among vegetation and smaller waterways. A visit can focus on the waterfall landscape; check current site conditions before planning water activities.",
+      "location": "Daranak Falls Road, Tanay, Rizal",
+      "municipality": "Tanay",
+      "transport": null,
+      "activities": [
+        "Viewing and photographing the waterfall landscape",
+        "Enjoying the surrounding vegetation and stream scenery from permitted visitor areas"
+      ],
+      "tips": [
+        "Check rainfall and any local closure advice before leaving for the falls.",
+        "Ask staff which areas are open and which water activities are currently permitted.",
+        "Use footwear with grip around wet surfaces; do not infer water depth or swimming safety from photographs."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "The provincial entry does not establish a current entrance tariff, opening-hours schedule, public-transit route or swimming conditions.",
+        "Its summer popularity statement is not a verified month-by-month weather recommendation."
+      ],
+      "blockingIssues": [],
+      "phase": 4,
+      "heroAlt": "Daranak Falls in Tanay, Rizal",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "fort-san-pedro-cebu": {
+      "id": "fort-san-pedro-cebu",
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/fort-san-pedro/",
+          "title": "Fort San Pedro",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the NHCP registry entry and transcribed historical marker.",
+          "verifiedClaims": [
+            "The fort is in Cebu City, Cebu, Region VII.",
+            "A report from 1739 described a triangular stone-and-mortar fort; this is a report date, not a construction date.",
+            "Its three bastions are La Concepcion, San Ignacio de Loyola and San Miguel.",
+            "The historical marker was installed in 1939."
+          ]
+        }
+      ],
+      "overview": "Fort San Pedro is a historic fortification in Cebu City whose triangular form provides a useful way to understand the site. The NHCP marker names three bastions and describes a stone-and-mortar fort recorded in 1739. Read the marker alongside the surviving structure to distinguish documented history from assumptions about when every visible section was built.",
+      "location": "Cebu City, Cebu, Region VII",
+      "municipality": "Cebu City",
+      "adminRegion": "Central Visayas",
+      "transport": null,
+      "activities": [
+        "Reading the historical marker",
+        "Examining the triangular layout and named bastions from permitted visitor areas"
+      ],
+      "tips": [
+        "Check current visitor access before planning an interior visit.",
+        "Respect barriers and historic masonry; access to a fort does not imply every wall or stair is open.",
+        "Allow time to read interpretation rather than treating the visit only as a photograph stop."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current entrance fees, operating hours and access restrictions were not verified from an operator.",
+        "The NHCP entry supports heritage interpretation, not a current public-transport timetable."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.cebu.gov.ph/about/",
+        "reason": "Replace the broad provincial reference with the directly read NHCP attraction record and historical-marker transcription."
+      },
+      "phase": 4,
+      "heroAlt": "Fort San Pedro in Cebu City",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "fort-santiago": {
+      "id": "fort-santiago",
+      "sources": [
+        {
+          "url": "https://intramuros.gov.ph/fs/",
+          "title": "Fort Santiago",
+          "publisher": "Intramuros Administration",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the operator's fort history and visitor-feature descriptions.",
+          "verifiedClaims": [
+            "The Spanish fort begun in 1571 occupied an earlier palisade site associated with Rajah Soliman.",
+            "Its position was strategic at the Pasig River and Manila Bay.",
+            "It became a memorial to wartime victims after destruction in 1945.",
+            "The operator describes a visitor center in the Baluartillo de San Francisco Javier chambers."
+          ]
+        },
+        {
+          "url": "https://intramuros.gov.ph/hours/",
+          "title": "Operating Hours and Entrance Fees",
+          "publisher": "Intramuros Administration",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the Fort Santiago-specific section; rates and hours are not applied to other Intramuros attractions.",
+          "verifiedClaims": [
+            "Published Fort Santiago admission is PHP75 regular and PHP50 for students, senior citizens and persons with disabilities.",
+            "Published Monday-Friday hours are 8am-10pm, with regular last entry at 8pm.",
+            "Published Saturday-Sunday hours are 6am-10pm, with regular last entry at 8:30pm.",
+            "The page identifies additional late-entry conditions for Klook ticket holders."
+          ]
+        }
+      ],
+      "overview": "Fort Santiago occupies a strategic position beside the Pasig River within Intramuros, Manila. Its history connects the earlier palisade, Spanish fortification and destruction during the Second World War. Today the site combines heritage interpretation with remembrance; the visitor center offers a starting point for understanding the grounds rather than viewing the fort solely as a defensive monument.",
+      "location": "Intramuros, City of Manila",
+      "municipality": "City of Manila",
+      "transport": null,
+      "activities": [
+        "Exploring the fort's currently open heritage grounds",
+        "Reading the visitor-center interpretation",
+        "Reflecting on the site's wartime memorial role"
+      ],
+      "tips": [
+        "Check last-entry rules as well as closing time before an evening visit.",
+        "Bring evidence of eligibility when claiming a discounted ticket.",
+        "Observe memorial-site etiquette and ask staff about temporary closures."
+      ],
+      "season": null,
+      "fees": {
+        "text": "The operator lists PHP75 regular admission and PHP50 for students, senior citizens and persons with disabilities.",
+        "sourceURL": "https://intramuros.gov.ph/hours/",
+        "checkedDate": "2026-11-06",
+        "caveat": "Fort Santiago only; confirm current rates, eligibility and special-event conditions with the operator."
+      },
+      "hours": {
+        "text": "Monday-Friday: 8am-10pm, regular last entry 8pm. Saturday-Sunday: 6am-10pm, regular last entry 8:30pm.",
+        "sourceURL": "https://intramuros.gov.ph/hours/",
+        "checkedDate": "2026-11-06",
+        "caveat": "The operator lists separate late-entry provisions for Klook ticket holders. Recheck closures and ticket conditions before travel."
+      },
+      "verificationGaps": [
+        "No current public-transit timetable was verified.",
+        "Temporary closures and special-event arrangements require an operator recheck."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://intramuros.gov.ph/faq/",
+        "reason": "Use the directly read attraction page and attraction-specific hours/rates page instead of a general FAQ."
+      },
+      "phase": 4,
+      "heroAlt": "Fort Santiago in Intramuros, Manila",
+      "hoursScope": "destination",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "gota-beach": {
+      "id": "gota-beach",
+      "sources": [
+        {
+          "url": "https://camarinessur.gov.ph/latest-pr/242",
+          "title": "Swimjunkie Challenge Caramoan celebrates 10th year",
+          "publisher": "Provincial Government of Camarines Sur",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the provincial account of the October 4, 2026 event; used for location and named coastal sites, not ongoing access or race availability.",
+          "verifiedClaims": [
+            "Gota Beach is part of the Caramoan, Camarines Sur coastal setting.",
+            "The reported swim route linked Gota Beach with Hunongan Cove, Lahos Island and Matukad Island."
+          ]
+        },
+        {
+          "url": "https://sites.google.com/view/swimjunkie-swimming/swimjunkie-challenge/caramoan-swimjunkie-challenge",
+          "title": "Swimjunkie Challenge CARAMOAN",
+          "publisher": "Swimjunkie Challenge",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the event organizer's page, explicitly dated for the 2025 race; retained only for geographic/access-planning context, not current tariffs or transport services.",
+          "verifiedClaims": [
+            "The organizer identifies Gota Village Resort as its event base at Gota Beach.",
+            "Its event plan reaches Gota by pre-arranged land transfer from the Naga/CWC area.",
+            "The organizer distinguishes Hunongan Cove from Gota, with a mountain between them rather than a direct beachfront walk."
+          ]
+        }
+      ],
+      "overview": "Gota Beach is a coastal destination in Caramoan, Camarines Sur, associated with Gota Village Resort and the area's island excursions. Provincial reporting distinguishes it from Hunongan Cove, Lahos and Matukad rather than treating these as one beach. Before building an itinerary around a day visit, confirm the property's access arrangements separately from any island-hopping booking.",
+      "location": "Caramoan, Camarines Sur",
+      "municipality": "Caramoan",
+      "transport": "A race organizer documents pre-arranged land transfers from the Naga/CWC area to Gota Village Resort. This establishes a planning approach, not a current public shuttle: confirm a present-day driver, meeting point and property access directly before travel.",
+      "activities": [
+        "Viewing the Caramoan coastal landscape where access is authorized",
+        "Planning a separately booked island excursion with named stops and confirmed landing permissions"
+      ],
+      "tips": [
+        "Ask whether day visitors may enter and whether a reservation is required.",
+        "Confirm that a boat tour includes the landing you want; passing offshore is different from property access.",
+        "Treat Hunongan as a separate destination rather than assuming a direct walk along the sand.",
+        "A supervised sporting event does not establish safe independent swimming conditions."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current public day access, resort booking availability, day-use charges and operating hours were not verified.",
+        "The organizer's 2025 prices, flight advice and race shuttles must not be published as current 2026 visitor information.",
+        "No current independent swimming or island-landing permission was verified."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.camarinessur.gov.ph/about/quick-facts/",
+        "reason": "Replace the generic reference with the directly read 2026 provincial Gota/Caramoan report; use the dated organizer page only with its event-specific limitations."
+      },
+      "phase": 4,
+      "heroAlt": "Shoreline at Gota Beach in Caramoan, Camarines Sur",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "great-santa-cruz-island": {
+      "id": "great-santa-cruz-island",
+      "sources": [
+        {
+          "url": "https://zamboangacity.gov.ph/sta-cruz-isle-benchmarks-good-practices-for-eco-tourism/",
+          "title": "Sta. Cruz Isle benchmarks good practices for eco-tourism",
+          "publisher": "City Government of Zamboanga, Public Information Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the city government's 27 September 2019 article body through web.open; historical management context, not current admission rules.",
+          "verifiedClaims": [
+            "The city describes Sta. Cruz as a pink-sand island managed through its Protected Area Management Office.",
+            "The article describes environmental management and participation and benefits for the island community."
+          ]
+        },
+        {
+          "url": "https://destinozamboanga.com/",
+          "title": "Destino Zamboanga: Online Booking",
+          "publisher": "Zamboanga City Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the official city tourism homepage, booking instructions and office identification through web.open.",
+          "verifiedClaims": [
+            "The city tourism website identifies Sta. Cruz Island's pink-sand beach.",
+            "Published booking stages are an online form, a payment instruction email from the tourism office, payment at the City Treasurer, emailing proof, and waiting for confirmation.",
+            "The tourism office lists its location at Paseo del Mar, Zamboanga City; this is an office address, not independent verification of a boat boarding point."
+          ]
+        }
+      ],
+      "overview": "Great Santa Cruz Island is Zamboanga City's pink-sand beach destination. The shoreline is the main scenic attraction, while the city government's account also explains the island's community participation and environmental management. Plan this as a managed island visit: the city tourism website publishes a reservation and confirmation process, so arranging the visit matters as much as choosing the date. Its booking information should be checked again before travel rather than treating the beach as an unrestricted walk-in attraction.",
+      "location": "Great Santa Cruz Island, Zamboanga City",
+      "municipality": "Zamboanga City",
+      "adminRegion": "Zamboanga Peninsula",
+      "transport": "Begin with the City Tourism Office's published online booking form. Follow its payment instructions and wait for the confirmation email before finalizing travel. Ask the office to confirm the authorized boat and boarding point; its Paseo del Mar office address alone does not establish a departure service or sailing time.",
+      "activities": [
+        "Photograph the pink-sand shoreline from areas open to visitors.",
+        "Learn about the island community and environmental management during the locally arranged visit."
+      ],
+      "tips": [
+        "Keep the booking confirmation accessible and confirm weather-related travel changes with the tourism office.",
+        "Leave sand and coral fragments in place and follow the island staff's instructions.",
+        "Do not assume permission to visit nearby Little Santa Cruz Island is included."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Exact current fees, operating hours, carrying capacity, boat boarding point and sailing times were not independently verified.",
+        "The city booking page's daily-availability wording is not a guarantee against weather or management closures.",
+        "No new photograph or image reuse license was established by this research; retain the existing licensed asset and its provenance."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.tourism.gov.ph/promo/discover-and-fall-in-love-with-sta-cruz/",
+        "reason": "Use the fully read city tourism booking instructions and city management account instead of a promotional discount page."
+      },
+      "phase": 4,
+      "heroAlt": "Great Santa Cruz Island off Zamboanga City",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "homonhon-island": {
+      "id": "homonhon-island",
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/homonhon/",
+          "title": "Homonhon",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete NHCP record, marker transcription, location and classification through web.open.",
+          "verifiedClaims": [
+            "The marker is at Barangay Pagbabangnan, Homonhon, Guiuan, Eastern Samar, labeled Region VIII.",
+            "NHCP unveiled the Level II historical marker on 18 March 2022.",
+            "The inscription records Magellan's expedition landing on 17 March 1521, an encounter and exchange of gifts on 18 March, and departure on 25 March 1521."
+          ]
+        }
+      ],
+      "overview": "Homonhon's historical marker in Barangay Pagbabangnan focuses a visit on the island's place in the 1521 expedition led by Ferdinand Magellan. The NHCP inscription separates the landing on 17 March from the encounter and exchange of gifts on 18 March, before the expedition left on 25 March. Reading the marker gives this Guiuan island stop a specific historical focus. Those dates describe the historical events; they do not establish present-day visitor services, transport or annual event arrangements.",
+      "location": "Barangay Pagbabangnan, Homonhon Island, Guiuan, Eastern Samar",
+      "municipality": "Guiuan",
+      "adminRegion": "Eastern Visayas",
+      "transport": null,
+      "activities": [
+        "Read the NHCP marker at Pagbabangnan and compare the separate landing and encounter dates.",
+        "Explore the historical site's surroundings only where local residents or site custodians permit access."
+      ],
+      "tips": [
+        "Specify the Pagbabangnan historical marker when asking Guiuan tourism staff about an island visit.",
+        "Confirm the outbound and return arrangements before committing to an island crossing.",
+        "Ask residents before photographing people or entering community spaces."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current boat operator, boarding point, sailing availability and onward island transport remain unverified; do not publish a scheduled crossing.",
+        "Current admission arrangements, opening hours, visitor facilities and precise marker coordinates remain unverified.",
+        "Retain the existing licensed image; this source review establishes no new photo license."
+      ],
+      "blockingIssues": [],
+      "phase": 4,
+      "heroAlt": "Homonhon Island in Guiuan, Eastern Samar, at sunset",
+      "referencePointOnly": true,
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "jawili-falls": {
+      "id": "jawili-falls",
+      "sources": [
+        {
+          "url": "https://rsc6.gov.ph/wp-content/uploads/2024/10/WV-RSET-Chapter-8-TOURISM.pdf",
+          "title": "Western Visayas Regional Social and Economic Trends, Chapter 8 Tourism, Table 8.6: Major Tourist Attractions by Province, 2022",
+          "publisher": "Regional Statistics Committee VI; table source: Department of Tourism",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the official PDF's Aklan entry on PDF page 12, including its municipality, description and DOT source attribution; use this dated inventory for identity and landscape, not current swimming conditions.",
+          "verifiedClaims": [
+            "Jawili Falls and Beach are listed under Aklan, at Barangay Jawili, Tangalan.",
+            "The falls have seven differently shaped rock basins.",
+            "Jawili Beach is identified as a nearby separate coastal attraction."
+          ]
+        }
+      ],
+      "overview": "Jawili Falls is an inland attraction in Barangay Jawili, Tangalan, Aklan, distinguished by seven differently shaped rock basins. The official Western Visayas tourism inventory lists the falls together with nearby Jawili Beach, making it useful to distinguish the freshwater stop from the coastal one when planning a Tangalan visit. The inventory describes the landscape rather than today's water conditions. Treat viewing the cascades as the core visit and ask locally which paths and basins are currently open.",
+      "location": "Barangay Jawili, Tangalan, Aklan",
+      "municipality": "Tangalan",
+      "adminRegion": "Western Visayas",
+      "transport": null,
+      "activities": [
+        "View the cascades and sequence of rock basins from permitted paths.",
+        "Consider nearby Jawili Beach as a separate stop, subject to local access and conditions."
+      ],
+      "tips": [
+        "Confirm current water access with site staff rather than relying on the dated inventory's swimming description.",
+        "Avoid diving, climbing wet rock edges or assuming all seven basins are accessible.",
+        "Use the full Tangalan, Aklan location when arranging local travel so the falls are not confused with another province."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current transport service, admission price, opening hours, rainfall-related closures and swimming permissions remain unverified.",
+        "Retain the existing licensed destination image; no image reuse permission follows from the tourism inventory."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://aklan.gov.ph/tourism/tangalan/",
+        "reason": "The provincial page was inaccessible; the fully read official regional statistical inventory verifies the attraction, Tangalan location and rock basins."
+      },
+      "phase": 4,
+      "heroAlt": "Jawili Falls in Tangalan, Aklan",
+      "researchLimitations": [
+        "The Aklan provincial Tangalan page returned a WAF/403 response; its search snippet was not treated as a fully read source."
+      ],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "kalanggaman-island": {
+      "id": "kalanggaman-island",
+      "sources": [
+        {
+          "url": "https://www.galingpook.org/what-we-do/awards/awardees/integrated-community-based-eco-tourism-and-coastal-resource-management-program/",
+          "title": "Integrated Community-Based Eco-Tourism and Coastal Resource Management Program",
+          "publisher": "Galing Pook Foundation",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete 2017 award-recipient case study of Palompon's municipal program through web.open; historical program evidence, not current fees or limits.",
+          "verifiedClaims": [
+            "Kalanggaman's white sandbar is identified with Palompon, Leyte in Eastern Visayas.",
+            "The municipal ecotourism program incorporated carrying-capacity management and registration of tourist pump boats.",
+            "The account connects tourism with coastal resource management and local community participation."
+          ]
+        },
+        {
+          "url": "https://pia.gov.ph/news/kalanggaman-island-retains-charm-as-top-cruise-destination-in-evisayas/",
+          "title": "Kalanggaman Island retains charm as top cruise destination in EVisayas",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the 6 February 2025 government article body and attributed DOT-8 account through web.open.",
+          "verifiedClaims": [
+            "The article places Kalanggaman Island in Palompon, Leyte, Eastern Visayas.",
+            "DOT-8 describes it as an island and beach excursion destination; the reported cruise visit is a past event, not a publicly available transport schedule."
+          ]
+        }
+      ],
+      "overview": "Kalanggaman Island is Palompon's white-sandbar destination in Leyte. Its appeal is tied to the narrow shoreline and island setting, while the municipal ecotourism case study explains why visitor numbers and tourist boats are managed. A Philippine Information Agency report also documents its role as an Eastern Visayas shore-excursion destination. Plan a locally coordinated visit rather than assuming the sandbar is an unrestricted swimming area or that a reported cruise arrival represents a regular passenger service.",
+      "location": "Kalanggaman Island, Palompon, Leyte",
+      "municipality": "Palompon",
+      "adminRegion": "Eastern Visayas",
+      "transport": null,
+      "activities": [
+        "View and photograph the island's white sandbar from areas cleared for visitors.",
+        "Enjoy the island shoreline within the boundaries set by the site team."
+      ],
+      "tips": [
+        "Confirm authorization, available visitor slots, boat arrangements and return pickup with Palompon tourism staff before travel.",
+        "Ask staff where water entry is permitted; a walkable sandbar is not evidence that surrounding water is safe for swimming.",
+        "Follow waste and coastal-resource rules and leave the sandbar and marine life undisturbed."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "The official-reservations portal rendered as a JavaScript shell during direct reading; indexed price snippets were not accepted as verified current rates.",
+        "Current visitor cap, boat departures, fees, overnight permissions, opening hours and swimming zones remain unverified.",
+        "The 2017 case study's numeric carrying capacity was intentionally not presented as a current rule.",
+        "No new image rights established; retain the existing licensed asset."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://leyteprovince.gov.ph/tourism/leyte-tours/",
+        "reason": "Replace the broad provincial listing with the fully read municipal-program case study and government destination report."
+      },
+      "phase": 4,
+      "heroAlt": "Kalanggaman Island in Palompon, Leyte",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "katibawasan-falls": {
+      "id": "katibawasan-falls",
+      "sources": [
+        {
+          "url": "https://camiguin.gov.ph/where-to-go/",
+          "title": "Where To Go: Katibawasan Falls",
+          "publisher": "Provincial Government of Camiguin",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the provincial tourism page, Katibawasan section and province/region introduction through web.open.",
+          "verifiedClaims": [
+            "Katibawasan Falls feeds a rock pool surrounded by orchids, wild ferns, trees and boulders.",
+            "Camiguin is identified as an island province in Northern Mindanao.",
+            "The page lists Katibawasan and Tuasan as separate waterfalls."
+          ]
+        },
+        {
+          "url": "https://lawphil.net/statutes/repacts/ra2016/ra_10907_2016.html",
+          "title": "Republic Act No. 10907: Camiguin Tourism Development Act",
+          "publisher": "Republic of the Philippines; statute reproduced by the Lawphil Project, Arellano Law Foundation",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the enacted statute, specifically section 3(b)(2), through web.open; municipal identification only, not an operating notice.",
+          "verifiedClaims": [
+            "Section 3(b)(2) lists Katibawasan Falls among ecotourism sites in the municipality of Mambajao, Camiguin."
+          ]
+        }
+      ],
+      "overview": "Katibawasan Falls is an inland Mambajao attraction in Camiguin, where falling water feeds a rock pool framed by trees, ferns, orchids and boulders. The provincial tourism page presents it separately from Tuasan Falls, so these should remain distinct stops in an island itinerary. The Camiguin Tourism Development Act independently places Katibawasan in Mambajao. Its vegetated waterfall setting offers a different focus from Camiguin's offshore sandbars, without implying that swimming is permitted under every condition.",
+      "location": "Mambajao, Camiguin",
+      "municipality": "Mambajao",
+      "adminRegion": "Northern Mindanao",
+      "transport": null,
+      "activities": [
+        "View the waterfall and rock pool from the established visitor area where access is permitted.",
+        "Observe the surrounding ferns, trees and rock formations without leaving marked or approved paths."
+      ],
+      "tips": [
+        "Specify Katibawasan in Mambajao when arranging transport, rather than the separate Tuasan Falls stop.",
+        "Ask site staff about current pool access and stay clear of the waterfall's impact area.",
+        "Keep a secure footing around spray-wet surfaces and protect belongings from water."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current local transport, entrance fee, hours and bathing restrictions remain unverified.",
+        "The statutory survey coordinates were not converted into a visitor entrance pin.",
+        "Existing photograph provenance/license should be retained; the provincial page does not by itself license reuse of its images."
+      ],
+      "blockingIssues": [],
+      "phase": 4,
+      "heroAlt": "Katibawasan Falls in Mambajao, Camiguin",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "kawit-mary-magdalene": {
+      "id": "kawit-mary-magdalene",
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-kawit/",
+          "title": "Simbahan ng Kawit",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete NHCP record and historical-marker transcription through web.open.",
+          "verifiedClaims": [
+            "The record identifies the site as a house of worship in Kawit, Cavite, Region IV-A.",
+            "The marker traces an earlier wooden church under Santa Maria Magdalena to 1638 and the cornerstone of the present church to 1737.",
+            "The inscription records Emilio Aguinaldo's baptism at the church in 1869.",
+            "The marker was installed by the National Historical Institute in 1990 and is listed as Level II."
+          ]
+        }
+      ],
+      "overview": "St. Mary Magdalene Church gives a Kawit heritage visit a parish-history focus. The NHCP marker traces an earlier wooden church dedicated to Santa Maria Magdalena and records the laying of the present church's cornerstone in 1737. It also identifies the church as Emilio Aguinaldo's baptismal site in 1869. These details make it a distinct historical stop in Cavite rather than an interchangeable church listing. Plan to read the marker and appreciate the building while allowing parish worship to take priority.",
+      "location": "Kawit, Cavite",
+      "municipality": "Kawit",
+      "adminRegion": "CALABARZON",
+      "transport": null,
+      "activities": [
+        "Read the church's NHCP historical marker and its construction chronology.",
+        "View the church exterior and, when parish access permits, its interior respectfully.",
+        "Connect the church's Aguinaldo association with other independently listed Kawit heritage stops."
+      ],
+      "tips": [
+        "Check parish access before planning an interior visit or photographs.",
+        "Dress appropriately for a place of worship and avoid interrupting services.",
+        "Do not interpret a historical marker date as the church's construction or opening date."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current Mass and visitor hours, admission policy, photography permission, accessibility details and local transport remain unverified.",
+        "No new image license established; retain the existing licensed church photograph."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://travelfair.cavite.gov.ph/offers/cavite-passport-tour-kdtd7e",
+        "reason": "The specific NHCP record supports the church's identity and history more directly than the general provincial tour offer."
+      },
+      "phase": 4,
+      "heroAlt": "St. Mary Magdalene Church in Kawit, Cavite",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "kayangan-lake": {
+      "id": "kayangan-lake",
+      "sources": [
+        {
+          "url": "https://www.tourismphilippines.com.au/where/palawan",
+          "title": "Palawan: Coron - Kayangan Lake",
+          "publisher": "Philippine Department of Tourism Australia and New Zealand",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the official DOT page's Kayangan section, Coron access section and agency identification through web.open; omitted unsupported superlatives and any guarantee of calm water.",
+          "verifiedClaims": [
+            "The DOT distinguishes the famous sea-facing viewpoint on the way to Kayangan from the lake itself.",
+            "The page describes lake-based recreation including swimming and snorkeling, without establishing current permissions.",
+            "Francisco B. Reyes/Busuanga Airport is identified as an air gateway for the Coron destination area; airline schedules were not adopted."
+          ]
+        },
+        {
+          "url": "https://www.iapad.org/wp-content/uploads/2015/08/coron_best_practice_paper.pdf",
+          "title": "Mapping the Ancestral Lands and Waters of the Calamian Tagbanwa of Coron, Northern Palawan",
+          "publisher": "Philippine Association for Intercultural Development, Kail Zingapan and Dave De Vera, 10 March 1999; hosted by IAPAD",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the primary community-mapping paper, including PDF page 3 Kayangan caption and page 4 municipality discussion; used for geographical and historical context only.",
+          "verifiedClaims": [
+            "The caption explicitly identifies Kayangan as an inland lake of Coron Island.",
+            "The account places Coron Island in the municipality of Coron.",
+            "The paper documents Calamian Tagbanwa community mapping and ancestral-land and water concerns; it does not establish current visitor rules or fees."
+          ]
+        }
+      ],
+      "overview": "Kayangan Lake is on Coron Island, rather than in Coron town itself. This distinction matters when planning an excursion: the lake is an island attraction, and the famous photograph associated with it looks out over the sea from a viewpoint on the approach. The DOT describes both the viewpoint and lake recreation, while PAFID's community-mapping paper establishes the island setting and Tagbanwa context. Arrange access with the current site custodians and treat any water activity as subject to their rules.",
+      "location": "Coron Island, municipality of Coron, Palawan",
+      "municipality": "Coron",
+      "adminRegion": "MIMAROPA",
+      "transport": "The Department of Tourism identifies Francisco B. Reyes/Busuanga Airport as an air gateway for the Coron area. The lake itself is on Coron Island; confirm the onward transfer, authorized boat excursion and return arrangements with the current site operator. This source review does not verify a boat departure point, fare or timetable.",
+      "activities": [
+        "Visit the sea-facing viewpoint on the approach, where access is permitted.",
+        "Appreciate the inland lake setting and participate in swimming or snorkeling only when permitted by site staff."
+      ],
+      "tips": [
+        "Distinguish photographs of the approach's sea view from photographs of Kayangan Lake itself.",
+        "Ask about the current walking access and required flotation equipment before booking, especially if mobility or swimming ability is a concern.",
+        "Follow custodians' boundaries and photography instructions; an ancestral-domain history is not blanket visitor permission."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current lake entry fees, visitor hours, boat routes, walking-route conditions and required equipment were not verified.",
+        "The historical community-mapping paper is not evidence of current site operations or legal permissions.",
+        "No precise lake or entrance coordinates were newly validated.",
+        "Retain the existing licensed image and check that its alt text distinguishes the sea-facing viewpoint from the lake."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.tourism.gov.ph/destination/mimaropa/coron/",
+        "reason": "Use the fully read official DOT overseas page and primary PAFID mapping paper to support the lake/viewpoint distinction and actual Coron Island location."
+      },
+      "phase": 4,
+      "heroAlt": "Kayangan Lake on Coron Island, Palawan",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "lake-danao-ormoc": {
+      "id": "lake-danao-ormoc",
+      "sources": [
+        {
+          "url": "https://lawphil.net/executive/proc/proc1998/proc_1155_1998.html",
+          "title": "Proclamation No. 1155, s. 1998",
+          "publisher": "Presidential proclamation reproduced by the Lawphil Project",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read full proclamation text through public web retrieval.",
+          "verifiedClaims": [
+            "Lake Danao and its vicinity in Ormoc City, Leyte were declared a protected Natural Park on February 3, 1998.",
+            "The proclamation places administration under DENR and the protected-area framework."
+          ]
+        },
+        {
+          "url": "https://www.ormoc.gov.ph/new_site/",
+          "title": "Official Website | City of Ormoc — Places of Interest",
+          "publisher": "City Government of Ormoc",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read official city homepage and its Places of Interest section.",
+          "verifiedClaims": [
+            "The city lists Lake Danao among its places of interest.",
+            "The official site locates Ormoc in Eastern Visayas."
+          ]
+        }
+      ],
+      "overview": "Lake Danao belongs to Ormoc's protected natural landscape rather than its city-center heritage circuit. A 1998 proclamation established the lake and surrounding area as a Natural Park under DENR administration, and the city continues to list it among local places of interest. Plan a visit around the park's current conservation rules: a tourism listing or proposed improvement project does not establish which water activities are presently permitted.",
+      "location": "Ormoc City, Leyte",
+      "municipality": "Ormoc City",
+      "adminRegion": "Eastern Visayas",
+      "transport": null,
+      "activities": [
+        "Learn about the lake's protected-area designation.",
+        "Ask park authorities which lakeside areas and activities are currently available before arranging a visit."
+      ],
+      "tips": [
+        "Confirm current visitor access and water-activity permission directly with the park or Ormoc tourism office.",
+        "Keep waste out of the lake and follow the protected area's on-site instructions.",
+        "Use Ormoc, Leyte in inquiries and map searches to identify this Lake Danao."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current operating status, water-activity rules and an official visitor transport route were not verified.",
+        "Current entrance fees, hours and seasonal access remain unverified."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://r8.emb.gov.ph/wp-content/uploads/2026/04/NOTICE_PDS-Lake-Danao-Natural-Park.pdf",
+        "reason": "Environmental project proposal is not evidence of operating permission; actual read of the legal designation and current city attraction listing replaces that inference."
+      },
+      "phase": 4,
+      "heroAlt": "Lake Danao near Ormoc in Leyte",
+      "researchLimitations": [
+        "The DENR PAIS page timed out; the TPB destination page and EMB project PDF returned access errors. Indexed search snippets were not treated as full-page verification."
+      ],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "langun-gobingob-caves": {
+      "id": "langun-gobingob-caves",
+      "sources": [
+        {
+          "url": "https://faspselib.denr.gov.ph/uploads/materials/fb472053-0fc8-46d9-83e9-30292eff1e17/13ab00e9-fa07-4a3e-b569-a185799b4124.pdf",
+          "title": "Samar Island Biodiversity Project / Samar Island Natural Park Annual Accomplishment Report, CY 2008",
+          "publisher": "DENR",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read PDF text including the Calbiga Caves location table and Langun-Gobingob management section.",
+          "verifiedClaims": [
+            "The report locates Calbiga Caves in Panayuran, Calbiga, Samar.",
+            "A code of conduct for Langun-Gobingob was developed with LGU Calbiga in the historical reporting period."
+          ]
+        },
+        {
+          "url": "https://trexplore.ph/",
+          "title": "Trexplore — Samar Caving Adventures",
+          "publisher": "Trexplore, local caving operator",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read operator homepage, cave-tour section and booking requirements.",
+          "verifiedClaims": [
+            "The operator identifies Langun-Gobingob with Calbiga, Samar and offers guided cave trips.",
+            "Its booking instructions ask visitors to review tour limitations, restrictions and requirements."
+          ]
+        }
+      ],
+      "overview": "Langun-Gobingob is a caving destination in Calbiga, Samar, where the route and the visitor's preparation matter more than a quick sightseeing stop. DENR's historical management report places Calbiga Caves in Panayuran and records work with the municipality on a cave code of conduct. Local guided trips provide a starting point for planning, but advertised tours do not replace confirmation of current entry authorization or suitability for a particular visitor.",
+      "location": "Panayuran, Calbiga, Samar",
+      "municipality": "Calbiga",
+      "transport": null,
+      "activities": [
+        "Discuss a guided Langun-Gobingob caving itinerary with an experienced local operator.",
+        "Review cave conservation instructions and the selected route's requirements before booking."
+      ],
+      "tips": [
+        "Ask the operator and responsible authorities about current permits, access restrictions and weather-related cancellation rules.",
+        "Confirm required fitness, equipment and guide arrangements for the exact route; do not treat the cave system as a self-guided walk.",
+        "Do not touch formations, leave litter or disturb cave wildlife."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "No current official entry permit notice, visitor opening schedule, fee ordinance or access transport route was verified.",
+        "The DENR annual report is historical evidence, not a present-day operating notice."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://bmb.gov.ph/downloads/BPKMD/proposed_p/cmpcsap_2019-2028.pdf",
+        "reason": "Access denied; replaced with a readable DENR management report and an actual local caving operator, without inferring current permissions."
+      },
+      "phase": 4,
+      "heroAlt": "Stalagmites inside the Langun-Gobingob cave system in Samar",
+      "researchLimitations": [
+        "The originally nominated BMB conservation plan URL returned HTTP 403; its contents were not claimed as read."
+      ],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "macarthur-landing-park": {
+      "id": "macarthur-landing-park",
+      "sources": [
+        {
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/leyte-landing/",
+          "title": "Leyte Landing",
+          "publisher": "National Historical Commission of the Philippines",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read official historical-site registry, location and marker text.",
+          "verifiedClaims": [
+            "The site is in Palo, Leyte, Region VIII.",
+            "The historical marker commemorates Douglas MacArthur's return on October 20, 1944 with President Sergio Osmeña and members of the government-in-exile.",
+            "The registry identifies Leyte Landing as a National Historical Landmark."
+          ]
+        }
+      ],
+      "overview": "MacArthur Landing Park in Palo commemorates the Leyte landing of October 20, 1944. The NHCP marker also names President Sergio Osmeña and the returning Commonwealth government, giving the stop a wider historical context than MacArthur's familiar return alone. Read the memorial as a place of wartime remembrance and national government restoration, and use the official marker to distinguish documented history from simplified retellings.",
+      "location": "Palo, Leyte",
+      "municipality": "Palo",
+      "adminRegion": "Eastern Visayas",
+      "transport": null,
+      "activities": [
+        "Read the NHCP historical marker and learn about the October 1944 landing.",
+        "View the memorial from areas open to visitors and reflect on the Commonwealth government's return."
+      ],
+      "tips": [
+        "Treat the grounds as a commemorative site and follow posted visitor instructions.",
+        "Confirm local access arrangements before an anniversary visit, when ceremonies may affect ordinary sightseeing.",
+        "Use Palo, Leyte when planning the stop; the destination's name should not be mistaken for the separate municipality of MacArthur."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current park hours, entrance charges, transport services and ceremony access arrangements were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 4,
+      "heroAlt": "MacArthur Landing Memorial National Park in Palo, Leyte",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "magellans-cross": {
+      "id": "magellans-cross",
+      "sources": [
+        {
+          "url": "https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/magellans-cross/",
+          "title": "Magellan's Cross",
+          "publisher": "Basilica Minore del Santo Niño de Cebu / Augustinian community",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read caretaker's historical account including its discussion of the original cross's disputed survival and the 2021 cultural designation.",
+          "verifiedClaims": [
+            "The cross pavilion is a Cebu City religious and pilgrimage site associated with the commemoration of Christianity's arrival in 1521.",
+            "The caretaker's account acknowledges debate about the survival of the original 1521 cross.",
+            "The cross and basilica were declared a National Cultural Treasure in 2021."
+          ]
+        }
+      ],
+      "overview": "Magellan's Cross is a Cebu City pilgrimage landmark whose meaning combines devotion and the history of Christianity in the Philippines. The basilica's own account discusses uncertainty about the survival of the original 1521 cross, so the present monument should not be described as conclusively preserved original timber. Visit for the pavilion's religious significance and historical interpretation, with the nearby basilica forming a related but separate part of the visit.",
+      "location": "Cebu City, Cebu",
+      "municipality": "Cebu City",
+      "transport": null,
+      "activities": [
+        "View the cross pavilion respectfully and read its historical interpretation.",
+        "Learn about the site's relationship to the nearby Basilica Minore del Santo Niño."
+      ],
+      "tips": [
+        "Keep space for people praying and observe posted photography or visitor restrictions.",
+        "Do not touch, chip or remove material from the cross or its protective enclosure.",
+        "Confirm pavilion access separately; a basilica museum or Mass schedule does not establish the cross pavilion's hours."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current pavilion opening hours, admission arrangements and specific transport services were not verified.",
+        "The survival of original 1521 timber is disputed in the caretaker's account and must not be asserted as settled fact."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://www.cebu.gov.ph/about/",
+        "reason": "A broad provincial page is replaced by the specific landmark history published by its religious caretaker."
+      },
+      "phase": 4,
+      "heroAlt": "Magellan’s Cross pavilion in Cebu City",
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "malalison-island": {
+      "id": "malalison-island",
+      "sources": [
+        {
+          "url": "https://fo6.dswd.gov.ph/2017/12/the-lure-of-mararison-storm-begets-tourism-environmental-protection/",
+          "title": "The lure of Mararison: Storm begets tourism, environmental protection",
+          "publisher": "Department of Social Welfare and Development, Field Office VI",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the 2017 government field report; historical storm and community-project details are treated as historical, not current operating conditions.",
+          "verifiedClaims": [
+            "Mararison, also called Malalison, is an island barangay of Culasi, Antique.",
+            "The report describes a hilly island community with fishing and tourism livelihoods.",
+            "Its account documents storm damage and community coastal-protection work, including a project completed in 2016."
+          ]
+        }
+      ],
+      "overview": "Malalison, also called Mararison, is an island barangay of Culasi, Antique. A 2017 DSWD report describes its hilly landscape, fishing and tourism livelihoods, and community work on shoreline protection after storm damage. Use that community context when planning a visit, then ask local tourism contacts about today's boat access, visitor routes and community arrangements.",
+      "location": "Malalison / Mararison island barangay, Culasi, Antique",
+      "municipality": "Culasi",
+      "transport": null,
+      "activities": [
+        "Arrange a community visit through local tourism contacts.",
+        "Ask local guides about permitted hill and coastal viewpoints rather than assuming every route is open."
+      ],
+      "tips": [
+        "Confirm boat availability, weather suitability and the return arrangement before crossing.",
+        "Ask before entering residential areas or photographing residents.",
+        "Keep litter off the shoreline and respect coastal-protection structures and local access instructions."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "No current primary boat route instructions, timetable, fares, visitor fees or trail access rules were read.",
+        "The readable 2017 report supports identity and community context, not current shoreline condition or operating status."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://culasiantique.gov.ph/malalison-island-2/",
+        "reason": "Municipal page returned no readable body; a readable DSWD field report supports identity and community context, with current logistics left unresolved."
+      },
+      "phase": 4,
+      "heroAlt": "Malalison Island in Culasi, Antique",
+      "referencePointOnly": true,
+      "researchLimitations": [
+        "The municipal tourism URL returned no readable text; its search snippet was not treated as full-page verification."
+      ],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "malapascua-island": {
+      "id": "malapascua-island",
+      "sources": [
+        {
+          "url": "https://www.tepanee.com/tepanee/reception/how-to-get/",
+          "title": "How to get — Tepanee Beach Resort",
+          "publisher": "Tepanee Beach Resort, Malapascua",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read resort directions, public/private transport sections and address. Published fares and timetables are intentionally not promoted as universal current rates.",
+          "verifiedClaims": [
+            "The resort address identifies Malapascua, Logon, Daanbantayan, Cebu.",
+            "Its directions use Mactan-Cebu Airport, a road journey to Maya and a boat crossing to Malapascua.",
+            "It describes public buses from Cebu's North Bus Terminal to Maya and a public ferry from Maya; departures depend on passenger numbers."
+          ]
+        },
+        {
+          "url": "https://travel.padi.com/diving-in/malapascua/",
+          "title": "Diving in Malapascua",
+          "publisher": "PADI",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read destination diving guide and access section; descriptions of possible marine life are not interpreted as guarantees.",
+          "verifiedClaims": [
+            "Malapascua lies off northern Cebu and is a base for scuba trips to sites including Monad Shoal, Kemod Shoal and Gato Island.",
+            "PADI describes both deeper pelagic dives and shallower reef dives."
+          ]
+        }
+      ],
+      "overview": "Malapascua is an island off northern Cebu that serves as a base for reef and offshore scuba trips. PADI describes dive sites with different depths and marine environments, including Monad Shoal, Kemod Shoal and Gato Island, so choosing an appropriate itinerary is more useful than treating every trip as interchangeable. Reaching the island also requires planning a road journey to Maya and a separate boat crossing, rather than booking a flight directly to Malapascua.",
+      "location": "Logon, Daanbantayan, Cebu",
+      "municipality": "Daanbantayan",
+      "transport": "From Mactan-Cebu International Airport, arrange a road transfer to Maya Port in northern Cebu, followed by a boat to Malapascua. Tepanee also describes public buses from Cebu's North Bus Terminal to Maya. Confirm the current boat departure cutoff and passenger requirements with the operator before coordinating a flight arrival; road and sea legs require separate time allowances.",
+      "activities": [
+        "Arrange scuba trips appropriate to your certification and experience with a local dive operator.",
+        "Discuss reef or offshore sites such as Monad Shoal, Kemod Shoal and Gato Island before choosing an itinerary."
+      ],
+      "tips": [
+        "Ask the dive center about certification, depth, equipment and experience requirements for the exact sites planned.",
+        "Treat marine wildlife encounters as possibilities rather than guaranteed sightings, and follow the guide's conservation instructions.",
+        "Confirm the road-to-boat connection and current crossing restrictions before committing to same-day onward flights.",
+        "Check current port registration and access charges locally rather than relying on a fixed online package total."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current government fee ordinances and official port operating hours were not independently verified; operator-published figures were not generalized.",
+        "No guaranteed wildlife sightings or universal suitability of deep dive sites is asserted."
+      ],
+      "blockingIssues": [],
+      "sourceReplacement": {
+        "previousURL": "https://tpb.gov.ph/wp-content/uploads/2023/10/R7-Central-Visayas_map.pdf",
+        "reason": "Specific operator route instructions and PADI diving information provide more useful, directly read visitor guidance than a regional map alone."
+      },
+      "phase": 4,
+      "heroAlt": "Coastal lagoon scenery on Malapascua Island, Cebu",
+      "referencePointOnly": true,
+      "researchLimitations": [],
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    }
+  },
+  "combinedNotes": 60,
+  "recovery": {
+    "id": "balbalasang",
+    "checkedDate": "2026-11-06",
+    "recovered": false,
+    "reason": "The existing licensed river-gorge photograph identifies Balbalasang-Balbalan National Park, not the eco-village. No replacement with both verified village depiction and documented reuse permission was found.",
+    "evidenceFile": "recovery-photo.json",
+    "action": "Retain the existing qualified regional-context image, keep the village outside the sitemap, and preserve its current route/content/indexing directive. Do not substitute a different village or infer rights from a government or archival website."
+  }
+}

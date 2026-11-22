@@ -1,0 +1,13 @@
+const fs=require('node:fs');
+const base=require('../audits/completion/baseline.json');
+const out='audits/completion/photo-candidates.json';
+const cached=fs.existsSync(out)?JSON.parse(fs.readFileSync(out)):{};
+const plain=s=>String(s||'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' ').trim();
+const targets=base.queue.filter(r=>r.issues.some(x=>/photograph|photographic/.test(x))).map(r=>({row:r,d:base.catalog.find(d=>d.id===r.id)}));
+const terms={'governors-rapids':'Governor Rapids Quirino','cresta-de-gallo':'Cresta Gallo island Philippines','alicia-panoramic-park':'Alicia hills Bohol','lamanok-point':'Lamanoc','danjugan-island':'Danjugan','napantao-dive-site':'Napantao','panublion-museum':'Panublion','rizal-shrine-dapitan':'Rizal Dapitan','sultan-haji-hassanal-bolkiah-mosque':'Cotabato grand mosque','sheikh-karimul-makhdum-mosque':'Makhdum mosque','pinipisakan-falls-las-navas':'Pinipisakan','blue-lagoon-dos':'Blue lagoon Datu Odin','balbalasang':'Balbalasang village','bugtong-bato-falls':'Bugtong Bato'};
+(async()=>{for(const {row,d}of targets){
+ if(cached[d.id]&&!cached[d.id].error)continue;
+ const term='filetype:bitmap '+(terms[d.id]||d.name.replace(' and Museum','').replace(' and Spring','').replace(' and Wildlife Sanctuary',''));
+ const u=new URL('https://commons.wikimedia.org/w/api.php');for(const [k,v]of Object.entries({action:'query',format:'json',generator:'search',gsrsearch:term,gsrnamespace:6,gsrlimit:4,prop:'imageinfo',iiprop:'url|size|extmetadata',iiurlwidth:1200}))u.searchParams.set(k,v);
+ try{const r=await fetch(u,{signal:AbortSignal.timeout(25000),headers:{'User-Agent':'LakbayEditorialReview/1.0 (local review; no production publishing)'}});if(!r.ok)throw Error('HTTP '+r.status);const data=await r.json();cached[d.id]={id:d.id,name:d.name,province:d.province,query:term,apiURL:u.href,checkedDate:'2026-11-06',candidates:Object.values(data.query?.pages||{}).sort((a,b)=>a.index-b.index).map(p=>{const i=p.imageinfo?.[0]||{},m=i.extmetadata||{};return {title:p.title,url:i.url,thumburl:i.thumburl,source:i.descriptionurl,width:i.width,height:i.height,description:plain(m.ImageDescription?.value),artist:plain(m.Artist?.value),license:m.LicenseShortName?.value,licenseURL:m.LicenseUrl?.value,categories:m.Categories?.value,restrictions:m.Restrictions?.value,credit:plain(m.Credit?.value)};})};}catch(e){cached[d.id]={id:d.id,error:e.message,checkedDate:'2026-11-06'};}
+ fs.writeFileSync(out,JSON.stringify(cached,null,2));console.log('Photo query: '+d.id+' '+(cached[d.id].error||cached[d.id].candidates.length+' candidates'));if(cached[d.id].error==='HTTP 429'){console.log('Stopped on rate limit; remaining queries retain pending status.');break;}await new Promise(r=>setTimeout(r,7000));}})();

@@ -1,0 +1,1705 @@
+{
+  "scope": "Logical inventory plus byte-verified destination output differences; project has no Git checkout",
+  "sourceFiles": [
+    "README.md",
+    "public/editorial-enrichment.js",
+    "public/photo-credits.html",
+    "public/index.html",
+    "public/map.html",
+    "public/accommodation-directory.html",
+    "public/admin.html",
+    "public/sw.js",
+    "scripts/prepare-completion.cjs",
+    "scripts/merge-completion-batch.cjs",
+    "scripts/checkpoint-completion.cjs",
+    "scripts/report-completion.cjs",
+    "scripts/research-completion-photos.cjs",
+    "scripts/download-completion-photos.cjs",
+    "scripts/extend-historical-tests-completion.cjs",
+    "tests/completion-editorial.test.mjs",
+    "tests/phase4-editorial.test.mjs",
+    "tests/destination-seo.test.mjs",
+    "tests/phase3-editorial.test.mjs"
+  ],
+  "newPhotoAssets": [
+    "images/editorial-completion/bonbon-beach.webp",
+    "images/editorial-completion/baclayon-church.webp",
+    "images/editorial-completion/loboc-river.webp",
+    "images/editorial-completion/hinagdanan-cave.webp",
+    "images/editorial-completion/alicia-panoramic-park.webp",
+    "images/editorial-completion/higatangan-island.webp",
+    "images/editorial-completion/calicoan-island.webp",
+    "images/editorial-completion/guiuan-church.webp",
+    "images/editorial-completion/biri-rock-formations.webp",
+    "images/editorial-completion/rizal-shrine-dapitan.webp",
+    "images/editorial-completion/mimbalot-falls.webp",
+    "images/editorial-completion/timoga-cold-springs.webp",
+    "images/editorial-completion/dahilayan-adventure-park.webp",
+    "images/editorial-completion/lake-holon.webp",
+    "images/editorial-completion/seven-falls-lake-sebu.webp",
+    "images/editorial-completion/gumasa-beach.webp",
+    "images/editorial-completion/baras-bird-sanctuary.webp",
+    "images/editorial-completion/tinuy-an-falls.webp",
+    "images/editorial-completion/britania-islands.webp",
+    "images/editorial-completion/cagwait-white-beach.webp",
+    "images/editorial-completion/sultan-haji-hassanal-bolkiah-mosque.webp",
+    "images/editorial-completion/sheikh-karimul-makhdum-mosque.webp",
+    "images/editorial-completion/blue-lagoon-dos.webp",
+    "images/editorial-completion/buluan-island.webp",
+    "images/editorial-completion/inambakan-falls.webp"
+  ],
+  "changedDestinationFiles": [
+    "public/destinations/national-museum-fine-arts/index.html",
+    "public/destinations/paoay-church/index.html",
+    "public/destinations/saud-beach/index.html",
+    "public/destinations/governors-rapids/index.html",
+    "public/destinations/museo-de-baler/index.html",
+    "public/destinations/rizal-shrine-calamba/index.html",
+    "public/destinations/sampaloc-lake/index.html",
+    "public/destinations/tabon-caves/index.html",
+    "public/destinations/bonbon-beach/index.html",
+    "public/destinations/cresta-de-gallo/index.html",
+    "public/destinations/maniwaya-island/index.html",
+    "public/destinations/osmena-peak/index.html",
+    "public/destinations/baclayon-church/index.html",
+    "public/destinations/loboc-river/index.html",
+    "public/destinations/hinagdanan-cave/index.html",
+    "public/destinations/alicia-panoramic-park/index.html",
+    "public/destinations/lamanok-point/index.html",
+    "public/destinations/the-ruins-talisay/index.html",
+    "public/destinations/mambukal-resort-sanctuary/index.html",
+    "public/destinations/danjugan-island/index.html",
+    "public/destinations/balay-negrense/index.html",
+    "public/destinations/balinsasayao-twin-lakes/index.html",
+    "public/destinations/rizal-boulevard-dumaguete/index.html",
+    "public/destinations/manjuyod-sandbar/index.html",
+    "public/destinations/cambugahay-falls/index.html",
+    "public/destinations/lazi-church-convent/index.html",
+    "public/destinations/cantabon-cave/index.html",
+    "public/destinations/molo-church/index.html",
+    "public/destinations/alubihod-beach/index.html",
+    "public/destinations/guisi-lighthouse/index.html",
+    "public/destinations/taklong-marine-reserve/index.html",
+    "public/destinations/seco-island/index.html",
+    "public/destinations/bugang-river/index.html",
+    "public/destinations/panay-church/index.html",
+    "public/destinations/baybay-beach-roxas/index.html",
+    "public/destinations/panublion-museum/index.html",
+    "public/destinations/napantao-dive-site/index.html",
+    "public/destinations/agas-agas-bridge/index.html",
+    "public/destinations/sambawan-island/index.html",
+    "public/destinations/tinago-falls-biliran/index.html",
+    "public/destinations/higatangan-island/index.html",
+    "public/destinations/sohoton-caves-basey/index.html",
+    "public/destinations/lulugayan-falls/index.html",
+    "public/destinations/tarangban-falls/index.html",
+    "public/destinations/calicoan-island/index.html",
+    "public/destinations/divinubo-island/index.html",
+    "public/destinations/guiuan-church/index.html",
+    "public/destinations/biri-rock-formations/index.html",
+    "public/destinations/pinipisakan-falls-las-navas/index.html",
+    "public/destinations/rizal-shrine-dapitan/index.html",
+    "public/destinations/maria-cristina-falls/index.html",
+    "public/destinations/tinago-falls/index.html",
+    "public/destinations/mimbalot-falls/index.html",
+    "public/destinations/timoga-cold-springs/index.html",
+    "public/destinations/white-island-camiguin/index.html",
+    "public/destinations/dahilayan-adventure-park/index.html",
+    "public/destinations/malagos-chocolate-museum/index.html",
+    "public/destinations/national-museum-davao/index.html",
+    "public/destinations/monfort-bat-sanctuary/index.html",
+    "public/destinations/lake-holon/index.html",
+    "public/destinations/seven-falls-lake-sebu/index.html",
+    "public/destinations/gumasa-beach/index.html",
+    "public/destinations/baras-bird-sanctuary/index.html",
+    "public/destinations/lang-dulay-weaving-center/index.html",
+    "public/destinations/tinuy-an-falls/index.html",
+    "public/destinations/britania-islands/index.html",
+    "public/destinations/cagwait-white-beach/index.html",
+    "public/destinations/laswitan-lagoon/index.html",
+    "public/destinations/sohoton-cove/index.html",
+    "public/destinations/sultan-haji-hassanal-bolkiah-mosque/index.html",
+    "public/destinations/masjid-dimaukom/index.html",
+    "public/destinations/sheikh-karimul-makhdum-mosque/index.html",
+    "public/destinations/kaparkan-falls/index.html",
+    "public/destinations/dupag-rock-formation/index.html",
+    "public/destinations/lussok-crystal-cave/index.html",
+    "public/destinations/calinawan-cave/index.html",
+    "public/destinations/catandayagan-falls/index.html",
+    "public/destinations/halea-nature-park/index.html",
+    "public/destinations/borobangcaso/index.html",
+    "public/destinations/tukuran-falls/index.html",
+    "public/destinations/aslom-island/index.html",
+    "public/destinations/suguicay-island/index.html",
+    "public/destinations/hurom-hurom-spring/index.html",
+    "public/destinations/suhot-cave-spring/index.html",
+    "public/destinations/garin-farm-san-joaquin/index.html",
+    "public/destinations/cabagnow-cave-pool/index.html",
+    "public/destinations/ulan-ulan-falls/index.html",
+    "public/destinations/salagdoong-beach/index.html",
+    "public/destinations/bega-falls/index.html",
+    "public/destinations/tugonan-falls/index.html",
+    "public/destinations/kopiat-island/index.html",
+    "public/destinations/balut-island/index.html",
+    "public/destinations/bitaog-beach/index.html",
+    "public/destinations/pangabangan-tidal-pool/index.html",
+    "public/destinations/sapang-dalaga-falls/index.html",
+    "public/destinations/mount-minandar/index.html",
+    "public/destinations/blue-lagoon-dos/index.html",
+    "public/destinations/mauboh-beach/index.html",
+    "public/destinations/buluan-island/index.html",
+    "public/destinations/inambakan-falls/index.html",
+    "public/destinations/bugtong-bato-falls/index.html"
+  ],
+  "unchangedDestinations": [
+    "el-nido",
+    "coron",
+    "boracay",
+    "siargao",
+    "bohol",
+    "batad",
+    "vigan",
+    "intramuros",
+    "sagada",
+    "batanes",
+    "puerto-princesa",
+    "mayon",
+    "baguio",
+    "moalboal",
+    "siquijor",
+    "apo-island",
+    "bantayan",
+    "iloilo",
+    "camiguin",
+    "samal",
+    "lake-sebu",
+    "enchanted-river",
+    "dahican",
+    "zamboanga",
+    "fort-santiago",
+    "casa-manila",
+    "baluarte-san-diego",
+    "san-agustin-manila",
+    "national-museum-anthropology",
+    "national-museum-natural-history",
+    "santa-maria-church",
+    "kapurpurawan",
+    "bangui-wind-farm",
+    "tangadan-falls",
+    "hundred-islands",
+    "patar-beach",
+    "mount-pulag",
+    "mount-ulap",
+    "northern-blossom",
+    "la-trinidad-strawberry-farm",
+    "stobosa",
+    "hungduan-terraces",
+    "bangaan-terraces",
+    "callao-cave",
+    "palaui-island",
+    "cape-engano-lighthouse",
+    "ilagan-japanese-tunnel",
+    "balete-pass",
+    "bayombong-cathedral",
+    "anawangin-cove",
+    "nagsasa-cove",
+    "capones-island",
+    "mount-samat-shrine",
+    "biak-na-bato",
+    "barasoain-church",
+    "minalungao",
+    "sabang-beach-baler",
+    "pagsanjan-falls",
+    "mount-makiling",
+    "taal-basilica",
+    "aguinaldo-shrine",
+    "kawit-mary-magdalene",
+    "bonifacio-trial-house",
+    "maragondon-church",
+    "cagbalete-island",
+    "apo-reef",
+    "tubbataha-reefs",
+    "kayangan-lake",
+    "barracuda-lake",
+    "maquinit-hot-spring",
+    "iglit-baco",
+    "mount-malindig",
+    "bagasbas-beach",
+    "puraran-beach",
+    "calaguas-islands",
+    "caramoan-islands",
+    "gota-beach",
+    "mount-isarog",
+    "bulusan-lake",
+    "donsol-whale-sharks",
+    "cagsawa-ruins",
+    "daraga-church",
+    "first-rizal-monument",
+    "magellans-cross",
+    "basilica-santo-nino-cebu",
+    "fort-san-pedro-cebu",
+    "kawasan-falls-badian",
+    "malapascua-island",
+    "casaroro-falls",
+    "miagao-church",
+    "islas-de-gigantes",
+    "bucari-leon",
+    "malalison-island",
+    "bakhawan-ecopark",
+    "jawili-falls",
+    "san-juanico-bridge",
+    "macarthur-landing-park",
+    "kalanggaman-island",
+    "lake-danao-ormoc",
+    "cuatro-islas",
+    "limasawa-island",
+    "langun-gobingob-caves",
+    "homonhon-island",
+    "capul-lighthouse",
+    "capul-church-fortress",
+    "fort-pilar",
+    "great-santa-cruz-island",
+    "once-islas",
+    "merloquet-falls",
+    "pasonanca-natural-park",
+    "aliguay-island",
+    "linabo-peak",
+    "mantigue-island",
+    "sunken-cemetery",
+    "katibawasan-falls",
+    "mount-kitanglad-range-natural-park",
+    "mount-apo-natural-park",
+    "philippine-eagle-center",
+    "malagos-garden-resort",
+    "mount-hamiguitan-range-wildlife-sanctuary",
+    "aliwagwag-falls",
+    "cape-san-agustin",
+    "pujada-bay",
+    "asik-asik-falls",
+    "mount-matutum-protected-landscape",
+    "magpupungko-rock-pools",
+    "sugba-lagoon",
+    "cloud-nine-siargao",
+    "balangay-dig-site",
+    "lake-lanao",
+    "bud-bongao",
+    "panampangan-island",
+    "tayum-church",
+    "balbalasang",
+    "chico-river-rafting",
+    "betis-church",
+    "san-guillermo-bacolor",
+    "santa-rita-church",
+    "capas-national-shrine",
+    "monasterio-de-tarlac",
+    "daranak-falls",
+    "pililla-wind-farm",
+    "malumpati-cold-spring",
+    "roca-encantada",
+    "bojo-river-aloguinsan",
+    "punta-bulata-beach",
+    "mabinay-caves",
+    "canigao-island",
+    "hinunangan-twin-islands",
+    "marabut-rock-formations",
+    "dalupiri-san-antonio",
+    "sulangan-church",
+    "bulingan-falls",
+    "initao-lasang",
+    "lake-wood",
+    "cape-bolinao-lighthouse",
+    "bolinao-falls",
+    "bacarra-church",
+    "ditumabo-falls",
+    "nagacadan-terraces",
+    "mayoyao-terraces",
+    "sumaguing-cave",
+    "tumauini-church",
+    "lake-mainit",
+    "lake-balanan",
+    "boljoon-church",
+    "argao-church",
+    "dauis-church",
+    "san-joaquin-church"
+  ],
+  "generated": [
+    "public/sitemap.xml",
+    "public/destinations/index.html",
+    "public/provinces/**/index.html",
+    "dist/**",
+    "audits/destination-seo-current-audit.json",
+    "audits/destination-seo-manifest.json",
+    "audits/destination-editorial-review.csv",
+    "audits/seo-http-tests.json",
+    "audits/seo-internal-links.json",
+    "audits/phase5/**",
+    "audits/phase6/**",
+    "audits/phase7/**",
+    "audits/phase8/**",
+    "audits/phase9/**",
+    "audits/phase10/**",
+    "audits/completion/**"
+  ],
+  "preserved": [
+    "All270 destination URLs",
+    "All168 previously ready destination pages byte-identically",
+    "Existing design/CSS and shared destination template",
+    "Original catalog and practical-data files",
+    "Coordinates and map/planner implementations",
+    "Accommodation records and photos",
+    "Supabase sign-in, database and private user data",
+    "Boracay homepage banner draft"
+  ],
+  "destinationHashes": [
+    {
+      "id": "el-nido",
+      "before": "d6e87b0bfb65dd75c3d1f648ff6340595f3e4fa69b32d37dd018615b9905cce1",
+      "after": "d6e87b0bfb65dd75c3d1f648ff6340595f3e4fa69b32d37dd018615b9905cce1"
+    },
+    {
+      "id": "coron",
+      "before": "44f39dd5a30a3ace8740a64f8fc53f6702000a2f21da39cfcc2f838da5fed8af",
+      "after": "44f39dd5a30a3ace8740a64f8fc53f6702000a2f21da39cfcc2f838da5fed8af"
+    },
+    {
+      "id": "boracay",
+      "before": "95c897d4042e97b0830e3b73ca4b2695eec28ba71efe5d4a5f2d29a45a0751ec",
+      "after": "95c897d4042e97b0830e3b73ca4b2695eec28ba71efe5d4a5f2d29a45a0751ec"
+    },
+    {
+      "id": "siargao",
+      "before": "1e0073d76744601384dd98248013104ce425530edd33d1e88303fcead7cb6c64",
+      "after": "1e0073d76744601384dd98248013104ce425530edd33d1e88303fcead7cb6c64"
+    },
+    {
+      "id": "bohol",
+      "before": "fb5934f75fe91e0a1b39c3c28751169f086ac125138869c9f087c7c88df162ed",
+      "after": "fb5934f75fe91e0a1b39c3c28751169f086ac125138869c9f087c7c88df162ed"
+    },
+    {
+      "id": "batad",
+      "before": "cf69a1c620823451709186bdf9ce0c3cc6b58f5fa96266f49570b14b78d4b3a1",
+      "after": "cf69a1c620823451709186bdf9ce0c3cc6b58f5fa96266f49570b14b78d4b3a1"
+    },
+    {
+      "id": "vigan",
+      "before": "ef3bdcd878e208c99655d4b4568ddecbab2e478c9f720ffda895976a1c875e8a",
+      "after": "ef3bdcd878e208c99655d4b4568ddecbab2e478c9f720ffda895976a1c875e8a"
+    },
+    {
+      "id": "intramuros",
+      "before": "0c09af2780223a3019aef50d39ca1522fa642c133591376da8399e197650814e",
+      "after": "0c09af2780223a3019aef50d39ca1522fa642c133591376da8399e197650814e"
+    },
+    {
+      "id": "sagada",
+      "before": "f44ece58513eacb7ffef22d5829f109394be3e93717c585e0abea9e02c815da7",
+      "after": "f44ece58513eacb7ffef22d5829f109394be3e93717c585e0abea9e02c815da7"
+    },
+    {
+      "id": "batanes",
+      "before": "516687f1ec0c77c1c40cd962eea4aee7fb41fea1fb72cc19436b7d31848c22b0",
+      "after": "516687f1ec0c77c1c40cd962eea4aee7fb41fea1fb72cc19436b7d31848c22b0"
+    },
+    {
+      "id": "puerto-princesa",
+      "before": "911aa923548b797e42ceb723c4f16529bc7c3f9be87a743b373f0489bdb136cb",
+      "after": "911aa923548b797e42ceb723c4f16529bc7c3f9be87a743b373f0489bdb136cb"
+    },
+    {
+      "id": "mayon",
+      "before": "91d1cb03cd9de940a3e883833e4abcc32a9efb364d71de25de1724e46150d778",
+      "after": "91d1cb03cd9de940a3e883833e4abcc32a9efb364d71de25de1724e46150d778"
+    },
+    {
+      "id": "baguio",
+      "before": "16b6a09bf1c32c37bc1cef8b7b6ec9a55a4e24dfce302cbff568802f6526d10f",
+      "after": "16b6a09bf1c32c37bc1cef8b7b6ec9a55a4e24dfce302cbff568802f6526d10f"
+    },
+    {
+      "id": "moalboal",
+      "before": "a68f55d86cfb620ed25a26101f4c3f3cb83eae580ad0b4067676f5750fa36c94",
+      "after": "a68f55d86cfb620ed25a26101f4c3f3cb83eae580ad0b4067676f5750fa36c94"
+    },
+    {
+      "id": "siquijor",
+      "before": "bf82d8ce70be6d9a00ae97716c9029ae0187036cddf0f494f47cf2efe72ee8e7",
+      "after": "bf82d8ce70be6d9a00ae97716c9029ae0187036cddf0f494f47cf2efe72ee8e7"
+    },
+    {
+      "id": "apo-island",
+      "before": "8917bedfa9206341499ff6a9795b576b30bc065272da70073c313e9bc63b0da1",
+      "after": "8917bedfa9206341499ff6a9795b576b30bc065272da70073c313e9bc63b0da1"
+    },
+    {
+      "id": "bantayan",
+      "before": "a5019c37fc5ef52864fa6a05eb19c52f86a228caf5e108ed25ff85c01c7702bd",
+      "after": "a5019c37fc5ef52864fa6a05eb19c52f86a228caf5e108ed25ff85c01c7702bd"
+    },
+    {
+      "id": "iloilo",
+      "before": "10325f4e8ef508f6ae6bb6cdebb3415bc3fc9c2c68da24d40a739722c78bb5b9",
+      "after": "10325f4e8ef508f6ae6bb6cdebb3415bc3fc9c2c68da24d40a739722c78bb5b9"
+    },
+    {
+      "id": "camiguin",
+      "before": "acdc51793e5facad0884558eed181f6f62a6182d2d77e8303617089668e9448b",
+      "after": "acdc51793e5facad0884558eed181f6f62a6182d2d77e8303617089668e9448b"
+    },
+    {
+      "id": "samal",
+      "before": "109e6e08932585272ba5913596550bb65f00a749f771cc0c7942c12499602b36",
+      "after": "109e6e08932585272ba5913596550bb65f00a749f771cc0c7942c12499602b36"
+    },
+    {
+      "id": "lake-sebu",
+      "before": "d3404173965cdbdda22a2088f1259f7316ac42dc6dd195a00c422c704503f9be",
+      "after": "d3404173965cdbdda22a2088f1259f7316ac42dc6dd195a00c422c704503f9be"
+    },
+    {
+      "id": "enchanted-river",
+      "before": "9225d942357326edb55fecaea9929cb85ad82ea5390ddf98827f44bdb92ceab9",
+      "after": "9225d942357326edb55fecaea9929cb85ad82ea5390ddf98827f44bdb92ceab9"
+    },
+    {
+      "id": "dahican",
+      "before": "4641028e016227d55ace38ccdb94190beb30ac66742e1512b45a990e7e8db561",
+      "after": "4641028e016227d55ace38ccdb94190beb30ac66742e1512b45a990e7e8db561"
+    },
+    {
+      "id": "zamboanga",
+      "before": "ede3889a2d8608859c6d814ad8defaf7e57235725740a8d2253a322510250049",
+      "after": "ede3889a2d8608859c6d814ad8defaf7e57235725740a8d2253a322510250049"
+    },
+    {
+      "id": "fort-santiago",
+      "before": "73f0eb8cbe046c89c407b2e812ac21e8e2751465db8d29dddf7368bfafb9788a",
+      "after": "73f0eb8cbe046c89c407b2e812ac21e8e2751465db8d29dddf7368bfafb9788a"
+    },
+    {
+      "id": "casa-manila",
+      "before": "76c55e6b9c92c31008081d0114d3afcca888b153af7ea36aaf2d9623aec6a1d9",
+      "after": "76c55e6b9c92c31008081d0114d3afcca888b153af7ea36aaf2d9623aec6a1d9"
+    },
+    {
+      "id": "baluarte-san-diego",
+      "before": "7ca4653610f9d5226b03f709079cdf044b6f21ddb88a50db8a31be5aa60de33a",
+      "after": "7ca4653610f9d5226b03f709079cdf044b6f21ddb88a50db8a31be5aa60de33a"
+    },
+    {
+      "id": "san-agustin-manila",
+      "before": "b96b7b4c1f5382c158cf4568506bf18157d528b213fa14397a356d4adaa1d56a",
+      "after": "b96b7b4c1f5382c158cf4568506bf18157d528b213fa14397a356d4adaa1d56a"
+    },
+    {
+      "id": "national-museum-fine-arts",
+      "before": "5135afaabdb2e4fcde5d67a33ea1f1c40980bef08a043d2a0f1a9d7132f307fa",
+      "after": "0420884c773214bd1c4f4bb7c03675c731623057e0e3b7708d457e5c096945ac"
+    },
+    {
+      "id": "national-museum-anthropology",
+      "before": "f24664aa388c41d3ebe453425e191010eb87caa02f485eed866a6c976d3fbdf1",
+      "after": "f24664aa388c41d3ebe453425e191010eb87caa02f485eed866a6c976d3fbdf1"
+    },
+    {
+      "id": "national-museum-natural-history",
+      "before": "971a7443b97f04e0bbffb14b90ade6e956b09c134b0033363edc6d5639bc22a4",
+      "after": "971a7443b97f04e0bbffb14b90ade6e956b09c134b0033363edc6d5639bc22a4"
+    },
+    {
+      "id": "paoay-church",
+      "before": "35dcc839debfcc9c9a9432b0a3f01317c8ca2bf9e22f95b8df51696da34d528f",
+      "after": "038110cc07834bfb8fa0c555eddf5ff05921f9083be78a6cca96da904af38005"
+    },
+    {
+      "id": "santa-maria-church",
+      "before": "f3f21defa48dad25038abdfef84ea42d899b1a8d6cd5ef2805007c9d50ccc6ef",
+      "after": "f3f21defa48dad25038abdfef84ea42d899b1a8d6cd5ef2805007c9d50ccc6ef"
+    },
+    {
+      "id": "saud-beach",
+      "before": "40d31b8f1a00b683a9e27b99855c600e1d8e56125f7f73bb670a08d0c3d8cdbe",
+      "after": "7d1fff912ccf2f852882e4b5a03330e4f354a381404f809aa5117798cb4a6f18"
+    },
+    {
+      "id": "kapurpurawan",
+      "before": "691b9c741c1c2d0cc0f341d92da34d38a6a3bc2782684bab8a4b77e0a0907a7a",
+      "after": "691b9c741c1c2d0cc0f341d92da34d38a6a3bc2782684bab8a4b77e0a0907a7a"
+    },
+    {
+      "id": "bangui-wind-farm",
+      "before": "956a3781cbeba92283a28f5a44aac98fb3396b3f44f045cf6824c9028114b11c",
+      "after": "956a3781cbeba92283a28f5a44aac98fb3396b3f44f045cf6824c9028114b11c"
+    },
+    {
+      "id": "tangadan-falls",
+      "before": "493dec3d1a36a741f0969e7baf5be94352a0c13b5e79c1aa5b5282c01e6aa0ca",
+      "after": "493dec3d1a36a741f0969e7baf5be94352a0c13b5e79c1aa5b5282c01e6aa0ca"
+    },
+    {
+      "id": "hundred-islands",
+      "before": "b5cd592a44389c32477a09eaa01ba0fafb5789673619476b7dae9543aa2b8af4",
+      "after": "b5cd592a44389c32477a09eaa01ba0fafb5789673619476b7dae9543aa2b8af4"
+    },
+    {
+      "id": "patar-beach",
+      "before": "f528e19f508d06a1e9ae99f943af14a424c72114c133a73bcfca346e4eefdeee",
+      "after": "f528e19f508d06a1e9ae99f943af14a424c72114c133a73bcfca346e4eefdeee"
+    },
+    {
+      "id": "mount-pulag",
+      "before": "ee860d5c1944033961ae11c94e84ad66cc1b62e7812ca09cd7329622ca66ed6d",
+      "after": "ee860d5c1944033961ae11c94e84ad66cc1b62e7812ca09cd7329622ca66ed6d"
+    },
+    {
+      "id": "mount-ulap",
+      "before": "435c0d28f2eba7f57cc4441ca3f077c7988e85beb653894e4e1f1e2712a05e8a",
+      "after": "435c0d28f2eba7f57cc4441ca3f077c7988e85beb653894e4e1f1e2712a05e8a"
+    },
+    {
+      "id": "northern-blossom",
+      "before": "ca6fc3cea2b74deef4ddf0036c44946d3bc795906fcc2342b4d4cb36cc708850",
+      "after": "ca6fc3cea2b74deef4ddf0036c44946d3bc795906fcc2342b4d4cb36cc708850"
+    },
+    {
+      "id": "la-trinidad-strawberry-farm",
+      "before": "0cbb86933b8e9313bc582b63df7bd5f3bce4c6e889bc94089ad23552b5ab3f3e",
+      "after": "0cbb86933b8e9313bc582b63df7bd5f3bce4c6e889bc94089ad23552b5ab3f3e"
+    },
+    {
+      "id": "stobosa",
+      "before": "5e8cbda7bc887982507a7e285e4d6f2020c24ff4f4a33ec4710ed06a61b058dc",
+      "after": "5e8cbda7bc887982507a7e285e4d6f2020c24ff4f4a33ec4710ed06a61b058dc"
+    },
+    {
+      "id": "hungduan-terraces",
+      "before": "6c65f81a54ad3aaac5d1d061f7a5e85630f447b6781561139bdf14984a145baa",
+      "after": "6c65f81a54ad3aaac5d1d061f7a5e85630f447b6781561139bdf14984a145baa"
+    },
+    {
+      "id": "bangaan-terraces",
+      "before": "554a9dab026ae4f6984b9015d92a785388bd382877e76e060e1ea4d797281814",
+      "after": "554a9dab026ae4f6984b9015d92a785388bd382877e76e060e1ea4d797281814"
+    },
+    {
+      "id": "callao-cave",
+      "before": "b3eca29f6225a61ba7fb63e9ad31c01e42177bcb5147675ceb8886ea8784785a",
+      "after": "b3eca29f6225a61ba7fb63e9ad31c01e42177bcb5147675ceb8886ea8784785a"
+    },
+    {
+      "id": "palaui-island",
+      "before": "8e4354cc9c4c63084cec0f6e1bb2cdea857dcd73330e387a7c808871bde5438f",
+      "after": "8e4354cc9c4c63084cec0f6e1bb2cdea857dcd73330e387a7c808871bde5438f"
+    },
+    {
+      "id": "cape-engano-lighthouse",
+      "before": "38e2fbfe64c156d22611e705c6c9f1a46e2591cb8954b36b7bd2478c7f91aa00",
+      "after": "38e2fbfe64c156d22611e705c6c9f1a46e2591cb8954b36b7bd2478c7f91aa00"
+    },
+    {
+      "id": "ilagan-japanese-tunnel",
+      "before": "4b8619172ce9c90dd42d53dfe53e3cf088f1646b9217b8e89131567dc8f66e87",
+      "after": "4b8619172ce9c90dd42d53dfe53e3cf088f1646b9217b8e89131567dc8f66e87"
+    },
+    {
+      "id": "balete-pass",
+      "before": "5ccb9bc4735c5e80b3fd09ca998d806fcee43421c5e877b3721e55d8172fc47e",
+      "after": "5ccb9bc4735c5e80b3fd09ca998d806fcee43421c5e877b3721e55d8172fc47e"
+    },
+    {
+      "id": "bayombong-cathedral",
+      "before": "5aa0f5629137ab868f7e4a6ad77b09777102d749907e97539919850ce4358f31",
+      "after": "5aa0f5629137ab868f7e4a6ad77b09777102d749907e97539919850ce4358f31"
+    },
+    {
+      "id": "governors-rapids",
+      "before": "1a5e48d4f1ef0ad7e13cdc07a341bdfa5f70c871b0a8bbbd162b94580369dbc2",
+      "after": "1122322cba3160debe3dc411f1885db692770a7dea03d73c001ee2d209ef54e7"
+    },
+    {
+      "id": "anawangin-cove",
+      "before": "a8b7068559fc66238e23ac722aafde4fbbda9d5992d17b2f5ee50ff161768c95",
+      "after": "a8b7068559fc66238e23ac722aafde4fbbda9d5992d17b2f5ee50ff161768c95"
+    },
+    {
+      "id": "nagsasa-cove",
+      "before": "241d82c9299e3bdf70d5b6b60c74c86a6569f94fc44e48aa13b6d13acab2c1a3",
+      "after": "241d82c9299e3bdf70d5b6b60c74c86a6569f94fc44e48aa13b6d13acab2c1a3"
+    },
+    {
+      "id": "capones-island",
+      "before": "52cba7117474de37eed697552b0e8343724850b7867ebb22b8402082af52bb87",
+      "after": "52cba7117474de37eed697552b0e8343724850b7867ebb22b8402082af52bb87"
+    },
+    {
+      "id": "mount-samat-shrine",
+      "before": "1fc3117763b78e8aeb44233d933311b775a337ec32c2756b43f4c8e7ee2e4328",
+      "after": "1fc3117763b78e8aeb44233d933311b775a337ec32c2756b43f4c8e7ee2e4328"
+    },
+    {
+      "id": "biak-na-bato",
+      "before": "13ca8b19cbab5724457b0eb4813f76ed74cb0a421a6395af25e88e2815e1b437",
+      "after": "13ca8b19cbab5724457b0eb4813f76ed74cb0a421a6395af25e88e2815e1b437"
+    },
+    {
+      "id": "barasoain-church",
+      "before": "3c87119aef87601ac3df982692adab34e4b07bc47d445fc32588557a9a8c2bf4",
+      "after": "3c87119aef87601ac3df982692adab34e4b07bc47d445fc32588557a9a8c2bf4"
+    },
+    {
+      "id": "minalungao",
+      "before": "736b1b8716b43d00d179b83160429369cb0a935248d576a7085f6327c4a67340",
+      "after": "736b1b8716b43d00d179b83160429369cb0a935248d576a7085f6327c4a67340"
+    },
+    {
+      "id": "museo-de-baler",
+      "before": "c8ec0d5e2c34f49b8f0e18cdca926ef9c2e85c473ca7bc21d2e50c71867e8094",
+      "after": "e5145dc350449d9f801c3fd0dd66d28aa78af437c9cc017359b3bf620e91e9ba"
+    },
+    {
+      "id": "sabang-beach-baler",
+      "before": "add02fef8577e9d032fa80f23583b3f3870ce6967fad5c183a5cfbf54494fd17",
+      "after": "add02fef8577e9d032fa80f23583b3f3870ce6967fad5c183a5cfbf54494fd17"
+    },
+    {
+      "id": "pagsanjan-falls",
+      "before": "332775aee5753e42772caf3832b9eb8d2513a2495dc4ebd8a05615a32031f5aa",
+      "after": "332775aee5753e42772caf3832b9eb8d2513a2495dc4ebd8a05615a32031f5aa"
+    },
+    {
+      "id": "rizal-shrine-calamba",
+      "before": "02bb3eaf5ca317cc26a726c1c40b7a4a7be0d1d4b5e18e80e36f59ba74c69ca8",
+      "after": "361ea3489cfc25eba5a2d9dc49e8a25888955f305ab5f79b31868ffc4d4b838f"
+    },
+    {
+      "id": "mount-makiling",
+      "before": "6eb7386d178a95492cb931dbfa9a94e71d39c96c34c6497c7a30e2fe8d4ad4b8",
+      "after": "6eb7386d178a95492cb931dbfa9a94e71d39c96c34c6497c7a30e2fe8d4ad4b8"
+    },
+    {
+      "id": "taal-basilica",
+      "before": "2857866a77f712af44788be768b21b77eb3cca7334b79c26affa40e6f6e65551",
+      "after": "2857866a77f712af44788be768b21b77eb3cca7334b79c26affa40e6f6e65551"
+    },
+    {
+      "id": "aguinaldo-shrine",
+      "before": "a342542a2bbe08aedffc8bc32d5ec6bf4450d0c9e9e459e56a09b133d10b8580",
+      "after": "a342542a2bbe08aedffc8bc32d5ec6bf4450d0c9e9e459e56a09b133d10b8580"
+    },
+    {
+      "id": "kawit-mary-magdalene",
+      "before": "b63390d8cac3d46ec81567305afd1fde3fc769100c4113bb2f86eaa4ec66a41a",
+      "after": "b63390d8cac3d46ec81567305afd1fde3fc769100c4113bb2f86eaa4ec66a41a"
+    },
+    {
+      "id": "bonifacio-trial-house",
+      "before": "b83f781e75b965a95fcc61d94ca26af90fe23c282843092b31acebc1db7a6d09",
+      "after": "b83f781e75b965a95fcc61d94ca26af90fe23c282843092b31acebc1db7a6d09"
+    },
+    {
+      "id": "maragondon-church",
+      "before": "fecc607b4a0e240760d04c831177ce69424209bd2c927cb7db3d83949bf336ed",
+      "after": "fecc607b4a0e240760d04c831177ce69424209bd2c927cb7db3d83949bf336ed"
+    },
+    {
+      "id": "sampaloc-lake",
+      "before": "22774e1911eed9f880652f9842d5811d84e7462bf9a0fbed6e81099bf9f8ed99",
+      "after": "bcf4ca3c91195b9a917d33c349636c26f7aef560ae9ff23f92ec76740a45327b"
+    },
+    {
+      "id": "cagbalete-island",
+      "before": "f86c8bd8b2da558c3e90f75da6763dd1da85a66d7c053fad53c83e6b284e2246",
+      "after": "f86c8bd8b2da558c3e90f75da6763dd1da85a66d7c053fad53c83e6b284e2246"
+    },
+    {
+      "id": "apo-reef",
+      "before": "a57460943b9b491fd5ac9d1c506f7bbe2c10cbadd473798caeb14c0608b25216",
+      "after": "a57460943b9b491fd5ac9d1c506f7bbe2c10cbadd473798caeb14c0608b25216"
+    },
+    {
+      "id": "tabon-caves",
+      "before": "e4499523aadf41a3ff5937d9c0f003dad881f4e3acee4bc4ff7d97a8a878de04",
+      "after": "644c1f99bfa90fe37bf664ab9b7c179281a530d68bad307fc76b816c175d574d"
+    },
+    {
+      "id": "tubbataha-reefs",
+      "before": "30e88c5610f20607eb2f210e3bc2db556890f4c4e4f943d4e71ae0fe60e50aed",
+      "after": "30e88c5610f20607eb2f210e3bc2db556890f4c4e4f943d4e71ae0fe60e50aed"
+    },
+    {
+      "id": "kayangan-lake",
+      "before": "5ed5707475e5cb876c18bbefa12b778ba8b092631eb995260dedacd6ead88c3d",
+      "after": "5ed5707475e5cb876c18bbefa12b778ba8b092631eb995260dedacd6ead88c3d"
+    },
+    {
+      "id": "barracuda-lake",
+      "before": "160e7dea9f5039c18d6dfd7aa1283cf0e81e0e2b26a732894474bc50e651f224",
+      "after": "160e7dea9f5039c18d6dfd7aa1283cf0e81e0e2b26a732894474bc50e651f224"
+    },
+    {
+      "id": "maquinit-hot-spring",
+      "before": "48cf184b926517908a345c1b66c9e089acbbc79b6ad0af2084933d5e3a8adf02",
+      "after": "48cf184b926517908a345c1b66c9e089acbbc79b6ad0af2084933d5e3a8adf02"
+    },
+    {
+      "id": "bonbon-beach",
+      "before": "bf9e20d4a45086beb4f45b3a109e30089da82f04a31d4d22e217c6cba0ac429e",
+      "after": "e41d65e828f4fb3c99373698ec17d41ee9aa0d8b6a70e5cc5f3a5acdab92483a"
+    },
+    {
+      "id": "cresta-de-gallo",
+      "before": "51f2f59e2851b3e1dbc5cfd792d073338cb88c127dad86d457416b1c07e89566",
+      "after": "a8e392db75fcb1a1f917fa2dc7b3b009cc020cd9a431590650b6f5e8af9ecb52"
+    },
+    {
+      "id": "maniwaya-island",
+      "before": "3fec43f31f99febe09d0a753b580dcd4153d1de036fbc68b14462c806294c182",
+      "after": "c87c2cb2e8891134b44a47beebf954151536a61864360c9cff55a007a4a24420"
+    },
+    {
+      "id": "iglit-baco",
+      "before": "95736dc1f34f8a0e54f3a659b3c98a505bef8fd05e4867237bcc7a445ca0fbd1",
+      "after": "95736dc1f34f8a0e54f3a659b3c98a505bef8fd05e4867237bcc7a445ca0fbd1"
+    },
+    {
+      "id": "mount-malindig",
+      "before": "7e16c271046e3d40a1bae9e4fc75a4eebe6f4431999a887c9bc5bc59a6652e0e",
+      "after": "7e16c271046e3d40a1bae9e4fc75a4eebe6f4431999a887c9bc5bc59a6652e0e"
+    },
+    {
+      "id": "bagasbas-beach",
+      "before": "ce9f12e2d0efbc6a80618d919d8ec053c6d9863bfb4bcb584fed500a87504215",
+      "after": "ce9f12e2d0efbc6a80618d919d8ec053c6d9863bfb4bcb584fed500a87504215"
+    },
+    {
+      "id": "puraran-beach",
+      "before": "db5eff8546a357fc77a824d045c1bc7f8395571c8477cecca3f514a4ab08c2b0",
+      "after": "db5eff8546a357fc77a824d045c1bc7f8395571c8477cecca3f514a4ab08c2b0"
+    },
+    {
+      "id": "calaguas-islands",
+      "before": "9f6ecd450e981ea357b1cde27fd785e61f41121d4e8169a8409135bbd36205ef",
+      "after": "9f6ecd450e981ea357b1cde27fd785e61f41121d4e8169a8409135bbd36205ef"
+    },
+    {
+      "id": "caramoan-islands",
+      "before": "ac344ac2df64f70655d830c1e6cb086761a850cc66550ab73293f9aa0c2a196f",
+      "after": "ac344ac2df64f70655d830c1e6cb086761a850cc66550ab73293f9aa0c2a196f"
+    },
+    {
+      "id": "gota-beach",
+      "before": "0d557e028673fe726cf0a177eb3ef1c99d59b20eecdc8ef69cff19a27cd8c226",
+      "after": "0d557e028673fe726cf0a177eb3ef1c99d59b20eecdc8ef69cff19a27cd8c226"
+    },
+    {
+      "id": "mount-isarog",
+      "before": "35a32154973a03c5c3d2bea805f4540c98522afab7daa105d72013dc09417ce6",
+      "after": "35a32154973a03c5c3d2bea805f4540c98522afab7daa105d72013dc09417ce6"
+    },
+    {
+      "id": "bulusan-lake",
+      "before": "ba97a90edc2647903235177e3c0ed2f7ccd6a0af5a33ddb0fa92b4895554d48d",
+      "after": "ba97a90edc2647903235177e3c0ed2f7ccd6a0af5a33ddb0fa92b4895554d48d"
+    },
+    {
+      "id": "donsol-whale-sharks",
+      "before": "de90f8dc3725cd63540742c66893e3cf4b7e7435a585dd3cfdace82ae7e5a501",
+      "after": "de90f8dc3725cd63540742c66893e3cf4b7e7435a585dd3cfdace82ae7e5a501"
+    },
+    {
+      "id": "cagsawa-ruins",
+      "before": "ae2cd61d5c1bf65dd7f8e9d97fad8b4cd3cf191aa5155839b5052454677b90dc",
+      "after": "ae2cd61d5c1bf65dd7f8e9d97fad8b4cd3cf191aa5155839b5052454677b90dc"
+    },
+    {
+      "id": "daraga-church",
+      "before": "e223d1f4a20999e67dfe978f55cad9579d1933ca96eb690677f42d2ffe235d12",
+      "after": "e223d1f4a20999e67dfe978f55cad9579d1933ca96eb690677f42d2ffe235d12"
+    },
+    {
+      "id": "first-rizal-monument",
+      "before": "a0156ca5fa39f9a126ad485c431fc00691e20e07e04ab96073b3f864e6668fa3",
+      "after": "a0156ca5fa39f9a126ad485c431fc00691e20e07e04ab96073b3f864e6668fa3"
+    },
+    {
+      "id": "magellans-cross",
+      "before": "d01683fdacb41a1a574545b3cb33a7b6d1777fb78709cda76af5c4d999afd0bc",
+      "after": "d01683fdacb41a1a574545b3cb33a7b6d1777fb78709cda76af5c4d999afd0bc"
+    },
+    {
+      "id": "basilica-santo-nino-cebu",
+      "before": "4373ed64184b5605b21390f96cd4e53222c7a3c06bc66329ddfaf6e0a462c5c3",
+      "after": "4373ed64184b5605b21390f96cd4e53222c7a3c06bc66329ddfaf6e0a462c5c3"
+    },
+    {
+      "id": "fort-san-pedro-cebu",
+      "before": "c9ac5b42e783e714bf0f9d95aa94e1717be10a3831c6c37ca4c396948b3a1785",
+      "after": "c9ac5b42e783e714bf0f9d95aa94e1717be10a3831c6c37ca4c396948b3a1785"
+    },
+    {
+      "id": "osmena-peak",
+      "before": "dfa4184fa20e935ff7ee67a2686a5ecafa8009e5ff4f4d9d15e08dccdf0397d0",
+      "after": "19621dda0ce488b70e4f5c8fa38c94da1425339a082548a4b5c5979d11d47350"
+    },
+    {
+      "id": "kawasan-falls-badian",
+      "before": "41a17fc18c48b205cbd61621d43b19b7aeafec8f8340e9b897c5a40eebd674d5",
+      "after": "41a17fc18c48b205cbd61621d43b19b7aeafec8f8340e9b897c5a40eebd674d5"
+    },
+    {
+      "id": "malapascua-island",
+      "before": "58948637c7e18d54fc223c8ba0d9f7fd72e1c87d6b80464f6a547cb2962141f3",
+      "after": "58948637c7e18d54fc223c8ba0d9f7fd72e1c87d6b80464f6a547cb2962141f3"
+    },
+    {
+      "id": "baclayon-church",
+      "before": "50e9546eb1efdebac660a6d700f136e6939a74f9e36d7bcc34a25b3440bafe5f",
+      "after": "29a729d2394bd31d68622ca009fd8af163374b0d5911435a6a4d26e41fd7e7c0"
+    },
+    {
+      "id": "loboc-river",
+      "before": "9888648ff98761f1e9d1270499bf9f0a59da3659bf0d37b8b94fb786a5a0f898",
+      "after": "670399c92647e0d04e1a7e0301bc4b8007fff7eba8da6b65ca2de3cf218d9d62"
+    },
+    {
+      "id": "hinagdanan-cave",
+      "before": "c82e4e6d8733f56d1add50006d2a5ec0d0260510998f4f3dd45f69f8d6b0f5f8",
+      "after": "13e0bdd9ceeaa0a7142b9ad652d6b849de1c172720bbef8eadb2d39a20770ff5"
+    },
+    {
+      "id": "alicia-panoramic-park",
+      "before": "615b257ccd28444a683e73ff43e894bc4a76242604acfd62992677133c428b83",
+      "after": "112fc2b2ca0b710650078e8b19c76a14c7346ad43b8bebf2bc24e584d7d595a2"
+    },
+    {
+      "id": "lamanok-point",
+      "before": "b3025e12fb9ba937c7a04f8bd19ca525fe996581c4bd98892f6a1a3eaf4db1e0",
+      "after": "6217365d7d2dcd919b13ce3f3ca9ca711579892475cb58abcfebe11fb9a07c30"
+    },
+    {
+      "id": "the-ruins-talisay",
+      "before": "babbcb234d033ced06a96b3a5d08ecaffec20b82a08e7dcddeea26f0eb7aba93",
+      "after": "99085f531a3cb38e5b393a44dbc03e09bafaa30a4ef19b865683052285e82c10"
+    },
+    {
+      "id": "mambukal-resort-sanctuary",
+      "before": "e329d48ea6d1fe3463c63f1e06cb02be9a95e6e60515946ff309d83dc3f29f0c",
+      "after": "aa68cdc265b1b6f648798a1c54b9da14ad3025f5ae41a37e85d3075c84b225a7"
+    },
+    {
+      "id": "danjugan-island",
+      "before": "fff563e72aa8fc4395680cc01b776b6bf330da47db27378c0be3ea03784fd7d9",
+      "after": "b2dde90394ba6db4f1333275d57decb62a032bf8bb422045f6b3790b9f5ff15c"
+    },
+    {
+      "id": "balay-negrense",
+      "before": "9b8bcc68f89137ab8a8805d953981ba9c360dbfee95a212a98d5a48bdc17771a",
+      "after": "0cb621415675b2ce53709382561fb803d8c092f9ce474268bf8273cae9f6434e"
+    },
+    {
+      "id": "balinsasayao-twin-lakes",
+      "before": "52238e50012864b8cce8a71ed91206d19c69d0f77a34fff8bf00714640abf7ce",
+      "after": "2385b7d04353a743d1e116d4ba6cd99033a2cc4af9b51f5db518c0079503993b"
+    },
+    {
+      "id": "rizal-boulevard-dumaguete",
+      "before": "260c33c3a9b47e3078117dcd9acb7d8561cd095e3dd898e336633b98045fe111",
+      "after": "1fd9511c684a5dd9da0ed457e0fa56950ff2fe7c76bd59184bd2affbf6430df9"
+    },
+    {
+      "id": "casaroro-falls",
+      "before": "77eeb54ead48860c219be3c9ad4b51ed8b8405aec7bd7a6f6087acf356845f7e",
+      "after": "77eeb54ead48860c219be3c9ad4b51ed8b8405aec7bd7a6f6087acf356845f7e"
+    },
+    {
+      "id": "manjuyod-sandbar",
+      "before": "782d474575bff190640ceccaa88692a7e83a8d0ce72f9a8fb6a601736c4cbf4d",
+      "after": "63cb2e8fee254e2964f6af9c62f0709b2144f833350601075c64a7b6ec23a9fa"
+    },
+    {
+      "id": "cambugahay-falls",
+      "before": "b5097f4203b4756397c2bd279d2b22694f95c839844404d800c232eb7cc36f5f",
+      "after": "23ac8be0585187a93d70f46a4661a17546777f9caef960ef7f3d1a1a02a98e55"
+    },
+    {
+      "id": "lazi-church-convent",
+      "before": "260db782c0f2bcb90de5c32a8cece243a0af0d1e5a4aefa14ffc2f59daa0c0f0",
+      "after": "1bfccdef31407daff0f129793be1e965eb7b6a2756611ca8d971e593459ce421"
+    },
+    {
+      "id": "cantabon-cave",
+      "before": "e935ed13f13a51b6d8a741eb37588e4841137622913d819e8fb689e1d2ffaca5",
+      "after": "d19874fb6d9f19e702b96c2b676c4434f6a0a09724ee147275e289a1eddfc67b"
+    },
+    {
+      "id": "miagao-church",
+      "before": "1190ebbcabafa4e92aca14ce476bffa51ba9c7ab592e2aab234dbc034985bb82",
+      "after": "1190ebbcabafa4e92aca14ce476bffa51ba9c7ab592e2aab234dbc034985bb82"
+    },
+    {
+      "id": "molo-church",
+      "before": "77799388671a31a2c2264085c066ed15e0d554412601677b002acac0b7959ae1",
+      "after": "884a0070e8614f7abc1d837f739d4e7daffc9f5eef9837eb5a09ebdec841ab39"
+    },
+    {
+      "id": "islas-de-gigantes",
+      "before": "4524372cbb6cb09fba59d07edf2f812ab621acbad94d66dfb051428e2f381e3b",
+      "after": "4524372cbb6cb09fba59d07edf2f812ab621acbad94d66dfb051428e2f381e3b"
+    },
+    {
+      "id": "bucari-leon",
+      "before": "862242fe8e1c56e2938f994e22a38afc1ea3ff0607c1720e944f02eb11dfda03",
+      "after": "862242fe8e1c56e2938f994e22a38afc1ea3ff0607c1720e944f02eb11dfda03"
+    },
+    {
+      "id": "alubihod-beach",
+      "before": "fd6506166fcf479298e36fc01f2245c4982bebe449f600b7d5413ae310db6e90",
+      "after": "c8c141ab572526da5d1bb0f0106e4f709004fabd3f7cbd7a9f051ad2da569775"
+    },
+    {
+      "id": "guisi-lighthouse",
+      "before": "89d65600414eb8d4c31b520abc993abba7d5dcd9a66b624298e780542cd4151f",
+      "after": "4715cc645649fb050f96736cebe1f8323f92f8485890a56cecd5dde1ef613d2f"
+    },
+    {
+      "id": "taklong-marine-reserve",
+      "before": "85b4340091a4e7af2147830ea487d1bf3c4f8c652f525d9acf4b5129f39b44bd",
+      "after": "f7a72a2b58e538f122257a04d07f308c968092acb010acfc0721a77e13910dcb"
+    },
+    {
+      "id": "malalison-island",
+      "before": "b3ff937d09d45749c07832c7b15996228cf1a5de91b9d6f39886ba99cde050ec",
+      "after": "b3ff937d09d45749c07832c7b15996228cf1a5de91b9d6f39886ba99cde050ec"
+    },
+    {
+      "id": "seco-island",
+      "before": "1f0f0b8589d97749813f35769b915924bac656a9f85310b8d2bc3af7cdd3dad1",
+      "after": "99fc50b580526c3c532630110a78f3c97e2e53d91f28f152b3b1e32d704a7eea"
+    },
+    {
+      "id": "bugang-river",
+      "before": "6d97074f578013351a2bf415da19f7a8340850e38bb4bfe0616338349e889b90",
+      "after": "8edb87642848c50bd23d2b91a3d985d616b29636f2043d67b632dab1a13c61cc"
+    },
+    {
+      "id": "bakhawan-ecopark",
+      "before": "716e48c64e667cc32c8f39d970825c1e0198f727b20836e54822f3e3177f5308",
+      "after": "716e48c64e667cc32c8f39d970825c1e0198f727b20836e54822f3e3177f5308"
+    },
+    {
+      "id": "jawili-falls",
+      "before": "9d17cce7a0ca6d14a98272820e7d6860fcc35acf35f867962e669b786c48b961",
+      "after": "9d17cce7a0ca6d14a98272820e7d6860fcc35acf35f867962e669b786c48b961"
+    },
+    {
+      "id": "panay-church",
+      "before": "8169ed8d3b40115f83fe418112aaa115ff4a521b57a8203ca122676174383826",
+      "after": "c59578ce14d56ad6d4971e484d43cefe7c3e6e411e63779a17b023295da76cf8"
+    },
+    {
+      "id": "baybay-beach-roxas",
+      "before": "b61c5e7b36156eecf9d4c62ade6807ef16cb795187220f2a74baa9643cee78f6",
+      "after": "d3580ead1d5a01f80fc7cc4f9248581173d10860a144a04dc4897dd321c537c0"
+    },
+    {
+      "id": "panublion-museum",
+      "before": "2c693a950b34bf38ba845d5e0c8d2ce423fd0d09fba89800b337ff6ebb210d8b",
+      "after": "6aacab20536e5e6e90176a573ab255215bb867fb46dbf5ea27ca98ee9d818ce7"
+    },
+    {
+      "id": "san-juanico-bridge",
+      "before": "9ed2348fb11b0d835c0f89347163c752ededa28e120c3eb731843713a87ee3bc",
+      "after": "9ed2348fb11b0d835c0f89347163c752ededa28e120c3eb731843713a87ee3bc"
+    },
+    {
+      "id": "macarthur-landing-park",
+      "before": "47826531ee0dbe82d97c202a0a7bfd6fbf4c40829b9de145fa2b82bf0f722795",
+      "after": "47826531ee0dbe82d97c202a0a7bfd6fbf4c40829b9de145fa2b82bf0f722795"
+    },
+    {
+      "id": "kalanggaman-island",
+      "before": "dd9778985ea7badb1ff0d8907d601dfcc95e77533756b8dec36a4f47d9b399a4",
+      "after": "dd9778985ea7badb1ff0d8907d601dfcc95e77533756b8dec36a4f47d9b399a4"
+    },
+    {
+      "id": "lake-danao-ormoc",
+      "before": "9e5b0a72f469731a3d69dd927c6e1dc16a330c0380428d09ffbd360cc294d496",
+      "after": "9e5b0a72f469731a3d69dd927c6e1dc16a330c0380428d09ffbd360cc294d496"
+    },
+    {
+      "id": "cuatro-islas",
+      "before": "29f2e0a3865ba980e42a0e26d4d5f468e6f9c564cb6ae1f8ef595be701da11d3",
+      "after": "29f2e0a3865ba980e42a0e26d4d5f468e6f9c564cb6ae1f8ef595be701da11d3"
+    },
+    {
+      "id": "limasawa-island",
+      "before": "bb58e9d3ac02fbbe56ae523346887390a83e626bdf669eadb8f584273416855a",
+      "after": "bb58e9d3ac02fbbe56ae523346887390a83e626bdf669eadb8f584273416855a"
+    },
+    {
+      "id": "napantao-dive-site",
+      "before": "20a7666227fa1b2f7bdcb5b98de173a2793aa006d1c864734066e9d46096196c",
+      "after": "134dec9fc65a5c16bb24f02f1c5a0bc8e70f6fa6f1c421866d2ca7533f6e719e"
+    },
+    {
+      "id": "agas-agas-bridge",
+      "before": "7b5d21bdd5c6dec806565b30ceb915c9c4fa0d4bc0fb4aa524549672b1a068ed",
+      "after": "52ad874f31ec4151708a09a12b808dde3f95c71b87b0eb30da0875cb2f433782"
+    },
+    {
+      "id": "sambawan-island",
+      "before": "96ab7e864dd2c88aee89185f7244bf3b7ca566a34b4de8e0bb52c6aa10bc4864",
+      "after": "b97c80488c14229ae4e91f29dccc256b0c1fdf14674057888e5f6e6703b07ba8"
+    },
+    {
+      "id": "tinago-falls-biliran",
+      "before": "034a28b2951562cfd681bc4ceb48ea7b53f54b20b345ad6c323b465950032d7a",
+      "after": "e8c0ee90ead37af2be39a1bc07550737b744c506a9abe984cd38f2167b96b6a1"
+    },
+    {
+      "id": "higatangan-island",
+      "before": "1ff5e2079c71b513731fafed76d3d8756fceba78a1cdb68d459f050b33601c05",
+      "after": "41f9c85e0dc18a468a04e848dc163d8cc94beab1e57b12bbc816c54bda428538"
+    },
+    {
+      "id": "sohoton-caves-basey",
+      "before": "25a5a235a815bb8808904a605ea5bb31cf82008489b81a7b04fcdc33bb5f3b36",
+      "after": "de563a38dac7bcddce7f7a3a92ef15d504124c227ef1ae89334888638eae92c9"
+    },
+    {
+      "id": "langun-gobingob-caves",
+      "before": "347604c4a468591c7656efa2a1b61316adc47632220e7327e325765ba2d6c5ba",
+      "after": "347604c4a468591c7656efa2a1b61316adc47632220e7327e325765ba2d6c5ba"
+    },
+    {
+      "id": "lulugayan-falls",
+      "before": "009809826c8613c04c2384d7728ed931fb016655b8c39d38333f24d5a6ba2c98",
+      "after": "6147d695f2ef6996831f51ede396624de6365f43667dbfeb5d2b3965e7dc63b2"
+    },
+    {
+      "id": "tarangban-falls",
+      "before": "92e51e657d4b83455770bf863cbaa3986a14649ddb43d231b05d2c9e595a9dc1",
+      "after": "88b19582bf5b767b5d4119d5a49d144448c9801983388d5aa4ff439d536493c6"
+    },
+    {
+      "id": "homonhon-island",
+      "before": "2ac0230162736f38c6613285666faa92c0fb09bb3e8fd5b440ca229d74a66cad",
+      "after": "2ac0230162736f38c6613285666faa92c0fb09bb3e8fd5b440ca229d74a66cad"
+    },
+    {
+      "id": "calicoan-island",
+      "before": "603e728a17a03ad8397fcf3a424204bf82bd634c8cc87e6c2a7f5f82666c33e2",
+      "after": "8b211347ffefbf72d4596c529990aeeed5f732ccf5ae9b67bae7c93e0686de10"
+    },
+    {
+      "id": "divinubo-island",
+      "before": "3186cc9624f77e01cbfbb1c881bb927014a1574c43485002fdaa2f6378d7a1cf",
+      "after": "d122cbb1d678b5659d83fb943c5a4aeeab8368154e8dec2b2e7f9d9a2520464c"
+    },
+    {
+      "id": "guiuan-church",
+      "before": "ab734cbcc46c6bdfd7331119a5fa13507f0f9da024f2ede19404525acd057f13",
+      "after": "90d28e69f4107b1b283b8e342396fb2806012a2d8fceb89fc7ad0a6f542a7b78"
+    },
+    {
+      "id": "biri-rock-formations",
+      "before": "b83004b4bb9cbe6283e11e7568bde9c91ac4d5c9714d7e286dc62c9b549f113f",
+      "after": "095de1b937a8c879d453bea01b82fdf78d75005cec7ca7911529e05b15701420"
+    },
+    {
+      "id": "capul-lighthouse",
+      "before": "860ae7466e93a0a59b2a7d5c9f5a84e7735ad373924dd4f6bf544881c6f16e97",
+      "after": "860ae7466e93a0a59b2a7d5c9f5a84e7735ad373924dd4f6bf544881c6f16e97"
+    },
+    {
+      "id": "capul-church-fortress",
+      "before": "9b6ee3a445a002b2dfcf6346a49b11133c3cf6616cbb9ae4cea2994ee3f83390",
+      "after": "9b6ee3a445a002b2dfcf6346a49b11133c3cf6616cbb9ae4cea2994ee3f83390"
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "before": "5dfbc167bbf88fc8af992f5a51e86f3ea03e38b1aebc8174825381886f2eae59",
+      "after": "f49bb41627cf509051e87e2c8dcf3af530f77857d30906c6ca6f6dc223d605c8"
+    },
+    {
+      "id": "fort-pilar",
+      "before": "08998dd28d24139838ded439a226a86f0d406d7a8c2b45766a3a409967746537",
+      "after": "08998dd28d24139838ded439a226a86f0d406d7a8c2b45766a3a409967746537"
+    },
+    {
+      "id": "great-santa-cruz-island",
+      "before": "92add578d3053360c765c5c96b65afbdf9e758200d95eb11ac1153459c5b7e20",
+      "after": "92add578d3053360c765c5c96b65afbdf9e758200d95eb11ac1153459c5b7e20"
+    },
+    {
+      "id": "once-islas",
+      "before": "08f7d2d6f330e7133f3c99b46a6f882b0671a8477882982672416b26f4438cac",
+      "after": "08f7d2d6f330e7133f3c99b46a6f882b0671a8477882982672416b26f4438cac"
+    },
+    {
+      "id": "merloquet-falls",
+      "before": "7887bdb044968bee47fde09cba694c4cb4ab2e54f92d1eb5a117d8b0034ef8b8",
+      "after": "7887bdb044968bee47fde09cba694c4cb4ab2e54f92d1eb5a117d8b0034ef8b8"
+    },
+    {
+      "id": "pasonanca-natural-park",
+      "before": "92e2e52ec37cc534141538c9b167d61ab96d9e3adb7f03e39c922f8fd4909e45",
+      "after": "92e2e52ec37cc534141538c9b167d61ab96d9e3adb7f03e39c922f8fd4909e45"
+    },
+    {
+      "id": "rizal-shrine-dapitan",
+      "before": "f651b3debc0aa7e7fd9f24eb2fd57b0c65f7ffa31d5bac3d6c35b0be0bcfaefe",
+      "after": "47639becbdef80298f439d563b48f0573fa2cf10c80790d170569a0b49034a84"
+    },
+    {
+      "id": "aliguay-island",
+      "before": "5ee4a41b9abfa33c304188b74c0ece2032c05eea2af6dc2eec6bdf0b93f2bb65",
+      "after": "5ee4a41b9abfa33c304188b74c0ece2032c05eea2af6dc2eec6bdf0b93f2bb65"
+    },
+    {
+      "id": "linabo-peak",
+      "before": "41852378b91ae9fd50e3a455a9dba54e09799ebe5f261f73e3a34afdf0a3bcb1",
+      "after": "41852378b91ae9fd50e3a455a9dba54e09799ebe5f261f73e3a34afdf0a3bcb1"
+    },
+    {
+      "id": "maria-cristina-falls",
+      "before": "0d0da42dded740b11b026a5fc55526325529c33adb87ecd2c2f70ace6d09cc32",
+      "after": "9e8fa04b77081db17d9e25635f2d199d9d28cac8b7bae59add3846297ff40e4a"
+    },
+    {
+      "id": "tinago-falls",
+      "before": "4d19d7604a6f4307b4933ebc1c1c346a3dab52b1eabb2f79ff691b7cf669a30a",
+      "after": "da072d3108e91064617707595afcd73c8f2ddb7cbd7ccac822e58957ed916432"
+    },
+    {
+      "id": "mimbalot-falls",
+      "before": "a35a42ad70863a072b8b3e56e33a3a725cf31c3babe9ab35bdb794e1176fd295",
+      "after": "d6607141642448066747fece31b5736afa22dd2bc2b0bb9e2064b243e90eecee"
+    },
+    {
+      "id": "timoga-cold-springs",
+      "before": "d5284f74e1508ab5ef38845dc9e4cf38469eef700a4da7b752f81210c1980d8e",
+      "after": "0e1dcb93433b06ecbd83ed41237d393ae93e634325bcd09f956b9adfc90f161c"
+    },
+    {
+      "id": "white-island-camiguin",
+      "before": "4c96fbd765d838ad057883c6c1e71a24dadd75aa6b76b3dd826d98a061b6ee5a",
+      "after": "ae27d2846e46f6bb741a0004b52bb74dbdbe4a5ffdb150d9c1ebda513c3675bf"
+    },
+    {
+      "id": "mantigue-island",
+      "before": "a1c8202325a9df56b4717333d67801be626e4774c9b251dbfe93add72b4f33f5",
+      "after": "a1c8202325a9df56b4717333d67801be626e4774c9b251dbfe93add72b4f33f5"
+    },
+    {
+      "id": "sunken-cemetery",
+      "before": "b61eece87b6c5b978cf7a6399ab6b0818d03f1ad387fc35ea5666eac734279c6",
+      "after": "b61eece87b6c5b978cf7a6399ab6b0818d03f1ad387fc35ea5666eac734279c6"
+    },
+    {
+      "id": "katibawasan-falls",
+      "before": "7f7f82379f864658070a16d0391c436176a14946d1d9e022e7b7ca83f65be11d",
+      "after": "7f7f82379f864658070a16d0391c436176a14946d1d9e022e7b7ca83f65be11d"
+    },
+    {
+      "id": "mount-kitanglad-range-natural-park",
+      "before": "1abdbeafb35ebef042dcaa039e2adee83f48afce371d5edb654468cabbb59e64",
+      "after": "1abdbeafb35ebef042dcaa039e2adee83f48afce371d5edb654468cabbb59e64"
+    },
+    {
+      "id": "dahilayan-adventure-park",
+      "before": "10fd3b73663f919d54e7b4f17b6ec00f5403fed94812df23121d18bb12bd9ce2",
+      "after": "c8c1216e7c3ac346e455793d8926c222c4ea9b963681c115cc9e6f08ad590776"
+    },
+    {
+      "id": "mount-apo-natural-park",
+      "before": "1b3743a54a2bb5d1a93a2d69401ce260ff5060beb4c906937afadbd2d46a10a4",
+      "after": "1b3743a54a2bb5d1a93a2d69401ce260ff5060beb4c906937afadbd2d46a10a4"
+    },
+    {
+      "id": "philippine-eagle-center",
+      "before": "bdbc1445570365c6e8c116688fd77d895a45c476ec05533dc5e24aeaaef0c018",
+      "after": "bdbc1445570365c6e8c116688fd77d895a45c476ec05533dc5e24aeaaef0c018"
+    },
+    {
+      "id": "malagos-garden-resort",
+      "before": "c492d4f868e221ea5e31d6d01a51580c1f2e0682a9f415866547668fa86a81cd",
+      "after": "c492d4f868e221ea5e31d6d01a51580c1f2e0682a9f415866547668fa86a81cd"
+    },
+    {
+      "id": "malagos-chocolate-museum",
+      "before": "39329e78a5b587960833799b3fc9c68b17b4c5ce5cc14798f5f80caf731757d2",
+      "after": "b570ae65592e1bc41fe0e353616a5507b7cf7135735cf719eecf6299bc1d8107"
+    },
+    {
+      "id": "national-museum-davao",
+      "before": "781c84a0cec68df8f8af1cf2f1ca8b63bea2895cdd0c74cd1aa4978254aa34d9",
+      "after": "4f2df91b63c71fca64f1b8920f3523e56479113cfec33c51bc137f5c84450759"
+    },
+    {
+      "id": "monfort-bat-sanctuary",
+      "before": "d3566c6cc3393134382b1cc0bf91555f394835470d556db509f1fae01b6c40dc",
+      "after": "0887229e40e7bb4741eb8df9828d32c5169277102a8fd988fac9e83401e2c15e"
+    },
+    {
+      "id": "mount-hamiguitan-range-wildlife-sanctuary",
+      "before": "d5d1e8d64d33fd47cabf3ece4088e35791c54626ac0d76da168ea52154634cf6",
+      "after": "d5d1e8d64d33fd47cabf3ece4088e35791c54626ac0d76da168ea52154634cf6"
+    },
+    {
+      "id": "aliwagwag-falls",
+      "before": "c01f4df2b29a188c9b88eebaf05fa0051f440a082d106ebeeb4fe0e85ccfd26f",
+      "after": "c01f4df2b29a188c9b88eebaf05fa0051f440a082d106ebeeb4fe0e85ccfd26f"
+    },
+    {
+      "id": "cape-san-agustin",
+      "before": "d49790fa0c285ff659ff9fc57b7308f8b8f369e767b41dd4bcfdaba838701ccb",
+      "after": "d49790fa0c285ff659ff9fc57b7308f8b8f369e767b41dd4bcfdaba838701ccb"
+    },
+    {
+      "id": "pujada-bay",
+      "before": "b5e9f4f14ece8fb6b884b4eb4e2a256b2e7546872ca7b57f952e3b40c191fca8",
+      "after": "b5e9f4f14ece8fb6b884b4eb4e2a256b2e7546872ca7b57f952e3b40c191fca8"
+    },
+    {
+      "id": "lake-holon",
+      "before": "9b7dd6dc62b03be62ba4543a6b6213b685d3cb4de1ff8a9ff3938e225aab9324",
+      "after": "4c9fac5e88c247d7ab4d255b30a13ba3c6e1d1ca6d17d211e05c56a8edd5f5eb"
+    },
+    {
+      "id": "seven-falls-lake-sebu",
+      "before": "c36f62892f78d22f2e6627def25c5aea445393e830fc9af211aeb3e122477ae2",
+      "after": "67dd11bcf7e623e2937001de8d49dc0ebe36ee986181915f21dad67f09fd3c1a"
+    },
+    {
+      "id": "gumasa-beach",
+      "before": "44f19ed9fbeb3b546eeccd1acbbeaeffb7d5427ec67fdd4fcf73706e406faa0c",
+      "after": "c3dddc5b4f809d1567afcb075c782f1a941c9baab81c6af0399f33ccfc08f211"
+    },
+    {
+      "id": "baras-bird-sanctuary",
+      "before": "25d4637c944d920d28845d8239c176efac61f8dd354d1e96ed64b0e2c655b773",
+      "after": "bcc2ad52c4d62203b682122d8aecd11e7cbbf311f665d2f359ee6f0d30ddfd44"
+    },
+    {
+      "id": "asik-asik-falls",
+      "before": "ebaa2fb6be10ad796910868accd1ebeae7e5a070366db598f016e48974fe1b4f",
+      "after": "ebaa2fb6be10ad796910868accd1ebeae7e5a070366db598f016e48974fe1b4f"
+    },
+    {
+      "id": "lang-dulay-weaving-center",
+      "before": "38362a6f97df9fc3b3c0e9c3e43a5bd7c99aeb80ed177502f18f2c6426493370",
+      "after": "44fa64849e1001f77ba9f792d89cda222d0f34f9697d712d1d8b6f015bedf7f9"
+    },
+    {
+      "id": "mount-matutum-protected-landscape",
+      "before": "e29a063d0959f4cd9f96adf4036cdd2bf4c45235e8d2f5ee2a6d4d2d044fd6f8",
+      "after": "e29a063d0959f4cd9f96adf4036cdd2bf4c45235e8d2f5ee2a6d4d2d044fd6f8"
+    },
+    {
+      "id": "tinuy-an-falls",
+      "before": "a0114474af26558402740f4de5d05456c2b4995304577fb6c30c344e8ceff437",
+      "after": "9cce288fe91b160201cb7b795b43550e33e3c6e79cc9b26f9d9597d819b53e13"
+    },
+    {
+      "id": "britania-islands",
+      "before": "4a9c66f28bfa68155429d64d197c8ff4f84d724255c0959c312f513290340158",
+      "after": "ecbc07e4abd647cc54ce085c4774068b994182cc629fce9e95ec11b551cd73f7"
+    },
+    {
+      "id": "cagwait-white-beach",
+      "before": "b678f62146609957168738a49ec4117e02330b5fe914819523ad9a4e524ba9bb",
+      "after": "4301560270596afa32f233a5acdf9beab2cb7502ce1413cfe86738fc9cecc8d2"
+    },
+    {
+      "id": "laswitan-lagoon",
+      "before": "3b2a567aaf50ca3cf04ae49a7c97db342df73283dddc1106db94bb773d3170b1",
+      "after": "dfe81c9267f581bd97f65d9841d84b65520cea7c09db75aaa262eeb82b05fef2"
+    },
+    {
+      "id": "sohoton-cove",
+      "before": "464055970207c4db6c30583ff919b29e1b42e348a5e2220158f75355acfecad9",
+      "after": "91efcda1e4b4fb2ac3305dde6024520806738a9c20bab067a2a136f46594d859"
+    },
+    {
+      "id": "magpupungko-rock-pools",
+      "before": "42f6b56a23e593a045b6d0551cb9463a75e75f1d687c99b8e853ad5066e8a725",
+      "after": "42f6b56a23e593a045b6d0551cb9463a75e75f1d687c99b8e853ad5066e8a725"
+    },
+    {
+      "id": "sugba-lagoon",
+      "before": "ab8b71f79cd1a29652df0136c7e4447675834b4761acdbd4127c0ebb0ce51dbb",
+      "after": "ab8b71f79cd1a29652df0136c7e4447675834b4761acdbd4127c0ebb0ce51dbb"
+    },
+    {
+      "id": "cloud-nine-siargao",
+      "before": "20428a90f892a1540a0d9ca7ae1e1f082459693c9205def143696e902dd49db3",
+      "after": "20428a90f892a1540a0d9ca7ae1e1f082459693c9205def143696e902dd49db3"
+    },
+    {
+      "id": "balangay-dig-site",
+      "before": "299e5d6b3d6ba3df2828146753fe33b3bc3cf5537ffc1618fe403317b5e71363",
+      "after": "299e5d6b3d6ba3df2828146753fe33b3bc3cf5537ffc1618fe403317b5e71363"
+    },
+    {
+      "id": "sultan-haji-hassanal-bolkiah-mosque",
+      "before": "48aacf110a6e3aea95d6989a0509566266d96dbb31af2d0f3a66106e129e38b2",
+      "after": "d2175b631f8cccca0092bbb654a82ab1472e867b3b163dd76603a585c42f5249"
+    },
+    {
+      "id": "masjid-dimaukom",
+      "before": "e7d74aa48f7c4c260c0543b602afb53407ae0f514e7fe4350dc5d47ded9c2875",
+      "after": "bc50be67802cb6e20346a7e94ba3d09c8da98585a9151237ef8cdfe999d05eb4"
+    },
+    {
+      "id": "lake-lanao",
+      "before": "4ee147e4a58d37937489572c497022168e88d6b77125ecbf9c63cc215192bd80",
+      "after": "4ee147e4a58d37937489572c497022168e88d6b77125ecbf9c63cc215192bd80"
+    },
+    {
+      "id": "bud-bongao",
+      "before": "e7a53829a90847685d47ba3ae658ee85160fe9e53ae6f180913d9c6eef407554",
+      "after": "e7a53829a90847685d47ba3ae658ee85160fe9e53ae6f180913d9c6eef407554"
+    },
+    {
+      "id": "panampangan-island",
+      "before": "d7acd2398094deed9e97e9ce3871beacf592a4b9e2b77024f8eb234e0b42fe00",
+      "after": "d7acd2398094deed9e97e9ce3871beacf592a4b9e2b77024f8eb234e0b42fe00"
+    },
+    {
+      "id": "sheikh-karimul-makhdum-mosque",
+      "before": "53acbceb43aa39eb98f30cbbc6ab43ed1bab670c4a01c7771ef773efac5f38d4",
+      "after": "64fe29d6029aa30124e1becba0c9fadbbc085214a8b3f312212aa0f0ad0640ff"
+    },
+    {
+      "id": "tayum-church",
+      "before": "15e26e20916f0b7910fad9f0872daeab900e7d4e06ffc1a8cee8aaf9e38b282c",
+      "after": "15e26e20916f0b7910fad9f0872daeab900e7d4e06ffc1a8cee8aaf9e38b282c"
+    },
+    {
+      "id": "kaparkan-falls",
+      "before": "d465edd6f6e05d4551706e85b2eaa234be69ea3cda8afac4a8a5931fdb9ef781",
+      "after": "930845e19367d24a6c663a64a928492fc1a7a3653bc99cab6b68bafde837c11b"
+    },
+    {
+      "id": "dupag-rock-formation",
+      "before": "07d2bfb802ec2529356f3734f3f9c66e8e8f3a7a88249ca16192c0ea31084675",
+      "after": "5672364ffe293901281ae96a116f39d55f80dd3136b4bfd21e335fa7f67f9c7d"
+    },
+    {
+      "id": "lussok-crystal-cave",
+      "before": "bbd70b83e37f2cadcc8ece2612cf76c363e29f234fac5efd647e158a7407398d",
+      "after": "6e2916e56dedaaf165a2efff8d2228e11faf7aa6205c77bf895aac2ceab89fb3"
+    },
+    {
+      "id": "balbalasang",
+      "before": "1f491dc62552fb4442959e7798ddd83b4832f55423e885eb640a4b1e6fc3ee55",
+      "after": "1f491dc62552fb4442959e7798ddd83b4832f55423e885eb640a4b1e6fc3ee55"
+    },
+    {
+      "id": "chico-river-rafting",
+      "before": "b8c0cc0863cdfe928798e88bcfdd3b66ebc1d90e91d2e342cb692dea3c13693d",
+      "after": "b8c0cc0863cdfe928798e88bcfdd3b66ebc1d90e91d2e342cb692dea3c13693d"
+    },
+    {
+      "id": "betis-church",
+      "before": "ee9fca363859e4261daaba9e836d2e6bcf26b6ac32b10d5183d4bffdd25a127d",
+      "after": "ee9fca363859e4261daaba9e836d2e6bcf26b6ac32b10d5183d4bffdd25a127d"
+    },
+    {
+      "id": "san-guillermo-bacolor",
+      "before": "3cc1948ae7b63dea0810d09ffb7da18be85574218eee1c8835976e23aeeb2708",
+      "after": "3cc1948ae7b63dea0810d09ffb7da18be85574218eee1c8835976e23aeeb2708"
+    },
+    {
+      "id": "santa-rita-church",
+      "before": "8c15f9152210bc7def2530140a6ab0c158c988b2082f7c54345fa9a4da07fa7c",
+      "after": "8c15f9152210bc7def2530140a6ab0c158c988b2082f7c54345fa9a4da07fa7c"
+    },
+    {
+      "id": "capas-national-shrine",
+      "before": "464f80d5a25b09c2b88476e7480dc194012b4a1a24dd5cc4cafc3e6d5563eed1",
+      "after": "464f80d5a25b09c2b88476e7480dc194012b4a1a24dd5cc4cafc3e6d5563eed1"
+    },
+    {
+      "id": "monasterio-de-tarlac",
+      "before": "8220a22ad9ce194d718bd7bcb47215cee533cd8c2925a43d9d6e015fc7a4bc59",
+      "after": "8220a22ad9ce194d718bd7bcb47215cee533cd8c2925a43d9d6e015fc7a4bc59"
+    },
+    {
+      "id": "daranak-falls",
+      "before": "f74af640bd63df6b561e5d6afc288dcd09657ef4c25ed060c081d627f8b2f3e3",
+      "after": "f74af640bd63df6b561e5d6afc288dcd09657ef4c25ed060c081d627f8b2f3e3"
+    },
+    {
+      "id": "calinawan-cave",
+      "before": "7a24a1ede8c231e0c296578d60bfe70d11fb28b481fe12c5d0f5a5cf5d1f7419",
+      "after": "be1f6d625b6e672ca06b4e71845d3bad36f13c65675ffa6c72f336590b5aaf31"
+    },
+    {
+      "id": "pililla-wind-farm",
+      "before": "1846439da130ca0451cfd2dee382ec747ce894f20f0ef6983b938aef32e32944",
+      "after": "1846439da130ca0451cfd2dee382ec747ce894f20f0ef6983b938aef32e32944"
+    },
+    {
+      "id": "catandayagan-falls",
+      "before": "a935446e2ac1a18eef70106b131b7e5bf3ce07b6cc24eb5d316e09f9ba1f4e50",
+      "after": "85634095e0a87c6fcd7ed23a1ee53b34566b8112606a1ef7cf8277cf82c9e38a"
+    },
+    {
+      "id": "halea-nature-park",
+      "before": "d40041aa17bb249cea0dd23fd1fc8ed042f46823da5c420fc13d552759604c88",
+      "after": "c5af38d4372e38e932589cc5b399f9441b1e808df42352e10d119027a57192b5"
+    },
+    {
+      "id": "borobangcaso",
+      "before": "4154d8304e6ed9801e6d1c87e025fc0819e1b4d0c57ee0a10ef8c69fc0b9579d",
+      "after": "b71dac47bfd8e3e057032863c42a1991303e45f69ad518909ed46fdd9faae51f"
+    },
+    {
+      "id": "tukuran-falls",
+      "before": "c74a282372c07e7e3496bda484b483612724d95dd5cc04e1856e85c06203da60",
+      "after": "ea0c0e7829b3cc9bd2f5f2aa49259f735ec2de366ec4be26b5dfea77718360da"
+    },
+    {
+      "id": "aslom-island",
+      "before": "096b624e51e6d83c45363e481f917a187d4014d11763f03f164a535206ec0713",
+      "after": "091d23503450eb9979123864e56c477fb96008fbfb175b6b1f1307ae6fa43935"
+    },
+    {
+      "id": "suguicay-island",
+      "before": "b2708adc338a3b329dca3adb5c3ea38447477d442ec424d06be1364c36d6eca5",
+      "after": "25497e72900309812e366212657cb6a21746f816913865cb8a7547295dd538f0"
+    },
+    {
+      "id": "hurom-hurom-spring",
+      "before": "b225f76e6291f3aacf6a375e7e2c9e5219b0d668928a342c7257e4633ca2e134",
+      "after": "fd01ef8eb861c9a7d47dcc556e07748ab33f72d24daf353c7e5c32fd79d30e25"
+    },
+    {
+      "id": "malumpati-cold-spring",
+      "before": "a8ae4041d152af394c5410cbad5e98cbc1af71159de9bb5d6a95a921f97ba9da",
+      "after": "a8ae4041d152af394c5410cbad5e98cbc1af71159de9bb5d6a95a921f97ba9da"
+    },
+    {
+      "id": "suhot-cave-spring",
+      "before": "9f4842beee114f0d0a9cf189904d659e8c5991ee79836834224fe586a74a43c6",
+      "after": "2a5d260576f2085c4b275bc61bace412a4e83297391c47b93ab4d8e6a55bd3eb"
+    },
+    {
+      "id": "garin-farm-san-joaquin",
+      "before": "fe915f5951699e8f87a932f0c6be0f5a607f2a05d4e5b22edfaaad8dab64e099",
+      "after": "26b3b15f3938e564a27f691719c3054be6125774fa459d6a3f6fb6865ed45ed8"
+    },
+    {
+      "id": "roca-encantada",
+      "before": "e10b211c8eb71891230f8090aefb3d326eb1784d2b9b49f8fb37b6f97e46b263",
+      "after": "e10b211c8eb71891230f8090aefb3d326eb1784d2b9b49f8fb37b6f97e46b263"
+    },
+    {
+      "id": "bojo-river-aloguinsan",
+      "before": "baf3d6faa05680603a45f39b7f32f9c0f4f7a54308d7d63b3d94bec955ac2f36",
+      "after": "baf3d6faa05680603a45f39b7f32f9c0f4f7a54308d7d63b3d94bec955ac2f36"
+    },
+    {
+      "id": "cabagnow-cave-pool",
+      "before": "2c05903829f112a5ae571e576766bf456672be2fc39473c5219b5c8e6ba5258e",
+      "after": "a5cf01b9bbb062c6e2720d6d4c86808157bba3c5429d02c5daf5f9e0fc6054bf"
+    },
+    {
+      "id": "punta-bulata-beach",
+      "before": "a4369a4879f3c35b8865bc3cbc955ec5c0f213f6e0b8602a80b738256f46c44c",
+      "after": "a4369a4879f3c35b8865bc3cbc955ec5c0f213f6e0b8602a80b738256f46c44c"
+    },
+    {
+      "id": "mabinay-caves",
+      "before": "be4bcca105b8da16bdca8a012170a44624cc38407e78b3f322b712480d03fd49",
+      "after": "be4bcca105b8da16bdca8a012170a44624cc38407e78b3f322b712480d03fd49"
+    },
+    {
+      "id": "canigao-island",
+      "before": "9afa09a14517bce0d36b41324f3bba559adbf94b7c153e794cf5cec562529c30",
+      "after": "9afa09a14517bce0d36b41324f3bba559adbf94b7c153e794cf5cec562529c30"
+    },
+    {
+      "id": "hinunangan-twin-islands",
+      "before": "095cb122bd89d75db3b87a5ad798fb1b5013be5d2337fb668de0ba620c857621",
+      "after": "095cb122bd89d75db3b87a5ad798fb1b5013be5d2337fb668de0ba620c857621"
+    },
+    {
+      "id": "ulan-ulan-falls",
+      "before": "b717f118a727c3c5ff3a75878b99561ee42a0880b986ca2a3ee8a6493c21e91c",
+      "after": "4229d60f4d8b5e48e3479037ca42e885b3a3b48678b7a579db0db3e353397285"
+    },
+    {
+      "id": "marabut-rock-formations",
+      "before": "02d53da6812c335c998eba7a4a1881feddf4f90d52c00b7c39f40da172318263",
+      "after": "02d53da6812c335c998eba7a4a1881feddf4f90d52c00b7c39f40da172318263"
+    },
+    {
+      "id": "dalupiri-san-antonio",
+      "before": "8565d916a1379ea60d051076c39797d822f774ee5c11e24d7f335c67b1d017cf",
+      "after": "8565d916a1379ea60d051076c39797d822f774ee5c11e24d7f335c67b1d017cf"
+    },
+    {
+      "id": "sulangan-church",
+      "before": "b4cb68946e91f57626fd523a80fd72628e9bb8a20d6e26d4778b1370b2ea1b14",
+      "after": "b4cb68946e91f57626fd523a80fd72628e9bb8a20d6e26d4778b1370b2ea1b14"
+    },
+    {
+      "id": "salagdoong-beach",
+      "before": "0a79da5797e0730a3535f1639f1766f022948be862aff5c43e77790f785ed3de",
+      "after": "dc165c42d6ac31f25ef6e15d1d3aa6f23394662becaead124b0f31ffeb7b961f"
+    },
+    {
+      "id": "bega-falls",
+      "before": "78715d0478d2d7a6cc96c517dd4b4aedd83e430edd015502272578edc33ef7c1",
+      "after": "d61cd4365637f86e6b18d4be4b6e89846fd6020689c422187cb8fb1de74b8a58"
+    },
+    {
+      "id": "tugonan-falls",
+      "before": "b0d00d7cb4bc23696a3de192aaa50fbc4e7c05b111e91159bdef439744a6d054",
+      "after": "9f60dcb31a7787a2429900b90fa3f6ab344b9a86a7a83ba632508631ddce8958"
+    },
+    {
+      "id": "bulingan-falls",
+      "before": "1064737a17e8dbe4e7031423018987b894e97c49c6fb9aeb7f0966e7780f41e5",
+      "after": "1064737a17e8dbe4e7031423018987b894e97c49c6fb9aeb7f0966e7780f41e5"
+    },
+    {
+      "id": "kopiat-island",
+      "before": "73c6ad316fa0b3e467dd8d0e82be856b5edd751dfda724af616a18de29adf357",
+      "after": "a539b754f313630071c81f8783bea4c942c2f5ed6a6145a7214d3cf73548eb80"
+    },
+    {
+      "id": "balut-island",
+      "before": "1013f03e48afbe3f395eba9dcf4da29c64959823267f3b1701390b6fe4aef684",
+      "after": "2524e7ee25e3a660120ebf3bc8a919e760874fe790a5ff2379f2618c579db7b7"
+    },
+    {
+      "id": "bitaog-beach",
+      "before": "b50d530270811ac1b4315081481c507d5165667d27dc3b1217345a889f5e5aea",
+      "after": "e5b13a9637ee5991faf3108c07a4a20e5bf72ff48788773ff10ddaa6e46560ca"
+    },
+    {
+      "id": "pangabangan-tidal-pool",
+      "before": "10e1cbfc313b1cff920a401fcb64ffff306ce9feda9e07967fd0f69dfec3fafe",
+      "after": "6d3454340962af6215f76825b1e27d25a6f6512f76a74b5526d393cc66b65734"
+    },
+    {
+      "id": "sapang-dalaga-falls",
+      "before": "a6d25ca12cbff2e66258595e4c88b685c6db2bc727a804bd07089c6d612fe43c",
+      "after": "bbce4c268202a51bbf68df9083f59c84c994d4d805b53c5b403409d666858bf0"
+    },
+    {
+      "id": "initao-lasang",
+      "before": "a4e4fc443db50836cd42bf1de21769b3d92527710851f3ae8fa587af58736c90",
+      "after": "a4e4fc443db50836cd42bf1de21769b3d92527710851f3ae8fa587af58736c90"
+    },
+    {
+      "id": "mount-minandar",
+      "before": "1bddbc3220caf2039147d987915100524c747013bc21c5e60afff9b9cc434727",
+      "after": "b6da9a16259599b24dbd004b6aebab3d95c118222b3e4f64fa59f6a7b66097f1"
+    },
+    {
+      "id": "blue-lagoon-dos",
+      "before": "c911977448a1a73ee704f5ae838ce394738fd681c014f9d62229d6577173be6c",
+      "after": "2591a2794e4c45c13c7b0ea6ff564bc885629e8684014bf6f4fa34262409b5fe"
+    },
+    {
+      "id": "mauboh-beach",
+      "before": "22b7c12c7b87dd365cea25e94d670e773442adfaef1f521ad8a8148c445c3ba7",
+      "after": "b3fae71e0f11877c33f1b7172e1c2fc46d49179369af533851414095f44b6121"
+    },
+    {
+      "id": "buluan-island",
+      "before": "99c86b62848e7e72a4c352ea6383679e4107dafe1da125757c1782940b8c64c5",
+      "after": "64248380b14cd43575ed700603ab55ab4e7086953d413827aea1acf1635e45d4"
+    },
+    {
+      "id": "lake-wood",
+      "before": "14148290d5221bc74b7e2437517153b8e066a8791c96a94c9d356864a2dea254",
+      "after": "14148290d5221bc74b7e2437517153b8e066a8791c96a94c9d356864a2dea254"
+    },
+    {
+      "id": "cape-bolinao-lighthouse",
+      "before": "ff6fe895407270a548e5d17430b4d12c7703c8096a7ca8a6ac6c009d22904de1",
+      "after": "ff6fe895407270a548e5d17430b4d12c7703c8096a7ca8a6ac6c009d22904de1"
+    },
+    {
+      "id": "bolinao-falls",
+      "before": "5f76b7ef7821406dd6af64cc19a41c56b8328434e829374d48f9c70f940b217f",
+      "after": "5f76b7ef7821406dd6af64cc19a41c56b8328434e829374d48f9c70f940b217f"
+    },
+    {
+      "id": "bacarra-church",
+      "before": "a7e6e2bc775a274edd9f48e44aabec0656196869a27913d8697b750b8757ae09",
+      "after": "a7e6e2bc775a274edd9f48e44aabec0656196869a27913d8697b750b8757ae09"
+    },
+    {
+      "id": "ditumabo-falls",
+      "before": "c8090299c8123199d2c22e073c716699e3b25476aa328cbc894acd596ced1407",
+      "after": "c8090299c8123199d2c22e073c716699e3b25476aa328cbc894acd596ced1407"
+    },
+    {
+      "id": "nagacadan-terraces",
+      "before": "d2ef8c03cd181a2f512ccbddc39d52aa26fbb2f8acbd38c8a1b3554e039468e5",
+      "after": "d2ef8c03cd181a2f512ccbddc39d52aa26fbb2f8acbd38c8a1b3554e039468e5"
+    },
+    {
+      "id": "mayoyao-terraces",
+      "before": "a434dbe36c4f20fb6d9659de87b92db290be297ed512c627fed5c54cd3bf318f",
+      "after": "a434dbe36c4f20fb6d9659de87b92db290be297ed512c627fed5c54cd3bf318f"
+    },
+    {
+      "id": "sumaguing-cave",
+      "before": "24cf3ff7f1e589f216e19e8519f2bc0e3aa35f87887481ce2dc697ef20b6540e",
+      "after": "24cf3ff7f1e589f216e19e8519f2bc0e3aa35f87887481ce2dc697ef20b6540e"
+    },
+    {
+      "id": "tumauini-church",
+      "before": "c0d596355de4fbf06dbff0a682716d5c873e44660fe9d687193ba92d4037ec5a",
+      "after": "c0d596355de4fbf06dbff0a682716d5c873e44660fe9d687193ba92d4037ec5a"
+    },
+    {
+      "id": "lake-mainit",
+      "before": "0f6f9c6f54dde65a687dc674e03a86fbe9c5ee0082721e03f1735a781f23e550",
+      "after": "0f6f9c6f54dde65a687dc674e03a86fbe9c5ee0082721e03f1735a781f23e550"
+    },
+    {
+      "id": "lake-balanan",
+      "before": "b78884c054a825fb8781cbfe48a18d09bcef124663bd0958ba1c02469dfa455d",
+      "after": "b78884c054a825fb8781cbfe48a18d09bcef124663bd0958ba1c02469dfa455d"
+    },
+    {
+      "id": "inambakan-falls",
+      "before": "134d98b7e7f1854ad70aaeff440da8fc130991a38a9e563bcdb2c6bfe902df1f",
+      "after": "7d0d427ded5760b040e5eed736341b6a9f225f4fe25540fb32aa3fee5a81d4e8"
+    },
+    {
+      "id": "bugtong-bato-falls",
+      "before": "1cd64fbed67ba50b67ea690c6666761f9f54fc86b72626afcba69f64f0b4b267",
+      "after": "05822d292cab4f255aa2caaeeabe93ebf6a7f0bff1bc2b8b9a56cf66848787ea"
+    },
+    {
+      "id": "boljoon-church",
+      "before": "8b0be50e5988c2c2d34ce382d8aabc1215b6270c069e4c9069815688350b7d46",
+      "after": "8b0be50e5988c2c2d34ce382d8aabc1215b6270c069e4c9069815688350b7d46"
+    },
+    {
+      "id": "argao-church",
+      "before": "e88f3808bea6ec2f5fbffe2f8c4ced857a5f7b9ee14aa6baf56f401965ae34bf",
+      "after": "e88f3808bea6ec2f5fbffe2f8c4ced857a5f7b9ee14aa6baf56f401965ae34bf"
+    },
+    {
+      "id": "dauis-church",
+      "before": "d0396676b59c95fb1bc75f5bdbea11b2247ecda30b86b9e76dd9022df4332eeb",
+      "after": "d0396676b59c95fb1bc75f5bdbea11b2247ecda30b86b9e76dd9022df4332eeb"
+    },
+    {
+      "id": "san-joaquin-church",
+      "before": "73a1efed68af6644d265e44cbfb6d1783e011515e256b7e09b3bc31b4c51bf49",
+      "after": "73a1efed68af6644d265e44cbfb6d1783e011515e256b7e09b3bc31b4c51bf49"
+    }
+  ]
+}

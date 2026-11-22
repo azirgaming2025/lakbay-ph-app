@@ -1,0 +1,1993 @@
+{
+  "sitemapUnchanged": true,
+  "metadata": [
+    {
+      "id": "el-nido",
+      "url": "https://lakbay.online/destinations/el-nido/",
+      "title": "El Nido, Palawan — Island Hopping & Travel Guide | Lakbay",
+      "description": "El Nido, Palawan. Limestone horizons, hidden lagoons, and days best spent on the water. Guide highlights include lagoon kayaking and island hopping.",
+      "indexable": true
+    },
+    {
+      "id": "coron",
+      "url": "https://lakbay.online/destinations/coron/",
+      "title": "Coron, Palawan — Lakes & Island Hopping | Lakbay",
+      "description": "Coron, Palawan. Clear lakes and dramatic island scenery, above and below the surface. Guide highlights include kayangan Lake and boat excursions.",
+      "indexable": true
+    },
+    {
+      "id": "boracay",
+      "url": "https://lakbay.online/destinations/boracay/",
+      "title": "Boracay, Aklan — White Beach & Travel Guide | Lakbay",
+      "description": "Boracay, Aklan. Barefoot afternoons and soft sand on a classic island escape. Guide highlights include white Beach and sunset sailing.",
+      "indexable": true
+    },
+    {
+      "id": "siargao",
+      "url": "https://lakbay.online/destinations/siargao/",
+      "title": "Siargao, Surigao del Norte — Surfing & Travel Guide | Lakbay",
+      "description": "Siargao, Surigao del Norte. Surf mornings, coconut-lined roads, and an easy island rhythm. Guide highlights include surf lessons and island hopping.",
+      "indexable": true
+    },
+    {
+      "id": "bohol",
+      "url": "https://lakbay.online/destinations/bohol/",
+      "title": "Chocolate Hills & Bohol — Location & Visitor Guide | Lakbay",
+      "description": "Chocolate Hills & Bohol. Rolling hills and riverside scenery with a distinctly Boholano welcome. Guide highlights include loboc River and countryside touring.",
+      "indexable": true
+    },
+    {
+      "id": "batad",
+      "url": "https://lakbay.online/destinations/batad/",
+      "title": "Batad Rice Terraces, Ifugao — Location & Visitor Guide | Lakbay",
+      "description": "Batad Rice Terraces, Ifugao. A mountain amphitheater shaped by generations of Ifugao farmers. Guide highlights include terrace walks and ifugao culture.",
+      "indexable": true
+    },
+    {
+      "id": "vigan",
+      "url": "https://lakbay.online/destinations/vigan/",
+      "title": "Vigan, Ilocos Sur — Heritage Guide | Lakbay",
+      "description": "Vigan, Ilocos Sur. Historic streets, local crafts, and the flavors of northern Luzon. Guide highlights include calle Crisologo and pottery workshops.",
+      "indexable": true
+    },
+    {
+      "id": "intramuros",
+      "url": "https://lakbay.online/destinations/intramuros/",
+      "title": "Intramuros, Metro Manila — Heritage Guide | Lakbay",
+      "description": "Intramuros, Metro Manila. A walled city with stories around every stone corner. Guide highlights include fort Santiago and heritage walks.",
+      "indexable": true
+    },
+    {
+      "id": "sagada",
+      "url": "https://lakbay.online/destinations/sagada/",
+      "title": "Sagada, Mountain Province — Access & Activities | Lakbay",
+      "description": "Sagada, Mountain Province. Pine-scented air, cave adventures, and slow mountain mornings. Guide highlights include guided hikes and cave tours.",
+      "indexable": true
+    },
+    {
+      "id": "batanes",
+      "url": "https://lakbay.online/destinations/batanes/",
+      "title": "Batanes — Location & Visitor Guide | Lakbay",
+      "description": "Batanes. Open horizons, rolling green hills, and resilient Ivatan heritage. Guide highlights include rolling hills and ivatan villages.",
+      "indexable": true
+    },
+    {
+      "id": "puerto-princesa",
+      "url": "https://lakbay.online/destinations/puerto-princesa/",
+      "title": "Puerto Princesa, Palawan — Underground River & Travel Guide | Lakbay",
+      "description": "Puerto Princesa, Palawan. A gateway to forest landscapes and an extraordinary underground river. Guide highlights include mangrove tours and local dining.",
+      "indexable": true
+    },
+    {
+      "id": "mayon",
+      "url": "https://lakbay.online/destinations/mayon/",
+      "title": "Mayon & Legazpi, Albay — Location & Visitor Guide | Lakbay",
+      "description": "Mayon & Legazpi, Albay. Volcanic scenery and warm Bicolano flavors beneath a striking skyline. Guide highlights include scenic viewpoints and cagsawa area.",
+      "indexable": true
+    },
+    {
+      "id": "baguio",
+      "url": "https://lakbay.online/destinations/baguio/",
+      "title": "Baguio, Benguet — Heritage Guide | Lakbay",
+      "description": "Baguio, Benguet. Cooler city days filled with gardens, art, and highland flavors. Guide highlights include art spaces and markets.",
+      "indexable": true
+    },
+    {
+      "id": "moalboal",
+      "url": "https://lakbay.online/destinations/moalboal/",
+      "title": "Moalboal, Cebu — Sardine Run & Snorkeling | Lakbay",
+      "description": "Moalboal, Cebu. A coastal base for snorkeling, diving, and underwater encounters. Guide highlights include sardine schools.",
+      "indexable": true
+    },
+    {
+      "id": "siquijor",
+      "url": "https://lakbay.online/destinations/siquijor/",
+      "title": "Siquijor — Getting There & Travel Tips | Lakbay",
+      "description": "Siquijor. A relaxed island of coastal roads, waterfalls, and local stories. Guide highlights include coastal exploring and sunset beaches.",
+      "indexable": true
+    },
+    {
+      "id": "apo-island",
+      "url": "https://lakbay.online/destinations/apo-island/",
+      "title": "Apo Island, Negros Oriental — Snorkeling & Diving Guide | Lakbay",
+      "description": "Apo Island, Negros Oriental. A small island with a big connection to the sea. Guide highlights include guided snorkeling and marine life.",
+      "indexable": true
+    },
+    {
+      "id": "bantayan",
+      "url": "https://lakbay.online/destinations/bantayan/",
+      "title": "Bantayan Island, Cebu — Getting There & Travel Tips | Lakbay",
+      "description": "Bantayan Island, Cebu. Quiet shorelines and unhurried days in northern Cebu. Guide highlights include beach days and village visits.",
+      "indexable": true
+    },
+    {
+      "id": "iloilo",
+      "url": "https://lakbay.online/destinations/iloilo/",
+      "title": "Iloilo City — Heritage Guide | Lakbay",
+      "description": "Iloilo City. Heritage buildings, riverside walks, and a rewarding local food scene. Guide highlights include heritage districts and river Esplanade.",
+      "indexable": true
+    },
+    {
+      "id": "camiguin",
+      "url": "https://lakbay.online/destinations/camiguin/",
+      "title": "Camiguin — Location & Visitor Guide | Lakbay",
+      "description": "Camiguin. A compact island with volcanic landscapes and refreshing water stops. Guide highlights include waterfalls and island scenery.",
+      "indexable": true
+    },
+    {
+      "id": "samal",
+      "url": "https://lakbay.online/destinations/samal/",
+      "title": "Samal Island, Davao del Norte — Getting There & Travel Tips | Lakbay",
+      "description": "Samal Island, Davao del Norte. An island break just across the water from Davao. Guide highlights include beach stays and island excursions.",
+      "indexable": true
+    },
+    {
+      "id": "lake-sebu",
+      "url": "https://lakbay.online/destinations/lake-sebu/",
+      "title": "Lake Sebu, South Cotabato — Heritage Guide | Lakbay",
+      "description": "Lake Sebu, South Cotabato. Lakeside landscapes and the artistry of T’boli communities. Guide highlights include T’boli weaving and lake scenery.",
+      "indexable": true
+    },
+    {
+      "id": "enchanted-river",
+      "url": "https://lakbay.online/destinations/enchanted-river/",
+      "title": "Hinatuan Enchanted River, Surigao del Sur — Location & Visitor Guide | Lakbay",
+      "description": "Hinatuan Enchanted River, Surigao del Sur. Blue river scenery tucked into a lush southern landscape. Guide highlights include river viewpoints and nature walks.",
+      "indexable": true
+    },
+    {
+      "id": "dahican",
+      "url": "https://lakbay.online/destinations/dahican/",
+      "title": "Dahican Beach, Davao Oriental — Getting There & Travel Tips | Lakbay",
+      "description": "Dahican Beach, Davao Oriental. An open Pacific shoreline with an energetic outdoor spirit. Guide highlights include coastal walks and surf culture.",
+      "indexable": true
+    },
+    {
+      "id": "zamboanga",
+      "url": "https://lakbay.online/destinations/zamboanga/",
+      "title": "Zamboanga City — Heritage Guide | Lakbay",
+      "description": "Zamboanga City. A colorful meeting of coastal scenery, food, and local history. Guide highlights include fort Pilar area and local markets.",
+      "indexable": true
+    },
+    {
+      "id": "fort-santiago",
+      "url": "https://lakbay.online/destinations/fort-santiago/",
+      "title": "Fort Santiago, Metro Manila — Heritage Guide | Lakbay",
+      "description": "Fort Santiago, Metro Manila. Stone fortifications and riverside paths carry Manila’s layered history. Guide highlights include fort grounds and history walk.",
+      "indexable": true
+    },
+    {
+      "id": "casa-manila",
+      "url": "https://lakbay.online/destinations/casa-manila/",
+      "title": "Casa Manila Museum, Metro Manila — Heritage Guide | Lakbay",
+      "description": "Casa Manila Museum, Metro Manila. A house museum opens a window onto old Manila. Guide highlights include heritage interiors.",
+      "indexable": true
+    },
+    {
+      "id": "baluarte-san-diego",
+      "url": "https://lakbay.online/destinations/baluarte-san-diego/",
+      "title": "Baluarte de San Diego, Metro Manila — Heritage Guide | Lakbay",
+      "description": "Baluarte de San Diego, Metro Manila. Circular stonework adds another perspective to the walled city. Guide highlights include stone fortifications and garden setting.",
+      "indexable": true
+    },
+    {
+      "id": "san-agustin-manila",
+      "url": "https://lakbay.online/destinations/san-agustin-manila/",
+      "title": "San Agustin Church, Manila, Metro Manila — Heritage Guide | Lakbay",
+      "description": "San Agustin Church, Manila, Metro Manila. A historic church anchors a quieter Intramuros stop. Guide highlights include church architecture and living heritage.",
+      "indexable": true
+    },
+    {
+      "id": "national-museum-fine-arts",
+      "url": "https://lakbay.online/destinations/national-museum-fine-arts/",
+      "title": "National Museum of Fine Arts, Metro Manila — Heritage Guide | Lakbay",
+      "description": "National Museum of Fine Arts, Metro Manila. Philippine art invites a slower day of looking. Guide highlights include museum galleries.",
+      "indexable": true
+    },
+    {
+      "id": "national-museum-anthropology",
+      "url": "https://lakbay.online/destinations/national-museum-anthropology/",
+      "title": "National Museum of Anthropology, Metro Manila — Heritage Guide | Lakbay",
+      "description": "National Museum of Anthropology, Metro Manila. Collections offer encounters with Philippine cultures and material histories.",
+      "indexable": true
+    },
+    {
+      "id": "national-museum-natural-history",
+      "url": "https://lakbay.online/destinations/national-museum-natural-history/",
+      "title": "National Museum of Natural History, Metro Manila — Heritage Guide | Lakbay",
+      "description": "National Museum of Natural History, Metro Manila. Biodiversity and geology unfold across a national museum’s galleries. Guide highlights include geology displays.",
+      "indexable": true
+    },
+    {
+      "id": "paoay-church",
+      "url": "https://lakbay.online/destinations/paoay-church/",
+      "title": "Paoay Church, Ilocos Norte — Heritage Guide | Lakbay",
+      "description": "Paoay Church, Ilocos Norte. Powerful buttresses frame an enduring Ilocos landmark. Guide highlights include church architecture and ilocos heritage.",
+      "indexable": true
+    },
+    {
+      "id": "santa-maria-church",
+      "url": "https://lakbay.online/destinations/santa-maria-church/",
+      "title": "Santa Maria Church, Ilocos Sur — Heritage Guide | Lakbay",
+      "description": "Santa Maria Church, Ilocos Sur. A hillside church offers a distinctive heritage stop. Guide highlights include church complex and religious heritage.",
+      "indexable": true
+    },
+    {
+      "id": "saud-beach",
+      "url": "https://lakbay.online/destinations/saud-beach/",
+      "title": "Saud Beach, Ilocos Norte — Getting There & Travel Tips | Lakbay",
+      "description": "Saud Beach, Ilocos Norte. A broad northern shoreline invites an unhurried coastal day. Guide highlights include beach walks and northern coastline.",
+      "indexable": true
+    },
+    {
+      "id": "kapurpurawan",
+      "url": "https://lakbay.online/destinations/kapurpurawan/",
+      "title": "Kapurpurawan Rock Formation, Ilocos Norte — Location & Visitor Guide | Lakbay",
+      "description": "Kapurpurawan Rock Formation, Ilocos Norte. Pale coastal rock makes a striking stop near Burgos. Guide highlights include coastal geology and rock formations.",
+      "indexable": true
+    },
+    {
+      "id": "bangui-wind-farm",
+      "url": "https://lakbay.online/destinations/bangui-wind-farm/",
+      "title": "Bangui Wind Farm, Ilocos Norte — Location & Visitor Guide | Lakbay",
+      "description": "Bangui Wind Farm, Ilocos Norte. Wind turbines meet an expansive Ilocos shoreline. Guide highlights include coastal views and wind energy.",
+      "indexable": true
+    },
+    {
+      "id": "tangadan-falls",
+      "url": "https://lakbay.online/destinations/tangadan-falls/",
+      "title": "Tangadan Falls, La Union — Access & Activities | Lakbay",
+      "description": "Tangadan Falls, La Union. A local trail leads toward San Gabriel’s waterfall scenery. Guide highlights include guided trek.",
+      "indexable": true
+    },
+    {
+      "id": "hundred-islands",
+      "url": "https://lakbay.online/destinations/hundred-islands/",
+      "title": "Hundred Islands National Park, Pangasinan — Getting There & Travel Tips | Lakbay",
+      "description": "Hundred Islands National Park, Pangasinan. Small islands scatter across a rewarding Alaminos sea escape. Guide highlights include island hopping and view decks.",
+      "indexable": true
+    },
+    {
+      "id": "patar-beach",
+      "url": "https://lakbay.online/destinations/patar-beach/",
+      "title": "Patar Beach, Pangasinan — Getting There & Travel Tips | Lakbay",
+      "description": "Patar Beach, Pangasinan. Bolinao’s coast makes room for a simple beach day. Guide highlights include shoreline walks and coastal sunsets.",
+      "indexable": true
+    },
+    {
+      "id": "mount-pulag",
+      "url": "https://lakbay.online/destinations/mount-pulag/",
+      "title": "Mount Pulag, Benguet / Ifugao / Nueva Vizcaya — Trek Planning | Lakbay",
+      "description": "Mount Pulag, Benguet / Ifugao / Nueva Vizcaya. Highland trails connect forest, grassland, and open mountain views. Guide highlights include mountain trek and highland ecology.",
+      "indexable": true
+    },
+    {
+      "id": "mount-ulap",
+      "url": "https://lakbay.online/destinations/mount-ulap/",
+      "title": "Mount Ulap, Benguet — Access & Activities | Lakbay",
+      "description": "Mount Ulap, Benguet. Pine-country paths and ridgelines shape a Benguet hiking day. Guide highlights include ridge walks and pine landscapes.",
+      "indexable": true
+    },
+    {
+      "id": "northern-blossom",
+      "url": "https://lakbay.online/destinations/northern-blossom/",
+      "title": "Northern Blossom Flower Farm, Benguet — Location & Visitor Guide | Lakbay",
+      "description": "Northern Blossom Flower Farm, Benguet. Flower beds brighten the cool mountain setting of Atok. Guide highlights include flower displays and mountain backdrop.",
+      "indexable": true
+    },
+    {
+      "id": "la-trinidad-strawberry-farm",
+      "url": "https://lakbay.online/destinations/la-trinidad-strawberry-farm/",
+      "title": "La Trinidad Strawberry Farm, Benguet — Location & Visitor Guide | Lakbay",
+      "description": "La Trinidad Strawberry Farm, Benguet. Farm visits bring you closer to Benguet’s strawberry-growing culture. Guide highlights include local produce.",
+      "indexable": true
+    },
+    {
+      "id": "stobosa",
+      "url": "https://lakbay.online/destinations/stobosa/",
+      "title": "Colors of StoBoSa, Benguet — Heritage Guide | Lakbay",
+      "description": "Colors of StoBoSa, Benguet. A painted hillside shows a community’s creative collaboration. Guide highlights include community art and hillside colors.",
+      "indexable": true
+    },
+    {
+      "id": "hungduan-terraces",
+      "url": "https://lakbay.online/destinations/hungduan-terraces/",
+      "title": "Hungduan Rice Terraces, Ifugao — Heritage Guide | Lakbay",
+      "description": "Hungduan Rice Terraces, Ifugao. Working rice fields trace the contours of Ifugao mountains. Guide highlights include ifugao farming and cultural landscape.",
+      "indexable": true
+    },
+    {
+      "id": "bangaan-terraces",
+      "url": "https://lakbay.online/destinations/bangaan-terraces/",
+      "title": "Bangaan Rice Terraces, Ifugao — Heritage Guide | Lakbay",
+      "description": "Bangaan Rice Terraces, Ifugao. Terraced slopes surround a traditional village setting. Guide highlights include village landscape.",
+      "indexable": true
+    },
+    {
+      "id": "callao-cave",
+      "url": "https://lakbay.online/destinations/callao-cave/",
+      "title": "Callao Cave, Cagayan — Access & Activities | Lakbay",
+      "description": "Callao Cave, Cagayan. Limestone chambers make a memorable Peñablanca excursion. Guide highlights include cave chambers and limestone scenery.",
+      "indexable": true
+    },
+    {
+      "id": "palaui-island",
+      "url": "https://lakbay.online/destinations/palaui-island/",
+      "title": "Palaui Island, Cagayan — Getting There & Travel Tips | Lakbay",
+      "description": "Palaui Island, Cagayan. A northern island pairs coastal scenery with a protected seascape. Guide highlights include island scenery and coastal trails.",
+      "indexable": true
+    },
+    {
+      "id": "cape-engano-lighthouse",
+      "url": "https://lakbay.online/destinations/cape-engano-lighthouse/",
+      "title": "Cape Engaño Lighthouse, Cagayan — Heritage Guide | Lakbay",
+      "description": "Cape Engaño Lighthouse, Cagayan. A hilltop lighthouse watches over Palaui’s rugged coast. Guide highlights include historic lighthouse and sea panoramas.",
+      "indexable": true
+    },
+    {
+      "id": "ilagan-japanese-tunnel",
+      "url": "https://lakbay.online/destinations/ilagan-japanese-tunnel/",
+      "title": "Ilagan Japanese Tunnel, Isabela — Heritage Guide | Lakbay",
+      "description": "Ilagan Japanese Tunnel, Isabela. A wartime tunnel creates a focused history stop. Guide highlights include wartime history and tunnel visit.",
+      "indexable": true
+    },
+    {
+      "id": "balete-pass",
+      "url": "https://lakbay.online/destinations/balete-pass/",
+      "title": "Balete Pass, Nueva Vizcaya — Heritage Guide | Lakbay",
+      "description": "Balete Pass, Nueva Vizcaya. Mountain scenery accompanies memorials to a wartime battlefield. Guide highlights include war memorials and mountain views.",
+      "indexable": true
+    },
+    {
+      "id": "bayombong-cathedral",
+      "url": "https://lakbay.online/destinations/bayombong-cathedral/",
+      "title": "Bayombong Cathedral, Nueva Vizcaya — Heritage Guide | Lakbay",
+      "description": "Bayombong Cathedral, Nueva Vizcaya. A historic cathedral adds depth to a Bayombong visit. Guide highlights include cathedral architecture and local history.",
+      "indexable": true
+    },
+    {
+      "id": "governors-rapids",
+      "url": "https://lakbay.online/destinations/governors-rapids/",
+      "title": "Governor’s Rapids, Quirino — Access & Activities | Lakbay",
+      "description": "Governor’s Rapids, Quirino. A river landscape offers another side of inland Luzon. Guide highlights include river scenery and local guiding.",
+      "indexable": true
+    },
+    {
+      "id": "anawangin-cove",
+      "url": "https://lakbay.online/destinations/anawangin-cove/",
+      "title": "Anawangin Cove, Zambales — Getting There & Travel Tips | Lakbay",
+      "description": "Anawangin Cove, Zambales. A tucked-away cove rewards a carefully planned coastal excursion. Guide highlights include cove scenery and coastal camping.",
+      "indexable": true
+    },
+    {
+      "id": "nagsasa-cove",
+      "url": "https://lakbay.online/destinations/nagsasa-cove/",
+      "title": "Nagsasa Cove, Zambales — Getting There & Travel Tips | Lakbay",
+      "description": "Nagsasa Cove, Zambales. A quieter Zambales cove makes space for coastal downtime. Guide highlights include cove views and beach time.",
+      "indexable": true
+    },
+    {
+      "id": "capones-island",
+      "url": "https://lakbay.online/destinations/capones-island/",
+      "title": "Capones Island, Zambales — Getting There & Travel Tips | Lakbay",
+      "description": "Capones Island, Zambales. An offshore island extends a San Antonio coastal trip. Guide highlights include island excursion and coastal landscape.",
+      "indexable": true
+    },
+    {
+      "id": "mount-samat-shrine",
+      "url": "https://lakbay.online/destinations/mount-samat-shrine/",
+      "title": "Mount Samat National Shrine, Bataan — Heritage Guide | Lakbay",
+      "description": "Mount Samat National Shrine, Bataan. A mountain memorial honors wartime courage and sacrifice. Guide highlights include memorial cross and wartime history.",
+      "indexable": true
+    },
+    {
+      "id": "biak-na-bato",
+      "url": "https://lakbay.online/destinations/biak-na-bato/",
+      "title": "Biak-na-Bato National Park, Bulacan — Access & Activities | Lakbay",
+      "description": "Biak-na-Bato National Park, Bulacan. Rock, river, and revolutionary history meet in a protected landscape. Guide highlights include limestone landscape and historical trails.",
+      "indexable": true
+    },
+    {
+      "id": "barasoain-church",
+      "url": "https://lakbay.online/destinations/barasoain-church/",
+      "title": "Barasoain Church, Bulacan — Heritage Guide | Lakbay",
+      "description": "Barasoain Church, Bulacan. A Malolos church holds an important place in republican history. Guide highlights include historic church.",
+      "indexable": true
+    },
+    {
+      "id": "minalungao",
+      "url": "https://lakbay.online/destinations/minalungao/",
+      "title": "Minalungao National Park, Nueva Ecija — Location & Visitor Guide | Lakbay",
+      "description": "Minalungao National Park, Nueva Ecija. River scenery and rock formations distinguish General Tinio’s protected park. Guide highlights include river landscape.",
+      "indexable": true
+    },
+    {
+      "id": "museo-de-baler",
+      "url": "https://lakbay.online/destinations/museo-de-baler/",
+      "title": "Museo de Baler, Aurora — Heritage Guide | Lakbay",
+      "description": "Museo de Baler, Aurora. A town museum adds cultural context to a coastal holiday. Guide highlights include local museum and town heritage.",
+      "indexable": true
+    },
+    {
+      "id": "sabang-beach-baler",
+      "url": "https://lakbay.online/destinations/sabang-beach-baler/",
+      "title": "Sabang Beach, Baler, Aurora — Access & Activities | Lakbay",
+      "description": "Sabang Beach, Baler, Aurora. Baler’s well-known surf coast invites time beside the Pacific. Guide highlights include surf lessons and pacific coastline.",
+      "indexable": true
+    },
+    {
+      "id": "pagsanjan-falls",
+      "url": "https://lakbay.online/destinations/pagsanjan-falls/",
+      "title": "Pagsanjan Falls, Laguna — Access & Activities | Lakbay",
+      "description": "Pagsanjan Falls, Laguna. A river journey leads toward one of Laguna’s notable waterfalls. Guide highlights include waterfall views.",
+      "indexable": true
+    },
+    {
+      "id": "rizal-shrine-calamba",
+      "url": "https://lakbay.online/destinations/rizal-shrine-calamba/",
+      "title": "Rizal Shrine, Calamba, Laguna — Heritage Guide | Lakbay",
+      "description": "Rizal Shrine, Calamba, Laguna. A commemorative home brings José Rizal’s early life into focus. Guide highlights include rizal history and house museum.",
+      "indexable": true
+    },
+    {
+      "id": "mount-makiling",
+      "url": "https://lakbay.online/destinations/mount-makiling/",
+      "title": "Mount Makiling, Laguna / Batangas — Location & Visitor Guide | Lakbay",
+      "description": "Mount Makiling, Laguna / Batangas. A forested mountain anchors a familiar southern Luzon landscape. Guide highlights include forest landscape and mountain heritage.",
+      "indexable": true
+    },
+    {
+      "id": "taal-basilica",
+      "url": "https://lakbay.online/destinations/taal-basilica/",
+      "title": "Taal Basilica, Batangas — Heritage Guide | Lakbay",
+      "description": "Taal Basilica, Batangas. An imposing basilica anchors Taal’s heritage townscape. Guide highlights include church architecture and heritage town.",
+      "indexable": true
+    },
+    {
+      "id": "aguinaldo-shrine",
+      "url": "https://lakbay.online/destinations/aguinaldo-shrine/",
+      "title": "Aguinaldo Shrine, Cavite — Heritage Guide | Lakbay",
+      "description": "Aguinaldo Shrine, Cavite. A Kawit landmark connects visitors with Philippine independence history. Guide highlights include historic home.",
+      "indexable": true
+    },
+    {
+      "id": "kawit-mary-magdalene",
+      "url": "https://lakbay.online/destinations/kawit-mary-magdalene/",
+      "title": "St. Mary Magdalene Church, Kawit, Cavite — Heritage Guide | Lakbay",
+      "description": "St. Mary Magdalene Church, Kawit, Cavite. A parish church adds another stop to Kawit’s heritage trail. Guide highlights include parish heritage and historic architecture.",
+      "indexable": true
+    },
+    {
+      "id": "bonifacio-trial-house",
+      "url": "https://lakbay.online/destinations/bonifacio-trial-house/",
+      "title": "Bonifacio Trial House, Cavite — Heritage Guide | Lakbay",
+      "description": "Bonifacio Trial House, Cavite. A Maragondon house museum recalls a difficult revolutionary chapter. Guide highlights include revolutionary history.",
+      "indexable": true
+    },
+    {
+      "id": "maragondon-church",
+      "url": "https://lakbay.online/destinations/maragondon-church/",
+      "title": "Maragondon Church, Cavite — Heritage Guide | Lakbay",
+      "description": "Maragondon Church, Cavite. A historic parish offers a reflective Maragondon visit. Guide highlights include church heritage and town walk.",
+      "indexable": true
+    },
+    {
+      "id": "sampaloc-lake",
+      "url": "https://lakbay.online/destinations/sampaloc-lake/",
+      "title": "Sampaloc Lake, Laguna — Location & Visitor Guide | Lakbay",
+      "description": "Sampaloc Lake, Laguna. A lakeside setting brings a different rhythm to San Pablo. Guide highlights include lakeside walk and crater-lake scenery.",
+      "indexable": true
+    },
+    {
+      "id": "cagbalete-island",
+      "url": "https://lakbay.online/destinations/cagbalete-island/",
+      "title": "Cagbalete Island, Quezon — Getting There & Travel Tips | Lakbay",
+      "description": "Cagbalete Island, Quezon. An island off Mauban invites a slower coastal stay. Guide highlights include island escape and coastal views.",
+      "indexable": true
+    },
+    {
+      "id": "apo-reef",
+      "url": "https://lakbay.online/destinations/apo-reef/",
+      "title": "Apo Reef Natural Park, Occidental Mindoro — Access & Activities | Lakbay",
+      "description": "Apo Reef Natural Park, Occidental Mindoro. Offshore reefs and islands make a specialist marine escape. Guide highlights include marine habitat and reef exploration.",
+      "indexable": true
+    },
+    {
+      "id": "tabon-caves",
+      "url": "https://lakbay.online/destinations/tabon-caves/",
+      "title": "Tabon Cave Complex, Palawan — Heritage Guide | Lakbay",
+      "description": "Tabon Cave Complex, Palawan. Caves at Lipuun Point preserve important traces of Philippine prehistory. Guide highlights include archaeology and limestone caves.",
+      "indexable": true
+    },
+    {
+      "id": "tubbataha-reefs",
+      "url": "https://lakbay.online/destinations/tubbataha-reefs/",
+      "title": "Tubbataha Reefs Natural Park, Palawan — Access & Activities | Lakbay",
+      "description": "Tubbataha Reefs Natural Park, Palawan. Remote reefs invite a carefully planned diving expedition. Guide highlights include reef diving and marine conservation.",
+      "indexable": true
+    },
+    {
+      "id": "kayangan-lake",
+      "url": "https://lakbay.online/destinations/kayangan-lake/",
+      "title": "Kayangan Lake, Palawan — Location & Visitor Guide | Lakbay",
+      "description": "Kayangan Lake, Palawan. A clear lake adds a memorable Coron island stop. Guide highlights include lake scenery and island excursion.",
+      "indexable": true
+    },
+    {
+      "id": "barracuda-lake",
+      "url": "https://lakbay.online/destinations/barracuda-lake/",
+      "title": "Barracuda Lake, Palawan — Location & Visitor Guide | Lakbay",
+      "description": "Barracuda Lake, Palawan. A limestone-framed lake offers another perspective on Coron’s islands. Guide highlights include limestone scenery and lake visit.",
+      "indexable": true
+    },
+    {
+      "id": "maquinit-hot-spring",
+      "url": "https://lakbay.online/destinations/maquinit-hot-spring/",
+      "title": "Maquinit Hot Spring, Palawan — Location & Visitor Guide | Lakbay",
+      "description": "Maquinit Hot Spring, Palawan. A hot-spring stop offers a slower Coron afternoon. Guide highlights include hot springs and relaxed visit.",
+      "indexable": true
+    },
+    {
+      "id": "bonbon-beach",
+      "url": "https://lakbay.online/destinations/bonbon-beach/",
+      "title": "Bonbon Beach, Romblon — Getting There & Travel Tips | Lakbay",
+      "description": "Bonbon Beach, Romblon. A Romblon shoreline makes a gentle island-day destination. Guide highlights include beach scenery and island coastline.",
+      "indexable": true
+    },
+    {
+      "id": "cresta-de-gallo",
+      "url": "https://lakbay.online/destinations/cresta-de-gallo/",
+      "title": "Cresta de Gallo, Romblon — Getting There & Travel Tips | Lakbay",
+      "description": "Cresta de Gallo, Romblon. A small offshore escape rewards a weather-aware island excursion. Guide highlights include sea views.",
+      "indexable": true
+    },
+    {
+      "id": "maniwaya-island",
+      "url": "https://lakbay.online/destinations/maniwaya-island/",
+      "title": "Maniwaya Island, Marinduque — Getting There & Travel Tips | Lakbay",
+      "description": "Maniwaya Island, Marinduque. A Marinduque island pairs coastal scenery with community life. Guide highlights include island stay and beach walks.",
+      "indexable": true
+    },
+    {
+      "id": "iglit-baco",
+      "url": "https://lakbay.online/destinations/iglit-baco/",
+      "title": "Mounts Iglit–Baco Natural Park, Occidental Mindoro / Oriental Mindoro — Access & Activities | Lakbay",
+      "description": "Mounts Iglit–Baco Natural Park, Occidental Mindoro / Oriental Mindoro. Rugged Mindoro uplands shelter important wildlife habitat.",
+      "indexable": true
+    },
+    {
+      "id": "mount-malindig",
+      "url": "https://lakbay.online/destinations/mount-malindig/",
+      "title": "Mount Malindig, Marinduque — Access & Activities | Lakbay",
+      "description": "Mount Malindig, Marinduque. A mountain landscape adds an inland dimension to Marinduque. Guide highlights include guided outdoors.",
+      "indexable": true
+    },
+    {
+      "id": "bagasbas-beach",
+      "url": "https://lakbay.online/destinations/bagasbas-beach/",
+      "title": "Bagasbas Beach, Camarines Norte — Access & Activities | Lakbay",
+      "description": "Bagasbas Beach, Camarines Norte. A long Daet shoreline carries Bicol’s surf culture. Guide highlights include surf lessons and beach walks.",
+      "indexable": true
+    },
+    {
+      "id": "puraran-beach",
+      "url": "https://lakbay.online/destinations/puraran-beach/",
+      "title": "Puraran Beach, Catanduanes — Access & Activities | Lakbay",
+      "description": "Puraran Beach, Catanduanes. Catanduanes surf meets a distinctive reef-fringed coastal setting. Guide highlights include surf culture and coastal scenery.",
+      "indexable": true
+    },
+    {
+      "id": "calaguas-islands",
+      "url": "https://lakbay.online/destinations/calaguas-islands/",
+      "title": "Calaguas Islands, Camarines Norte — Getting There & Travel Tips | Lakbay",
+      "description": "Calaguas Islands, Camarines Norte. A boat journey opens onto Camarines Norte’s island coast. Guide highlights include island hopping and beach scenery.",
+      "indexable": true
+    },
+    {
+      "id": "caramoan-islands",
+      "url": "https://lakbay.online/destinations/caramoan-islands/",
+      "title": "Caramoan Islands, Camarines Sur — Getting There & Travel Tips | Lakbay",
+      "description": "Caramoan Islands, Camarines Sur. Camarines Sur’s island landscapes reward a flexible coastal itinerary. Guide highlights include island hopping and coastal scenery.",
+      "indexable": true
+    },
+    {
+      "id": "gota-beach",
+      "url": "https://lakbay.online/destinations/gota-beach/",
+      "title": "Gota Beach, Camarines Sur — Getting There & Travel Tips | Lakbay",
+      "description": "Gota Beach, Camarines Sur. A Caramoan beach stop extends a peninsula escape. Guide highlights include beach scenery and peninsula exploring.",
+      "indexable": true
+    },
+    {
+      "id": "mount-isarog",
+      "url": "https://lakbay.online/destinations/mount-isarog/",
+      "title": "Mount Isarog Natural Park, Camarines Sur — Access & Activities | Lakbay",
+      "description": "Mount Isarog Natural Park, Camarines Sur. A forested mountain invites a guided Bicol nature visit. Guide highlights include forest landscape and mountain trails.",
+      "indexable": true
+    },
+    {
+      "id": "bulusan-lake",
+      "url": "https://lakbay.online/destinations/bulusan-lake/",
+      "title": "Bulusan Lake, Sorsogon — Location & Visitor Guide | Lakbay",
+      "description": "Bulusan Lake, Sorsogon. A lake beneath forested slopes adds a peaceful Sorsogon stop. Guide highlights include lake scenery and forest setting.",
+      "indexable": true
+    },
+    {
+      "id": "donsol-whale-sharks",
+      "url": "https://lakbay.online/destinations/donsol-whale-sharks/",
+      "title": "Donsol Whale Shark Watching, Sorsogon — Access & Activities | Lakbay",
+      "description": "Donsol Whale Shark Watching, Sorsogon. Wildlife tourism brings visitors into a coastal conservation story. Guide highlights include wildlife watching and community conservation.",
+      "indexable": true
+    },
+    {
+      "id": "cagsawa-ruins",
+      "url": "https://lakbay.online/destinations/cagsawa-ruins/",
+      "title": "Cagsawa Ruins, Albay — Heritage Guide | Lakbay",
+      "description": "Cagsawa Ruins, Albay. A surviving church tower anchors an iconic Albay landscape. Guide highlights include church ruins and albay history.",
+      "indexable": true
+    },
+    {
+      "id": "daraga-church",
+      "url": "https://lakbay.online/destinations/daraga-church/",
+      "title": "Daraga Church, Albay — Heritage Guide | Lakbay",
+      "description": "Daraga Church, Albay. A hilltop parish church adds architectural interest to Daraga. Guide highlights include church architecture and bicol heritage.",
+      "indexable": true
+    },
+    {
+      "id": "first-rizal-monument",
+      "url": "https://lakbay.online/destinations/first-rizal-monument/",
+      "title": "First Rizal Monument, Daet, Camarines Norte — Heritage Guide | Lakbay",
+      "description": "First Rizal Monument, Daet, Camarines Norte. A Daet memorial offers a compact national-history stop. Guide highlights include rizal memorial and town history.",
+      "indexable": true
+    },
+    {
+      "id": "magellans-cross",
+      "url": "https://lakbay.online/destinations/magellans-cross/",
+      "title": "Magellan’s Cross, Cebu — Heritage Guide | Lakbay",
+      "description": "Magellan’s Cross, Cebu. A small pavilion preserves an important chapter of Cebu’s religious history. Guide highlights include cross pavilion and heritage district.",
+      "indexable": true
+    },
+    {
+      "id": "basilica-santo-nino-cebu",
+      "url": "https://lakbay.online/destinations/basilica-santo-nino-cebu/",
+      "title": "Basilica Minore del Santo Niño, Cebu — Heritage Guide | Lakbay",
+      "description": "Basilica Minore del Santo Niño, Cebu. Living devotion and heritage meet in Cebu’s basilica precinct. Guide highlights include religious heritage.",
+      "indexable": true
+    },
+    {
+      "id": "fort-san-pedro-cebu",
+      "url": "https://lakbay.online/destinations/fort-san-pedro-cebu/",
+      "title": "Fort San Pedro, Cebu — Heritage Guide | Lakbay",
+      "description": "Fort San Pedro, Cebu. Stone walls offer a quieter pause amid Cebu City’s historic centre. Guide highlights include stone fort and heritage walk.",
+      "indexable": true
+    },
+    {
+      "id": "osmena-peak",
+      "url": "https://lakbay.online/destinations/osmena-peak/",
+      "title": "Osmeña Peak, Cebu — Access & Activities | Lakbay",
+      "description": "Osmeña Peak, Cebu. Jagged limestone hills frame a highland walk in southern Cebu. Guide highlights include summit hike.",
+      "indexable": true
+    },
+    {
+      "id": "kawasan-falls-badian",
+      "url": "https://lakbay.online/destinations/kawasan-falls-badian/",
+      "title": "Kawasan Falls, Cebu — Access & Activities | Lakbay",
+      "description": "Kawasan Falls, Cebu. Waterfall scenery and river adventures draw visitors to Badian. Guide highlights include waterfalls and river adventure.",
+      "indexable": true
+    },
+    {
+      "id": "malapascua-island",
+      "url": "https://lakbay.online/destinations/malapascua-island/",
+      "title": "Malapascua Island, Cebu — Getting There & Travel Tips | Lakbay",
+      "description": "Malapascua Island, Cebu. An island off northern Cebu pairs beaches with a diving culture. Guide highlights include island beaches and diving base.",
+      "indexable": true
+    },
+    {
+      "id": "baclayon-church",
+      "url": "https://lakbay.online/destinations/baclayon-church/",
+      "title": "Baclayon Church and Museum, Bohol — Heritage Guide | Lakbay",
+      "description": "Baclayon Church and Museum, Bohol. Religious art and coral-stone heritage anchor a historic Bohol town. Guide highlights include church heritage and religious museum.",
+      "indexable": true
+    },
+    {
+      "id": "loboc-river",
+      "url": "https://lakbay.online/destinations/loboc-river/",
+      "title": "Loboc River, Bohol — Location & Visitor Guide | Lakbay",
+      "description": "Loboc River, Bohol. Green riverbanks provide a gentle change from Bohol’s coastal scenery. Guide highlights include river scenery and local culture.",
+      "indexable": true
+    },
+    {
+      "id": "hinagdanan-cave",
+      "url": "https://lakbay.online/destinations/hinagdanan-cave/",
+      "title": "Hinagdanan Cave, Bohol — Location & Visitor Guide | Lakbay",
+      "description": "Hinagdanan Cave, Bohol. Light filtering underground reveals limestone formations and a cave lagoon. Guide highlights include limestone cave and underground lagoon.",
+      "indexable": true
+    },
+    {
+      "id": "alicia-panoramic-park",
+      "url": "https://lakbay.online/destinations/alicia-panoramic-park/",
+      "title": "Alicia Panoramic Park, Bohol — Access & Activities | Lakbay",
+      "description": "Alicia Panoramic Park, Bohol. Grass-covered ridges reveal another side of Bohol’s geological landscape. Guide highlights include ridge trails and geopark scenery.",
+      "indexable": true
+    },
+    {
+      "id": "lamanok-point",
+      "url": "https://lakbay.online/destinations/lamanok-point/",
+      "title": "Lamanok Point, Bohol — Heritage Guide | Lakbay",
+      "description": "Lamanok Point, Bohol. Coastal limestone and archaeological traces meet along Anda’s shoreline. Guide highlights include archaeological landscape.",
+      "indexable": true
+    },
+    {
+      "id": "the-ruins-talisay",
+      "url": "https://lakbay.online/destinations/the-ruins-talisay/",
+      "title": "The Ruins, Negros Occidental — Heritage Guide | Lakbay",
+      "description": "The Ruins, Negros Occidental. A prominent heritage landmark adds a cultural stop in Talisay. Guide highlights include talisay visit.",
+      "indexable": true
+    },
+    {
+      "id": "mambukal-resort-sanctuary",
+      "url": "https://lakbay.online/destinations/mambukal-resort-sanctuary/",
+      "title": "Mambukal Resort and Wildlife Sanctuary, Negros Occidental — Location & Visitor Guide | Lakbay",
+      "description": "Mambukal Resort and Wildlife Sanctuary, Negros Occidental. Forest landscapes and waterfall trails invite a slower day in Murcia. Guide highlights include forest setting.",
+      "indexable": true
+    },
+    {
+      "id": "danjugan-island",
+      "url": "https://lakbay.online/destinations/danjugan-island/",
+      "title": "Danjugan Island, Negros Occidental — Location & Visitor Guide | Lakbay",
+      "description": "Danjugan Island, Negros Occidental. Conservation shapes an island landscape of reefs, lagoons, and forest. Guide highlights include marine sanctuary and forest lagoons.",
+      "indexable": true
+    },
+    {
+      "id": "balay-negrense",
+      "url": "https://lakbay.online/destinations/balay-negrense/",
+      "title": "Balay Negrense, Negros Occidental — Visitor Access | Lakbay",
+      "description": "Balay Negrense, Negros Occidental. Read about the historic house in Silay and its restoration. Confirm whether the museum interior is open before visiting.",
+      "indexable": false
+    },
+    {
+      "id": "balinsasayao-twin-lakes",
+      "url": "https://lakbay.online/destinations/balinsasayao-twin-lakes/",
+      "title": "Balinsasayao Twin Lakes Natural Park, Negros Oriental — Location & Visitor Guide | Lakbay",
+      "description": "Balinsasayao Twin Lakes Natural Park, Negros Oriental. Forest-fringed upland lakes reward an escape from the coast. Guide highlights include forest trails.",
+      "indexable": true
+    },
+    {
+      "id": "rizal-boulevard-dumaguete",
+      "url": "https://lakbay.online/destinations/rizal-boulevard-dumaguete/",
+      "title": "Rizal Boulevard, Negros Oriental — Heritage Guide | Lakbay",
+      "description": "Rizal Boulevard, Negros Oriental. A seafront promenade links Dumaguete’s everyday life and historic streets. Guide highlights include waterfront walk and city heritage.",
+      "indexable": true
+    },
+    {
+      "id": "casaroro-falls",
+      "url": "https://lakbay.online/destinations/casaroro-falls/",
+      "title": "Casaroro Falls, Negros Oriental — Access & Activities | Lakbay",
+      "description": "Casaroro Falls, Negros Oriental. A forest waterfall makes Valencia a rewarding guided nature excursion. Guide highlights include waterfall trek and forest scenery.",
+      "indexable": true
+    },
+    {
+      "id": "manjuyod-sandbar",
+      "url": "https://lakbay.online/destinations/manjuyod-sandbar/",
+      "title": "Manjuyod White Sandbar, Negros Oriental — Getting There & Travel Tips | Lakbay",
+      "description": "Manjuyod White Sandbar, Negros Oriental. Tides transform a pale sandbar off the Negros coast. Guide highlights include tidal sandbar and boat excursion.",
+      "indexable": true
+    },
+    {
+      "id": "cambugahay-falls",
+      "url": "https://lakbay.online/destinations/cambugahay-falls/",
+      "title": "Cambugahay Falls, Siquijor — Location & Visitor Guide | Lakbay",
+      "description": "Cambugahay Falls, Siquijor. Tiered cascades and leafy pools form a familiar Lazi escape. Guide highlights include tiered waterfall and natural pools.",
+      "indexable": true
+    },
+    {
+      "id": "lazi-church-convent",
+      "url": "https://lakbay.online/destinations/lazi-church-convent/",
+      "title": "Lazi Church and Convent, Siquijor — Heritage Guide | Lakbay",
+      "description": "Lazi Church and Convent, Siquijor. A church-and-convent complex anchors Lazi’s historic centre. Guide highlights include church complex and convent heritage.",
+      "indexable": true
+    },
+    {
+      "id": "cantabon-cave",
+      "url": "https://lakbay.online/destinations/cantabon-cave/",
+      "title": "Cantabon Cave, Siquijor — Access & Activities | Lakbay",
+      "description": "Cantabon Cave, Siquijor. Underground formations reveal a different landscape beneath Siquijor’s hills. Guide highlights include cave exploration and limestone formations.",
+      "indexable": true
+    },
+    {
+      "id": "miagao-church",
+      "url": "https://lakbay.online/destinations/miagao-church/",
+      "title": "Miagao Church, Iloilo — Heritage Guide | Lakbay",
+      "description": "Miagao Church, Iloilo. Carved stone and local craftsmanship distinguish this heritage church. Guide highlights include baroque architecture and stone carving.",
+      "indexable": true
+    },
+    {
+      "id": "molo-church",
+      "url": "https://lakbay.online/destinations/molo-church/",
+      "title": "Molo Church, Iloilo — Heritage Guide | Lakbay",
+      "description": "Molo Church, Iloilo. Twin spires and religious art mark a beloved Iloilo landmark. Guide highlights include church architecture and molo heritage.",
+      "indexable": true
+    },
+    {
+      "id": "islas-de-gigantes",
+      "url": "https://lakbay.online/destinations/islas-de-gigantes/",
+      "title": "Islas de Gigantes, Iloilo — Getting There & Travel Tips | Lakbay",
+      "description": "Islas de Gigantes, Iloilo. Northern Iloilo’s island group invites boat journeys and coastal exploration. Guide highlights include island excursions and coastal scenery.",
+      "indexable": true
+    },
+    {
+      "id": "bucari-leon",
+      "url": "https://lakbay.online/destinations/bucari-leon/",
+      "title": "Bucari, Iloilo — Location & Visitor Guide | Lakbay",
+      "description": "Bucari, Iloilo. Pine-covered uplands offer a cooler retreat above Leon. Guide highlights include pine scenery and highland walks.",
+      "indexable": true
+    },
+    {
+      "id": "alubihod-beach",
+      "url": "https://lakbay.online/destinations/alubihod-beach/",
+      "title": "Alubihod Beach, Guimaras — Getting There & Travel Tips | Lakbay",
+      "description": "Alubihod Beach, Guimaras. A Guimaras beach stop pairs coastal scenery with nearby island excursions. Guide highlights include beach scenery and island gateway.",
+      "indexable": true
+    },
+    {
+      "id": "guisi-lighthouse",
+      "url": "https://lakbay.online/destinations/guisi-lighthouse/",
+      "title": "Guisi Lighthouse, Guimaras — Location & Directions | Lakbay",
+      "description": "Find Guisi Lighthouse in Sitio Guisi, Barangay Dolores, Nueva Valencia, Guimaras. Get travel directions and see what to confirm before visiting.",
+      "indexable": true
+    },
+    {
+      "id": "taklong-marine-reserve",
+      "url": "https://lakbay.online/destinations/taklong-marine-reserve/",
+      "title": "Taklong Island National Marine Reserve, Guimaras — Location & Visitor Guide | Lakbay",
+      "description": "Taklong Island National Marine Reserve, Guimaras. Protected waters frame a community-minded island exploration in Guimaras. Guide highlights include island scenery.",
+      "indexable": true
+    },
+    {
+      "id": "malalison-island",
+      "url": "https://lakbay.online/destinations/malalison-island/",
+      "title": "Malalison Island, Antique — Getting There & Travel Tips | Lakbay",
+      "description": "Malalison Island, Antique. Coastal village life meets scenic ridges off Culasi. Guide highlights include island ridges and community visit.",
+      "indexable": true
+    },
+    {
+      "id": "seco-island",
+      "url": "https://lakbay.online/destinations/seco-island/",
+      "title": "Seco Island, Antique — Getting There & Travel Tips | Lakbay",
+      "description": "Seco Island, Antique. A remote island outing reveals another stretch of Antique’s coastline. Guide highlights include island excursion and coastal scenery.",
+      "indexable": true
+    },
+    {
+      "id": "bugang-river",
+      "url": "https://lakbay.online/destinations/bugang-river/",
+      "title": "Bugang River, Antique — Location & Visitor Guide | Lakbay",
+      "description": "Bugang River, Antique. Community conservation protects a river flowing through Pandan. Guide highlights include river scenery.",
+      "indexable": true
+    },
+    {
+      "id": "bakhawan-ecopark",
+      "url": "https://lakbay.online/destinations/bakhawan-ecopark/",
+      "title": "Bakhawan Ecopark, Aklan — Location & Visitor Guide | Lakbay",
+      "description": "Bakhawan Ecopark, Aklan. An elevated walkway reveals Kalibo’s mangrove restoration landscape. Guide highlights include mangrove walkway and coastal habitat.",
+      "indexable": true
+    },
+    {
+      "id": "jawili-falls",
+      "url": "https://lakbay.online/destinations/jawili-falls/",
+      "title": "Jawili Falls, Aklan — Location & Visitor Guide | Lakbay",
+      "description": "Jawili Falls, Aklan. Tiered rock basins create a freshwater detour in Tangalan. Guide highlights include waterfall basins and tangalan scenery.",
+      "indexable": true
+    },
+    {
+      "id": "panay-church",
+      "url": "https://lakbay.online/destinations/panay-church/",
+      "title": "Santa Monica Church, Panay, Capiz — Heritage Guide | Lakbay",
+      "description": "Santa Monica Church, Panay, Capiz. A historic church and imposing bell anchor the town of Panay. Guide highlights include panay bell.",
+      "indexable": true
+    },
+    {
+      "id": "baybay-beach-roxas",
+      "url": "https://lakbay.online/destinations/baybay-beach-roxas/",
+      "title": "Baybay Beach, Capiz — Getting There & Travel Tips | Lakbay",
+      "description": "Baybay Beach, Capiz. Roxas City’s coastal promenade invites an unhurried seaside break. Guide highlights include coastal stroll and roxas seaside.",
+      "indexable": true
+    },
+    {
+      "id": "panublion-museum",
+      "url": "https://lakbay.online/destinations/panublion-museum/",
+      "title": "Ang Panublion Museum, Capiz — Heritage Guide | Lakbay",
+      "description": "Ang Panublion Museum, Capiz. A repurposed water tank holds stories of Roxas City. Guide highlights include local museum and civic heritage.",
+      "indexable": true
+    },
+    {
+      "id": "san-juanico-bridge",
+      "url": "https://lakbay.online/destinations/san-juanico-bridge/",
+      "title": "San Juanico Bridge, Leyte — Heritage Guide | Lakbay",
+      "description": "San Juanico Bridge, Leyte. A sweeping sea crossing connects Leyte with Samar. Guide highlights include engineering landmark and strait views.",
+      "indexable": true
+    },
+    {
+      "id": "macarthur-landing-park",
+      "url": "https://lakbay.online/destinations/macarthur-landing-park/",
+      "title": "MacArthur Landing Memorial National Park, Leyte — Heritage Guide | Lakbay",
+      "description": "MacArthur Landing Memorial National Park, Leyte. A Palo memorial recalls a defining moment in wartime history. Guide highlights include wartime memorial and historic landing site.",
+      "indexable": true
+    },
+    {
+      "id": "kalanggaman-island",
+      "url": "https://lakbay.online/destinations/kalanggaman-island/",
+      "title": "Kalanggaman Island, Leyte — Getting There & Travel Tips | Lakbay",
+      "description": "Kalanggaman Island, Leyte. A long sandbar shapes this island escape off Palompon. Guide highlights include sandbar scenery and island outing.",
+      "indexable": true
+    },
+    {
+      "id": "lake-danao-ormoc",
+      "url": "https://lakbay.online/destinations/lake-danao-ormoc/",
+      "title": "Lake Danao Natural Park, Leyte — Location & Visitor Guide | Lakbay",
+      "description": "Lake Danao Natural Park, Leyte. An upland freshwater lake rests among Ormoc’s forested hills. Guide highlights include forested uplands.",
+      "indexable": true
+    },
+    {
+      "id": "cuatro-islas",
+      "url": "https://lakbay.online/destinations/cuatro-islas/",
+      "title": "Cuatro Islas, Leyte — Getting There & Travel Tips | Lakbay",
+      "description": "Cuatro Islas, Leyte. Four islands offer a quieter coastal journey in western Leyte. Guide highlights include island group and marine scenery.",
+      "indexable": true
+    },
+    {
+      "id": "limasawa-island",
+      "url": "https://lakbay.online/destinations/limasawa-island/",
+      "title": "Limasawa Island, Southern Leyte — Heritage Guide | Lakbay",
+      "description": "Limasawa Island, Southern Leyte. Island communities and historical landmarks meet at the mouth of Sogod Bay. Guide highlights include historical sites.",
+      "indexable": true
+    },
+    {
+      "id": "napantao-dive-site",
+      "url": "https://lakbay.online/destinations/napantao-dive-site/",
+      "title": "Napantao Marine Sanctuary, Southern Leyte — Access & Activities | Lakbay",
+      "description": "Napantao Marine Sanctuary, Southern Leyte. Protected coral habitats make a rewarding Southern Leyte underwater excursion. Guide highlights include coral habitat and guided diving.",
+      "indexable": true
+    },
+    {
+      "id": "agas-agas-bridge",
+      "url": "https://lakbay.online/destinations/agas-agas-bridge/",
+      "title": "Agas-Agas Bridge, Southern Leyte — Heritage Guide | Lakbay",
+      "description": "Agas-Agas Bridge, Southern Leyte. An engineering landmark spans a mountain valley in Sogod. Guide highlights include bridge viewpoint and mountain scenery.",
+      "indexable": true
+    },
+    {
+      "id": "sambawan-island",
+      "url": "https://lakbay.online/destinations/sambawan-island/",
+      "title": "Sambawan Island, Biliran — Getting There & Travel Tips | Lakbay",
+      "description": "Sambawan Island, Biliran. Small islets combine beach scenery with a hilltop panorama. Guide highlights include island viewpoint.",
+      "indexable": true
+    },
+    {
+      "id": "tinago-falls-biliran",
+      "url": "https://lakbay.online/destinations/tinago-falls-biliran/",
+      "title": "Tinago Falls Eco-Tourism Park, Biliran — Location & Visitor Guide | Lakbay",
+      "description": "Tinago Falls Eco-Tourism Park, Biliran. A green retreat in Caibiran invites a waterfall-focused day out. Guide highlights include waterfall setting and nature park.",
+      "indexable": true
+    },
+    {
+      "id": "higatangan-island",
+      "url": "https://lakbay.online/destinations/higatangan-island/",
+      "title": "Higatangan Island, Biliran — Getting There & Travel Tips | Lakbay",
+      "description": "Higatangan Island, Biliran. A shifting sandbar and rocky coast distinguish this island near Naval.",
+      "indexable": true
+    },
+    {
+      "id": "sohoton-caves-basey",
+      "url": "https://lakbay.online/destinations/sohoton-caves-basey/",
+      "title": "Sohoton Caves and Natural Bridge, Samar — Access & Activities | Lakbay",
+      "description": "Sohoton Caves and Natural Bridge, Samar. River passages and limestone scenery frame a guided Basey adventure. Guide highlights include cave tour.",
+      "indexable": true
+    },
+    {
+      "id": "langun-gobingob-caves",
+      "url": "https://lakbay.online/destinations/langun-gobingob-caves/",
+      "title": "Langun-Gobingob Caves, Samar — Access & Activities | Lakbay",
+      "description": "Langun-Gobingob Caves, Samar. Large limestone chambers invite a carefully planned Calbiga caving expedition. Guide highlights include guided caving.",
+      "indexable": true
+    },
+    {
+      "id": "lulugayan-falls",
+      "url": "https://lakbay.online/destinations/lulugayan-falls/",
+      "title": "Lulugayan Falls, Samar — Location & Visitor Guide | Lakbay",
+      "description": "Lulugayan Falls, Samar. Calbiga’s broad cascades connect nature visits with community tourism. Guide highlights include waterfall scenery.",
+      "indexable": true
+    },
+    {
+      "id": "tarangban-falls",
+      "url": "https://lakbay.online/destinations/tarangban-falls/",
+      "title": "Tarangban Falls, Samar — Access & Activities | Lakbay",
+      "description": "Tarangban Falls, Samar. A waterfall excursion adds forest scenery to a Calbayog journey. Guide highlights include waterfall trek and calbayog countryside.",
+      "indexable": true
+    },
+    {
+      "id": "homonhon-island",
+      "url": "https://lakbay.online/destinations/homonhon-island/",
+      "title": "Homonhon Island Historical Site, Eastern Samar — Heritage Guide | Lakbay",
+      "description": "Homonhon Island Historical Site, Eastern Samar. A Guiuan island landmark recalls early encounters across the Pacific. Guide highlights include historical marker and island heritage.",
+      "indexable": true
+    },
+    {
+      "id": "calicoan-island",
+      "url": "https://lakbay.online/destinations/calicoan-island/",
+      "title": "Calicoan Island, Eastern Samar — Getting There & Travel Tips | Lakbay",
+      "description": "Calicoan Island, Eastern Samar. A coastal island adds another stop to a Guiuan journey. Guide highlights include island coast and guiuan excursion.",
+      "indexable": true
+    },
+    {
+      "id": "divinubo-island",
+      "url": "https://lakbay.online/destinations/divinubo-island/",
+      "title": "Divinubo Island, Eastern Samar — Getting There & Travel Tips | Lakbay",
+      "description": "Divinubo Island, Eastern Samar. Beach scenery and coral rock formations lie off Borongan. Guide highlights include island beach.",
+      "indexable": true
+    },
+    {
+      "id": "guiuan-church",
+      "url": "https://lakbay.online/destinations/guiuan-church/",
+      "title": "Immaculate Conception Church, Guiuan, Eastern Samar — Heritage Guide | Lakbay",
+      "description": "Immaculate Conception Church, Guiuan, Eastern Samar. A historic church anchors a culturally rich Eastern Samar town. Guide highlights include church heritage and town centre.",
+      "indexable": true
+    },
+    {
+      "id": "biri-rock-formations",
+      "url": "https://lakbay.online/destinations/biri-rock-formations/",
+      "title": "Biri Rock Formations, Northern Samar — Location & Visitor Guide | Lakbay",
+      "description": "Biri Rock Formations, Northern Samar. Sculpted coastal rocks reveal a dramatic Northern Samar seascape. Guide highlights include coastal geology.",
+      "indexable": true
+    },
+    {
+      "id": "capul-lighthouse",
+      "url": "https://lakbay.online/destinations/capul-lighthouse/",
+      "title": "Capul Lighthouse, Northern Samar — Heritage Guide | Lakbay",
+      "description": "Capul Lighthouse, Northern Samar. A historic lighthouse overlooks the waters around Capul Island. Guide highlights include maritime heritage and island viewpoint.",
+      "indexable": true
+    },
+    {
+      "id": "capul-church-fortress",
+      "url": "https://lakbay.online/destinations/capul-church-fortress/",
+      "title": "Capul Church and Fortress, Northern Samar — Heritage Guide | Lakbay",
+      "description": "Capul Church and Fortress, Northern Samar. Fortified church heritage tells part of Capul’s island story. Guide highlights include island history.",
+      "indexable": true
+    },
+    {
+      "id": "pinipisakan-falls-las-navas",
+      "url": "https://lakbay.online/destinations/pinipisakan-falls-las-navas/",
+      "title": "Pinipisakan Falls, Las Navas, Northern Samar — Access & Activities | Lakbay",
+      "description": "Pinipisakan Falls, Las Navas, Northern Samar. A Northern Samar waterfall rewards a locally organized nature journey. Guide highlights include waterfall excursion and local guiding.",
+      "indexable": true
+    },
+    {
+      "id": "fort-pilar",
+      "url": "https://lakbay.online/destinations/fort-pilar/",
+      "title": "Fort Pilar, Zamboanga City — Heritage Guide | Lakbay",
+      "description": "Fort Pilar, Zamboanga City. Explore a coastal fortress housing regional museum collections. Guide highlights include historic fortress.",
+      "indexable": true
+    },
+    {
+      "id": "great-santa-cruz-island",
+      "url": "https://lakbay.online/destinations/great-santa-cruz-island/",
+      "title": "Great Santa Cruz Island, Zamboanga City — Getting There & Travel Tips | Lakbay",
+      "description": "Great Santa Cruz Island, Zamboanga City. See Zamboanga’s distinctive pink-tinged island shoreline. Guide highlights include pink sand and island coast.",
+      "indexable": true
+    },
+    {
+      "id": "once-islas",
+      "url": "https://lakbay.online/destinations/once-islas/",
+      "title": "Once Islas, Zamboanga City — Getting There & Travel Tips | Lakbay",
+      "description": "Once Islas, Zamboanga City. Discover a community-managed island group off Zamboanga’s eastern coast. Guide highlights include island scenery and community tourism.",
+      "indexable": true
+    },
+    {
+      "id": "merloquet-falls",
+      "url": "https://lakbay.online/destinations/merloquet-falls/",
+      "title": "Merloquet Falls, Zamboanga City — Location & Visitor Guide | Lakbay",
+      "description": "Merloquet Falls, Zamboanga City. Find a forest waterfall in Zamboanga’s Sibulao area. Guide highlights include forest setting.",
+      "indexable": true
+    },
+    {
+      "id": "pasonanca-natural-park",
+      "url": "https://lakbay.online/destinations/pasonanca-natural-park/",
+      "title": "Pasonanca Natural Park, Zamboanga City — Location & Visitor Guide | Lakbay",
+      "description": "Pasonanca Natural Park, Zamboanga City. Explore the protected forests above Zamboanga City. Guide highlights include watershed forest and bird habitats.",
+      "indexable": true
+    },
+    {
+      "id": "rizal-shrine-dapitan",
+      "url": "https://lakbay.online/destinations/rizal-shrine-dapitan/",
+      "title": "Rizal Shrine, Dapitan, Zamboanga del Norte — Heritage Guide | Lakbay",
+      "description": "Rizal Shrine, Dapitan, Zamboanga del Norte. Visit the historic grounds associated with José Rizal’s Dapitan exile. Guide highlights include rizal heritage.",
+      "indexable": true
+    },
+    {
+      "id": "aliguay-island",
+      "url": "https://lakbay.online/destinations/aliguay-island/",
+      "title": "Aliguay Island, Zamboanga del Norte — Getting There & Travel Tips | Lakbay",
+      "description": "Aliguay Island, Zamboanga del Norte. Visit an offshore island community with white-sand beaches.",
+      "indexable": true
+    },
+    {
+      "id": "linabo-peak",
+      "url": "https://lakbay.online/destinations/linabo-peak/",
+      "title": "Linabo Peak, Zamboanga del Norte — Access & Activities | Lakbay",
+      "description": "Linabo Peak, Zamboanga del Norte. Climb Dipolog’s hillside pilgrimage route. Guide highlights include stepped climb.",
+      "indexable": true
+    },
+    {
+      "id": "maria-cristina-falls",
+      "url": "https://lakbay.online/destinations/maria-cristina-falls/",
+      "title": "Maria Cristina Falls, Iligan City — Visitor Access | Lakbay",
+      "description": "Maria Cristina Falls, Iligan City. Read about the falls and the Agus hydropower complex in Iligan. Check visitor access and permit requirements before making plans.",
+      "indexable": false
+    },
+    {
+      "id": "tinago-falls",
+      "url": "https://lakbay.online/destinations/tinago-falls/",
+      "title": "Tinago Falls, Iligan City / Lanao del Norte — Location & Visitor Guide | Lakbay",
+      "description": "Tinago Falls, Iligan City / Lanao del Norte. Descend toward a waterfall pool enclosed by steep greenery. Guide highlights include waterfall basin and forest steps.",
+      "indexable": true
+    },
+    {
+      "id": "mimbalot-falls",
+      "url": "https://lakbay.online/destinations/mimbalot-falls/",
+      "title": "Mimbalot Falls, Iligan City — Location & Visitor Guide | Lakbay",
+      "description": "Mimbalot Falls, Iligan City. Pause beside one of Iligan’s accessible waterfall landscapes. Guide highlights include rocky cascades and waterfall scenery.",
+      "indexable": true
+    },
+    {
+      "id": "timoga-cold-springs",
+      "url": "https://lakbay.online/destinations/timoga-cold-springs/",
+      "title": "Timoga Cold Springs, Iligan City — Location & Visitor Guide | Lakbay",
+      "description": "Timoga Cold Springs, Iligan City. Unwind at spring-fed pools in Iligan’s Timoga area. Guide highlights include pool visit.",
+      "indexable": true
+    },
+    {
+      "id": "white-island-camiguin",
+      "url": "https://lakbay.online/destinations/white-island-camiguin/",
+      "title": "White Island, Camiguin — Getting There & Travel Tips | Lakbay",
+      "description": "White Island, Camiguin. Visit a bright sandbar off Mambajao’s coast. Guide highlights include volcano views.",
+      "indexable": true
+    },
+    {
+      "id": "mantigue-island",
+      "url": "https://lakbay.online/destinations/mantigue-island/",
+      "title": "Mantigue Island, Camiguin — Getting There & Travel Tips | Lakbay",
+      "description": "Mantigue Island, Camiguin. Combine a small forested island with a sandy coastline. Guide highlights include island forest and marine setting.",
+      "indexable": true
+    },
+    {
+      "id": "sunken-cemetery",
+      "url": "https://lakbay.online/destinations/sunken-cemetery/",
+      "title": "Sunken Cemetery, Camiguin — Heritage Guide | Lakbay",
+      "description": "Sunken Cemetery, Camiguin. See Catarman’s offshore cross and submerged cemetery landscape. Guide highlights include volcanic heritage.",
+      "indexable": true
+    },
+    {
+      "id": "katibawasan-falls",
+      "url": "https://lakbay.online/destinations/katibawasan-falls/",
+      "title": "Katibawasan Falls, Camiguin — Location & Visitor Guide | Lakbay",
+      "description": "Katibawasan Falls, Camiguin. Visit a tall forest waterfall near Mambajao. Guide highlights include rock basin.",
+      "indexable": true
+    },
+    {
+      "id": "mount-kitanglad-range-natural-park",
+      "url": "https://lakbay.online/destinations/mount-kitanglad-range-natural-park/",
+      "title": "Mount Kitanglad Range Natural Park, Bukidnon — Location & Visitor Guide | Lakbay",
+      "description": "Mount Kitanglad Range Natural Park, Bukidnon. Explore a protected mountain range with deep Indigenous significance. Guide highlights include montane forest and living heritage.",
+      "indexable": true
+    },
+    {
+      "id": "dahilayan-adventure-park",
+      "url": "https://lakbay.online/destinations/dahilayan-adventure-park/",
+      "title": "Dahilayan Adventure Park, Bukidnon — Access & Activities | Lakbay",
+      "description": "Dahilayan Adventure Park, Bukidnon. Try organized outdoor activities in Bukidnon’s highland setting.",
+      "indexable": true
+    },
+    {
+      "id": "mount-apo-natural-park",
+      "url": "https://lakbay.online/destinations/mount-apo-natural-park/",
+      "title": "Mount Apo Natural Park, Davao del Sur / Cotabato — Location & Visitor Guide | Lakbay",
+      "description": "Mount Apo Natural Park, Davao del Sur / Cotabato. Discover mountain forests and sacred ancestral landscapes around Mount Apo.",
+      "indexable": true
+    },
+    {
+      "id": "philippine-eagle-center",
+      "url": "https://lakbay.online/destinations/philippine-eagle-center/",
+      "title": "Philippine Eagle Center, Davao City — Location & Visitor Guide | Lakbay",
+      "description": "Philippine Eagle Center, Davao City. Learn about Philippine eagle conservation in Malagos. Guide highlights include guided learning.",
+      "indexable": true
+    },
+    {
+      "id": "malagos-garden-resort",
+      "url": "https://lakbay.online/destinations/malagos-garden-resort/",
+      "title": "Malagos Garden Resort, Davao City — Location & Visitor Guide | Lakbay",
+      "description": "Malagos Garden Resort, Davao City. Spend time among gardens in Davao’s Malagos district. Guide highlights include garden visit and nature activities.",
+      "indexable": true
+    },
+    {
+      "id": "malagos-chocolate-museum",
+      "url": "https://lakbay.online/destinations/malagos-chocolate-museum/",
+      "title": "Malagos Chocolate Museum, Davao City — Heritage Guide | Lakbay",
+      "description": "Malagos Chocolate Museum, Davao City. Explore the story of cacao and chocolate in Malagos. Guide highlights include cacao story and chocolate heritage.",
+      "indexable": true
+    },
+    {
+      "id": "national-museum-davao",
+      "url": "https://lakbay.online/destinations/national-museum-davao/",
+      "title": "National Museum of the Philippines – Davao, Davao City — Heritage Guide | Lakbay",
+      "description": "National Museum of the Philippines – Davao, Davao City. Explore regional art, culture, and natural history in central Davao.",
+      "indexable": true
+    },
+    {
+      "id": "monfort-bat-sanctuary",
+      "url": "https://lakbay.online/destinations/monfort-bat-sanctuary/",
+      "title": "Monfort Bat Sanctuary, Davao del Norte — Location & Visitor Guide | Lakbay",
+      "description": "Monfort Bat Sanctuary, Davao del Norte. Visit Samal’s notable bat conservation destination. Guide highlights include samal nature.",
+      "indexable": true
+    },
+    {
+      "id": "mount-hamiguitan-range-wildlife-sanctuary",
+      "url": "https://lakbay.online/destinations/mount-hamiguitan-range-wildlife-sanctuary/",
+      "title": "Mount Hamiguitan Range Wildlife Sanctuary, Davao Oriental — Location & Visitor Guide | Lakbay",
+      "description": "Mount Hamiguitan Range Wildlife Sanctuary, Davao Oriental. Discover protected mountain habitats and distinctive dwarf forests. Guide highlights include UNESCO heritage and dwarf forest.",
+      "indexable": true
+    },
+    {
+      "id": "aliwagwag-falls",
+      "url": "https://lakbay.online/destinations/aliwagwag-falls/",
+      "title": "Aliwagwag Falls, Davao Oriental — Location & Visitor Guide | Lakbay",
+      "description": "Aliwagwag Falls, Davao Oriental. See Cateel’s celebrated cascade landscape. Guide highlights include layered cascades and river landscape.",
+      "indexable": true
+    },
+    {
+      "id": "cape-san-agustin",
+      "url": "https://lakbay.online/destinations/cape-san-agustin/",
+      "title": "Cape San Agustin, Davao Oriental — Heritage Guide | Lakbay",
+      "description": "Cape San Agustin, Davao Oriental. Visit Governor Generoso’s lighthouse-lined coastal headland. Guide highlights include lighthouses.",
+      "indexable": true
+    },
+    {
+      "id": "pujada-bay",
+      "url": "https://lakbay.online/destinations/pujada-bay/",
+      "title": "Pujada Bay, Davao Oriental — Getting There & Travel Tips | Lakbay",
+      "description": "Pujada Bay, Davao Oriental. Explore Mati’s ecologically varied coastal bay. Guide highlights include coastal habitats and bay scenery.",
+      "indexable": true
+    },
+    {
+      "id": "lake-holon",
+      "url": "https://lakbay.online/destinations/lake-holon/",
+      "title": "Lake Holon, South Cotabato — Visitor Access | Lakbay",
+      "description": "Lake Holon, South Cotabato. Read about the mountain lake in T’boli. Check official access and reopening notices before making trekking plans.",
+      "indexable": false
+    },
+    {
+      "id": "seven-falls-lake-sebu",
+      "url": "https://lakbay.online/destinations/seven-falls-lake-sebu/",
+      "title": "Seven Falls, Lake Sebu, South Cotabato — Location & Visitor Guide | Lakbay",
+      "description": "Seven Falls, Lake Sebu, South Cotabato. See Lake Sebu’s celebrated waterfall landscape. Guide highlights include waterfall scenery and highland landscape.",
+      "indexable": true
+    },
+    {
+      "id": "gumasa-beach",
+      "url": "https://lakbay.online/destinations/gumasa-beach/",
+      "title": "Gumasa Beach, Sarangani — Getting There & Travel Tips | Lakbay",
+      "description": "Gumasa Beach, Sarangani. Enjoy the sandy coastline of Glan’s Gumasa area. Guide highlights include sandy coast and glan scenery.",
+      "indexable": true
+    },
+    {
+      "id": "baras-bird-sanctuary",
+      "url": "https://lakbay.online/destinations/baras-bird-sanctuary/",
+      "title": "Baras Bird Sanctuary, Sultan Kudarat — Location & Visitor Guide | Lakbay",
+      "description": "Baras Bird Sanctuary, Sultan Kudarat. Watch roosting birds in Tacurong’s sanctuary landscape. Guide highlights include herons and egrets and bird-watching.",
+      "indexable": true
+    },
+    {
+      "id": "asik-asik-falls",
+      "url": "https://lakbay.online/destinations/asik-asik-falls/",
+      "title": "Asik-Asik Falls, Cotabato — Location & Visitor Guide | Lakbay",
+      "description": "Asik-Asik Falls, Cotabato. See water emerging across a green cliff in Alamada. Guide highlights include spring-fed cascade.",
+      "indexable": true
+    },
+    {
+      "id": "lang-dulay-weaving-center",
+      "url": "https://lakbay.online/destinations/lang-dulay-weaving-center/",
+      "title": "Lang Dulay Weaving Center, South Cotabato — Heritage Guide | Lakbay",
+      "description": "Lang Dulay Weaving Center, South Cotabato. Learn about T’nalak weaving in Lake Sebu. Guide highlights include living heritage.",
+      "indexable": true
+    },
+    {
+      "id": "mount-matutum-protected-landscape",
+      "url": "https://lakbay.online/destinations/mount-matutum-protected-landscape/",
+      "title": "Mount Matutum Protected Landscape, South Cotabato / Sarangani — Location & Visitor Guide | Lakbay",
+      "description": "Mount Matutum Protected Landscape, South Cotabato / Sarangani. Explore the protected landscapes surrounding Mount Matutum.",
+      "indexable": true
+    },
+    {
+      "id": "tinuy-an-falls",
+      "url": "https://lakbay.online/destinations/tinuy-an-falls/",
+      "title": "Tinuy-an Falls, Surigao del Sur — Location & Visitor Guide | Lakbay",
+      "description": "Tinuy-an Falls, Surigao del Sur. See Bislig’s broad, multi-level waterfall. Guide highlights include broad cascade and forest setting.",
+      "indexable": true
+    },
+    {
+      "id": "britania-islands",
+      "url": "https://lakbay.online/destinations/britania-islands/",
+      "title": "Britania Islands, Surigao del Sur — Getting There & Travel Tips | Lakbay",
+      "description": "Britania Islands, Surigao del Sur. Explore a cluster of islands off San Agustin. Guide highlights include island-hopping and sandy shores.",
+      "indexable": true
+    },
+    {
+      "id": "cagwait-white-beach",
+      "url": "https://lakbay.online/destinations/cagwait-white-beach/",
+      "title": "Cagwait White Beach, Surigao del Sur — Getting There & Travel Tips | Lakbay",
+      "description": "Cagwait White Beach, Surigao del Sur. Visit Cagwait’s curved Pacific-facing beach. Guide highlights include curved shoreline and pacific coast.",
+      "indexable": true
+    },
+    {
+      "id": "laswitan-lagoon",
+      "url": "https://lakbay.online/destinations/laswitan-lagoon/",
+      "title": "Laswitan Lagoon, Surigao del Sur — Location & Visitor Guide | Lakbay",
+      "description": "Laswitan Lagoon, Surigao del Sur. See Cortes’ rocky coastal lagoon landscape. Guide highlights include rock formations.",
+      "indexable": true
+    },
+    {
+      "id": "sohoton-cove",
+      "url": "https://lakbay.online/destinations/sohoton-cove/",
+      "title": "Sohoton Cove, Surigao del Norte — Location & Visitor Guide | Lakbay",
+      "description": "Sohoton Cove, Surigao del Norte. Explore Bucas Grande’s sheltered waters and limestone scenery. Guide highlights include sheltered lagoons.",
+      "indexable": true
+    },
+    {
+      "id": "magpupungko-rock-pools",
+      "url": "https://lakbay.online/destinations/magpupungko-rock-pools/",
+      "title": "Magpupungko Rock Pools, Surigao del Norte — Location & Visitor Guide | Lakbay",
+      "description": "Magpupungko Rock Pools, Surigao del Norte. Discover tidal rock pools on Siargao’s eastern coast. Guide highlights include tidal pools and coastal rocks.",
+      "indexable": true
+    },
+    {
+      "id": "sugba-lagoon",
+      "url": "https://lakbay.online/destinations/sugba-lagoon/",
+      "title": "Sugba Lagoon, Surigao del Norte — Location & Visitor Guide | Lakbay",
+      "description": "Sugba Lagoon, Surigao del Norte. Visit a sheltered lagoon reached through Del Carmen. Guide highlights include sheltered water and lagoon scenery.",
+      "indexable": true
+    },
+    {
+      "id": "cloud-nine-siargao",
+      "url": "https://lakbay.online/destinations/cloud-nine-siargao/",
+      "title": "Cloud 9, Surigao del Norte — Access & Activities | Lakbay",
+      "description": "Cloud 9, Surigao del Norte. Experience General Luna’s internationally recognized surf destination. Guide highlights include surf culture and pacific waves.",
+      "indexable": true
+    },
+    {
+      "id": "balangay-dig-site",
+      "url": "https://lakbay.online/destinations/balangay-dig-site/",
+      "title": "Balangay Dig Site, Agusan del Norte — Heritage Guide | Lakbay",
+      "description": "Balangay Dig Site, Agusan del Norte. Explore Butuan’s remarkable ancient boat heritage. Guide highlights include ancient boats and maritime archaeology.",
+      "indexable": true
+    },
+    {
+      "id": "sultan-haji-hassanal-bolkiah-mosque",
+      "url": "https://lakbay.online/destinations/sultan-haji-hassanal-bolkiah-mosque/",
+      "title": "Sultan Haji Hassanal Bolkiah Mosque, Cotabato City — Heritage Guide | Lakbay",
+      "description": "Sultan Haji Hassanal Bolkiah Mosque, Cotabato City. Appreciate a prominent mosque in Cotabato City. Guide highlights include islamic architecture and living worship.",
+      "indexable": true
+    },
+    {
+      "id": "masjid-dimaukom",
+      "url": "https://lakbay.online/destinations/masjid-dimaukom/",
+      "title": "Masjid Dimaukom, Maguindanao del Sur — Heritage Guide | Lakbay",
+      "description": "Masjid Dimaukom, Maguindanao del Sur. See Datu Saudi Ampatuan’s distinctive pink mosque. Guide highlights include pink architecture and religious heritage.",
+      "indexable": true
+    },
+    {
+      "id": "lake-lanao",
+      "url": "https://lakbay.online/destinations/lake-lanao/",
+      "title": "Lake Lanao, Lanao del Sur — Location & Visitor Guide | Lakbay",
+      "description": "Lake Lanao, Lanao del Sur. Discover a lake landscape central to Maranao heritage. Guide highlights include lake scenery.",
+      "indexable": true
+    },
+    {
+      "id": "bud-bongao",
+      "url": "https://lakbay.online/destinations/bud-bongao/",
+      "title": "Bud Bongao, Tawi-Tawi — Location & Visitor Guide | Lakbay",
+      "description": "Bud Bongao, Tawi-Tawi. Explore Bongao’s culturally significant forested hill. Guide highlights include cultural landscape.",
+      "indexable": true
+    },
+    {
+      "id": "panampangan-island",
+      "url": "https://lakbay.online/destinations/panampangan-island/",
+      "title": "Panampangan Island, Tawi-Tawi — Getting There & Travel Tips | Lakbay",
+      "description": "Panampangan Island, Tawi-Tawi. See an island sandbar in Tawi-Tawi’s marine landscape. Guide highlights include marine scenery.",
+      "indexable": true
+    },
+    {
+      "id": "sheikh-karimul-makhdum-mosque",
+      "url": "https://lakbay.online/destinations/sheikh-karimul-makhdum-mosque/",
+      "title": "Sheikh Karimul Makhdum Mosque, Tawi-Tawi — Heritage Guide | Lakbay",
+      "description": "Sheikh Karimul Makhdum Mosque, Tawi-Tawi. Visit Simunul’s landmark of Philippine Islamic history. Guide highlights include simunul heritage.",
+      "indexable": true
+    },
+    {
+      "id": "tayum-church",
+      "url": "https://lakbay.online/destinations/tayum-church/",
+      "title": "Tayum Church, Abra — Heritage Guide | Lakbay",
+      "description": "Tayum Church, Abra. A heritage church anchors a small Abrenian town. Guide highlights include church architecture and tayum town walk.",
+      "indexable": true
+    },
+    {
+      "id": "kaparkan-falls",
+      "url": "https://lakbay.online/destinations/kaparkan-falls/",
+      "title": "Kaparkan Falls, Abra — Location & Visitor Guide | Lakbay",
+      "description": "Kaparkan Falls, Abra. Terraced limestone pools create an unusual forest waterfall. Guide highlights include limestone terraces and forest scenery.",
+      "indexable": true
+    },
+    {
+      "id": "dupag-rock-formation",
+      "url": "https://lakbay.online/destinations/dupag-rock-formation/",
+      "title": "Dupag Rock Formation, Apayao — Access & Activities | Lakbay",
+      "description": "Dupag Rock Formation, Apayao. Limestone pinnacles rise from the green Marag Valley. Guide highlights include limestone formations.",
+      "indexable": true
+    },
+    {
+      "id": "lussok-crystal-cave",
+      "url": "https://lakbay.online/destinations/lussok-crystal-cave/",
+      "title": "Lussok Crystal Cave, Apayao — Access & Activities | Lakbay",
+      "description": "Lussok Crystal Cave, Apayao. An underground landscape rewards a guided outing from Luna. Guide highlights include cave formations and guided exploration.",
+      "indexable": true
+    },
+    {
+      "id": "balbalasang",
+      "url": "https://lakbay.online/destinations/balbalasang/",
+      "title": "Balbalasang Eco-Village, Kalinga — Heritage Guide | Lakbay",
+      "description": "Balbalasang Eco-Village, Kalinga. A mountain community introduces Kalinga landscape and village life. Guide highlights include community tourism and mountain landscape.",
+      "indexable": true
+    },
+    {
+      "id": "chico-river-rafting",
+      "url": "https://lakbay.online/destinations/chico-river-rafting/",
+      "title": "Chico River Rafting, Kalinga — Access & Activities | Lakbay",
+      "description": "Chico River Rafting, Kalinga. A river journey connects rapids with Kalinga countryside. Guide highlights include guided rafting and river landscapes.",
+      "indexable": true
+    },
+    {
+      "id": "betis-church",
+      "url": "https://lakbay.online/destinations/betis-church/",
+      "title": "Betis Church, Pampanga — Heritage Guide | Lakbay",
+      "description": "Betis Church, Pampanga. Painted ceilings reward a quiet visit to Betis. Guide highlights include ceiling paintings and parish heritage.",
+      "indexable": true
+    },
+    {
+      "id": "san-guillermo-bacolor",
+      "url": "https://lakbay.online/destinations/san-guillermo-bacolor/",
+      "title": "San Guillermo Parish Church, Pampanga — Heritage Guide | Lakbay",
+      "description": "San Guillermo Parish Church, Pampanga. A partly buried church tells a story of faith after lahar. Guide highlights include lahar history and church architecture.",
+      "indexable": true
+    },
+    {
+      "id": "santa-rita-church",
+      "url": "https://lakbay.online/destinations/santa-rita-church/",
+      "title": "Santa Rita de Casia Parish Church, Pampanga — Heritage Guide | Lakbay",
+      "description": "Santa Rita de Casia Parish Church, Pampanga. Historic bells and a town church offer a gentle heritage stop. Guide highlights include town heritage.",
+      "indexable": true
+    },
+    {
+      "id": "capas-national-shrine",
+      "url": "https://lakbay.online/destinations/capas-national-shrine/",
+      "title": "Capas National Shrine, Tarlac — Heritage Guide | Lakbay",
+      "description": "Capas National Shrine, Tarlac. A solemn memorial honors prisoners of war and the Death March. Guide highlights include war memorial and memorial grounds.",
+      "indexable": true
+    },
+    {
+      "id": "monasterio-de-tarlac",
+      "url": "https://lakbay.online/destinations/monasterio-de-tarlac/",
+      "title": "Monasterio de Tarlac, San Jose — Heritage Guide | Lakbay",
+      "description": "Monasterio de Tarlac, San Jose. A hilltop monastery offers space for prayer and landscape views. Guide highlights include monastery grounds and hill views.",
+      "indexable": true
+    },
+    {
+      "id": "daranak-falls",
+      "url": "https://lakbay.online/destinations/daranak-falls/",
+      "title": "Daranak Falls, Rizal — Location & Visitor Guide | Lakbay",
+      "description": "Daranak Falls, Rizal. A forest-framed cascade offers a countryside escape in Tanay. Guide highlights include waterfall views and forest setting.",
+      "indexable": true
+    },
+    {
+      "id": "calinawan-cave",
+      "url": "https://lakbay.online/destinations/calinawan-cave/",
+      "title": "Calinawan Cave, Rizal — Access & Activities | Lakbay",
+      "description": "Calinawan Cave, Rizal. Rock chambers and local history meet under the hills of Tanay. Guide highlights include guided caving.",
+      "indexable": true
+    },
+    {
+      "id": "pililla-wind-farm",
+      "url": "https://lakbay.online/destinations/pililla-wind-farm/",
+      "title": "Pililla Wind Farm, Rizal — Location & Visitor Guide | Lakbay",
+      "description": "Pililla Wind Farm, Rizal. Hilltop turbines frame views toward Laguna de Bay. Guide highlights include wind turbines and hilltop landscape.",
+      "indexable": true
+    },
+    {
+      "id": "catandayagan-falls",
+      "url": "https://lakbay.online/destinations/catandayagan-falls/",
+      "title": "Catandayagan Falls, Masbate — Location & Visitor Guide | Lakbay",
+      "description": "Catandayagan Falls, Masbate. A waterfall meets the sea along Ticao’s rocky coast. Guide highlights include coastal waterfall and ticao boat outing.",
+      "indexable": true
+    },
+    {
+      "id": "halea-nature-park",
+      "url": "https://lakbay.online/destinations/halea-nature-park/",
+      "title": "Halea Nature Park, Masbate — Getting There & Travel Tips | Lakbay",
+      "description": "Halea Nature Park, Masbate. A sheltered Ticao cove invites a carefully planned coastal outing. Guide highlights include ticao coast and cove scenery.",
+      "indexable": true
+    },
+    {
+      "id": "borobangcaso",
+      "url": "https://lakbay.online/destinations/borobangcaso/",
+      "title": "Borobangkaso Rock Formation, Masbate — Location & Visitor Guide | Lakbay",
+      "description": "Borobangkaso Rock Formation, Masbate. Weathered rocks add a striking stop to a Ticao boat journey. Guide highlights include coastal rocks and island hopping.",
+      "indexable": true
+    },
+    {
+      "id": "tukuran-falls",
+      "url": "https://lakbay.online/destinations/tukuran-falls/",
+      "title": "Tukuran Falls, Oriental Mindoro — Location & Visitor Guide | Lakbay",
+      "description": "Tukuran Falls, Oriental Mindoro. Rounded rocks and cascading water make a rural waterfall outing. Guide highlights include rock pools and cascades.",
+      "indexable": true
+    },
+    {
+      "id": "aslom-island",
+      "url": "https://lakbay.online/destinations/aslom-island/",
+      "title": "Aslom Island, Oriental Mindoro — Getting There & Travel Tips | Lakbay",
+      "description": "Aslom Island, Oriental Mindoro. A crescent sandbar reaches into the waters of southern Mindoro. Guide highlights include island scenery.",
+      "indexable": true
+    },
+    {
+      "id": "suguicay-island",
+      "url": "https://lakbay.online/destinations/suguicay-island/",
+      "title": "Suguicay Island, Oriental Mindoro — Getting There & Travel Tips | Lakbay",
+      "description": "Suguicay Island, Oriental Mindoro. A white-sand island extends a trip into rural southern Mindoro. Guide highlights include white-sand shore and bulalacao boat trip.",
+      "indexable": true
+    },
+    {
+      "id": "hurom-hurom-spring",
+      "url": "https://lakbay.online/destinations/hurom-hurom-spring/",
+      "title": "Hurom-Hurom Cold Spring, Aklan — Location & Visitor Guide | Lakbay",
+      "description": "Hurom-Hurom Cold Spring, Aklan. Clear spring pools tucked into the foothills of Nabas. Guide highlights include foothill scenery and countryside drive.",
+      "indexable": true
+    },
+    {
+      "id": "malumpati-cold-spring",
+      "url": "https://lakbay.online/destinations/malumpati-cold-spring/",
+      "title": "Malumpati Cold Spring, Antique — Location & Visitor Guide | Lakbay",
+      "description": "Malumpati Cold Spring, Antique. Cool blue-green water beneath a canopy of riverside trees. Guide highlights include pandan countryside.",
+      "indexable": true
+    },
+    {
+      "id": "suhot-cave-spring",
+      "url": "https://lakbay.online/destinations/suhot-cave-spring/",
+      "title": "Suhot Cave and Spring, Capiz — Location & Visitor Guide | Lakbay",
+      "description": "Suhot Cave and Spring, Capiz. A cave entrance and spring offer a quiet inland Capiz outing. Guide highlights include spring water.",
+      "indexable": true
+    },
+    {
+      "id": "garin-farm-san-joaquin",
+      "url": "https://lakbay.online/destinations/garin-farm-san-joaquin/",
+      "title": "Garin Farm, Iloilo — Heritage Guide | Lakbay",
+      "description": "Garin Farm, Iloilo. Farm landscapes meet a hilltop pilgrimage setting in southern Iloilo. Guide highlights include farm tourism and pilgrimage displays.",
+      "indexable": true
+    },
+    {
+      "id": "roca-encantada",
+      "url": "https://lakbay.online/destinations/roca-encantada/",
+      "title": "Roca Encantada, Guimaras — Heritage Guide | Lakbay",
+      "description": "Roca Encantada, Guimaras. A heritage house overlooking the waters off northern Guimaras. Guide highlights include coastal outlook and buenavista.",
+      "indexable": true
+    },
+    {
+      "id": "bojo-river-aloguinsan",
+      "url": "https://lakbay.online/destinations/bojo-river-aloguinsan/",
+      "title": "Bojo River, Cebu — Location & Visitor Guide | Lakbay",
+      "description": "Bojo River, Cebu. Community-guided boat trips through a mangrove-lined river. Guide highlights include mangrove river and community guides.",
+      "indexable": true
+    },
+    {
+      "id": "cabagnow-cave-pool",
+      "url": "https://lakbay.online/destinations/cabagnow-cave-pool/",
+      "title": "Cabagnow Cave Pool, Bohol — Access & Activities | Lakbay",
+      "description": "Cabagnow Cave Pool, Bohol. An open limestone sinkhole with a striking natural pool. Guide highlights include anda countryside.",
+      "indexable": true
+    },
+    {
+      "id": "punta-bulata-beach",
+      "url": "https://lakbay.online/destinations/punta-bulata-beach/",
+      "title": "Punta Bulata Beach, Negros Occidental — Getting There & Travel Tips | Lakbay",
+      "description": "Punta Bulata Beach, Negros Occidental. A palm-lined beach on the quiet Cauayan coast. Guide highlights include white-sand coast and cauayan sunsets.",
+      "indexable": true
+    },
+    {
+      "id": "mabinay-caves",
+      "url": "https://lakbay.online/destinations/mabinay-caves/",
+      "title": "Mabinay Caves, Negros Oriental — Access & Activities | Lakbay",
+      "description": "Mabinay Caves, Negros Oriental. Limestone chambers beneath the uplands of Negros. Guide highlights include guided caving and limestone formations.",
+      "indexable": true
+    },
+    {
+      "id": "canigao-island",
+      "url": "https://lakbay.online/destinations/canigao-island/",
+      "title": "Canigao Island, Leyte — Getting There & Travel Tips | Lakbay",
+      "description": "Canigao Island, Leyte. A small offshore island fringed by sand and tropical water. Guide highlights include island beach and boat outing.",
+      "indexable": true
+    },
+    {
+      "id": "hinunangan-twin-islands",
+      "url": "https://lakbay.online/destinations/hinunangan-twin-islands/",
+      "title": "San Pedro and San Pablo Islands, Southern Leyte — Getting There & Travel Tips | Lakbay",
+      "description": "San Pedro and San Pablo Islands, Southern Leyte. Twin island communities off Hinunangan’s eastern shore. Guide highlights include twin islands and village shores.",
+      "indexable": true
+    },
+    {
+      "id": "ulan-ulan-falls",
+      "url": "https://lakbay.online/destinations/ulan-ulan-falls/",
+      "title": "Ulan-Ulan Falls, Biliran — Location & Visitor Guide | Lakbay",
+      "description": "Ulan-Ulan Falls, Biliran. A forest waterfall reached through Almeria’s green foothills. Guide highlights include forest walk and waterfall spray.",
+      "indexable": true
+    },
+    {
+      "id": "marabut-rock-formations",
+      "url": "https://lakbay.online/destinations/marabut-rock-formations/",
+      "title": "Marabut Rock Formations, Samar — Location & Visitor Guide | Lakbay",
+      "description": "Marabut Rock Formations, Samar. Limestone towers rise from the sea along a rural Samar coastline. Guide highlights include limestone islets and coastal viewpoints.",
+      "indexable": true
+    },
+    {
+      "id": "dalupiri-san-antonio",
+      "url": "https://lakbay.online/destinations/dalupiri-san-antonio/",
+      "title": "Dalupiri Island, San Antonio, Northern Samar — Getting There & Travel Tips | Lakbay",
+      "description": "Dalupiri Island, San Antonio, Northern Samar. Beach communities on a small island off northern Samar. Guide highlights include island communities and beach walks.",
+      "indexable": true
+    },
+    {
+      "id": "sulangan-church",
+      "url": "https://lakbay.online/destinations/sulangan-church/",
+      "title": "Saint Anthony of Padua Church, Sulangan, Eastern Samar — Heritage Guide | Lakbay",
+      "description": "Saint Anthony of Padua Church, Sulangan, Eastern Samar. A coastal pilgrimage stop at the southern end of Guiuan. Guide highlights include pilgrimage church and coastal village.",
+      "indexable": true
+    },
+    {
+      "id": "salagdoong-beach",
+      "url": "https://lakbay.online/destinations/salagdoong-beach/",
+      "title": "Salagdoong Beach, Siquijor — Getting There & Travel Tips | Lakbay",
+      "description": "Salagdoong Beach, Siquijor. Rocky headlands and bright water on Siquijor’s eastern coast. Guide highlights include coastal coves and rocky headland.",
+      "indexable": true
+    },
+    {
+      "id": "bega-falls",
+      "url": "https://lakbay.online/destinations/bega-falls/",
+      "title": "Bega Falls, Agusan del Sur — Location & Visitor Guide | Lakbay",
+      "description": "Bega Falls, Agusan del Sur. Forest trails lead to a broad waterfall and a shaded freshwater basin. Guide highlights include waterfall scenery and forest walks.",
+      "indexable": true
+    },
+    {
+      "id": "tugonan-falls",
+      "url": "https://lakbay.online/destinations/tugonan-falls/",
+      "title": "Tugonan Falls, Agusan del Sur — Location & Visitor Guide | Lakbay",
+      "description": "Tugonan Falls, Agusan del Sur. A rural waterfall stop on Prosperidad’s water adventure circuit. Guide highlights include waterfalls and rural scenery.",
+      "indexable": true
+    },
+    {
+      "id": "bulingan-falls",
+      "url": "https://lakbay.online/destinations/bulingan-falls/",
+      "title": "Bulingan Falls, Basilan — Location & Visitor Guide | Lakbay",
+      "description": "Bulingan Falls, Basilan. A wide cascade tumbles over dark rock shelves in rural Lamitan. Guide highlights include rock terraces and waterfall views.",
+      "indexable": true
+    },
+    {
+      "id": "kopiat-island",
+      "url": "https://lakbay.online/destinations/kopiat-island/",
+      "title": "Kopiat Island, Davao de Oro — Getting There & Travel Tips | Lakbay",
+      "description": "Kopiat Island, Davao de Oro. An island retreat in Davao Gulf with palms, shoreline walks, and resort facilities. Guide highlights include island scenery and coastal walks.",
+      "indexable": true
+    },
+    {
+      "id": "balut-island",
+      "url": "https://lakbay.online/destinations/balut-island/",
+      "title": "Balut Island, Davao Occidental — Getting There & Travel Tips | Lakbay",
+      "description": "Balut Island, Davao Occidental. A volcanic island of coastal villages at the southern edge of Mindanao. Guide highlights include mabila coast and island communities.",
+      "indexable": true
+    },
+    {
+      "id": "bitaog-beach",
+      "url": "https://lakbay.online/destinations/bitaog-beach/",
+      "title": "Bitaog Beach, Dinagat Islands — Getting There & Travel Tips | Lakbay",
+      "description": "Bitaog Beach, Dinagat Islands. Pale sand and clear water sit beneath coconut palms and coastal rock formations. Guide highlights include white-sand shore and coastal rocks.",
+      "indexable": true
+    },
+    {
+      "id": "pangabangan-tidal-pool",
+      "url": "https://lakbay.online/destinations/pangabangan-tidal-pool/",
+      "title": "Pangabangan Tidal Pool, Dinagat Islands — Getting There & Travel Tips | Lakbay",
+      "description": "Pangabangan Tidal Pool, Dinagat Islands. Rocky island walls frame a sheltered blue lagoon near Magsaysay. Guide highlights include rock formations and boat excursion.",
+      "indexable": true
+    },
+    {
+      "id": "sapang-dalaga-falls",
+      "url": "https://lakbay.online/destinations/sapang-dalaga-falls/",
+      "title": "Sapang Dalaga Falls, Misamis Occidental — Location & Visitor Guide | Lakbay",
+      "description": "Sapang Dalaga Falls, Misamis Occidental. A leafy waterfall park close to a small coastal town. Guide highlights include leafy scenery and small-town visit.",
+      "indexable": true
+    },
+    {
+      "id": "initao-lasang",
+      "url": "https://lakbay.online/destinations/initao-lasang/",
+      "title": "Lasang, Initao–Libertad Protected Landscape and Seascape, Misamis Oriental — Location & Visitor Guide | Lakbay",
+      "description": "Lasang, Initao–Libertad Protected Landscape and Seascape, Misamis Oriental. Coastal limestone forest shelters old trees beside the northern Mindanao sea.",
+      "indexable": true
+    },
+    {
+      "id": "mount-minandar",
+      "url": "https://lakbay.online/destinations/mount-minandar/",
+      "title": "Mount Minandar, Maguindanao del Norte — Access & Activities | Lakbay",
+      "description": "Mount Minandar, Maguindanao del Norte. Grassy coastal hills open to views over the sea near Kusiong. Guide highlights include hill walking and coastal views.",
+      "indexable": true
+    },
+    {
+      "id": "blue-lagoon-dos",
+      "url": "https://lakbay.online/destinations/blue-lagoon-dos/",
+      "title": "Blue Lagoon, Datu Odin Sinsuat, Maguindanao del Norte — Location & Visitor Guide | Lakbay",
+      "description": "Blue Lagoon, Datu Odin Sinsuat, Maguindanao del Norte. A vivid freshwater lagoon adds a quiet inland stop to Datu Odin Sinsuat.",
+      "indexable": true
+    },
+    {
+      "id": "mauboh-beach",
+      "url": "https://lakbay.online/destinations/mauboh-beach/",
+      "title": "Mauboh Beach, Sulu — Getting There & Travel Tips | Lakbay",
+      "description": "Mauboh Beach, Sulu. A long stretch of pale coast faces the Sulu Sea outside Jolo. Guide highlights include sulu Sea views and beach walks.",
+      "indexable": true
+    },
+    {
+      "id": "buluan-island",
+      "url": "https://lakbay.online/destinations/buluan-island/",
+      "title": "Buluan Island, Zamboanga Sibugay — Getting There & Travel Tips | Lakbay",
+      "description": "Buluan Island, Zamboanga Sibugay. An offshore island offers a sandy shore and marine scenery off rural Buluan. Guide highlights include island beach and boat trip.",
+      "indexable": true
+    },
+    {
+      "id": "lake-wood",
+      "url": "https://lakbay.online/destinations/lake-wood/",
+      "title": "Lake Wood, Zamboanga del Sur — Location & Visitor Guide | Lakbay",
+      "description": "Lake Wood, Zamboanga del Sur. Green hills surround a quiet freshwater lake in rural Zamboanga del Sur. Guide highlights include forested hills and lakeside views.",
+      "indexable": true
+    },
+    {
+      "id": "cape-bolinao-lighthouse",
+      "url": "https://lakbay.online/destinations/cape-bolinao-lighthouse/",
+      "title": "Cape Bolinao Lighthouse, Pangasinan — Heritage Guide | Lakbay",
+      "description": "Cape Bolinao Lighthouse, Pangasinan. A hilltop lighthouse overlooks the western Pangasinan coast. Guide highlights include historic lighthouse exterior and patar coastal scenery.",
+      "indexable": true
+    },
+    {
+      "id": "bolinao-falls",
+      "url": "https://lakbay.online/destinations/bolinao-falls/",
+      "title": "Bolinao Falls, Pangasinan — Location & Visitor Guide | Lakbay",
+      "description": "Bolinao Falls, Pangasinan. Explore an interconnected waterfall system inland from Bolinao’s beaches. Guide highlights include waterfall scenery and river landscape.",
+      "indexable": true
+    },
+    {
+      "id": "bacarra-church",
+      "url": "https://lakbay.online/destinations/bacarra-church/",
+      "title": "Bacarra Church, Ilocos Norte — Heritage Guide | Lakbay",
+      "description": "Bacarra Church, Ilocos Norte. Discover a heritage church and its landmark bell tower in Bacarra. Guide highlights include historic bell tower and town-center walk.",
+      "indexable": true
+    },
+    {
+      "id": "ditumabo-falls",
+      "url": "https://lakbay.online/destinations/ditumabo-falls/",
+      "title": "Ditumabo Falls, Aurora — Location & Visitor Guide | Lakbay",
+      "description": "Ditumabo Falls, Aurora. Follow a locally guided forest route toward Aurora’s Mother Falls. Guide highlights include forest waterfall and stream-side trail.",
+      "indexable": true
+    },
+    {
+      "id": "nagacadan-terraces",
+      "url": "https://lakbay.online/destinations/nagacadan-terraces/",
+      "title": "Nagacadan Rice Terraces, Ifugao — Heritage Guide | Lakbay",
+      "description": "Nagacadan Rice Terraces, Ifugao. Visit a living terrace landscape in Kiangan’s Nagacadan community.",
+      "indexable": true
+    },
+    {
+      "id": "mayoyao-terraces",
+      "url": "https://lakbay.online/destinations/mayoyao-terraces/",
+      "title": "Mayoyao Rice Terraces, Ifugao — Heritage Guide | Lakbay",
+      "description": "Mayoyao Rice Terraces, Ifugao. Explore Mayoyao’s terrace landscape and traditional agricultural heritage.",
+      "indexable": true
+    },
+    {
+      "id": "sumaguing-cave",
+      "url": "https://lakbay.online/destinations/sumaguing-cave/",
+      "title": "Sumaguing Cave, Mountain Province — Access & Activities | Lakbay",
+      "description": "Sumaguing Cave, Mountain Province. Discover Sagada’s limestone cave through authorized local guiding. Guide highlights include limestone cave landscape and locally guided exploration.",
+      "indexable": true
+    },
+    {
+      "id": "tumauini-church",
+      "url": "https://lakbay.online/destinations/tumauini-church/",
+      "title": "Tumauini Church, Isabela — Heritage Guide | Lakbay",
+      "description": "Tumauini Church, Isabela. See Tumauini’s historic church and cylindrical bell tower. Guide highlights include historic parish church and town heritage.",
+      "indexable": true
+    },
+    {
+      "id": "lake-mainit",
+      "url": "https://lakbay.online/destinations/lake-mainit/",
+      "title": "Lake Mainit, Surigao del Norte / Agusan del Norte — Location & Visitor Guide | Lakbay",
+      "description": "Lake Mainit, Surigao del Norte / Agusan del Norte. Follow the shoreline of a freshwater lake shared by four rural municipalities.",
+      "indexable": true
+    },
+    {
+      "id": "lake-balanan",
+      "url": "https://lakbay.online/destinations/lake-balanan/",
+      "title": "Lake Balanan, Negros Oriental — Location & Visitor Guide | Lakbay",
+      "description": "Lake Balanan, Negros Oriental. Find a forested freshwater lake in Siaton’s inland landscape. Guide highlights include forested lake scenery and lakeside walking.",
+      "indexable": true
+    },
+    {
+      "id": "inambakan-falls",
+      "url": "https://lakbay.online/destinations/inambakan-falls/",
+      "title": "Inambakan Falls, Cebu — Location & Visitor Guide | Lakbay",
+      "description": "Inambakan Falls, Cebu. Explore a waterfall valley inland from Ginatilan’s western coast. Guide highlights include waterfall scenery and forest approach.",
+      "indexable": true
+    },
+    {
+      "id": "bugtong-bato-falls",
+      "url": "https://lakbay.online/destinations/bugtong-bato-falls/",
+      "title": "Bugtong Bato Falls, Antique — Location & Visitor Guide | Lakbay",
+      "description": "Bugtong Bato Falls, Antique. Walk through Tibiao’s upland community toward a tiered waterfall. Guide highlights include lower cascade and upland community walk.",
+      "indexable": true
+    },
+    {
+      "id": "boljoon-church",
+      "url": "https://lakbay.online/destinations/boljoon-church/",
+      "title": "Boljoon Church, Cebu — Heritage Guide | Lakbay",
+      "description": "Boljoon Church, Cebu. Explore a historic church complex beside southern Cebu’s coastal town. Guide highlights include historic stone church and town heritage setting.",
+      "indexable": true
+    },
+    {
+      "id": "argao-church",
+      "url": "https://lakbay.online/destinations/argao-church/",
+      "title": "Argao Church, Cebu — Heritage Guide | Lakbay",
+      "description": "Argao Church, Cebu. Discover Argao’s church and the heritage core of a coastal municipality. Guide highlights include church facade and heritage town center.",
+      "indexable": true
+    },
+    {
+      "id": "dauis-church",
+      "url": "https://lakbay.online/destinations/dauis-church/",
+      "title": "Dauis Church Complex, Bohol — Heritage Guide | Lakbay",
+      "description": "Dauis Church Complex, Bohol. Visit a coral-stone heritage complex in Dauis town. Guide highlights include coral-stone architecture and historic church grounds.",
+      "indexable": true
+    },
+    {
+      "id": "san-joaquin-church",
+      "url": "https://lakbay.online/destinations/san-joaquin-church/",
+      "title": "San Joaquin Church, Iloilo — Heritage Guide | Lakbay",
+      "description": "San Joaquin Church, Iloilo. See the carved facade of San Joaquin’s historic parish church. Guide highlights include carved pediment and southern Iloilo townscape.",
+      "indexable": true
+    },
+    {
+      "id": "las-pinas-bamboo-organ",
+      "url": "https://lakbay.online/destinations/las-pinas-bamboo-organ/",
+      "title": "Las Piñas Bamboo Organ, Metro Manila — Heritage Guide | Lakbay",
+      "description": "Las Piñas Bamboo Organ, Metro Manila. A working 19th-century pipe organ in St. Joseph Parish Church, with scheduled museum and choir-loft tours.",
+      "indexable": true
+    },
+    {
+      "id": "san-sebastian-basilica-manila",
+      "url": "https://lakbay.online/destinations/san-sebastian-basilica-manila/",
+      "title": "San Sebastian Basilica, Metro Manila — Heritage Guide | Lakbay",
+      "description": "San Sebastian Basilica, Metro Manila. A steel church with twin Gothic spires on Pasaje del Carmen in Quiapo.",
+      "indexable": true
+    },
+    {
+      "id": "mactan-shrine",
+      "url": "https://lakbay.online/destinations/mactan-shrine/",
+      "title": "Mactan Shrine (Liberty Shrine), Cebu — Heritage Guide | Lakbay",
+      "description": "Mactan Shrine (Liberty Shrine), Cebu. A national shrine on Mactan commemorating Lapulapu’s defense of the island in 1521.",
+      "indexable": true
+    },
+    {
+      "id": "buntod-reef",
+      "url": "https://lakbay.online/destinations/buntod-reef/",
+      "title": "Buntod Reef Marine Sanctuary & Sandbar, Masbate — Getting There & Travel Tips | Lakbay",
+      "description": "Buntod Reef Marine Sanctuary & Sandbar, Masbate. A sandbar and shallow mangrove flats off Masbate City. Guide highlights include mangrove habitat and coastal conservation.",
+      "indexable": true
+    },
+    {
+      "id": "national-museum-cebu",
+      "url": "https://lakbay.online/destinations/national-museum-cebu/",
+      "title": "National Museum of the Philippines – Cebu, Cebu City — Heritage Guide | Lakbay",
+      "description": "National Museum of the Philippines – Cebu, Cebu City. Cebu’s former customs house now holds archaeology, natural history and art galleries.",
+      "indexable": true
+    },
+    {
+      "id": "national-museum-iloilo",
+      "url": "https://lakbay.online/destinations/national-museum-iloilo/",
+      "title": "National Museum Western Visayas – Iloilo, Iloilo City — Heritage Guide | Lakbay",
+      "description": "National Museum Western Visayas – Iloilo, Iloilo City. Regional textiles and fossils fill a museum in Iloilo’s former provincial jail.",
+      "indexable": true
+    },
+    {
+      "id": "paco-park",
+      "url": "https://lakbay.online/destinations/paco-park/",
+      "title": "Paco Park, Metro Manila — Heritage Guide | Lakbay",
+      "description": "Paco Park, Metro Manila. Explore Manila’s circular former cemetery and its quiet heritage grounds. Guide highlights include circular cemetery walls and saint Pancratius Chapel exterior.",
+      "indexable": true
+    },
+    {
+      "id": "rizal-park-luneta",
+      "url": "https://lakbay.online/destinations/rizal-park-luneta/",
+      "title": "Rizal Park (Luneta), Metro Manila — Heritage Guide | Lakbay",
+      "description": "Rizal Park (Luneta), Metro Manila. Walk Manila’s historic park from the Rizal Monument to its gardens and plazas.",
+      "indexable": true
+    },
+    {
+      "id": "capisaan-cave-system",
+      "url": "https://lakbay.online/destinations/capisaan-cave-system/",
+      "title": "Capisaan Cave System, Nueva Vizcaya — Access & Activities | Lakbay",
+      "description": "Capisaan Cave System, Nueva Vizcaya. Explore a cave system in Kasibu known for its layered mineral curtains and columns.",
+      "indexable": true
+    },
+    {
+      "id": "bessang-pass-memorial",
+      "url": "https://lakbay.online/destinations/bessang-pass-memorial/",
+      "title": "Bessang Pass Memorial, Ilocos Sur — Heritage Guide | Lakbay",
+      "description": "Bessang Pass Memorial, Ilocos Sur. Read the World War II marker at a mountain pass in Cervantes.",
+      "indexable": true
+    },
+    {
+      "id": "cape-bojeador-lighthouse",
+      "url": "https://lakbay.online/destinations/cape-bojeador-lighthouse/",
+      "title": "Cape Bojeador Lighthouse, Ilocos Norte — Heritage Guide | Lakbay",
+      "description": "Cape Bojeador Lighthouse, Ilocos Norte. See the historic hilltop lighthouse tower and pavilions in Burgos.",
+      "indexable": true
+    },
+    {
+      "id": "mount-pinatubo",
+      "url": "https://lakbay.online/destinations/mount-pinatubo/",
+      "title": "Mount Pinatubo Crater Lake, Tarlac — Trek from Capas | Lakbay",
+      "description": "Mount Pinatubo Crater Lake, Tarlac. See Pinatubo’s crater lake on a locally approved trek from Capas.",
+      "indexable": true
+    },
+    {
+      "id": "marinduque-national-museum",
+      "url": "https://lakbay.online/destinations/marinduque-national-museum/",
+      "title": "National Museum of the Philippines – Marinduque, Boac — Exhibits & Visitor Guide | Lakbay",
+      "description": "National Museum of the Philippines – Marinduque, Boac. Explore Marinduque’s shipwreck archaeology and Moryonan traditions in a former school in Boac.",
+      "indexable": true
+    },
+    {
+      "id": "punta-cruz-watchtower",
+      "url": "https://lakbay.online/destinations/punta-cruz-watchtower/",
+      "title": "Punta Cruz Watchtower, Bohol — History & Directions | Lakbay",
+      "description": "Punta Cruz Watchtower, Bohol. See a Spanish-era coral-stone lookout above the coast of western Bohol.",
+      "indexable": true
+    }
+  ]
+}

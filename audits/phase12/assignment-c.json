@@ -1,0 +1,1212 @@
+[
+  {
+    "id": "hurom-hurom-spring",
+    "name": "Hurom-Hurom Cold Spring",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "hurom-hurom-spring",
+      "name": "Hurom-Hurom Cold Spring",
+      "province": "Aklan",
+      "municipality": "Nabas",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Nature",
+      "summary": "Clear spring pools tucked into the foothills of Nabas.",
+      "description": "Visit the Laserna spring area for a leisurely countryside break away from the island resorts.",
+      "access": "Travel overland from Caticlan or Kalibo to Nabas, then arrange a local ride to Laserna.",
+      "tip": "Confirm pool access and swimming conditions with staff before entering.",
+      "duration": "Half day",
+      "highlights": [
+        "Spring pools",
+        "Foothill scenery",
+        "Countryside drive"
+      ],
+      "source": "https://cids.up.edu.ph/wp-content/uploads/2025/05/Issues-and-Concerns_-Crafting-the-Weaves-of-Northwestern-Panay.pdf",
+      "sourceLabel": "University of the Philippines Center for Integrative and Development Studies",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "hurom-hurom-spring",
+        "overview": "Hurom-Hurom is a cold-spring destination in Laserna, Nabas, on mainland Aklan. A 2025 University of the Philippines discussion paper identifies it among the municipality's ecological tourism sites while describing Nabas's wider weaving economy. That gives visitors a reason to consider the mainland beyond the Boracay gateway, without treating a spring stop as a complete picture of the town. Confirm the current resort operation and pool access directly; old operator-webpage prices are not evidence of today's total cost.",
+        "location": "Barangay Laserna, Nabas, Aklan",
+        "sources": [
+          {
+            "url": "https://cids.up.edu.ph/wp-content/uploads/2025/05/Issues-and-Concerns_-Crafting-the-Weaves-of-Northwestern-Panay.pdf",
+            "title": "Issues and Concerns: Crafting the Weaves of Northwestern Panay, Discussion Paper 2025-18",
+            "publisher": "University of the Philippines Center for Integrative and Development Studies",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The paper identifies Hurom-Hurom among cold springs in Barangay Laserna, Nabas.",
+              "It places those ecological tourism sites in the context of Nabas's bariw-weaving communities."
+            ],
+            "verificationMethod": "Read the paper's introduction and Nabas location/context section; no visitor prices or current operations are inferred."
+          }
+        ],
+        "activities": [
+          "A locally confirmed spring-resort visit",
+          "Learning about the wider Nabas mainland setting"
+        ],
+        "tips": [
+          "Ask which pool areas are open and supervised.",
+          "Consider locally made crafts without assuming a workshop can be visited unannounced."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "The old self-described resort blog is undated with a 2011 archive; its PHP20 price and cottage amounts are not treated as current.",
+          "Current admission, facilities, transport and operating hours require direct confirmation."
+        ],
+        "blockingIssues": [],
+        "municipality": "Nabas",
+        "phase": 8,
+        "sourceReplacement": {
+          "previousURL": "https://aklan.gov.ph/tourism/nabas/",
+          "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+        },
+        "heroAlt": "Hurom-Hurom Cold Spring in Aklan",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "University of the Philippines Center for Integrative and Development Studies"
+    },
+    "photo": {
+      "src": "images/provinces/hurom-hurom-spring.jpg",
+      "title": "Hurom-Hurom Cold Spring",
+      "author": "warang nga binukot",
+      "source": "https://warangngabinukot.wordpress.com/2016/03/22/taking-a-dip-at-the-hurom-hurom-cold-spring/",
+      "license": "Source website; no open license stated",
+      "licenseURL": "https://warangngabinukot.wordpress.com/2016/03/22/taking-a-dip-at-the-hurom-hurom-cold-spring/",
+      "changes": "Resized and JPEG compressed"
+    }
+  },
+  {
+    "id": "suhot-cave-spring",
+    "name": "Suhot Cave and Spring",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "suhot-cave-spring",
+      "name": "Suhot Cave and Spring",
+      "province": "Capiz",
+      "municipality": "Dumalag",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Nature",
+      "summary": "A cave entrance and spring offer a quiet inland Capiz outing.",
+      "description": "Explore the spring-resort setting in Barangay Dolores; ask the tourism office which cave areas are accessible.",
+      "access": "Travel inland from Roxas City to Dumalag, then take local transport to Dolores.",
+      "tip": "Enter caves only where permitted and with a qualified local guide.",
+      "duration": "Half day",
+      "highlights": [
+        "Cave entrance",
+        "Spring water",
+        "Inland Capiz"
+      ],
+      "source": "https://municipalityofdumalag.weebly.com/tourism.html",
+      "sourceLabel": "Municipality of Dumalag",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "suhot-cave-spring",
+        "overview": "Suhot in Dolores, Dumalag, combines a spring-resort setting with a cave landscape. The municipality's tourism page distinguishes clear flowing spring water from underground chambers, tunnels and limestone formations. Those are related features of the same destination, but they should not be treated as one unrestricted activity area. Ask the local tourism office whether a visit is limited to the spring grounds or includes an authorized cave route, and discuss equipment and guide arrangements before planning to enter underground passages.",
+        "location": "Barangay Dolores, Dumalag, Capiz",
+        "sources": [
+          {
+            "url": "https://municipalityofdumalag.weebly.com/tourism.html",
+            "title": "Suhot Cave and Spring Resort",
+            "publisher": "Municipality of Dumalag tourism website",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The municipal page locates Suhot at Barangay Dolores, Dumalag.",
+              "It describes a flowing spring and cave chambers, tunnels, stalactites and stalagmites."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          }
+        ],
+        "activities": [
+          "Visiting the spring-resort grounds where open",
+          "Learning about the cave-and-spring landscape"
+        ],
+        "tips": [
+          "Confirm cave access separately from access to the spring grounds.",
+          "Avoid touching cave formations and do not repeat unverified medicinal-water claims."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "The municipal page is undated; current facilities, cave-entry permissions, guides, fees and hours were not verified.",
+          "Promotional medicinal-water statements are not used as verified health claims."
+        ],
+        "blockingIssues": [],
+        "municipality": "Dumalag",
+        "phase": 9,
+        "heroAlt": "Suhot Cave and Spring in Capiz",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Municipality of Dumalag tourism website"
+    },
+    "photo": {
+      "src": "images/provinces/suhot-cave-spring.jpg",
+      "title": "Suhot Cave and Spring (historic photograph)",
+      "author": "The Capiz Times / Ramon Atinon article",
+      "source": "https://thecapiztimes.com/articles/the-famous-suhot-cave-and-spring/",
+      "license": "Source website; no open license stated",
+      "licenseURL": "https://thecapiztimes.com/articles/the-famous-suhot-cave-and-spring/",
+      "changes": "Resized and JPEG compressed"
+    }
+  },
+  {
+    "id": "cabagnow-cave-pool",
+    "name": "Cabagnow Cave Pool",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "cabagnow-cave-pool",
+      "name": "Cabagnow Cave Pool",
+      "province": "Bohol",
+      "municipality": "Anda",
+      "region": "Visayas",
+      "adminRegion": "Central Visayas",
+      "category": "Adventure",
+      "summary": "An open limestone sinkhole with a striking natural pool.",
+      "description": "Visit one of Anda’s characteristic cave pools, formed in the limestone landscape of eastern Bohol.",
+      "access": "Travel overland from Tagbilaran or Panglao to Anda and arrange local transport to Cabagnow.",
+      "tip": "Confirm opening and water conditions; enter only with staff guidance and a safe way out.",
+      "duration": "1–2 hours",
+      "highlights": [
+        "Limestone sinkhole",
+        "Natural pool",
+        "Anda countryside"
+      ],
+      "source": "https://tourism.bohol.gov.ph/visitbohol-anda/",
+      "sourceLabel": "Bohol Provincial Tourism Office",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "cabagnow-cave-pool",
+        "overview": "Cabagnow belongs to Anda's group of limestone cave pools, a different landscape from the town's open white-sand coast. Bohol's Provincial Tourism Office explains that dissolution and weathering of the local limestone created these karst features and identifies Cabagnow among the area's well-known pools. View the stop in that geological context rather than assuming every cave pool has the same access or water conditions. Before planning a descent or swim, ask Anda tourism which entry arrangements are operating and what assistance or restrictions apply.",
+        "location": "Anda, Bohol",
+        "sources": [
+          {
+            "url": "https://tourism.bohol.gov.ph/visitbohol-anda/",
+            "title": "Anda — Visit the Cave Pools of Anda",
+            "publisher": "Bohol Provincial Tourism Office",
+            "checkedDate": "2026-11-06",
+            "verificationMethod": "Read the destination-specific primary page, including its location and visitor guidance.",
+            "verifiedClaims": [
+              "The province identifies Cabagnow among Anda's cave pools.",
+              "It relates the area's cave pools to dissolution and weathering of limestone."
+            ]
+          }
+        ],
+        "activities": [
+          "Learning about Anda's limestone cave-pool landscape",
+          "Viewing Cabagnow through permitted access areas"
+        ],
+        "tips": [
+          "Ask about the actual entry and exit arrangements before descending.",
+          "Do not infer swimming or jumping permission from promotional descriptions."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+        ],
+        "blockingIssues": [],
+        "municipality": "Anda",
+        "phase": 7,
+        "heroAlt": "Cabagnow Cave Pool in Bohol",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Bohol Provincial Tourism Office"
+    },
+    "photo": {
+      "src": "images/provinces/cabagnow-cave-pool.jpg",
+      "title": "Cabagnow Cave Pool",
+      "author": "Bohol Provincial Tourism Office",
+      "source": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "license": "Source website; no open license stated",
+      "licenseURL": "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+      "changes": "Resized and JPEG compressed"
+    }
+  },
+  {
+    "id": "ulan-ulan-falls",
+    "name": "Ulan-Ulan Falls",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "ulan-ulan-falls",
+      "name": "Ulan-Ulan Falls",
+      "province": "Biliran",
+      "municipality": "Almeria",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Nature",
+      "summary": "A forest waterfall reached through Almeria’s green foothills.",
+      "description": "Walk with a local guide from the Sampao area to the waterfall and enjoy the surrounding vegetation.",
+      "access": "Travel from Naval to Almeria and arrange the trailhead transfer and guide locally.",
+      "tip": "Check trail and river conditions before walking; avoid the falls after heavy rain.",
+      "duration": "Half day",
+      "highlights": [
+        "Forest walk",
+        "Waterfall spray",
+        "Almeria foothills"
+      ],
+      "source": "https://biliran.gov.ph/2024/11/05/ulan-ulan-falls/",
+      "sourceLabel": "Province of Biliran",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "ulan-ulan-falls",
+        "overview": "Ulan-Ulan Falls is a forest waterfall in Sampao, Almeria, whose name is linked by Biliran's provincial tourism page to its rain-like spray. The mist and surrounding vegetation give the stop its character, making the approach and viewing conditions worth discussing with a local guide before leaving. Plan for an outdoor walk and ask which water areas may be used on the day. The province identifies Almeria's municipal tourism office as a contact, but it does not establish a current opening schedule or an all-weather access guarantee.",
+        "location": "Barangay Sampao, Almeria, Biliran",
+        "sources": [
+          {
+            "url": "https://biliran.gov.ph/2024/11/05/ulan-ulan-falls/",
+            "title": "Ulan-ulan Falls",
+            "publisher": "Province of Biliran",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The province lists Ulan-Ulan in Barangay Sampao, Almeria.",
+              "Its description links the name to rain-like spray in a forest setting.",
+              "The listed contact is MTO Almeria."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          }
+        ],
+        "activities": [
+          "Viewing the waterfall and spray",
+          "A locally guided walk through the surrounding landscape"
+        ],
+        "tips": [
+          "Ask Almeria tourism about the trail and water conditions.",
+          "Protect cameras from spray and remain on permitted paths."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+        ],
+        "blockingIssues": [],
+        "municipality": "Almeria",
+        "sourceReplacement": {
+          "previousURL": "https://biliran.gov.ph/municipality/",
+          "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+        },
+        "phase": 9,
+        "heroAlt": "Ulan-Ulan Falls in Biliran",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Province of Biliran"
+    },
+    "photo": {
+      "src": "images/provinces/ulan-ulan-falls.jpg",
+      "title": "Ulan-Ulan Falls",
+      "author": "BiliranIsland.com / Panamao Travel & Tours",
+      "source": "https://tourism.biliranisland.com/",
+      "license": "Source website; no open license stated",
+      "licenseURL": "https://tourism.biliranisland.com/",
+      "changes": "Resized and JPEG compressed"
+    }
+  },
+  {
+    "id": "bega-falls",
+    "name": "Bega Falls",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "bega-falls",
+      "name": "Bega Falls",
+      "province": "Agusan del Sur",
+      "adminRegion": "Caraga",
+      "municipality": "Prosperidad",
+      "category": "Nature",
+      "summary": "Forest trails lead to a broad waterfall and a shaded freshwater basin.",
+      "description": "Explore the waterfall landscape at Bega Falls Ecotourism Park in Barangay Mabuhay with local guidance.",
+      "access": "Travel to Prosperidad and arrange local transport to Barangay Mabuhay through the tourism office.",
+      "tip": "Confirm trail access and water conditions before entering the falls area.",
+      "duration": "Half day",
+      "highlights": [
+        "Waterfall scenery",
+        "Forest walks",
+        "Local guiding"
+      ],
+      "source": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+      "sourceLabel": "Agusan del Sur Provincial Tourism Office",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "bega-falls",
+        "overview": "Bega Falls Ecotourism Park in Mabuhay, Prosperidad, combines waterfall scenery with the provincial tourism office's emphasis on nature education and biodiversity. The official page lists hiking and birdwatching alongside recreation, so a visit need not be limited to entering the water. Plan the trip through the park's reception arrangements and ask which paths and viewing areas are open. Its published entrance and environmental charges are useful for an initial budget, but guides, equipment and other rentals should be confirmed separately rather than treated as included.",
+        "location": "Barangay Mabuhay, Prosperidad, Agusan del Sur",
+        "sources": [
+          {
+            "url": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+            "title": "Bega Falls Ecotourism Park",
+            "publisher": "Agusan del Sur Provincial Tourism Office",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The park is in Mabuhay, Prosperidad.",
+              "The page lists hiking, birdwatching, picnics and swimming.",
+              "Directions use Prosperidad Terminal and the Awa–Lianga approach or a hired motorcycle to reception.",
+              "Published entrance/environmental fees are PHP70 adults,35children/students,56seniorcitizens,30personswithspecialneeds."
+            ],
+            "verificationMethod": "Read the full public HTTP200 page after the web extractor could not access it."
+          }
+        ],
+        "activities": [
+          "Viewing the waterfall landscape from approved paths",
+          "Birdwatching and learning about the park's biodiversity",
+          "Hiking locally open trails"
+        ],
+        "tips": [
+          "Check which trails and water areas are currently permitted.",
+          "Ask what guide or equipment charges are separate from entry."
+        ],
+        "transport": "The provincial office describes traveling from Butuan on a Davao-bound bus to Prosperidad Terminal, followed by local road transport along the Awa–Lianga approach. Its alternative is a hired motorcycle to the park reception. Confirm the actual departure and return service locally.",
+        "fees": {
+          "text": "The provincial page lists combined entrance/environmental fees of PHP70 for adults, PHP35 for children and students, PHP56 for senior citizens and PHP30 for persons with special needs.",
+          "sourceURL": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+          "checkedDate": "2026-11-06",
+          "caveat": "Reconfirm eligibility and current rates; rentals and other user fees are listed separately."
+        },
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+        ],
+        "blockingIssues": [],
+        "municipality": "Prosperidad",
+        "phase": 6,
+        "heroAlt": "Bega Falls in Agusan del Sur",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Agusan del Sur Provincial Tourism Office"
+    },
+    "photo": {
+      "src": "images/provinces/bega-falls.jpg",
+      "title": "bega falls",
+      "author": "Provincial Tourism Office, Agusan del Sur",
+      "source": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+      "imageURL": "https://tourism.agusandelsur.gov.ph/wp-content/uploads/2026/02/Bega-Falls-768x512.jpg",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://tourism.agusandelsur.gov.ph/bega-falls-ecotourism-park/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "tugonan-falls",
+    "name": "Tugonan Falls",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "tugonan-falls",
+      "name": "Tugonan Falls",
+      "province": "Agusan del Sur",
+      "adminRegion": "Caraga",
+      "municipality": "Prosperidad",
+      "category": "Nature",
+      "summary": "A rural waterfall stop on Prosperidad’s water adventure circuit.",
+      "description": "Spend an unhurried visit around the cascading water and green surroundings of Tugonan Falls Nature Resort.",
+      "access": "Use Prosperidad as your base and ask the local tourism office to arrange the onward road transfer.",
+      "tip": "Ask which pools and paths are open on the day; avoid the water after heavy rain.",
+      "duration": "Half day",
+      "highlights": [
+        "Waterfalls",
+        "Rural scenery",
+        "Freshwater pools"
+      ],
+      "source": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+      "sourceLabel": "Agusan del Sur Provincial Tourism Office",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "tugonan-falls",
+        "overview": "Tugonan Falls is a local ecotourism destination in San Lorenzo, Prosperidad, with a cascade and broad water basin as its main landscape features. Agusan del Sur's tourism office records local protection and conservation ordinances as part of the site's background, giving the visit a community-management context. The published road guidance uses Prosperidad as the transfer point. Agree on the final ride and return before setting off, then ask on arrival which paths and water activities are allowed in current conditions; promotional adventure descriptions are not a substitute for an on-site assessment.",
+        "location": "Barangay San Lorenzo, Prosperidad, Agusan del Sur",
+        "sources": [
+          {
+            "url": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+            "title": "Tugonan Falls Nature Resort",
+            "publisher": "Agusan del Sur Provincial Tourism Office",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The attraction is in Barangay San Lorenzo, Prosperidad.",
+              "It is described as a waterfall with a broad basin and a local ecotourism/conservation designation.",
+              "The page gives a route via Prosperidad and lists PHP20 entrance."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          }
+        ],
+        "activities": [
+          "Viewing the cascade and basin",
+          "Picnicking in locally designated areas",
+          "Learning about the local conservation setting"
+        ],
+        "tips": [
+          "Ask staff about current basin conditions before considering any water activity.",
+          "Arrange a return transfer rather than relying on vehicles being available at the falls."
+        ],
+        "transport": "The provincial page describes a bus or van from Butuan passing through Prosperidad, then a locally hired motorcycle or bao-bao to San Lorenzo. Its private-vehicle approach uses the Awa–Lianga Road and Los Arcos crossing toward San Lorenzo. Recheck current route conditions.",
+        "fees": {
+          "text": "The provincial tourism page lists an entrance fee of PHP20.",
+          "sourceURL": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+          "checkedDate": "2026-11-06",
+          "caveat": "Confirm the current fee and whether guides or other activities cost extra."
+        },
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+        ],
+        "blockingIssues": [],
+        "municipality": "Prosperidad",
+        "phase": 9,
+        "heroAlt": "Tugonan Falls in Agusan del Sur",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Agusan del Sur Provincial Tourism Office"
+    },
+    "photo": {
+      "src": "images/provinces/tugonan-falls.jpg",
+      "title": "tugonan falls",
+      "author": "Provincial Tourism Office, Agusan del Sur",
+      "source": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+      "imageURL": "https://tourism.agusandelsur.gov.ph/wp-content/uploads/2026/02/5L4A8964-768x512.jpg",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://tourism.agusandelsur.gov.ph/tugonan-falls-nature-resort/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "kopiat-island",
+    "name": "Kopiat Island",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "kopiat-island",
+      "name": "Kopiat Island",
+      "province": "Davao de Oro",
+      "adminRegion": "Davao Region",
+      "municipality": "Mabini",
+      "category": "Beaches & islands",
+      "summary": "An island retreat in Davao Gulf with palms, shoreline walks, and resort facilities.",
+      "description": "Plan a coastal day visit or an overnight stay at Dusit Thani Lubi Plantation Resort on Kopiat Island, off Mabini.",
+      "access": "Coordinate the boat transfer with the resort; its mainland reception gateway is at Pindasan, Mabini.",
+      "tip": "Island access and day visits are managed by the resort; confirm the package and transfer arrangements.",
+      "duration": "1–2 days",
+      "highlights": [
+        "Island scenery",
+        "Coastal walks",
+        "Resort escape"
+      ],
+      "source": "https://www.dusit.com/dusitthani-residencedavao/experiences/",
+      "sourceLabel": "Dusit Hotels and Resorts",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "kopiat-island",
+        "overview": "Kopiat Island is the setting for Dusit Thani Lubi Plantation Resort, whose operator describes beach recreation and guided exploration of the grounds. A visit involves a privately operated resort rather than assumed public beach access. Dusit's pages distinguish island transfers from activities such as the Eco Walk. Confirm whether the proposed visit is a day package or overnight stay, which transfers are included and which areas the booking permits.",
+        "location": "Kopiat Island, off Pindasan, Mabini, Davao de Oro",
+        "sources": [
+          {
+            "url": "https://www.dusit.com/dusitthani-residencedavao/experiences/",
+            "title": "Immersive Experiences — Eco Walk on Kopiat Island",
+            "publisher": "Dusit Hotels and Resorts",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The operator places Dusit Thani Lubi Plantation Resort on Kopiat Island and offers an expert-led Eco Walk."
+            ],
+            "verificationMethod": "Read the destination-specific primary source; no current access is inferred from historical descriptions."
+          },
+          {
+            "url": "https://www.dusit.com/dusitthani-lubiplantationresort/how-to-get-here/",
+            "title": "How to get here — Dusit Thani Lubi Plantation Resort",
+            "publisher": "Dusit Hotels and Resorts",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The operator identifies the island resort in Davao Gulf with a Pindasan, Mabini address in Davao de Oro.",
+              "The reservations team assists with water or road-plus-speedboat approaches."
+            ],
+            "verificationMethod": "Read the destination-specific primary source; no current access is inferred from historical descriptions."
+          }
+        ],
+        "activities": [
+          "A resort-confirmed Eco Walk",
+          "Beach recreation within permitted booking areas"
+        ],
+        "tips": [
+          "Ask reservations to specify the actual departure point and inclusions.",
+          "Do not assume independent landing or free public entry."
+        ],
+        "transport": "The resort describes a water transfer from Davao City or a land-shuttle approach followed by a speedboat. Confirm the actual departure point, route and return time with reservations for the chosen booking. No public ferry timetable is asserted.",
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current fees, hours, transport and visitor permissions require local confirmation."
+        ],
+        "blockingIssues": [],
+        "municipality": "Mabini",
+        "phase": 8,
+        "sourceReplacement": {
+          "previousURL": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+          "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+        },
+        "heroAlt": "Kopiat Island in Davao de Oro",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Dusit Hotels and Resorts"
+    },
+    "photo": {
+      "src": "images/provinces/kopiat-island.jpg",
+      "title": "kopiat island",
+      "author": "Dusit Thani Lubi Plantation Resort",
+      "source": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+      "imageURL": "https://www.dusit.com/dusitthani-lubiplantationresort/wp-content/uploads/sites/17/2023/03/DJI_0466-3-1920.jpg",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://www.dusit.com/dusitthani-lubiplantationresort/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "balut-island",
+    "name": "Balut Island",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "balut-island",
+      "name": "Balut Island",
+      "province": "Davao Occidental",
+      "adminRegion": "Davao Region",
+      "municipality": "Sarangani",
+      "category": "Beaches & islands",
+      "summary": "A volcanic island of coastal villages at the southern edge of Mindanao.",
+      "description": "Base yourself around Mabila to explore Balut Island’s coastal landscapes and arrange locally operated sea excursions. Sarangani municipality here belongs to Davao Occidental.",
+      "access": "Coordinate a current boat departure to Mabila with the municipal tourism office; routes and schedules depend on weather.",
+      "tip": "Allow buffer days for rough seas and confirm island guiding and boat arrangements before departure.",
+      "duration": "2–3 days",
+      "highlights": [
+        "Volcanic island",
+        "Mabila coast",
+        "Island communities"
+      ],
+      "source": "https://davaooccidental.gov.ph/municipalities-sarangani/",
+      "sourceLabel": "Provincial Government of Davao Occidental",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "balut-island",
+        "overview": "Balut is one of the two major islands forming Sarangani municipality in Davao Occidental, together with Sarangani Island and the smaller Olanivan islet. The provincial government places this island group south of mainland Mindanao in the Celebes Sea. Its accommodation directory identifies Mabila as a Balut Island locality, useful when discussing where to base a visit. Keep that municipality distinct from Sarangani province when making inquiries. Any coastal outing needs current local coordination; the provincial geographic description does not establish a ferry timetable, landing permission or operating tour.",
+        "location": "Balut Island, Sarangani municipality, Davao Occidental",
+        "sources": [
+          {
+            "url": "https://davaooccidental.gov.ph/municipalities-sarangani/",
+            "title": "Municipal Government of Sarangani",
+            "publisher": "Provincial Government of Davao Occidental",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "Sarangani municipality includes Balut, Sarangani and Olanivan islands south of mainland Mindanao in the Celebes Sea."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          },
+          {
+            "url": "https://davaooccidental.gov.ph/hotel-and-resort/",
+            "title": "Hotels and Resorts",
+            "publisher": "Provincial Government of Davao Occidental",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The provincial directory lists a Balut Island accommodation address in Poblacion, Barangay Mabila, Sarangani, Davao Occidental."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          }
+        ],
+        "activities": [
+          "Learning the geography of the Sarangani island group",
+          "Locally arranged coastal sightseeing when access is confirmed"
+        ],
+        "tips": [
+          "Specify Sarangani municipality, Davao Occidental, in transport and accommodation inquiries.",
+          "Obtain current boat and landing advice before making a sea crossing."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current ferry routes, fares, landing permissions, visitor facilities and excursion operations were not verified.",
+          "No accommodation vacancy or public-property access is implied by the directory."
+        ],
+        "blockingIssues": [],
+        "municipality": "Sarangani",
+        "phase": 6,
+        "sourceReplacement": {
+          "previousURL": "https://dro11.depdev.gov.ph/davao-region/davao-occidental/",
+          "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+        },
+        "heroAlt": "Balut Island in Davao Occidental",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Provincial Government of Davao Occidental"
+    },
+    "photo": {
+      "src": "images/provinces/balut-island.jpg",
+      "title": "Mabila coast, Balut Island (2008)",
+      "author": "Avel Manansala / GenSan News Online",
+      "source": "https://gensantos.com/my-journey-to-balut-island-the-series-on-board-mv-song-of-dolly/",
+      "imageURL": "https://i0.wp.com/lh5.ggpht.com/avelmans/SD_fg_FyhxI/AAAAAAAACek/jbB5sVKdQ-Y/s400/balut1.JPG?resize=400%2C267",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://gensantos.com/my-journey-to-balut-island-the-series-on-board-mv-song-of-dolly/",
+      "changes": "Resized and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "bitaog-beach",
+    "name": "Bitaog Beach",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "bitaog-beach",
+      "name": "Bitaog Beach",
+      "province": "Dinagat Islands",
+      "adminRegion": "Caraga",
+      "municipality": "Basilisa",
+      "category": "Beaches & islands",
+      "summary": "Pale sand and clear water sit beneath coconut palms and coastal rock formations.",
+      "description": "Make Bitaog Beach in Barangay Coring a stop on a locally arranged island trip, with time for shore walks and swimming when conditions allow.",
+      "access": "Reach San Jose, Dinagat Islands, then arrange a boat to Bitaog with a local operator.",
+      "tip": "Confirm beach permissions, boat conditions, and a return plan before sailing.",
+      "duration": "Day trip",
+      "highlights": [
+        "White-sand shore",
+        "Coastal rocks",
+        "Island hopping"
+      ],
+      "source": "https://dinagatislands.gov.ph/attractions/bitaog-beach/",
+      "sourceLabel": "Provincial Government of Dinagat Islands",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "bitaog-beach",
+        "overview": "Bitaog Beach offers a combination of pale sand, coconut-backed shore and rock formations in Coring, Basilisa. The Dinagat Islands provincial page places the beach on Unib Island and describes a boat approach from San Jose port. That makes the landing and return crossing important parts of the outing rather than incidental transfers. Shoreline sightseeing and locally permitted water activities can be discussed with the boat crew, but do not treat a published short crossing estimate as a guaranteed journey time or proof of safe sea conditions.",
+        "location": "Barangay Coring, Basilisa, Dinagat Islands",
+        "sources": [
+          {
+            "url": "https://dinagatislands.gov.ph/attractions/bitaog-beach/",
+            "title": "Bitaog Beach",
+            "publisher": "Provincial Government of Dinagat Islands",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "Bitaog is in Barangay Coring, Basilisa, and part of Unib Island.",
+              "The page describes sand, coconut trees and rock formations, and boat access from San Jose port.",
+              "It lists kayaking, sightseeing and swimming as activities."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          }
+        ],
+        "activities": [
+          "Viewing the shoreline and rock formations",
+          "Discussing permitted kayaking with the local operator",
+          "Coastal photography"
+        ],
+        "tips": [
+          "Confirm the actual San Jose embarkation and landing arrangements.",
+          "Follow local water-activity restrictions and leave no waste on the island."
+        ],
+        "transport": "The provincial description uses a boat from San Jose port. Confirm the current departure point, boat availability and return pickup; its advertised crossing duration is not a timetable or guarantee.",
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+        ],
+        "blockingIssues": [],
+        "municipality": "Basilisa",
+        "phase": 7,
+        "heroAlt": "Bitaog Beach in Dinagat Islands",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Provincial Government of Dinagat Islands"
+    },
+    "photo": {
+      "src": "images/provinces/bitaog-beach.jpg",
+      "title": "bitaog beach",
+      "author": "Provincial Government of Dinagat Islands",
+      "source": "https://dinagatislands.gov.ph/attractions/bitaog-beach/",
+      "imageURL": "https://dinagatislands.gov.ph/wp-content/uploads/2026/04/bitaog-1024x682.png",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://dinagatislands.gov.ph/attractions/bitaog-beach/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "pangabangan-tidal-pool",
+    "name": "Pangabangan Tidal Pool",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "pangabangan-tidal-pool",
+      "name": "Pangabangan Tidal Pool",
+      "province": "Dinagat Islands",
+      "adminRegion": "Caraga",
+      "municipality": "Libjo",
+      "category": "Beaches & islands",
+      "summary": "Rocky island walls frame a sheltered blue lagoon near Magsaysay.",
+      "description": "Visit the tidal pool on Pangabangan Island with a local boat crew and enjoy its striking shoreline scenery.",
+      "access": "Arrange a pump boat from a suitable port, or travel overland to Barangay Magsaysay in Libjo and continue by boat.",
+      "tip": "Ask the boat crew about tides and safe entry points; keep clear of sharp rock and coral.",
+      "duration": "Day trip",
+      "highlights": [
+        "Blue Lagoon",
+        "Rock formations",
+        "Boat excursion"
+      ],
+      "source": "https://dinagatislands.gov.ph/attractions/pangabangan-island-tidal-pool/",
+      "sourceLabel": "Provincial Government of Dinagat Islands",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "pangabangan-tidal-pool",
+        "overview": "Pangabangan's tidal pool, also called Blue Lagoon in the provincial tourism account, sits among rock formations beside a short cream-colored beach. The site is associated with Magsaysay, Libjo, and is distinct from similarly named lagoons elsewhere in the Philippines. Dinagat Islands describes both a boat outing and a road approach to Magsaysay followed by a boat leg. Choose the approach with a local operator, checking the final landing, water conditions and permitted activities rather than assuming the road reaches the pool itself.",
+        "location": "Barangay Magsaysay, Libjo, Dinagat Islands",
+        "sources": [
+          {
+            "url": "https://dinagatislands.gov.ph/attractions/pangabangan-island-tidal-pool/",
+            "title": "Pangabangan Island (Tidal Pool)",
+            "publisher": "Provincial Government of Dinagat Islands",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The tidal pool is in Barangay Magsaysay, Libjo, and also called Blue Lagoon.",
+              "The province describes surrounding rock formations and a short cream-colored beach.",
+              "Its road option reaches Magsaysay then continues by boat; a direct boat approach is also described."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          }
+        ],
+        "activities": [
+          "Viewing the pool and surrounding rock scenery",
+          "Locally permitted canoeing or kayaking",
+          "A shore stop on an arranged island itinerary"
+        ],
+        "tips": [
+          "Check the boat leg even when approaching Magsaysay by road.",
+          "Ask about current entry, exit and water conditions before swimming."
+        ],
+        "transport": "The provincial page describes hiring road transport to Barangay Magsaysay and continuing by boat, or arranging a pump-boat outing to the island. Confirm the actual port and landing with the operator; no fixed public service or fare was verified.",
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+        ],
+        "blockingIssues": [],
+        "municipality": "Libjo",
+        "phase": 9,
+        "heroAlt": "Pangabangan Tidal Pool in Dinagat Islands",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Provincial Government of Dinagat Islands"
+    },
+    "photo": {
+      "src": "images/provinces/pangabangan-tidal-pool.jpg",
+      "title": "pangabangan tidal pool",
+      "author": "Provincial Government of Dinagat Islands",
+      "source": "https://dinagatislands.gov.ph/attractions/pangabangan-island-tidal-pool/",
+      "imageURL": "https://dinagatislands.gov.ph/wp-content/uploads/2026/04/pangabangan-island.png",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://dinagatislands.gov.ph/attractions/pangabangan-island-tidal-pool/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "sapang-dalaga-falls",
+    "name": "Sapang Dalaga Falls",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "sapang-dalaga-falls",
+      "name": "Sapang Dalaga Falls",
+      "province": "Misamis Occidental",
+      "adminRegion": "Northern Mindanao",
+      "municipality": "Sapang Dalaga",
+      "category": "Nature",
+      "summary": "A leafy waterfall park close to a small coastal town.",
+      "description": "Follow the local access path to Sapang Dalaga Falls, where a tall cascade forms the centerpiece of a green recreation area.",
+      "access": "Travel to Sapang Dalaga town and arrange a local motorcycle transfer or ask about the walking route.",
+      "tip": "Check park access locally; rocks and steps can be slippery.",
+      "duration": "Half day",
+      "highlights": [
+        "Waterfall park",
+        "Leafy scenery",
+        "Small-town visit"
+      ],
+      "source": "https://pia.gov.ph/news/misocc-gears-to-be-top-tourism-destination-in-mindanao/",
+      "sourceLabel": "Philippine Information Agency",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "sapang-dalaga-falls",
+        "overview": "Sapang Dalaga Falls is a waterfall near the center of Sapang Dalaga in Misamis Occidental. A 2023 Philippine Information Agency report describes it as roughly a kilometer from the town center and records the local maiden-related story behind its name. Treat that story as folklore rather than an observed event. The setting offers a nature stop within a broader town visit, but current entry arrangements should be checked locally; a tourism-development article does not verify today's path condition, bathing permission or visitor charges.",
+        "location": "Sapang Dalaga, Misamis Occidental",
+        "sources": [
+          {
+            "url": "https://pia.gov.ph/news/misocc-gears-to-be-top-tourism-destination-in-mindanao/",
+            "title": "MisOcc gears to be top tourism destination in Mindanao",
+            "publisher": "Philippine Information Agency",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The 15 August 2023 article places the waterfall near Sapang Dalaga town center in Misamis Occidental.",
+              "The maiden account is explicitly local folklore, not a verified encounter."
+            ],
+            "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+          }
+        ],
+        "activities": [
+          "Viewing the waterfall from permitted areas",
+          "Learning the local folklore associated with its name"
+        ],
+        "tips": [
+          "Ask about the current access path and allowed viewing areas.",
+          "Keep the waterfall stop distinct from separate Caluya Shrine and floating-playground attractions."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+        ],
+        "blockingIssues": [],
+        "municipality": "Sapang Dalaga",
+        "sourceReplacement": {
+          "previousURL": "https://mirror.pia.gov.ph/news/2023/08/15/misocc-gears-to-be-top-tourism-destination-in-mindanao",
+          "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+        },
+        "phase": 9,
+        "heroAlt": "Sapang Dalaga Falls in Misamis Occidental",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Philippine Information Agency"
+    },
+    "photo": {
+      "src": "images/provinces/sapang-dalaga-falls.jpg",
+      "title": "sapang dalaga falls",
+      "author": "Misamis Society and Foundation",
+      "source": "https://misamissociety.wordpress.com/msf-gallery/sapang-dalaga-falls-of-sapang-dalaga/",
+      "imageURL": "https://misamissociety.wordpress.com/wp-content/uploads/2017/03/sapang-dalaga-falls-of-sapang-dalaga.jpg",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://misamissociety.wordpress.com/msf-gallery/sapang-dalaga-falls-of-sapang-dalaga/",
+      "changes": "Resized to a maximum width of 1000px and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "mount-minandar",
+    "name": "Mount Minandar",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "mount-minandar",
+      "name": "Mount Minandar",
+      "province": "Maguindanao del Norte",
+      "adminRegion": "Bangsamoro Autonomous Region in Muslim Mindanao",
+      "municipality": "Datu Odin Sinsuat",
+      "category": "Adventure",
+      "summary": "Grassy coastal hills open to views over the sea near Kusiong.",
+      "description": "Arrange a locally guided walk on Mount Minandar and enjoy the rolling green landscape above the coast.",
+      "access": "Travel from Cotabato City toward Kusiong in Datu Odin Sinsuat; confirm the current trailhead with the municipal tourism office.",
+      "tip": "Confirm trail access and guide arrangements; carry water and avoid exposed slopes during thunderstorms.",
+      "duration": "Half day",
+      "highlights": [
+        "Hill walking",
+        "Coastal views",
+        "Grassy slopes"
+      ],
+      "source": "https://bboi.bangsamoro.gov.ph/wp-content/uploads/2024/03/BBOI-Coffee-Table.pdf",
+      "sourceLabel": "Bangsamoro Board of Investments",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "mount-minandar",
+        "overview": "Mount Minandar combines a coastal outlook with its connection to Teduray communities. The Bangsamoro Board of Investments' visitor publication describes views toward beaches, the Grand Mosque and Bongo Island and identifies the mountain as a Teduray home landscape. Plan with that community context in mind. Promotional trail descriptions do not establish present safety or permission: ask local tourism and community guides about the current route before travel.",
+        "location": "Mount Minandar, Datu Odin Sinsuat, Maguindanao del Norte",
+        "sources": [
+          {
+            "url": "https://bboi.bangsamoro.gov.ph/wp-content/uploads/2024/03/BBOI-Coffee-Table.pdf",
+            "title": "Visit Bangsamoro — Mt. Minandar, printed page 13",
+            "publisher": "Bangsamoro Board of Investments",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The Maguindanao del Norte spread describes Teduray community connections and views toward beaches, the Grand Mosque and Bongo Island."
+            ],
+            "verificationMethod": "Downloaded HTTP200 scanned PDF, rendered and visually read PDF page 8, printed 13; evidence bboi-page 8-c.png. No current trail operation inferred."
+          }
+        ],
+        "activities": [
+          "A community-coordinated hike when authorized",
+          "Viewing the coastal landscape from permitted viewpoints"
+        ],
+        "tips": [
+          "Ask local guides about current trail opening and conditions.",
+          "Respect community spaces and do not rely on old duration estimates."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current trail opening, guide arrangements and safety status require authoritative confirmation.",
+          "The exact trailhead, recent boundary changes, fees and public transport were not re-verified; no new coordinates are assigned."
+        ],
+        "blockingIssues": [],
+        "municipality": "Datu Odin Sinsuat",
+        "phase": 9,
+        "sourceReplacement": {
+          "previousURL": "https://datuodinsinsuat.gov.ph/",
+          "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+        },
+        "heroAlt": "Mount Minandar in Maguindanao del Norte",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Bangsamoro Board of Investments"
+    },
+    "photo": {
+      "src": "images/provinces/mount-minandar-crop.jpg",
+      "title": "mount minandar",
+      "author": "Municipality of Datu Odin Sinsuat",
+      "source": "https://datuodinsinsuat.gov.ph/",
+      "imageURL": "https://datuodinsinsuat.gov.ph/wp-content/uploads/2025/11/MINANDAR-1.gif",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://datuodinsinsuat.gov.ph/",
+      "changes": "Cropped photograph from LGU tourism banner to remove decorative overlay; compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "mauboh-beach",
+    "name": "Mauboh Beach",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "mauboh-beach",
+      "name": "Mauboh Beach",
+      "province": "Sulu",
+      "adminRegion": "Zamboanga Peninsula",
+      "municipality": "Patikul",
+      "category": "Beaches & islands",
+      "summary": "A long stretch of pale coast faces the Sulu Sea outside Jolo.",
+      "description": "Spend a locally coordinated visit along Mauboh Beach, also called Umangay Beach, with time for sea views and a relaxed shore walk.",
+      "access": "Travel via Jolo and coordinate the road transfer to Patikul with the Sulu tourism office.",
+      "tip": "Arrange the visit and current local guidance through the tourism office before travelling.",
+      "duration": "Half day",
+      "highlights": [
+        "Sulu Sea views",
+        "Beach walks",
+        "Coastal scenery"
+      ],
+      "source": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+      "sourceLabel": "Bangsamoro Information Office",
+      "region": "Mindanao",
+      "checked": "2026-11-04",
+      "photo": "nature",
+      "editorial": {
+        "id": "mauboh-beach",
+        "overview": "Mauboh Beach, also called Umangay Beach, is identified in a January 2024 Bangsamoro Information Office feature on Sulu's coastal destinations. The report describes a white-sand shore within a wider account of community infrastructure improvements. Use that dated description to understand the attraction, then check today's access locally. A province-wide feature does not verify a particular road transfer, resort operation or beach-entry policy; separate named resorts should not be folded into this destination.",
+        "location": "Mauboh / Umangay Beach, Sulu",
+        "sources": [
+          {
+            "url": "https://bangsamoro.gov.ph/news/feature-story/journey-of-hope-and-prosperity-barmms-transformative-impact-on-a-once-struggling-sulu-province/",
+            "title": "Journey of hope and prosperity: BARMM's transformative impact on a once-struggling Sulu province",
+            "publisher": "Bangsamoro Information Office",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The 25 January 2024 article identifies Umangay Beach as also known as Mauboh Beach and describes its white-sand setting."
+            ],
+            "verificationMethod": "Read the full public HTTP200 article; its broad access discussion is not used as a current travel advisory."
+          }
+        ],
+        "activities": [
+          "A locally coordinated shore walk",
+          "Viewing the coast from permitted areas"
+        ],
+        "tips": [
+          "Confirm the exact beach access point with local tourism.",
+          "Ask permission before entering adjoining resort grounds."
+        ],
+        "transport": null,
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "The exact present beach-access jurisdiction, road transfer, entry policy and fees require local verification.",
+          "No current safety or administrative-region claim is inferred from a 2024 report."
+        ],
+        "blockingIssues": [],
+        "phase": 8,
+        "heroAlt": "Mauboh Beach in Sulu",
+        "approvedForIndexing": true,
+        "status": "source-checked"
+      },
+      "sourceName": "Bangsamoro Information Office"
+    },
+    "photo": {
+      "src": "images/provinces/mauboh-beach.jpg",
+      "title": "mauboh beach",
+      "author": "Katherine Cortes / Tara Lets Anywhere",
+      "source": "https://www.taraletsanywhere.com/travel-guide-sulu/",
+      "imageURL": "https://www.taraletsanywhere.com/wp-content/uploads/2019/12/mauboh-beach-sulu-773x580.jpg",
+      "license": "Copyright retained by source publisher; source credited",
+      "licenseURL": "https://www.taraletsanywhere.com/travel-guide-sulu/",
+      "changes": "Resized and compressed as JPEG",
+      "checked": "2026-11-04"
+    }
+  },
+  {
+    "id": "bugtong-bato-falls",
+    "name": "Bugtong Bato Falls",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "record": {
+      "id": "bugtong-bato-falls",
+      "name": "Bugtong Bato Falls",
+      "province": "Antique",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "municipality": "Tibiao",
+      "category": "Nature",
+      "summary": "Walk through Tibiao’s upland community toward a tiered waterfall.",
+      "description": "Bugtong Bato Falls lies in Barangay Tuno, Tibiao, within Antique’s upland river landscape. A locally guided approach passes rural surroundings before reaching the lower cascade. Access to higher tiers should be discussed with authorized guides rather than assumed.",
+      "access": "Travel to Tibiao on Antique’s coastal road, continue to Barangay Tuno, and arrange the onward walking route with local guides.",
+      "tip": "Confirm open trails, weather and current water-quality advice with local tourism staff; upper tiers involve steeper terrain.",
+      "duration": "Half day",
+      "highlights": [
+        "Lower cascade",
+        "Upland community walk",
+        "Locally guided trails"
+      ],
+      "source": "https://amia.da.gov.ph/wp-content/uploads/2024/02/PCVRA-Antique-Anini-y-FINAL-Nov-22-2023-E-copy.pdf",
+      "sourceLabel": "Department of Agriculture AMIA Antique assessment",
+      "checked": "2026-11-05",
+      "photo": "nature",
+      "added": "2026-11-05",
+      "editorial": {
+        "id": "bugtong-bato-falls",
+        "overview": "Bugtong Bato is a waterfall excursion from Tuno, Tibiao, with ricefields and forest along the approach. A 2020 VERA Files field report describes local site guides and several waterfall tiers. Use that account to understand the route’s character, then confirm today’s trailhead, authorized sections and guiding arrangements with Tibiao tourism. Historical access descriptions do not establish current swimming permission or safe water conditions.",
+        "location": "Tuno, Tibiao, Antique",
+        "sources": [
+          {
+            "url": "https://amia.da.gov.ph/wp-content/uploads/2024/02/PCVRA-Antique-Anini-y-FINAL-Nov-22-2023-E-copy.pdf",
+            "title": "Participatory Climate Vulnerability and Risk Assessment — Antique provincial profile,page 8",
+            "publisher": "Department of Agriculture AMIA Region6 and International Institute of Rural Reconstruction",
+            "checkedDate": "2026-11-06",
+            "verifiedClaims": [
+              "The provincial profile identifies Bugtong Bato Falls in Tibiao, Antique."
+            ],
+            "verificationMethod": "Read the July 2023 provincial profile; Anini-y-specific climate and route details are not applied to Tibiao."
+          },
+          {
+            "url": "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times",
+            "title": "Tuno’s tourism: thriving through tough times",
+            "publisher": "VERA Files — Alex C. Delos Santos",
+            "checkedDate": "2026-11-06",
+            "verificationMethod": "Read the dated 2020 field report and its photographed route description; used as attributed historical context.",
+            "verifiedClaims": [
+              "Bugtong Bato is approached from Tuno village in Tibiao through ricefields and forest.",
+              "The report describes several waterfall tiers and barangay-organized site guiding."
+            ]
+          }
+        ],
+        "activities": [
+          "Following a locally authorized waterfall walk",
+          "Observing the waterfall and rural landscape"
+        ],
+        "tips": [
+          "Use locally authorized guides and confirm which tiers are open.",
+          "Keep water entry conditional on current local advice."
+        ],
+        "transport": "The 2020 report describes a village-center walking approach through ricefields and forest. Confirm the present meeting point and final road transfer locally; no current timetable or fare was verified.",
+        "fees": null,
+        "hours": null,
+        "season": null,
+        "verificationGaps": [
+          "Current trail conditions, authorized waterfall sections, public transport, charges and bathing permission remain unverified.",
+          "A correctly identified reusable photograph is still required."
+        ],
+        "blockingIssues": [],
+        "municipality": "Tibiao",
+        "phase": 11,
+        "heroAlt": "Bugtong Bato Falls in Antique",
+        "approvedForIndexing": true,
+        "status": "source-checked",
+        "revisionEvidence": {
+          "phase": 11,
+          "checkedDate": "2026-11-06",
+          "newSourceURLs": [
+            "https://verafiles.org/articles/tunos-tourism-thriving-through-tough-times"
+          ]
+        }
+      },
+      "sourceName": "Department of Agriculture AMIA Region6 and International Institute of Rural Reconstruction"
+    },
+    "photo": {
+      "src": "images/expansion/bugtong-bato-falls.jpg",
+      "title": "Bugtong Bato Falls — first cascade (left panel cropped)",
+      "author": "The Poor Traveler (source publisher)",
+      "source": "https://www.thepoortraveler.net/2019/06/antique-guide-diy-itinerary/",
+      "imageURL": "https://www.thepoortraveler.net/wp-content/uploads/2019/06/Bugtong-Bato-Falls-2-1024x683.jpg",
+      "license": "Rights retained by source owner; no open license stated",
+      "licenseURL": "https://www.thepoortraveler.net/2019/06/antique-guide-diy-itinerary/",
+      "changes": "Cropped left panel; resized and compressed as JPEG.",
+      "checked": "2026-11-05"
+    }
+  }
+]

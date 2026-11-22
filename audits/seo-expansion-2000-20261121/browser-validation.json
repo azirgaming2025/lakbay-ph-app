@@ -1,0 +1,187 @@
+{
+  "checkedAt": "2026-11-21T14:24:37.754Z",
+  "localDesktop": [
+    {
+      "articleWidth": 810,
+      "h1": "Moalboal Sardine Run: Snorkelling, Diving and Trip Choices",
+      "heroLoaded": true,
+      "paragraphLineHeight": "25.9px",
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/moalboal-sardine-run-snorkelling-diving-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "h1": "Callao Cave Archaeology: Understand Homo luzonensis",
+      "heroLoaded": true,
+      "paragraphLineHeight": "25.9px",
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/callao-cave-archaeology-homo-luzonensis-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "h1": "Siargao for Non-Surfers: Lagoons, Tides and Trip Planning",
+      "heroLoaded": true,
+      "paragraphLineHeight": "25.9px",
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/siargao-non-surfers-lagoons-tides-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "h1": "Sagada Without Caving: Town, Crafts and Landscape Guide",
+      "heroLoaded": true,
+      "paragraphLineHeight": "25.9px",
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/sagada-without-caving-town-landscape-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "h1": "Monfort Bat Sanctuary: A Responsible Roost-Viewing Guide",
+      "heroLoaded": true,
+      "paragraphLineHeight": "25.9px",
+      "scrollWidth": 1905,
+      "url": "http://127.0.0.1:5092/articles/monfort-bat-sanctuary-responsible-roost-viewing.html",
+      "width": 1920
+    }
+  ],
+  "localMobile": [
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "paragraphFont": "16px",
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/moalboal-sardine-run-snorkelling-diving-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "paragraphFont": "16px",
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/callao-cave-archaeology-homo-luzonensis-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "paragraphFont": "16px",
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/siargao-non-surfers-lagoons-tides-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "paragraphFont": "16px",
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/sagada-without-caving-town-landscape-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "heroLoaded": true,
+      "paragraphFont": "16px",
+      "scrollWidth": 375,
+      "url": "http://127.0.0.1:5092/articles/monfort-bat-sanctuary-responsible-roost-viewing.html",
+      "width": 390
+    }
+  ],
+  "liveDesktop": [
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/moalboal-sardine-run-snorkelling-diving-guide.html",
+      "h1": "Moalboal Sardine Run: Snorkelling, Diving and Trip Choices",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/moalboal-sardine-run-snorkelling-diving-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/callao-cave-archaeology-homo-luzonensis-guide.html",
+      "h1": "Callao Cave Archaeology: Understand Homo luzonensis",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/callao-cave-archaeology-homo-luzonensis-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/siargao-non-surfers-lagoons-tides-guide.html",
+      "h1": "Siargao for Non-Surfers: Lagoons, Tides and Trip Planning",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/siargao-non-surfers-lagoons-tides-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/sagada-without-caving-town-landscape-guide.html",
+      "h1": "Sagada Without Caving: Town, Crafts and Landscape Guide",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/sagada-without-caving-town-landscape-guide.html",
+      "width": 1920
+    },
+    {
+      "articleWidth": 810,
+      "canonical": "https://lakbay.online/articles/monfort-bat-sanctuary-responsible-roost-viewing.html",
+      "h1": "Monfort Bat Sanctuary: A Responsible Roost-Viewing Guide",
+      "heroLoaded": true,
+      "scrollWidth": 1905,
+      "url": "https://lakbay.online/articles/monfort-bat-sanctuary-responsible-roost-viewing.html",
+      "width": 1920
+    }
+  ],
+  "liveMobile": [
+    {
+      "articleWidth": 343,
+      "h1": "Moalboal Sardine Run: Snorkelling, Diving and Trip Choices",
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/moalboal-sardine-run-snorkelling-diving-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "h1": "Callao Cave Archaeology: Understand Homo luzonensis",
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/callao-cave-archaeology-homo-luzonensis-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "h1": "Siargao for Non-Surfers: Lagoons, Tides and Trip Planning",
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/siargao-non-surfers-lagoons-tides-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "h1": "Sagada Without Caving: Town, Crafts and Landscape Guide",
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/sagada-without-caving-town-landscape-guide.html",
+      "width": 390
+    },
+    {
+      "articleWidth": 343,
+      "h1": "Monfort Bat Sanctuary: A Responsible Roost-Viewing Guide",
+      "heroLoaded": true,
+      "scrollWidth": 375,
+      "url": "https://lakbay.online/articles/monfort-bat-sanctuary-responsible-roost-viewing.html",
+      "width": 390
+    }
+  ],
+  "keyboardAnchor": {
+    "url": "http://127.0.0.1:5092/articles/siargao-non-surfers-lagoons-tides-guide.html#article-section-4",
+    "targetTop": 62,
+    "allThreeImagesLoaded": true
+  },
+  "viewportReset": true
+}

@@ -1,0 +1,63 @@
+{
+  "url": "https://www.flickr.com/photos/199747714@N05/53420020196/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:55:57.803Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/65535/53420020196_cfb81443d5_b.jpg",
+    "license": "https://creativecommons.org/licenses/by/2.0/",
+    "acquireLicensePage": "https://www.flickr.com/photos/199747714@N05/53420020196",
+    "author": {
+      "@type": "Person",
+      "name": "Marwan Khan",
+      "url": "https://www.flickr.com/photos/199747714@N05",
+      "image": "https://combo.staticflickr.com/pw/images/bbuddyicon02.png#199747714@N05"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "Marwan Khan",
+      "url": "https://www.flickr.com/photos/199747714@N05",
+      "image": "https://combo.staticflickr.com/pw/images/bbuddyicon02.png#199747714@N05"
+    }
+  },
+  "licenseModels": [
+    "4",
+    "4"
+  ],
+  "metas": {
+    "og:site_name": "Flickr",
+    "og:updated_time": "2026-11-07T06:55:57.803Z",
+    "al:ios:app_name": "Flickr",
+    "al:ios:app_store_id": "328407587",
+    "twitter:app:name:iphone": "Flickr",
+    "twitter:app:id:iphone": "328407587",
+    "twitter:app:name:ipad": "Flickr",
+    "twitter:app:id:ipad": "328407587",
+    "twitter:app:name:googleplay": "Flickr",
+    "twitter:app:id:googleplay": "com.flickr.android",
+    "twitter:site": "@flickr",
+    "description": "Masjid Datu Untong Balaran or also known as Taviran Pusaka Masjid at Datu Odin Sinsuat, Maguindanao del Norte.",
+    "robots": "noarchive",
+    "googlebot": "noarchive",
+    "title": "IMG_0189",
+    "og:title": "IMG_0189",
+    "og:description": "Masjid Datu Untong Balaran or also known as Taviran Pusaka Masjid at Datu Odin Sinsuat, Maguindanao del Norte.",
+    "og:type": "article",
+    "og:url": "https://www.flickr.com/photos/199747714@N05/53420020196/",
+    "og:image": "https://live.staticflickr.com/65535/53420020196_cfb81443d5_b.jpg",
+    "og:image:width": "1024",
+    "og:image:height": "683",
+    "twitter:card": "summary_large_image",
+    "twitter:image": "https://live.staticflickr.com/65535/53420020196_cfb81443d5_b.jpg",
+    "twitter:description": "Masjid Datu Untong Balaran or also known as Taviran Pusaka Masjid at Datu Odin Sinsuat, Maguindanao del Norte.",
+    "twitter:app:url:iphone": "flickr://flickr.com/photos/199747714@N05/53420020196/",
+    "twitter:app:url:ipad": "flickr://flickr.com/photos/199747714@N05/53420020196/",
+    "twitter:app:url:googleplay": "https://www.flickr.com/photos/199747714@N05/53420020196/",
+    "al:ios:url": "flickr://flickr.com/photos/199747714@N05/53420020196",
+    "application-name": "IMG_0189 | Masjid Datu Untong Balaran or also known as Tavir… | Flickr",
+    "msapplication-TileColor": "#FFFFFF",
+    "viewport": "width=device-width, viewport-fit=cover, initial-scale=1, maximum-scale=1",
+    "msapplication-TileImage": "https://combo.staticflickr.com/pw/images/favicons/favicon-144.png"
+  }
+}

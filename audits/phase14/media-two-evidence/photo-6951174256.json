@@ -1,0 +1,30 @@
+{
+  "url": "https://www.flickr.com/photos/11372905@N02/6951174256/",
+  "status": 200,
+  "retrievedAt": "2026-11-07T06:54:43.760Z",
+  "photo": {
+    "@context": "https://schema.org/",
+    "@type": "ImageObject",
+    "contentUrl": "https://live.staticflickr.com/7087/6951174256_48b22dd78d_c.jpg",
+    "license": "https://www.flickrhelp.com/hc/en-us/articles/10710266545556-Using-Flickr-images-shared-by-other-members",
+    "acquireLicensePage": "https://www.flickr.com/photos/11372905@N02/6951174256",
+    "author": {
+      "@type": "Person",
+      "name": "dennis facun",
+      "url": "https://www.flickr.com/photos/11372905@N02",
+      "image": "https://live.staticflickr.com/8377/buddyicons/11372905@N02.jpg?1473366212#11372905@N02"
+    },
+    "creator": {
+      "@type": "Person",
+      "name": "dennis facun",
+      "url": "https://www.flickr.com/photos/11372905@N02",
+      "image": "https://live.staticflickr.com/8377/buddyicons/11372905@N02.jpg?1473366212#11372905@N02"
+    }
+  },
+  "title": "Tarangban falls, calbayog city.samar Philippines.",
+  "description": "",
+  "licenseModels": [
+    "0",
+    "0"
+  ]
+}

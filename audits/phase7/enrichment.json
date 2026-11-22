@@ -1,0 +1,981 @@
+{
+  "generated": "2026-11-06T16:02:33.252Z",
+  "batchSize": 20,
+  "records": {
+    "biri-rock-formations": {
+      "id": "biri-rock-formations",
+      "sources": [
+        {
+          "url": "https://tourism.northern-samar.com/biri/",
+          "title": "Biri",
+          "publisher": "Northern Samar Tourism",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the provincial tourism account and its broad Catarman–Lavezares–Biri route; did not adopt dated travel durations or claim all formations are accessible.",
+          "verifiedClaims": [
+            "Biri's coastal rock formations are within the Biri-Larosa Protected Landscape and Seascape.",
+            "The tourism guide identifies Magasang, Magsapad, Macadlaw, Bel-at, Caranas and Puhunan among the formations.",
+            "The broad route uses Catarman's land terminal, Lavezares Port and a boat to Biri."
+          ]
+        }
+      ],
+      "overview": "Biri's rock formations are a protected coastal landscape where individual formations, water and tidal spaces create the view. Northern Samar's tourism guide identifies named formations including Magasang, Magsapad and Bel-at within the Biri-Larosa Protected Landscape and Seascape. The practical question is which parts can be reached under the day's tide and sea conditions, not how many can be checked off from a list. Coordinate a locally guided route and leave room in the plan for a weather-dependent crossing and a safe return to the mainland.",
+      "location": "Biri, Northern Samar",
+      "municipality": "Biri",
+      "transport": "The provincial guide describes land travel from Catarman Land Transport Terminal to Lavezares Port, followed by a boat to Biri and local motorcycle transport. Confirm current departures and suitability directly; no timetable or fare is verified here.",
+      "activities": [
+        "Viewing locally permitted coastal formations",
+        "Photographing named rock landscapes from safe positions",
+        "Learning the protected-area context with a local guide"
+      ],
+      "tips": [
+        "Ask which formations are accessible at the current tide.",
+        "Avoid exposed rock platforms when waves or guide instructions prohibit access."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current guide requirements, fees, boat schedules and permitted tidal-pool access need confirmation."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Magasang rock formation on Biri Island, Northern Samar",
+      "photoOverride": {
+        "src": "images/editorial-completion/biri-rock-formations.webp",
+        "title": "Magasang Rock Formation at Biri Rock Formation, Northern Samar.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Magasang_Rock_Formation_at_Biri_Rock_Formation,_Northern_Samar.jpg",
+        "author": "Jtepace",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Magasang_Rock_Formation_at_Biri_Rock_Formation,_Northern_Samar.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Photographer description explicitly identifies Magasang at Biri Rock Formation, Northern Samar.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "bitaog-beach": {
+      "id": "bitaog-beach",
+      "overview": "Bitaog Beach offers a combination of pale sand, coconut-backed shore and rock formations in Coring, Basilisa. The Dinagat Islands provincial page places the beach on Unib Island and describes a boat approach from San Jose port. That makes the landing and return crossing important parts of the outing rather than incidental transfers. Shoreline sightseeing and locally permitted water activities can be discussed with the boat crew, but do not treat a published short crossing estimate as a guaranteed journey time or proof of safe sea conditions.",
+      "location": "Barangay Coring, Basilisa, Dinagat Islands",
+      "sources": [
+        {
+          "url": "https://dinagatislands.gov.ph/attractions/bitaog-beach/",
+          "title": "Bitaog Beach",
+          "publisher": "Provincial Government of Dinagat Islands",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "Bitaog is in Barangay Coring, Basilisa, and part of Unib Island.",
+            "The page describes sand, coconut trees and rock formations, and boat access from San Jose port.",
+            "It lists kayaking, sightseeing and swimming as activities."
+          ],
+          "verificationMethod": "Read the destination-specific primary page and relevant visitor section."
+        }
+      ],
+      "activities": [
+        "Viewing the shoreline and rock formations",
+        "Discussing permitted kayaking with the local operator",
+        "Coastal photography"
+      ],
+      "tips": [
+        "Confirm the actual San Jose embarkation and landing arrangements.",
+        "Follow local water-activity restrictions and leave no waste on the island."
+      ],
+      "transport": "The provincial description uses a boat from San Jose port. Confirm the current departure point, boat availability and return pickup; its advertised crossing duration is not a timetable or guarantee.",
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current visitor hours, operating restrictions and seasonal suitability were not verified; confirm with the operator or tourism office."
+      ],
+      "blockingIssues": [],
+      "municipality": "Basilisa",
+      "phase": 7,
+      "heroAlt": "Bitaog Beach in Dinagat Islands",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "blue-lagoon-dos": {
+      "id": "blue-lagoon-dos",
+      "overview": "Datu Odin Sinsuat's Blue Lagoon is a freshwater landscape rather than a coastal bay. The Bangsamoro Board of Investments describes a natural-spring source, while an earlier regional development study identifies the name Margues Lagoon. Specify both the municipality and alternate name in inquiries to distinguish it from other lagoons. Plan a respectful viewing visit unless custodians confirm otherwise; these sources do not establish swimming permission.",
+      "location": "Blue Lagoon / Margues Lagoon, Datu Odin Sinsuat, Maguindanao del Norte",
+      "sources": [
+        {
+          "url": "https://bboi.bangsamoro.gov.ph/wp-content/uploads/2024/03/BBOI-Coffee-Table.pdf",
+          "title": "Visit Bangsamoro — Blue Lagoon, printed page 13",
+          "publisher": "Bangsamoro Board of Investments",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The Maguindanao del Norte spread describes Blue Lagoon's natural-spring water."
+          ],
+          "verificationMethod": "Downloaded public HTTP200 scanned PDF, rendered and visually read PDFpage 8, printedpage13; evidence bboi-page 8-c.png."
+        },
+        {
+          "url": "https://fef.org.ph/wp-content/uploads/2023/04/Integrated-Report_-Enhancing-Business-and-Investment-Climate-in-the-Bangsamoro.pdf",
+          "title": "Enhancing the Business and Investment Climate in the Bangsamoro — tourist spots annex",
+          "publisher": "Foundation for Economic Freedom and Philippine Center for Islam and Democracy",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The 2015 report lists Blue Lagoon (Margues Lagoon) in Datu Odin Sinsuat."
+          ],
+          "verificationMethod": "Read the dated report's tourist-spots annex; geographic corroboration, not current operations."
+        }
+      ],
+      "activities": [
+        "Viewing the freshwater lagoon with permission",
+        "Learning the alternate Margues Lagoon name"
+      ],
+      "tips": [
+        "Ask custodians about permitted access.",
+        "Do not assume clear water is safe for swimming or drinking."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current water quality, entry, transport, swimming permission and facilities were not verified.",
+        "The historical ARMM label is not assigned as a current administrative region."
+      ],
+      "blockingIssues": [],
+      "municipality": "Datu Odin Sinsuat",
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://datuodinsinsuat.gov.ph/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Blue Lagoon in Barangay Margues, Datu Odin Sinsuat",
+      "photoOverride": {
+        "src": "images/editorial-completion/blue-lagoon-dos.webp",
+        "title": "Enchanted Blue Lagoon in Datu Odin Sinsuat.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Enchanted_Blue_Lagoon_in_Datu_Odin_Sinsuat.jpg",
+        "author": "Jirahsupiter",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Enchanted_Blue_Lagoon_in_Datu_Odin_Sinsuat.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Own-work description and file title identify the Datu Odin Sinsuat lagoon, not another blue lagoon.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "bonbon-beach": {
+      "id": "bonbon-beach",
+      "sources": [
+        {
+          "url": "https://pia.gov.ph/news/2-mimaropa-beaches-land-on-worlds-best-2025-list/",
+          "title": "2 MIMAROPA beaches land on World’s Best 2025 list",
+          "publisher": "Philippine Information Agency",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete cached PIA article body returned in web search; direct fetch timed out. Rankings and quoted publicity are not treated as safety or access guarantees.",
+          "verifiedClaims": [
+            "Bonbon Beach is in Romblon.",
+            "The article describes its sandbar emerging at low tide toward Bangug Island."
+          ]
+        }
+      ],
+      "overview": "Bonbon Beach is distinguished by the sandbar described in PIA’s Romblon coverage, which becomes exposed at low tide toward Bangug Island. Plan around the changing shoreline rather than assuming a permanent walking route across the shallows. A sandbar photograph captures one set of conditions, not a promise of safe access at another time. Confirm the designated entrance, tide-related restrictions and the return route locally. Keep this Romblon destination distinct from beaches with the same name elsewhere in the Philippines.",
+      "location": "Romblon, Romblon",
+      "municipality": null,
+      "transport": null,
+      "activities": [
+        "Viewing the sandbar from permitted beach areas",
+        "Shoreline photography without entering restricted tidal areas"
+      ],
+      "tips": [
+        "Ask local staff about rising tides before approaching exposed sand.",
+        "Verify current access arrangements instead of relying on historic entrance-fee reports."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current tides, access permission, rates and visitor hours were not verified.",
+        "Existing photo reuse permission remains unresolved."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://mirror.pia.gov.ph/news/2023/03/23/dot-mimaropa-target-na-pausbungin-ang-cruise-at-diving-industry-ng-romblon",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Morning shoreline at Bonbon Beach in Romblon",
+      "photoOverride": {
+        "src": "images/editorial-completion/bonbon-beach.webp",
+        "title": "Bonbon beach in the morning.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Bonbon_beach_in_the_morning.jpg",
+        "author": "Aerous",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Bonbon_beach_in_the_morning.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Photographer description identifies Bonbon Beach; Commons category identifies Romblon. Subject is shoreline, not the unrelated nudibranch result.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "borobangcaso": {
+      "id": "borobangcaso",
+      "overview": "Borobangkaso is a rock-and-shore stop on Monreal's Ticao island-hopping circuit. Katherine Cortes's June 2022 account records the islet's coralline shore and a rock mass compared with stacked books, accompanied by destination photographs. Use the report to understand the landscape, not as current permission to climb or swim. A locally arranged stop should establish where landing is allowed and which viewpoints may be used.",
+      "location": "Monreal, Ticao Island, Masbate",
+      "sources": [
+        {
+          "url": "https://www.taraletsanywhere.com/ticao-island-hopping-tour/",
+          "title": "Island Hopping in Ticao Island: Underrated Gem of Masbate — Borobongkaso",
+          "publisher": "Katherine Cortes, Tara Lets Anywhere",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The author's firsthand 2022 account places the stop in Monreal.",
+            "It records coralline shores and the stacked-rock appearance, with accompanying destination photographs."
+          ],
+          "verificationMethod": "Read the complete firsthand report of a TPB-organized trip; primary eyewitness evidence of landscape only. Old prices, access and timings are not current verification."
+        }
+      ],
+      "activities": [
+        "Viewing the stacked-rock formation from permitted areas",
+        "Shoreline photography on an authorized landing"
+      ],
+      "tips": [
+        "Ask the crew whether landing is permitted.",
+        "Do not infer permission to climb from a 2022 travel account."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current boat operation, landing permission, visitor limits and fees remain unverified.",
+        "No right to reuse the report's photographs is inferred from attribution."
+      ],
+      "blockingIssues": [],
+      "municipality": "Monreal",
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://www.tpb.gov.ph/wp-content/uploads/2023/09/Annex-E_-Itinerary-of-Travel.pdf",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Borobangkaso Rock Formation in Masbate",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "britania-islands": {
+      "id": "britania-islands",
+      "sources": [
+        {
+          "url": "https://surigaodelsur.gov.ph/tourism/spotlight",
+          "title": "Provincial Tourism SurSur – Spotlight",
+          "publisher": "Provincial Tourism Office, Surigao del Sur",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the provincial Britania listing, distinguishing named example stops from guaranteed current tour itineraries.",
+          "verifiedClaims": [
+            "Britania Islands is listed under San Agustin, Surigao del Sur.",
+            "The provincial guide names Hagonoy, Naked, Boslon and Hiyor-Hiyoran as island-hopping stops.",
+            "The account distinguishes treed shore areas and an unshaded sandbar."
+          ]
+        }
+      ],
+      "overview": "Britania is an island-hopping destination off San Agustin, with the provincial directory naming Hagonoy, Naked, Boslon and Hiyor-Hiyoran among possible stops. The islands offer different shore settings, including treed areas and an exposed sandbar, so a single beach image does not describe the whole outing. Agree an itinerary with an operating boat service and let sea conditions decide which stops are appropriate. Treat the named islands as orientation rather than a promise that every landing or advertised activity will be available on one trip.",
+      "location": "Britania, San Agustin, Surigao del Sur",
+      "municipality": "San Agustin",
+      "transport": null,
+      "activities": [
+        "Arranging an island outing with permitted landings",
+        "Observing the different island and sandbar settings",
+        "Taking photographs from authorized shore areas"
+      ],
+      "tips": [
+        "Discuss shade, drinking water and return arrangements before boarding.",
+        "Confirm the actual stops and any separate activity charges rather than assuming a standard package."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current departure points, boat rates, island admission rules, schedules and activity permissions were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "heroAlt": "Hiyor Hiyoran Island in the Britania Islands, San Agustin",
+      "photoOverride": {
+        "src": "images/editorial-completion/britania-islands.webp",
+        "title": "Britania Hiyor Hiyoran Island.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Britania_Hiyor_Hiyoran_Island.jpg",
+        "author": "Wolfgang Hägele",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Britania_Hiyor_Hiyoran_Island.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Photographer caption identifies Hiyor Hiyoran Island in Britania group, San Agustin, Surigao del Sur.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "bugang-river": {
+      "id": "bugang-river",
+      "sources": [
+        {
+          "url": "https://pandan-antique.gov.ph/bugang-river/",
+          "title": "Bugang River",
+          "publisher": "Municipality of Pandan",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete cached municipal article body returned through web search; direct page returned 403. Historic cleanliness awards are not treated as current swimming-water certification.",
+          "verifiedClaims": [
+            "Bugang River runs through Pandan, Antique toward Pandan Bay.",
+            "The municipality describes community-based tourism and protection of the headspring."
+          ]
+        }
+      ],
+      "overview": "Bugang River is a Pandan landscape whose visitor activities sit alongside water-resource protection. The municipal account follows the river toward Pandan Bay and describes a community organization involved in ecotourism and conservation, including protection of the headspring. Keep the river as a whole distinct from particular recreational facilities such as Malumpati. An old cleanliness award is not a current water-quality clearance. Ask which section and activity your guide proposes and whether local conditions permit it before entering the water.",
+      "location": "Pandan, Antique",
+      "municipality": "Pandan",
+      "transport": null,
+      "activities": [
+        "Learning about community river conservation",
+        "Arranging currently permitted guided river activities"
+      ],
+      "tips": [
+        "Respect headspring protection and use only locally authorized activity sections.",
+        "Confirm current water quality and flow conditions before water contact."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current water-quality status, headspring access, operating activities, fees and visitor hours were not verified.",
+        "Existing photograph reuse permission remains unresolved."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "heroAlt": "Bugang River in Antique",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "bugtong-bato-falls": {
+      "id": "bugtong-bato-falls",
+      "overview": "Bugtong Bato Falls is identified in Tibiao by a Department of Agriculture assessment's overview of Antique attractions. That confirms the town context, but the document is an agricultural risk assessment rather than an operating visitor guide. Ask Tibiao tourism about the present trailhead, authorized guides and permitted waterfall sections. Do not assume the provincial transport description verifies a trailhead service or access to upper tiers.",
+      "location": "Tibiao, Antique",
+      "sources": [
+        {
+          "url": "https://amia.da.gov.ph/wp-content/uploads/2024/02/PCVRA-Antique-Anini-y-FINAL-Nov-22-2023-E-copy.pdf",
+          "title": "Participatory Climate Vulnerability and Risk Assessment — Antique provincial profile,page 8",
+          "publisher": "Department of Agriculture AMIA Region6 and International Institute of Rural Reconstruction",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The provincial profile identifies Bugtong Bato Falls in Tibiao, Antique."
+          ],
+          "verificationMethod": "Read the July 2023 provincial profile; Anini-y-specific climate and route details are not applied to Tibiao."
+        }
+      ],
+      "activities": [
+        "A locally coordinated waterfall visit",
+        "Learning Tibiao's place in Antique's nature-tourism landscape"
+      ],
+      "tips": [
+        "Ask local tourism for the authorized guide and current trailhead.",
+        "Agree on the route before attempting higher tiers."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "The retained Barangay Tuno detail and precise approach were not independently reconfirmed by this province-level source.",
+        "Current guide fees, upper-tier access, hours and trail conditions remain unverified."
+      ],
+      "blockingIssues": [
+        "The retrieved primary document identifies Bugtong Bato in Tibiao but does not provide sufficient destination-specific trail, waterfall or visitor-route detail. Obtain a substantive local tourism or guide source before treating the page as complete."
+      ],
+      "municipality": "Tibiao",
+      "phase": 7,
+      "heroAlt": "Bugtong Bato Falls in Antique",
+      "approvedForIndexing": false,
+      "status": "source-checked-partial"
+    },
+    "buluan-island": {
+      "id": "buluan-island",
+      "overview": "Buluan Island is a Zamboanga Sibugay shore destination described by a local transport operator as a boat outing via Ipil. Its published guide helps explain the separate road and water legs, rather than proving today's fares or boat availability. Arrange the final crossing explicitly and ask which shore and water areas may be used. A mainland vehicle rental should not be assumed to include an island transfer.",
+      "location": "Buluan Island, Ipil, Zamboanga Sibugay",
+      "sources": [
+        {
+          "url": "https://www.zamboangarentacar.com/dive-into-the-blue-waters-of-buluan/",
+          "title": "Dive into the Blue Waters of Buluan!",
+          "publisher": "Zamboanga Rent a Car",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The operator's 2023/2024 guide describes the island via Ipil, Buluan port and a boat crossing.",
+            "It asks visitors to consult locals about swimming areas and follow island rules."
+          ],
+          "verificationMethod": "Read the full operator guide; old published prices are not verified current tariffs."
+        }
+      ],
+      "activities": [
+        "Viewing the island shore and sea",
+        "Locally permitted snorkeling when arranged"
+      ],
+      "tips": [
+        "Confirm whether a quote covers both vehicle and boat.",
+        "Ask local staff about authorized swimming areas and take waste back."
+      ],
+      "transport": "The operator describes road travel from Zamboanga to Ipil, local onward transport to the port in Barangay Buluan, then a boat crossing. Recheck the operating departure point and return arrangement; no current public timetable or fare was verified.",
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current fees, hours and access conditions require local confirmation."
+      ],
+      "blockingIssues": [],
+      "municipality": "Ipil",
+      "phase": 7,
+      "heroAlt": "Sunset at Buluan Island in Ipil, Zamboanga Sibugay",
+      "photoOverride": {
+        "src": "images/editorial-completion/buluan-island.webp",
+        "title": "Buluan Island Sunset.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Buluan_Island_Sunset.jpg",
+        "author": "Gellie Joyce",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Buluan_Island_Sunset.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Own-work caption explicitly identifies Buluan Island in Ipil, not Lake Buluan.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "cabagnow-cave-pool": {
+      "id": "cabagnow-cave-pool",
+      "overview": "Cabagnow belongs to Anda's group of limestone cave pools, a different landscape from the town's open white-sand coast. Bohol's Provincial Tourism Office explains that dissolution and weathering of the local limestone created these karst features and identifies Cabagnow among the area's well-known pools. View the stop in that geological context rather than assuming every cave pool has the same access or water conditions. Before planning a descent or swim, ask Anda tourism which entry arrangements are operating and what assistance or restrictions apply.",
+      "location": "Anda, Bohol",
+      "sources": [
+        {
+          "url": "https://tourism.bohol.gov.ph/visitbohol-anda/",
+          "title": "Anda — Visit the Cave Pools of Anda",
+          "publisher": "Bohol Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the destination-specific primary page, including its location and visitor guidance.",
+          "verifiedClaims": [
+            "The province identifies Cabagnow among Anda's cave pools.",
+            "It relates the area's cave pools to dissolution and weathering of limestone."
+          ]
+        }
+      ],
+      "activities": [
+        "Learning about Anda's limestone cave-pool landscape",
+        "Viewing Cabagnow through permitted access areas"
+      ],
+      "tips": [
+        "Ask about the actual entry and exit arrangements before descending.",
+        "Do not infer swimming or jumping permission from promotional descriptions."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+      ],
+      "blockingIssues": [],
+      "municipality": "Anda",
+      "phase": 7,
+      "heroAlt": "Cabagnow Cave Pool in Bohol",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "cagwait-white-beach": {
+      "id": "cagwait-white-beach",
+      "sources": [
+        {
+          "url": "https://surigaodelsur.gov.ph/tourism/cagwait",
+          "title": "Cagwait – Provincial Tourism SurSur",
+          "publisher": "Provincial Tourism Office, Surigao del Sur",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the Cagwait White Beach entry and locality details; did not adopt resort contacts as a current availability guarantee.",
+          "verifiedClaims": [
+            "Cagwait White Beach is listed at Purok 6, Poblacion, Cagwait.",
+            "The provincial guide describes a curved sandy shoreline facing the Pacific.",
+            "Several beachfront accommodation businesses are listed separately from the attraction."
+          ]
+        }
+      ],
+      "overview": "Cagwait White Beach is the Poblacion shoreline identified by the provincial tourism directory, with a curved beach facing the Pacific. Its setting is best understood as a coastal area served by separate businesses, not one resort with a single uniform ticket or visitor policy. Use Purok 6, Poblacion when asking about the beach itself, then check the exact access point and services offered by any chosen property. A Pacific-facing beach also calls for a fresh local assessment of waves and swimming conditions before entering the water.",
+      "location": "Purok 6, Poblacion, Cagwait, Surigao del Sur",
+      "municipality": "Cagwait",
+      "transport": null,
+      "activities": [
+        "Walking an authorized section of the curved shoreline",
+        "Viewing the Pacific-facing coast",
+        "Comparing current beachfront visitor arrangements"
+      ],
+      "tips": [
+        "Confirm whether the chosen entrance is public or operated by a particular property.",
+        "Ask about current surf and swimming restrictions before going into the sea."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current access charges, supervised swimming provision, local transport and business availability were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "heroAlt": "Cagwait Cove shoreline in Cagwait, Surigao del Sur",
+      "photoOverride": {
+        "src": "images/editorial-completion/cagwait-white-beach.webp",
+        "title": "Cagwait White Beach, Cagwait.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Cagwait_White_Beach,_Cagwait.jpg",
+        "author": "JasmineGoforth",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Cagwait_White_Beach,_Cagwait.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Photographer caption identifies less-developed Cagwait Cove shore; usable licensed replacement for tiny placeholder.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "calinawan-cave": {
+      "id": "calinawan-cave",
+      "overview": "Calinawan Cave in Tandang Kutyo, Tanay, combines underground passages with a historical narrative. Rizal's provincial tourism page associates the site and Rawang Hill with Filipino resistance and describes narrow sections and low ceilings along the walk. Ask a guide which sections are currently permitted rather than treating its reference to multiple levels as approval to explore all of them.",
+      "location": "Barangay Tandang Kutyo, Tanay, Rizal",
+      "sources": [
+        {
+          "url": "https://rizalprovince.ph/pages/tourism.html",
+          "title": "Pasyal sa Rizal — Calinawan Cave",
+          "publisher": "Rizal Provincial Government",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "Calinawan is in Tandang Kutyo, Tanay.",
+            "The page links Rawang Hill to resistance history and describes narrow passages and low ceilings."
+          ],
+          "verificationMethod": "Read the destination-specific section; no current access is inferred from older visitor guidance."
+        }
+      ],
+      "activities": [
+        "A guide-approved cave walk",
+        "Learning the provincial resistance-history account"
+      ],
+      "tips": [
+        "Discuss crouching and confined passages before entry.",
+        "Do not assume every level is open; avoid touching formations."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current fees, hours and access conditions require local confirmation."
+      ],
+      "blockingIssues": [],
+      "municipality": "Tanay",
+      "phase": 7,
+      "heroAlt": "Calinawan Cave in Rizal",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "cantabon-cave": {
+      "id": "cantabon-cave",
+      "sources": [
+        {
+          "url": "https://siquijorprovince.com/siquijor-mountain-tour/",
+          "title": "Siquijor Mountain Tour — Cantabon Cave",
+          "publisher": "Siquijor Provincial Tourism Office",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; current operational access is not inferred from older descriptions.",
+          "verifiedClaims": [
+            "Cantabon Cave is in Cantabon, Siquijor municipality, near the northeastern side of Mt. Bandilaan.",
+            "The provincial account identifies crystal terraces and locally named cave features."
+          ]
+        }
+      ],
+      "overview": "Cantabon Cave introduces the underground landscape of Siquijor municipality. The provincial tourism account places it near the northeastern side of Mt. Bandilaan and describes crystal terraces and locally named formations such as the King’s Bed and Shower Bell. Those names are interpretation points, not directions for an unguided route. Before booking, ask the local guide about the section currently open, equipment and the physical demands of the visit. Protect the formations by observing rather than touching or climbing them.",
+      "location": "Cantabon, municipality of Siquijor, Siquijor province",
+      "municipality": "Siquijor",
+      "transport": null,
+      "activities": [
+        "Observing cave formations on an authorized guided route",
+        "Learning the local names used for underground features"
+      ],
+      "tips": [
+        "Ask what gear, wet passages and confined sections your route involves.",
+        "Avoid touching formations or entering without the required local arrangements."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current guide requirements, permits, equipment provision, water conditions, fees and hours were not verified.",
+        "Existing photo reuse permission requires separate review."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "heroAlt": "Cantabon Cave in Siquijor",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "catandayagan-falls": {
+      "id": "catandayagan-falls",
+      "overview": "Catandayagan's distinctive feature is a cascade reaching the sea along the Ticao coast. A first-person travel account published in TPB's June 2023 newsletter documents that coastal setting. Plan a viewing stop through a boat operator, checking conditions before approaching the cliff; the old account does not establish present access or permission to enter the water beneath the falls.",
+      "location": "Ticao coast, Masbate",
+      "sources": [
+        {
+          "url": "https://tpb.gov.ph/wp-content/uploads/2023/07/SPOTLIGHT-23-Q2_.pdf",
+          "title": "TPB Spotlight April–June 2023 — The View from Masbate, printedpage22",
+          "publisher": "Tourism Promotions Board Philippines",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The published travel account describes Catandayagan Falls reaching the sea on the Ticao itinerary."
+          ],
+          "verificationMethod": "Downloaded the37MB public scanned PDF, rendered and visually read PDFpage 13(printed 22–23); evidence tpb-page 13-c.png. It is a dated eyewitness account, not a current operations source."
+        }
+      ],
+      "activities": [
+        "Viewing the coastal cascade from an operator-approved position",
+        "Photographing the cliff and sea setting"
+      ],
+      "tips": [
+        "Ask the crew about the approach and sea conditions.",
+        "Do not infer swimming permission or a constant cascade from old photographs."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current boat arrangements, tariffs, landing terms and water flow were not verified.",
+        "Precise municipal jurisdiction was not re-established by the newsletter; retain existing catalog pending local review."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://www.tpb.gov.ph/wp-content/uploads/2023/09/Annex-E_-Itinerary-of-Travel.pdf",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Catandayagan Falls in Masbate",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "cresta-de-gallo": {
+      "id": "cresta-de-gallo",
+      "sources": [
+        {
+          "url": "https://mimaropa.emb.gov.ph/wp-content/uploads/2025/01/NOTICE-OF-PUBLIC-HEARING_CRESTA-DE-GALLO.pdf",
+          "title": "Notice of Public Hearing: Cresta de Gallo Island Ecotourism Development Project",
+          "publisher": "DENR Environmental Management Bureau MIMAROPA",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the complete cached public-hearing notice returned by web search; direct PDF fetch returned 403. Only the notice's location and proposal status are relied on.",
+          "verifiedClaims": [
+            "The 2025 notice locates the proposed project in Barangay Azagra, San Fernando, Romblon.",
+            "The notice concerns environmental review of a proposed development; it is not proof of a completed resort or current visitor permission."
+          ]
+        }
+      ],
+      "overview": "Cresta de Gallo is the Romblon island destination associated with Barangay Azagra in San Fernando. A 2025 DENR-EMB notice concerns environmental review of a proposed ecotourism project there. That document helps establish location, but it does not prove a resort has opened or that a particular boat landing is authorized today. Keep the island distinct from the similarly named formation in Antique. For a visit, coordinate current sea access and visitor rules locally rather than treating development publicity as an operating travel service.",
+      "location": "Barangay Azagra, San Fernando, Romblon",
+      "municipality": "San Fernando",
+      "transport": null,
+      "activities": [
+        "Planning an authorized island-scenery visit",
+        "Learning about the island’s environmental-management context"
+      ],
+      "tips": [
+        "Confirm landing permission and return-boat arrangements with local tourism before departure.",
+        "Bring back all waste and avoid assuming proposed facilities already exist."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current boat access, visitor permission, fees and operating facilities remain unverified.",
+        "Existing photograph reuse permission requires review."
+      ],
+      "blockingIssues": [
+        "A current visitor-access route or sufficiently detailed destination-specific tourism description was not verified; the available official record is a development proposal."
+      ],
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://mirror.pia.gov.ph/news/2023/03/23/dot-mimaropa-target-na-pausbungin-ang-cruise-at-diving-industry-ng-romblon",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Cresta de Gallo in Romblon",
+      "approvedForIndexing": false,
+      "status": "source-checked-partial"
+    },
+    "dahilayan-adventure-park": {
+      "id": "dahilayan-adventure-park",
+      "sources": [
+        {
+          "url": "https://www.dahilayanadventurepark.com/",
+          "title": "Dahilayan Adventure Park Official Website",
+          "publisher": "Dahilayan Adventure Park",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the operator home page, ride descriptions, address and daily-opening statement; omitted inconsistent zipline lengths and unspecific entrance-price notation.",
+          "verifiedClaims": [
+            "The park address is Barangay Dahilayan, Manolo Fortich, Bukidnon.",
+            "Listed rides include Zipzone, Dropzone, Mountain Coaster, Python Rollerzip and Basejump.",
+            "The operator says it opens daily including holidays, without supplying clock hours on this page."
+          ]
+        }
+      ],
+      "overview": "Dahilayan Adventure Park is an operator-run collection of mountain adventure rides in Barangay Dahilayan, Manolo Fortich. The park's own site lists Zipzone, Dropzone, the Mountain Coaster, Python Rollerzip and Basejump, so planning a visit starts with choosing appropriate activities rather than assuming one entrance covers everything. The operator advertises daily opening but its home page does not establish ride-by-ride availability or clock hours. Ask about restrictions, separate tickets and weather decisions before committing to a particular ride, especially when different members of a group have different requirements.",
+      "location": "Barangay Dahilayan, Manolo Fortich, Bukidnon",
+      "municipality": "Manolo Fortich",
+      "transport": null,
+      "activities": [
+        "Choosing an operator-approved zipline or coaster activity",
+        "Reviewing the separate ride options before booking",
+        "Enjoying the park's mountain setting"
+      ],
+      "tips": [
+        "Confirm height, weight, health and age restrictions for the particular ride.",
+        "Ask which tickets include park entry and what happens when weather stops an activity."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "The old DOT-10 URL redirects to a blank WordPress page; the directly read park operator replaces it as the information source.",
+        "Current clock hours, ride prices, transfer services and individual ride availability were not verified."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://dotregion10.com/dahilayan-adventure-park/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Dahilayan Adventure Park entrance signs among pine trees in Manolo Fortich, Bukidnon",
+      "photoOverride": {
+        "src": "images/editorial-completion/dahilayan-adventure-park.webp",
+        "title": "Dahilayanfacade.jpg",
+        "source": "https://commons.wikimedia.org/wiki/File:Dahilayanfacade.jpg",
+        "author": "PureTrade",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "heroCaption": "Photographed in 2016; entrance and facilities may have changed.",
+      "photoVerification": {
+        "source": "https://commons.wikimedia.org/wiki/File:Dahilayanfacade.jpg",
+        "checkedDate": "2026-11-06",
+        "depictionEvidence": "Read actual Commons description and licensing section; downloaded original and visually inspected using view_image. The foreground sign explicitly reads DAHILAYAN ADVENTURE PARK, PINEGROVE MOUNTAIN LODGE and DROPZONE. This establishes the correct attraction despite the generic Dahilayan description and nearby Forest Park categorizations on other images.",
+        "visualReview": "Confirmed relevant"
+      },
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "danjugan-island": {
+      "id": "danjugan-island",
+      "sources": [
+        {
+          "url": "https://danjuganisland.ph/about-us/",
+          "title": "Our History",
+          "publisher": "Danjugan Island Sanctuary / PRRCFI",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "Danjugan is a conservation sanctuary owned and managed by PRRCFI, not a conventional resort.",
+            "It contains lagoons, limestone/mangrove forest, seagrass and coral habitats and is associated with Barangay Bulata, Cauayan."
+          ]
+        },
+        {
+          "url": "https://danjuganisland.ph/visit/",
+          "title": "Book a Visit",
+          "publisher": "Danjugan Island Sanctuary / PRRCFI",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the relevant primary-source body through web retrieval on 2026-11-06; dynamic visitor arrangements remain subject to confirmation.",
+          "verifiedClaims": [
+            "The operator offers guided nature-tourism programs with boat transfers from Barangay Bulata.",
+            "Daytrip and overnight packages are distinct; guided activities depend on the booked program."
+          ]
+        }
+      ],
+      "overview": "Danjugan Island is a conservation sanctuary managed by the Philippine Reef and Rainforest Conservation Foundation, rather than a conventional beach resort. Its lagoons, forests, seagrass and coral habitats are the focus of a low-impact nature-tourism program. Book the program that matches your interests and walking or water confidence, then follow staff guidance about where activities take place. The sanctuary’s own account connects visitor participation with habitat protection and community work. Treat access as an arranged conservation visit, not permission to explore or land independently.",
+      "location": "Barangay Bulata, Cauayan, Negros Occidental",
+      "municipality": "Cauayan",
+      "transport": "The sanctuary’s visit page includes return boat transfers from Barangay Bulata in its listed daytrip and overnight programs. Coordinate the exact meeting point and current boarding time with the sanctuary; do not assume independent landings are permitted.",
+      "activities": [
+        "Joining the sanctuary’s guided wildlife-learning activities",
+        "Exploring permitted habitats through the booked nature-tourism program"
+      ],
+      "tips": [
+        "Confirm the program’s activity and transfer inclusions before booking.",
+        "Follow staff restrictions around wildlife and habitat areas."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Reconfirm current boat times, weather cancellations, program availability and individual activity suitability.",
+        "Existing photograph reuse permission requires separate review."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "sourceReplacement": {
+        "previousURL": "https://prrcf.org/about-us/",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "heroAlt": "Danjugan Island in Negros Occidental",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "divinubo-island": {
+      "id": "divinubo-island",
+      "sources": [
+        {
+          "url": "https://easternsamar.gov.ph/divinubo-island/",
+          "title": "Divinubo Island",
+          "publisher": "Province of Eastern Samar",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the November 2017 island guide; retained island identity and broad access route, but excluded dated fares and schedules.",
+          "verifiedClaims": [
+            "Divinubo is an island of Borongan City with beaches and coral-rock formations.",
+            "The 2017 provincial guide lists a lighthouse and island exploration.",
+            "Its described boat gateway is Barangay Lalawigan in Borongan."
+          ]
+        }
+      ],
+      "overview": "Divinubo is a Borongan island with a beach-and-coral-rock landscape, distinct from the islands farther south around Guiuan. Eastern Samar's 2017 guide also describes a lighthouse and island exploration, but its old visitor prices and schedules should not be used to budget a present-day trip. Use the provincial account to identify the island and broad boat gateway, then confirm today's arrangements with Borongan tourism or an operating boat service. Treat the island as a lived-in community and ask about access to specific paths or viewpoints.",
+      "location": "Divinubo Island, Borongan City, Eastern Samar",
+      "municipality": "Borongan City",
+      "transport": "The provincial guide describes reaching Divinubo by pump boat from Barangay Lalawigan, Borongan. Confirm the current boarding point, departure and return arrangements; the 2017 fares and schedules are not presented as current.",
+      "activities": [
+        "Exploring authorized beach and coral-rock areas",
+        "Asking about access to the lighthouse area",
+        "Observing the island's coastal scenery"
+      ],
+      "tips": [
+        "Arrange the return boat before departure.",
+        "Ask residents before entering paths near homes or fishing areas."
+      ],
+      "season": null,
+      "fees": null,
+      "hours": null,
+      "verificationGaps": [
+        "Current boat operations, fees, camping rules, lighthouse access and water activities have not been verified."
+      ],
+      "blockingIssues": [],
+      "phase": 7,
+      "heroAlt": "Divinubo Island in Eastern Samar",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "dupag-rock-formation": {
+      "id": "dupag-rock-formation",
+      "overview": "Dupag Rock Formation introduces a rugged limestone landscape in Luna's Marag Valley. The municipal tourism page describes pathways between large rock masses and uneven climbing terrain, making the physical approach part of the visit rather than simply a roadside viewpoint. Its setting suits close observation of the rock shapes and wider countryside views from permitted areas. Arrange the outing through local tourism personnel so the route matches your ability, and distinguish published visitor guidance from a guarantee that every section is open in current conditions.",
+      "location": "Marag Valley, Luna, Apayao",
+      "sources": [
+        {
+          "url": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+          "title": "Dupag Rock Formation",
+          "publisher": "Municipality of Luna, Apayao",
+          "checkedDate": "2026-11-06",
+          "verificationMethod": "Read the destination-specific primary page, including its location and visitor guidance.",
+          "verifiedClaims": [
+            "Dupag is a limestone attraction in Marag Valley, Luna.",
+            "The municipal directions use Luna Poblacion and a road approach toward Marag Valley, followed by local guidance.",
+            "The page publishes daily 7am–5pm hours but leaves the entrance-fee amount blank."
+          ]
+        }
+      ],
+      "activities": [
+        "Exploring guide-approved limestone pathways",
+        "Photographing rock formations and countryside views"
+      ],
+      "tips": [
+        "Wear footwear appropriate for uneven rock and discuss the climb before starting.",
+        "Follow authorized guides and avoid damaging the limestone."
+      ],
+      "transport": "The municipal directions start from Luna Poblacion, using a private vehicle or motorcycle toward Marag Valley and proceeding with a local guide toward the rock formation. Confirm the meeting point and route condition before departure.",
+      "fees": null,
+      "hours": {
+        "text": "The municipal page lists daily visiting hours of 7am–5pm.",
+        "sourceURL": "https://lunaapayao.gov.ph/destinations/dupag-rock-formation/",
+        "checkedDate": "2026-11-06",
+        "caveat": "Reconfirm weather closures and last-entry arrangements; the same page's entrance-fee amount is blank."
+      },
+      "season": null,
+      "verificationGaps": [
+        "Current visitor fees, opening arrangements and temporary access restrictions require confirmation with the destination operator or tourism office."
+      ],
+      "blockingIssues": [],
+      "municipality": "Luna",
+      "phase": 7,
+      "hoursScope": "destination",
+      "heroAlt": "Dupag Rock Formation in Apayao",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    },
+    "garin-farm-san-joaquin": {
+      "id": "garin-farm-san-joaquin",
+      "overview": "Garin Farm in San Joaquin combines an agricultural setting with recreation and religious displays. Western Visayas's tourism inventory describes farm attractions and a stepped route toward a cross and devotional scenes. A December 2025 Agricultural Training Institute report also identifies it as a newly certified agricultural learning site in Purok 2. Decide whether the visit centers on farm learning or the pilgrimage area, and confirm each activity's arrangements.",
+      "location": "Purok 2, San Joaquin, Iloilo",
+      "sources": [
+        {
+          "url": "https://rsc6.gov.ph/wp-content/uploads/2024/10/WV-RSET-Chapter-8-TOURISM.pdf",
+          "title": "Western Visayas tourism inventory — Garin Farm",
+          "publisher": "Regional Statistics Committee VI / Philippine Statistics Authority",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "Garin Farm is described as a San Joaquin farm, leisure and pilgrimage attraction with devotional scenes and a stepped viewing area."
+          ],
+          "verificationMethod": "Read the destination-specific section; no current access is inferred from older visitor guidance."
+        },
+        {
+          "url": "https://ati2.da.gov.ph/ati-6/content/article/norbell-z-villaflor/ati-region-6-conducts-awarding-financial-assistance-and-issuance",
+          "title": "ATI Region6 awards and certifies agricultural learning sites",
+          "publisher": "Agricultural Training Institute Western Visayas",
+          "checkedDate": "2026-11-06",
+          "verifiedClaims": [
+            "The 17December2025 report lists Garin Farm Eco-Tourism Park in Purok 2, San Joaquin, as a newly certified integrated-based agricultural learning site."
+          ],
+          "verificationMethod": "Read the destination-specific section; no current access is inferred from older visitor guidance."
+        }
+      ],
+      "activities": [
+        "Viewing farm and devotional displays where open",
+        "Inquiring about farm-learning visits"
+      ],
+      "tips": [
+        "Discuss the stepped route and alternatives if mobility is a concern.",
+        "Confirm farm-learning arrangements separately from ordinary entry."
+      ],
+      "transport": null,
+      "fees": null,
+      "hours": null,
+      "season": null,
+      "verificationGaps": [
+        "Current fees, hours and access conditions require local confirmation."
+      ],
+      "blockingIssues": [],
+      "municipality": "San Joaquin",
+      "sourceReplacement": {
+        "previousURL": "https://www.pna.gov.ph/articles/1204795",
+        "reason": "Use the fully read source supporting these notes. Original references remain in the catalog and frozen baseline; cached historical references are not current operating guarantees."
+      },
+      "phase": 7,
+      "heroAlt": "Garin Farm in Iloilo",
+      "approvedForIndexing": true,
+      "status": "source-checked"
+    }
+  },
+  "combinedNotes": 120
+}

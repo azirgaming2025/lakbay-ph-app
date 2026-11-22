@@ -1,0 +1,56 @@
+{
+  "generated": "2026-11-06T10:48:32.816Z",
+  "userDate": "2026-11-06",
+  "phase": 3,
+  "totalDestinations": 270,
+  "pagesImproved": 20,
+  "newlyReady": 19,
+  "readyBefore": 129,
+  "totalReady": 148,
+  "reviewBefore": 141,
+  "totalPending": 122,
+  "batchBlocked": [
+    {
+      "id": "balbalasang",
+      "name": "Balbalasang Eco-Village",
+      "reasons": [
+        "The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed."
+      ]
+    }
+  ],
+  "sitemapURLs": 240,
+  "sitemapByCategory": {
+    "homepage": 1,
+    "directory": 2,
+    "utility": 2,
+    "destination": 148,
+    "province-or-area-guide": 87
+  },
+  "testsPassed": 38,
+  "testsFailed": 0,
+  "brokenInternalLinks": 0,
+  "sitemapErrors": 0,
+  "readPrimarySourceURLs": 37,
+  "perPageSourceRecords": 39,
+  "limitedVerifiedAccessNotes": 6,
+  "publishedFeeSections": 1,
+  "publishedHourSections": 3,
+  "newSeasonClaims": 0,
+  "searchPerformance": "Unknown; no Search Console tool or local export available. Previous priority ranking retained.",
+  "remainingIssues": {
+    "Brief introduction: human editorial expansion recommended": 81,
+    "Existing photograph reuse permission needs editorial review": 67,
+    "Recorded destination source returned HTTP 404/410; replacement needs verification": 9,
+    "No usable destination photograph": 3,
+    "Phase 3 core verification incomplete; editorial approval withheld": 1,
+    "Core factual review: The assigned photograph identifies the wider national park; a village-specific photograph or evidence confirming its relevance to the eco-village is still needed.": 1
+  },
+  "productionDeployed": false,
+  "browserChecks": {
+    "bayombongGuide": true,
+    "mobile390NoOverflow": true,
+    "heroDecoded": true,
+    "balbalasangContextCaption": true,
+    "limits": "Earlier automated/browser checks cover existing features; no new account login/email or production-server checks were performed."
+  }
+}

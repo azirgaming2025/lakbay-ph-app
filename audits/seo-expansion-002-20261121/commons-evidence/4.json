@@ -1,0 +1,99 @@
+{
+  "retrievedAt": "2026-11-21T14:31:35.452Z",
+  "requestedURL": "https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url%7Cextmetadata&titles=File%3AAguinaldoShrinejf0944+13.JPG",
+  "response": {
+    "batchcomplete": "",
+    "query": {
+      "pages": {
+        "26161213": {
+          "pageid": 26161213,
+          "ns": 6,
+          "title": "File:AguinaldoShrinejf0944 13.JPG",
+          "imagerepository": "local",
+          "imageinfo": [
+            {
+              "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/AguinaldoShrinejf0944_13.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+              "descriptionurl": "https://commons.wikimedia.org/wiki/File:AguinaldoShrinejf0944_13.JPG",
+              "descriptionshorturl": "https://commons.wikimedia.org/wiki/Special:Redirect/page/26161213",
+              "extmetadata": {
+                "DateTime": {
+                  "value": "2013-05-18 19:57:08",
+                  "source": "mediawiki-metadata",
+                  "hidden": ""
+                },
+                "ObjectName": {
+                  "value": "AguinaldoShrinejf0944 13",
+                  "source": "mediawiki-metadata"
+                },
+                "CommonsMetadataExtension": {
+                  "value": 1.2,
+                  "source": "extension",
+                  "hidden": ""
+                },
+                "Categories": {
+                  "value": "Taken with Nikon Coolpix AW100|Aguinaldo Shrine|Self-published work|PD-Philippines FoP work",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "Assessments": {
+                  "value": "",
+                  "source": "commons-categories",
+                  "hidden": ""
+                },
+                "ImageDescription": {
+                  "value": "Aguinaldo Shrine,<a class=\"external autonumber\" data-mw-original-href=\"http://en.wikipedia.org/wiki/Aguinaldo_Shrine\" href=\"https://en.wikipedia.org/wiki/Aguinaldo_Shrine\">[1]</a> in Kawit, Cavite<a class=\"external autonumber\" data-mw-original-href=\"http://en.wikipedia.org/wiki/Kawit,_Cavite\" href=\"https://en.wikipedia.org/wiki/Kawit,_Cavite\">[2]</a> is where independence from Spain was declared on June 12, 1898.<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.kawit.gov.ph/\">[3]</a>   <a rel=\"nofollow\" class=\"external text\" href=\"http://www.nhcp.gov.ph/index.php?option=com_content&amp;task=view&amp;id=53\">A House of History</a> <a rel=\"nofollow\" class=\"external text\" href=\"http://www.arkitektura.ph/buildings/aguinaldo-shrine#.UZSWa7VQG30\">Architecture</a> Construction of the Shrine in 1964 <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://wikimapia.org/250867/Aguinaldo-Shrine\">[4]</a> Coordinates:   14°26'41\"N 120°54'24\"E <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://wikimapia.org/20084806/Gen-Emilio-Aguinaldo-Monument\">[5]</a> Gen. Emilio Aguinaldo Monument  - Tirona Hiway monument Barangay Kaingen, Kawit, Cavite Coordinates:   14°26'44\"N 120°54'24\"E <a rel=\"nofollow\" class=\"external text\" href=\"http://www.abs-cbnnews.com/video/lifestyle/06/12/12/secret-passages-aguinaldo-shrine\">The secret passages of Aguinaldo Shrine</a> <a rel=\"nofollow\" class=\"external text\" href=\"http://newsinfo.inquirer.net/14138/premier-freedom-shrine-2nd-home-to-caretaker\">Premier freedom shrine 2nd home to caretaker</a> <a rel=\"nofollow\" class=\"external text\" href=\"http://ph.news.yahoo.com/why-kawit--cavite-is-worth-a-visit.html\">Why Kawit, Cavite is worth a visit</a> <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.philstar.com/headlines/694772/aguinaldo-shrine\">[6]</a> Geographical location: Cavite, Region 4, Philippines, Asia geographical coordinates: 14° 26' 44\" North, 120° 54' 18\" East<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://www.maplandia.com/philippines/region-4/cavite/kawit/\">[7]</a> This place is situated in Cavite, Region 4, Philippines, its geographical coordinates are 14° 26' 44\" North, 120° 54' 18\" East and its original name (with diacritics) is Kawit.<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://wikimapia.org/6742998/Kawit-Cavite\">[8]</a> Coordinates:   14°26'22\"N 120°54'28\"E <a rel=\"nofollow\" class=\"external text\" href=\"http://kawit.blogspot.com/2007/09/long-before-coming-of-spaniards-kawit.html\">History of Kawit</a> <a rel=\"nofollow\" class=\"external text\" href=\"http://www.cavite.gov.ph/cavite%20home/index.php?option=com_content&amp;view=article&amp;id=207\">Website of Kawit</a> - New Town hall of Kawit<a rel=\"nofollow\" class=\"external autonumber\" href=\"http://wikimapia.org/802789/Kawit-Municipal-Hall\">[9]</a> Antero Soriano Highway Coordinates:   14°25'54\"N 120°53'42\"E   <a rel=\"nofollow\" class=\"external autonumber\" href=\"http://itsmorefuninthephilippines.com/kawit-cavite-city/\">[10]</a> Kawit Revolt <a class=\"external autonumber\" data-mw-original-href=\"http://en.wikipedia.org/wiki/Kawit_Revolt\" href=\"https://en.wikipedia.org/wiki/Kawit_Revolt\">[11]</a>  was a short skirmish in the beginning of the revolution in Cavite. Emilio Aguinaldo led some 400 men to the town hall of Kawit, guarded by a few Guardia Civil there. Shortly after the battle, Aguinaldo marched to Imus to meet the enemy in one of the largest battles of the revolution. --- [N.B May 15, 2013 Photography of Kawit, Cavite: cloudy and 80% sunny weather using my Nikon AW100 waterproof shockproof camera. From Bulacan about 11:00 a.m. I took photo of famous heritage and landmark Philippine cultural treasure Aguinaldo Shrine<a class=\"external autonumber\" data-mw-original-href=\"http://en.wikipedia.org/wiki/Aguinaldo_Shrine\" href=\"https://en.wikipedia.org/wiki/Aguinaldo_Shrine\">[12]</a>, the1896 Old Town Hall of Kawit, Cavite and St. St. Mary Magdalene Church of Kawit<a class=\"external autonumber\" data-mw-original-href=\"http://en.wikipedia.org/wiki/St._Mary_Magdalene\" href=\"https://en.wikipedia.org/wiki/St._Mary_Magdalene\">[13]</a> starting about 1 p.m. I am sharing Wikimedia Commons and Wikipedia these rare, original and sole photos of Kawit, Cavite, 98% never photographed since the Battle of Imus. I finished photography at 4:14 p.m. and started uploading via slow internet at 9:00 pm - I hereby certify that these photos are exclusive for Commons and Wikipedia never uploaded in any Internet or any site, and for the public domain without any condition. IN FINE, since 2010, I shared Commons more than 28,000 photos, large files of 6-8 MB each or 4,608 x 3456 each: today, at 3:33 p.m., DSCN 1329, <a href=\"//commons.wikimedia.org/wiki/File:Kawit,Cavitejf1448_03.JPG\" title=\"File:Kawit,Cavitejf1448 03.JPG\">File:Kawit,Cavitejf1448 03.JPG</a> raw, unedited and Original is shared to all believers, photographers and infidels alike, a miracle Photo perfect of mysticism never magic, in the very Sanctuary and main Altar of the 1624 Church of Kawit -  6.42 MB 4,608 x 3456.]",
+                  "source": "commons-desc-page"
+                },
+                "DateTimeOriginal": {
+                  "value": "2013-05-15 14:15:52",
+                  "source": "commons-desc-page"
+                },
+                "Credit": {
+                  "value": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+                  "source": "commons-desc-page"
+                },
+                "Artist": {
+                  "value": "<a href=\"//commons.wikimedia.org/wiki/User:Ramon_FVelasquez\" title=\"User:Ramon FVelasquez\">Ramon FVelasquez</a>",
+                  "source": "commons-desc-page"
+                },
+                "LicenseShortName": {
+                  "value": "CC BY-SA 3.0",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "UsageTerms": {
+                  "value": "Creative Commons Attribution-Share Alike 3.0",
+                  "source": "commons-desc-page"
+                },
+                "AttributionRequired": {
+                  "value": "true",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "LicenseUrl": {
+                  "value": "https://creativecommons.org/licenses/by-sa/3.0",
+                  "source": "commons-desc-page"
+                },
+                "Copyrighted": {
+                  "value": "True",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "Restrictions": {
+                  "value": "",
+                  "source": "commons-desc-page",
+                  "hidden": ""
+                },
+                "License": {
+                  "value": "cc-by-sa-3.0",
+                  "source": "commons-templates",
+                  "hidden": ""
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

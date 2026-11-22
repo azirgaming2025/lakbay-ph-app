@@ -1,0 +1,664 @@
+{
+  "reviewDate": "2026-11-20",
+  "method": "Destination-specific primary passages, official search extracts and existing documented source records were reviewed. A failed full-page retrieval is not described as a successful full-text read. No firsthand travel, new private photo permission, live timetable or current access certification is claimed.",
+  "articles": [
+    {
+      "id": "intramuros",
+      "slug": "intramuros-walls-gates-heritage-walk",
+      "intent": "Interpret fortifications and plan a selective district walk; distinct from the existing Fort Santiago and Casa Manila articles.",
+      "verifiedClaims": [
+        "Historic Manila walled district; separate site admissions and guiding process.",
+        "Baluarte de San Diego incorporates earlier circular tower remains; excavation in 1979 and restoration by 1992.",
+        "San Agustin, not all Intramuros, is a component of the UNESCO Baroque Churches property."
+      ],
+      "sources": [
+        {
+          "title": "Intramuros Administration: sites",
+          "url": "https://intramuros.gov.ph/sites/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "Intramuros Administration: Baluarte de San Diego",
+          "url": "https://intramuros.gov.ph/bsd/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "Intramuros Administration: visitor FAQ",
+          "url": "https://intramuros.gov.ph/faq/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "UNESCO: the four Baroque Churches components",
+          "url": "https://whc.unesco.org/en/list/677/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/intramuros.jpg",
+        "title": "Baluartillo de San José, Manila, Filipinas, 2023-08-26, DD 41.jpg",
+        "author": "Diego Delso",
+        "source": "https://commons.wikimedia.org/wiki/File:Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg/1280px-Baluartillo_de_San_Jos%C3%A9%2C_Manila%2C_Filipinas%2C_2023-08-26%2C_DD_41.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+        "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+        "authorURL": "https://delso.photo",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "batanes",
+      "slug": "batanes-ivatan-houses-landscape-travel-guide",
+      "intent": "Understand architecture and landscape while choosing islands; not an attraction-list duplicate.",
+      "verifiedClaims": [
+        "Basco is capital; Ivatan cultural landscape includes wind-responsive stone-house architecture.",
+        "Batan includes Basco, Mahatao, Ivana and Uyugan; Sabtang approach from Ivana; Itbayat is separate."
+      ],
+      "sources": [
+        {
+          "title": "UN Tourism: Batanes cultural landscape",
+          "url": "https://www.untourism.int/observatories/batanes",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "Department of Tourism Region 2: Batanes",
+          "url": "https://www.region2fun.ph/official/batanes-2/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/batanes.jpg",
+        "title": "Sabtang Batanes.jpg",
+        "author": "Ranieljosecastaneda",
+        "source": "https://commons.wikimedia.org/wiki/File:Sabtang_Batanes.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Sabtang_Batanes.jpg/1280px-Sabtang_Batanes.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+        "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "mount-pulag",
+      "slug": "mount-pulag-first-trek-forests-grassland-planning",
+      "intent": "Preparation and landscape observation for a first guided trek; no promised summit, visibility or current access.",
+      "verifiedClaims": [
+        "Benguet provincial tourism describes pine/mossy forests, grassland and elevation above 2900 metres.",
+        "Official overview describes Ambangeg visitor-centre registration/orientation and Baguio/La Trinidad approaches; sacred significance noted."
+      ],
+      "sources": [
+        {
+          "title": "Benguet Provincial Tourism: Mount Pulag",
+          "url": "https://tourism.benguet.gov.ph/tourist_spots/mt-pulag/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/mount-pulag.jpg",
+        "title": "Panoramic Shot of Mt. Pulag Summit and Grassland.jpg",
+        "author": "Bien02",
+        "source": "https://commons.wikimedia.org/wiki/File:Panoramic_Shot_of_Mt._Pulag_Summit_and_Grassland.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "wikiTitle": "Mount Pulag",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "donsol-whale-sharks",
+      "slug": "donsol-whale-shark-responsible-encounter-guide",
+      "intent": "Wildlife welfare and evaluating a regulated encounter; distinct from a general destination listing.",
+      "verifiedClaims": [
+        "Official tourism page gives usual November to early June season and February to May peak context; sightings never guaranteed.",
+        "Registration, briefing, guide-led participation and no touching, feeding, chasing, crowding, riding or blocking."
+      ],
+      "sources": [
+        {
+          "title": "Donsol Tourism: responsible whale shark interaction",
+          "url": "https://www.donsol.gov.ph/whale-sharks.html",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "DOT: Donsol destination overview",
+          "url": "https://philippines.travel/destinations/donsol-whale-sharks/index",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/donsol-whale-sharks-luzon.jpg",
+        "title": "Butanding Whale Shark (Donsol, Sorsogon) (794278440).jpg",
+        "author": "Shubert Ciencia from Nueva Ecija, Philippines",
+        "source": "https://commons.wikimedia.org/wiki/File:Butanding_Whale_Shark_(Donsol%2C_Sorsogon)_(794278440).jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "bulusan-lake",
+      "slug": "bulusan-lake-forest-water-landscape-guide",
+      "intent": "Freshwater and forest interpretation with date-specific access checks; no current volcanic safety certification.",
+      "verifiedClaims": [
+        "DENR launch report locates lake ecotourism in San Roque, Bulusan, within Bulusan Volcano Natural Park and describes varied flora/fauna.",
+        "No current alert level, open route or operating activity is asserted."
+      ],
+      "sources": [
+        {
+          "title": "DENR: Bulusan ecotourism initiative",
+          "url": "https://calabarzon.denr.gov.ph/news-events/denr-bicol-supports-bulusan-eco-adventours-launch/",
+          "reviewedOn": "2026-11-20",
+          "method": "Official search extract reviewed; full-page retrieval failed or timed out",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "PHIVOLCS: official volcano bulletins",
+          "url": "https://wovodat.phivolcs.dost.gov.ph/bulletin/list-of-bulletin",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/bulusan-lake.jpg",
+        "title": "Bulusan lake photo 2.jpg",
+        "author": "Zyrahila",
+        "source": "https://commons.wikimedia.org/wiki/File:Bulusan_lake_photo_2.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "description": "Bulusan lake photo 2",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "apo-reef",
+      "slug": "apo-reef-sablayan-marine-trip-planning",
+      "intent": "Choose and organize the Occidental Mindoro marine park trip; correct the common Apo destination mix-up.",
+      "verifiedClaims": [
+        "Sablayan municipal page lists Apo Island, Apo Menor, Cayos del Bajo and marine/land activities.",
+        "Municipal visitor registration/booking advisory and different fee categories; Apo Reef is distinct from Negros Oriental Apo Island."
+      ],
+      "sources": [
+        {
+          "title": "Sablayan Municipal Government: Apo Reef and tourism advisory",
+          "url": "https://sablayan.gov.ph/aporeef.html",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/apo-reef.jpg",
+        "title": "Apo reef.jpg",
+        "author": "Tomacruz",
+        "source": "https://commons.wikimedia.org/wiki/File:Apo_reef.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "wikiTitle": "Apo Reef",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "las-pinas-bamboo-organ",
+      "slug": "las-pinas-bamboo-organ-listening-heritage-guide",
+      "intent": "How to listen and understand a working heritage instrument; dates conflicting between sources will not be asserted.",
+      "verifiedClaims": [
+        "Instrument at St Joseph Parish Church; Cera association; restoration return in 1975 and National Cultural Treasure recognition in 2003.",
+        "Foundation describes scheduled tours and mini-concerts including church/museum/choir loft.",
+        "City says completion 1824 while foundation says 1821; disputed single completion year is not asserted."
+      ],
+      "sources": [
+        {
+          "title": "Las Piñas City: Bamboo Organ history",
+          "url": "https://laspinascity.gov.ph/lifestyle/18/bamboo-organ",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "Bamboo Organ Foundation: tours and instrument",
+          "url": "https://bamboo-organ.com/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/expansion-20261114/las-pinas-bamboo-organ.webp",
+        "title": "Bamboo Organ in Las Pinas City (2021).jpg",
+        "author": "Ralff Nestor Nacor",
+        "source": "https://commons.wikimedia.org/wiki/File:Bamboo_Organ_in_Las_Pinas_City_(2021).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Bamboo_Organ_in_Las_Pinas_City_%282021%29.jpg",
+        "changes": "Resized and converted to WebP. Display may crop to fit.",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "capisaan-cave-system",
+      "slug": "capisaan-cave-kasibu-guided-visit-guide",
+      "intent": "Interpret formations and choose an appropriate guided section; programme reports are not used as current opening guarantees.",
+      "verifiedClaims": [
+        "Capisaan/Capissaan in Kasibu, Nueva Vizcaya; information centre opened in September 2025 for orientation.",
+        "PIA identifies curtain-like formations, pillars and columns; June 2026 C3 event included halfway route, camping/coffee and management-plan turnover."
+      ],
+      "sources": [
+        {
+          "title": "Nueva Vizcaya: Capisaan C3 programme",
+          "url": "https://nuevavizcaya.gov.ph/outdoors-enthusiasts-congregate-for-capisaan-c3-experience/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "PIA: Capisaan tourism information centre",
+          "url": "https://pia.gov.ph/news/nueva-vizcaya-opens-p10-4-m-tourism-center/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/expansion-20261114/capisaan-cave-system.webp",
+        "title": "Capisaan Cave System of Nueva Vizcaya.jpg",
+        "author": "Jsinglador",
+        "source": "https://commons.wikimedia.org/wiki/File:Capisaan_Cave_System_of_Nueva_Vizcaya.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Capisaan_Cave_System_of_Nueva_Vizcaya.jpg",
+        "changes": "Resized and converted to WebP. Display may crop to fit.",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "mount-pinatubo",
+      "slug": "pinatubo-crater-lake-capas-landscape-guide",
+      "intent": "Read the changed landscape and organize the Capas approach; no unverified route status or current hazard rating.",
+      "verifiedClaims": [
+        "Major eruption June 15 1991; caldera and subsequent lake accumulation described by USGS/PHIVOLCS research.",
+        "Existing recorded municipal charter evidence describes Capas/Santa Juliana vehicle and walk approach; no current route status asserted."
+      ],
+      "sources": [
+        {
+          "title": "USGS: 1991 Pinatubo eruption",
+          "url": "https://pubs.usgs.gov/fs/1997/fs113-97/",
+          "reviewedOn": "2026-11-20",
+          "method": "Official search extract reviewed; full-page retrieval failed or timed out",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "USGS and PHIVOLCS research: crater lake",
+          "url": "https://pubs.usgs.gov/pinatubo/campita/index.html",
+          "reviewedOn": "2026-11-20",
+          "method": "Official search extract reviewed; full-page retrieval failed or timed out",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "Capas: tourism services charter",
+          "url": "https://www.capastarlac.gov.ph/wp-content/uploads/Capas_CC_20240326-Citizens-Charter.pdf",
+          "reviewedOn": "2026-11-20",
+          "method": "Existing documented municipal-charter evidence reused; current operations require separate confirmation",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/expansion-20261115/mount-pinatubo.webp",
+        "title": "Crater Lake at the Mount Pinatubo Caldera in the Philippines.jpg",
+        "author": "Lance Vanlewen",
+        "source": "https://commons.wikimedia.org/wiki/File:Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageURL": "https://upload.wikimedia.org/wikipedia/commons/2/23/Crater_Lake_at_the_Mount_Pinatubo_Caldera_in_the_Philippines.jpg",
+        "changes": "Resized and converted to WebP. Display may crop to fit.",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "rizal-shrine-calamba",
+      "slug": "rizal-calamba-house-museum-history-guide",
+      "intent": "Distinguish the birthplace, reconstructed house and national memorial; complement rather than duplicate the existing Dapitan article.",
+      "verifiedClaims": [
+        "NHCP museum and National Shrine on Jose Rizal Street, Calamba; registry marker dated 1951 records 1950 inauguration, Nakpil and schoolchildren funding.",
+        "NHCP institutional virtual-tour page is linked for orientation; video contents were not independently watched or transcribed in this run."
+      ],
+      "sources": [
+        {
+          "title": "NHCP registry: Rizal Shrine Calamba",
+          "url": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-calamba/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "NHCP: museum virtual tour",
+          "url": "https://memory.nhcp.gov.ph/a-v-material/museo-ni-jose-rizal-calamba-nhcp-museum-virtual-tour/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/rizal-shrine-calamba.jpg",
+        "title": "Rizal Shrine Calamba 2023.jpg",
+        "author": "Tagaaplaya",
+        "source": "https://commons.wikimedia.org/wiki/File:Rizal_Shrine_Calamba_2023.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "wikiTitle": "Rizal Shrine (Calamba)",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "molo-church",
+      "slug": "molo-iloilo-church-plaza-heritage-guide",
+      "intent": "Read an urban church precinct and distinguish Molo from Miagao and broader heritage designations.",
+      "verifiedClaims": [
+        "NCCA inventory: St Anne dedication, Gothic Renaissance characteristics, sixteen women-saint images, plaza relationship.",
+        "Molo and Miagao are separate; UNESCO Baroque Churches component is Miagao, not Molo."
+      ],
+      "sources": [
+        {
+          "title": "NCCA heritage inventory: Visayas cultural properties",
+          "url": "https://talapamana.ncca.gov.ph/index.php/component/content/article/talapamana-visayas?Itemid=101&catid=10",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "Senate legislative archive: Iloilo cultural heritage tourism zone",
+          "url": "https://ldr.senate.gov.ph/subject/iloilo-city-cultural-heritage-conservation-council",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "UNESCO: the four Baroque Churches components",
+          "url": "https://whc.unesco.org/en/list/677/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/molo-church-remaining.jpg",
+        "title": "Molo Church view (with the Plaza Molo fountain).jpg",
+        "author": "Johngaje92",
+        "source": "https://commons.wikimedia.org/wiki/File:Molo_Church_view_(with_the_Plaza_Molo_fountain).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "bojo-river-aloguinsan",
+      "slug": "bojo-river-aloguinsan-community-ecotourism-guide",
+      "intent": "Evaluate a community-led river programme and listen to local interpretation; not a generic Cebu island-hopping article.",
+      "verifiedClaims": [
+        "DOT press statement via PIA: Bojo programme managed by BAETAS; mangroves, river setting, 2021 Best Tourism Villages recognition.",
+        "Association self-description on partner site identifies farmers/fishers/women involvement and environmental/alternative-income aims; no measured impact figures asserted."
+      ],
+      "sources": [
+        {
+          "title": "DOT through PIA: Bojo tourism village recognition",
+          "url": "https://mirror.pia.gov.ph/press-releases/2021/12/06/brgy-bojo-in-aloguinsan-cebu-bags-unwto-best-tourism-village-award",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "BAETAS partner profile: community association",
+          "url": "https://www.ecoviperasmus.eu/about/partners/bojo-aloguinsan-ecotourism-association",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/provinces/bojo-river-aloguinsan.jpg",
+        "title": "Bojo River.jpg",
+        "author": "Warrendering",
+        "source": "https://commons.wikimedia.org/wiki/File:Bojo_River.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Resized and JPEG compressed",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "mount-makiling",
+      "slug": "makiling-forest-botanic-gardens-learning-guide",
+      "intent": "Plan a forest-learning visit that can be meaningful without a summit; distinguish garden, reserve and authorized trail.",
+      "verifiedClaims": [
+        "University jurisdiction and Makiling Center management; ASEAN Centre profile gives geographic scope, vegetation diversity, research/instruction and botanic-garden role.",
+        "UPLB paper documents assessment of threatened plants at Makiling Botanic Gardens; no current species-population or guaranteed sighting claim."
+      ],
+      "sources": [
+        {
+          "title": "Makiling Center for Mountain Ecosystems",
+          "url": "https://makiling.center/",
+          "reviewedOn": "2026-11-20",
+          "method": "Official search extract reviewed; full-page retrieval failed or timed out",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "ASEAN Centre for Biodiversity: Makiling Forest Reserve",
+          "url": "https://www.aseanbiodiversity.org/asean-heritage-parks/mount-makiling-forest-reserve/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "UPLB research: threatened plants in Makiling Botanic Gardens",
+          "url": "https://ovcre.uplb.edu.ph/journals-uplb/index.php/EDJ/article/download/952/805/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/mount-makiling.jpg",
+        "title": "Mount Makiling from SLEX 2023-08-13.jpg",
+        "author": "LMP 2001",
+        "source": "https://commons.wikimedia.org/wiki/File:Mount_Makiling_from_SLEX_2023-08-13.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "wikiTitle": "Mount Makiling",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "baguio",
+      "slug": "baguio-crafts-folk-art-creative-city-guide",
+      "intent": "Choose and understand creative encounters and craft purchases; not a generic list of mountain city attractions.",
+      "verifiedClaims": [
+        "UNESCO Creative Cities membership since 2017, Crafts and Folk Art; weaving, woodcarving, silver craft and tattooing mentioned.",
+        "UNESCO learning-city profile connects education and cultural knowledge; current VISITA information is referred to rather than an assumed traffic rule."
+      ],
+      "sources": [
+        {
+          "title": "UNESCO: Baguio Creative City",
+          "url": "https://www.unesco.org/en/creative-cities/baguio-city",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "Baguio City: VISITA tourism portal",
+          "url": "https://visita.baguio.gov.ph/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "UNESCO: Baguio learning-city profile",
+          "url": "https://www.uil.unesco.org/en/learning-cities/baguio",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/baguio.jpg",
+        "title": "Baguio city proper overlooking Burnham-Harrison side (Baguio city; 12-04-2022).jpg",
+        "author": "Patrickroque01",
+        "source": "https://commons.wikimedia.org/wiki/File:Baguio_city_proper_overlooking_Burnham-Harrison_side_(Baguio_city%3B_12-04-2022).jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "downloadURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Baguio_city_proper_overlooking_Burnham-Harrison_side_%28Baguio_city%3B_12-04-2022%29.jpg/1280px-Baguio_city_proper_overlooking_Burnham-Harrison_side_%28Baguio_city%3B_12-04-2022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail",
+        "changes": "Wikimedia thumbnail; displayed with responsive cropping.",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    },
+    {
+      "id": "national-museum-davao",
+      "slug": "national-museum-davao-nature-textiles-art-guide",
+      "intent": "Read Davao collections across nature, archaeology, textiles and art; avoid reproducing the Manila museum comparison.",
+      "verifiedClaims": [
+        "National Museum address in Peoples Park compound; durian-inspired building; first four floors NMP, fifth reserved for Museo Dabawenyo in institutional description.",
+        "2024 opening account discusses natural history, archaeology/death-related practices, Hibla textiles and Ang Kiukok; current gallery availability not guaranteed."
+      ],
+      "sources": [
+        {
+          "title": "National Museum: Davao visitor and collection overview",
+          "url": "https://www.nationalmuseum.gov.ph/nmp-davao/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        },
+        {
+          "title": "National Museum: Davao opening and exhibitions",
+          "url": "https://www.nationalmuseum.gov.ph/2024/12/01/nmp-opens-component-museum-in-davao/",
+          "reviewedOn": "2026-11-20",
+          "method": "Relevant official/primary text or recorded catalog evidence reviewed",
+          "currentOperationalStatusVerified": false
+        }
+      ],
+      "unverifiedOptionalDetails": [
+        "Current prices and schedules",
+        "Current access/closures and route conditions",
+        "Provider availability and individual suitability"
+      ],
+      "photo": {
+        "src": "images/national-museum-davao.jpg",
+        "title": "National Museum of the Philippines Davao.jpg",
+        "author": "Herbertkikoy",
+        "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_the_Philippines_Davao.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+        "changes": "Wikimedia thumbnail; responsive display cropping.",
+        "description": "National Museum of the Philippines_Davao",
+        "permissionBasis": "Existing destination-specific, audited Creative Commons asset; no new private permission claimed. Creator, source, licence and alteration notices retained."
+      },
+      "editorialMethod": "Individually authored manuscript and destination-specific intent; hypothetical exercises labelled; no word-count padding from shared paragraphs."
+    }
+  ]
+}

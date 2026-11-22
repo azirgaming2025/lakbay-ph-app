@@ -1,0 +1,42 @@
+{
+  "checked": "2026-11-06T16:16:49.055Z",
+  "scope": "Public production read-only",
+  "pages": [
+    {
+      "path": "/robots.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "redirect": null,
+      "xRobotsTag": null,
+      "bodySnippet": "User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin\nDisallow: /signin-with-chatgpt\nDisallow: /signout-with-chatgpt\nDisallow: /callback\nSitemap: https://lakbay.online/sitemap.xml\n"
+    },
+    {
+      "path": "/sitemap.xml",
+      "status": 200,
+      "contentType": "application/xml",
+      "redirect": null,
+      "xRobotsTag": null,
+      "bodySnippet": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<urlset xmlns=\"http://www.sitemaps.org/schemas/sitemap/0.9\" xmlns:image=\"http://www.google.com/schemas/sitemap-image/1.1\">\n<url><loc>https://lakbay.online/</loc><lastmod>2026-11-05</lastmod></url>\n<url><loc>https://lakbay.online/destinations/</loc><lastmod>2026-11-05</lastmod></url>\n<url><loc>https://lakbay.online/provinces/</loc><lastmod>2026-11-05</lastmod></url>\n<url><loc>https://lakbay.online/map</loc><lastmod>2026-11-05</lastmod></url>\n<url><loc>https://lakbay.online/accommodation-directory</loc><lastmod>2026-11-05</lastmod></url>\n<url><loc>https://lakbay.online/destinations/el-nido/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/el-nido.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/coron/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/coron.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/boracay/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/boracay.png</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/siargao/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/siargao.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bohol/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/bohol.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/batad/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/batad.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/vigan/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/vigan.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/intramuros/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/intramuros.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/sagada/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/sagada.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/batanes/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/batanes.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/puerto-princesa/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/puerto-princesa.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/mayon/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/mayon.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/baguio/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/baguio.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/moalboal/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/moalboal.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/siquijor/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/siquijor.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/apo-island/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/apo-island.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/bantayan/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/bantayan.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/iloilo/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/iloilo.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/camiguin/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/camiguin.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/samal/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/samal.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/lake-sebu/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/lake-sebu.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/enchanted-river/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/enchanted-river.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/dahican/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/images/dahican.jpg</image:loc></image:image></url>\n<url><loc>https://lakbay.online/destinations/zamboanga/</loc><lastmod>2026-11-05</lastmod><image:image><image:loc>https://lakbay.online/im"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "contentType": "text/html",
+      "redirect": null,
+      "xRobotsTag": null,
+      "canonical": "https://lakbay.online/",
+      "robotsMeta": "index,follow,max-image-preview:large",
+      "bodySnippet": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#155c50\"><meta name=\"description\" conte"
+    },
+    {
+      "path": "/destinations/dahilayan-adventure-park/",
+      "status": 200,
+      "contentType": "text/html",
+      "redirect": null,
+      "xRobotsTag": null,
+      "canonical": "https://lakbay.online/destinations/dahilayan-adventure-park/",
+      "robotsMeta": "index,follow,max-image-preview:large",
+      "bodySnippet": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"theme-color\" content=\"#155c50\"><title>Dahilayan Adventure Park"
+    }
+  ]
+}

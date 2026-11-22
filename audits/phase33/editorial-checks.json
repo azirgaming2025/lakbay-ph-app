@@ -1,0 +1,137 @@
+{
+  "checkedOn": "2026-11-19",
+  "articles": 8,
+  "duplicateFullParagraphs": 0,
+  "pages": [
+    {
+      "id": "hundred-islands",
+      "slug": "hundred-islands-lucap-wharf-day-tour",
+      "sourceUrls": [
+        "https://www.alaminoscity.gov.ph/public-service/local-policies/Legislative%20Issuances/CityOrdinances%20-%20ENACTED/2013Ordinances/AlaminosCityOrdinance2013-10.pdf",
+        "https://www.alaminoscity.gov.ph/public-service/city-services/CitizensCharter/CC_CGO%20ALAMINOS_2026.pdf"
+      ],
+      "photo": {
+        "src": "images/hundred-islands.jpg",
+        "author": "Elmer nev valenzuela",
+        "source": "https://commons.wikimedia.org/wiki/File:Hundred_Island_National_Park%2C_Pangasinan.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    },
+    {
+      "id": "bohol",
+      "slug": "chocolate-hills-carmen-viewpoint-guide",
+      "sourceUrls": [
+        "https://www.unesco.org/en/iggp/bohol-island-unesco-global-geopark",
+        "https://tourism.bohol.gov.ph/bohol-island-unesco-global-geopark/",
+        "https://philippines.travel/destinations/chocolate-hills-bohol/index"
+      ],
+      "photo": {
+        "src": "images/bohol.jpg",
+        "author": "P199",
+        "source": "https://commons.wikimedia.org/wiki/File:Chocolate_Hills_Bohol.JPG",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    },
+    {
+      "id": "macarthur-landing-park",
+      "slug": "macarthur-landing-memorial-palo-guide",
+      "sourceUrls": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/leyte-landing/",
+        "https://pvao.gov.ph/wp-content/uploads/2021/08/PVAO-Bulletin-Vol.-14-Issue-4.pdf"
+      ],
+      "photo": {
+        "src": "images/macarthur-landing-park.jpg",
+        "author": "mkirader",
+        "source": "https://commons.wikimedia.org/wiki/File:MacArthur_Landing_Memorial_National_Park_in_Leyte.jpg",
+        "license": "CC BY 2.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/2.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    },
+    {
+      "id": "guiuan-church",
+      "slug": "guiuan-church-shell-ornament-and-restoration",
+      "sourceUrls": [
+        "https://philhistoricsites.nhcp.gov.ph/registry_database/simbahan-ng-guiuan/",
+        "https://blogs.unimelb.edu.au/shaps-research/2020/09/30/restoring-and-conserving-the-parish-church-at-guiuan/"
+      ],
+      "photo": {
+        "src": "images/editorial-completion/guiuan-church.webp",
+        "author": "Nairb.Idi9",
+        "source": "https://commons.wikimedia.org/wiki/File:The_Immaculate_Conception_Church_of_Guiuan_in_April_2022.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    },
+    {
+      "id": "apo-island",
+      "slug": "apo-island-snorkeling-boat-and-reef-guide",
+      "sourceUrls": [
+        "https://faspselib.denr.gov.ph/uploads/materials/3776a7f3-f9c1-47cd-b45b-cda524e5761d/fb544f9e-4181-414f-9ba2-8771d1aefd27.pdf"
+      ],
+      "photo": {
+        "src": "images/apo-island.jpg",
+        "author": "Mike Gonzalez ( TheCoffee )",
+        "source": "https://commons.wikimedia.org/wiki/File:Apo_Island_east.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    },
+    {
+      "id": "biri-rock-formations",
+      "slug": "biri-rock-formations-tide-and-shore-walk",
+      "sourceUrls": [
+        "https://region8.mgb.gov.ph/images/transparency-seal/2024/annual-accomplishmentp-report/Annual_Report_2023.pdf",
+        "https://www.pna.gov.ph/articles/1208918"
+      ],
+      "photo": {
+        "src": "images/editorial-completion/biri-rock-formations.webp",
+        "author": "Jtepace",
+        "source": "https://commons.wikimedia.org/wiki/File:Magasang_Rock_Formation_at_Biri_Rock_Formation,_Northern_Samar.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    },
+    {
+      "id": "philippine-eagle-center",
+      "slug": "philippine-eagle-center-malagos-visitor-guide",
+      "sourceUrls": [
+        "https://www.philippineeaglefoundation.org/pec",
+        "https://www.philippineeaglefoundation.org/rescue-rehab-and-release",
+        "https://www.philippineeaglefoundation.org/transfer-breeding-eagles-now"
+      ],
+      "photo": {
+        "src": "images/philippine-eagle-center-final.jpg",
+        "author": "RoyKabanlit",
+        "source": "https://commons.wikimedia.org/wiki/File:Philippine_Eagle_at_the_Philippine_Eagle_Center_001.jpg",
+        "license": "CC BY-SA 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    },
+    {
+      "id": "lake-sebu",
+      "slug": "lake-sebu-tnalak-weaving-visitor-guide",
+      "sourceUrls": [
+        "https://ncca.gov.ph/about-culture-and-arts/culture-profile/gamaba/national-living-treasures-lang-dulay/",
+        "https://www.nationalmuseum.gov.ph/2022/08/03/manlilikha-ng-bayan-lang-dulay/",
+        "https://southcotabato.gov.ph/south-cotabato-presents-dream-escape-tour-circuits-to-boost-local-tourism/"
+      ],
+      "photo": {
+        "src": "images/lake-sebu.jpg",
+        "author": "Bastian Schumacher",
+        "source": "https://commons.wikimedia.org/wiki/File:LakeSebuSunset_01.jpg",
+        "license": "CC BY 4.0",
+        "licenseURL": "https://creativecommons.org/licenses/by/4.0"
+      },
+      "photoStatus": "catalog verified and visually reviewed"
+    }
+  ]
+}

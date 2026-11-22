@@ -1,0 +1,12 @@
+{
+  "retrievedAt": "2026-11-07T08:07:31.545Z",
+  "checkedDate": "2026-11-07",
+  "url": "https://iligan.gov.ph/forresidents/departments",
+  "method": "Read current official-government page with web reader, lines103–149. Direct HTTP retrieval returned307 redirect challenge, not the same readable body.",
+  "verifiedFacts": [
+    "City Information Office: cioiligan2022@gmail.com (routing office, not NPC final access authority)",
+    "City Administrator: 221-1562, as printed local number",
+    "Official city-government Facebook profile linked: https://www.facebook.com/iligancitygovernment"
+  ],
+  "limits": "No primary tourism-office email found in the readable city directory. tourism@iligan.gov.ph is published on secondary/city-branded non.gov pages, retained only as a secondary lead. No guessed email or normalized international phone added."
+}

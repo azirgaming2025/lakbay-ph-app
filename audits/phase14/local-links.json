@@ -1,0 +1,7 @@
+{
+  "checked": "2026-11-07T06:58:58.894Z",
+  "files": 367,
+  "uniqueInternalPaths": 947,
+  "broken": [],
+  "scope": "All built HTML href/src targets; excludes external sources, CSS url(), runtime API requests and external maps."
+}

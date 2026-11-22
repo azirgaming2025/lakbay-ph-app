@@ -1,0 +1,1753 @@
+[
+  {
+    "id": "baybay-beach-roxas",
+    "name": "Baybay Beach",
+    "path": "/destinations/baybay-beach-roxas/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 35,
+    "record": {
+      "id": "baybay-beach-roxas",
+      "name": "Baybay Beach",
+      "province": "Capiz",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Beaches & islands",
+      "summary": "Roxas City’s coastal promenade invites an unhurried seaside break.",
+      "description": "Enjoy the shoreline and discover the city’s local coastal atmosphere.",
+      "access": "Travel from Roxas City proper toward Baybay.",
+      "tip": "Keep the shore clean and ask locally about safe water conditions.",
+      "duration": "Half day",
+      "highlights": [
+        "Coastal stroll",
+        "Roxas seaside"
+      ],
+      "source": "https://roxascity.gov.ph/roxas-city/",
+      "sourceLabel": "Roxas City Government",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/baybay-beach-roxas.jpg",
+      "title": "Baybay Beach (Roxas, Capiz; 10-19-2022).jpg",
+      "author": "Patrickroque01",
+      "source": "https://commons.wikimedia.org/wiki/File:Baybay_Beach_(Roxas,_Capiz;_10-19-2022).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Baybay Beach in Roxas, Capiz"
+    }
+  },
+  {
+    "id": "panublion-museum",
+    "name": "Ang Panublion Museum",
+    "path": "/destinations/panublion-museum/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "sourced-coordinates-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "unconfirmed",
+    "completionRank": 36,
+    "record": {
+      "id": "panublion-museum",
+      "name": "Ang Panublion Museum",
+      "province": "Capiz",
+      "region": "Visayas",
+      "adminRegion": "Western Visayas",
+      "category": "Culture & heritage",
+      "summary": "A repurposed water tank holds stories of Roxas City.",
+      "description": "Explore the city’s museum and its unusual heritage setting.",
+      "access": "Travel to central Roxas City near its civic landmarks.",
+      "tip": "Check museum hours and follow handling and photography rules.",
+      "duration": "Half day",
+      "highlights": [
+        "Local museum",
+        "Civic heritage"
+      ],
+      "source": "https://roxascity.gov.ph/roxas-city/",
+      "sourceLabel": "Roxas City Government",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/panublion-museum-visayas.jpg",
+      "title": "Ang Panublion Museum",
+      "author": "Roxas City Government",
+      "source": "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://roxascity.gov.ph/the-heritage-walk-roxas-citys-9-cultural-gems/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://roxascity.gov.ph/wp-content/uploads/2022/01/Ang-Panublion-Museum-1024x683.jpg"
+    }
+  },
+  {
+    "id": "napantao-dive-site",
+    "name": "Napantao Marine Sanctuary",
+    "path": "/destinations/napantao-dive-site/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "sourced-coordinates-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "unconfirmed",
+    "completionRank": 37,
+    "record": {
+      "id": "napantao-dive-site",
+      "name": "Napantao Marine Sanctuary",
+      "province": "Southern Leyte",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Adventure",
+      "summary": "Protected coral habitats make a rewarding Southern Leyte underwater excursion.",
+      "description": "Arrange diving or suitable snorkeling through responsible local operators.",
+      "access": "Travel to San Francisco or a nearby Sogod Bay dive base.",
+      "tip": "Never touch coral and match dives to your training and conditions.",
+      "duration": "1 day",
+      "highlights": [
+        "Coral habitat",
+        "Guided diving"
+      ],
+      "source": "https://southernleyte.gov.ph/san-francisco/san-francisco-tourism/napantao-dive-site-2/",
+      "sourceLabel": "Southern Leyte Provincial Government",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/napantao-dive-site-final.jpg",
+      "title": "Napantao marine protected area reef",
+      "author": "Coral Cay Conservation / CoralNet public Napantao MPA collection",
+      "source": "https://coralnet.ucsd.edu/source/1768/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://coralnet.ucsd.edu/source/1768/",
+      "changes": "Source photograph; responsive display cropping."
+    }
+  },
+  {
+    "id": "agas-agas-bridge",
+    "name": "Agas-Agas Bridge",
+    "path": "/destinations/agas-agas-bridge/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 38,
+    "record": {
+      "id": "agas-agas-bridge",
+      "name": "Agas-Agas Bridge",
+      "province": "Southern Leyte",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Culture & heritage",
+      "summary": "An engineering landmark spans a mountain valley in Sogod.",
+      "description": "Enjoy the bridge’s mountain setting from designated viewpoints.",
+      "access": "Travel to Barangay Kahupian in Sogod.",
+      "tip": "Use approved viewing areas and keep clear of active traffic lanes.",
+      "duration": "Half day",
+      "highlights": [
+        "Bridge viewpoint",
+        "Mountain scenery"
+      ],
+      "source": "https://southernleyte.gov.ph/sogod/sogod-tourism/agas-agas-bridge-2/",
+      "sourceLabel": "Southern Leyte Provincial Government",
+      "wikiTitle": "Agas-Agas Bridge",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/agas-agas-bridge-remaining.jpg",
+      "title": "Agas-Agas Bridge.jpg",
+      "author": "Maximilian Felkel",
+      "source": "https://commons.wikimedia.org/wiki/File:Agas-Agas_Bridge.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  },
+  {
+    "id": "sambawan-island",
+    "name": "Sambawan Island",
+    "path": "/destinations/sambawan-island/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 39,
+    "record": {
+      "id": "sambawan-island",
+      "name": "Sambawan Island",
+      "province": "Biliran",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Beaches & islands",
+      "summary": "Small islets combine beach scenery with a hilltop panorama.",
+      "description": "Explore the island shoreline and use designated paths to the viewpoint.",
+      "access": "Coordinate a boat trip through Maripipi, Kawayan, or Naval.",
+      "tip": "Confirm sea conditions and keep island habitats free of waste.",
+      "duration": "1–2 days",
+      "highlights": [
+        "Island viewpoint",
+        "Beach scenery"
+      ],
+      "source": "https://biliran.gov.ph/2024/10/08/sambawan-island/",
+      "sourceLabel": "Biliran Provincial Government",
+      "wikiTitle": "Sambawan Island",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/sambawan-island-final.jpg",
+      "title": "Sambawan Observation Deck - Flickr - Rodel Bontes.jpg",
+      "author": "Rodel Bontes",
+      "source": "https://commons.wikimedia.org/wiki/File:Sambawan_Observation_Deck_-_Flickr_-_Rodel_Bontes.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Sambawan_Observation_Deck_-_Flickr_-_Rodel_Bontes.jpg/1280px-Sambawan_Observation_Deck_-_Flickr_-_Rodel_Bontes.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    }
+  },
+  {
+    "id": "tinago-falls-biliran",
+    "name": "Tinago Falls Eco-Tourism Park",
+    "path": "/destinations/tinago-falls-biliran/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 40,
+    "record": {
+      "id": "tinago-falls-biliran",
+      "name": "Tinago Falls Eco-Tourism Park",
+      "province": "Biliran",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Nature",
+      "summary": "A green retreat in Caibiran invites a waterfall-focused day out.",
+      "description": "Explore the park’s natural landscape and designated visitor paths.",
+      "access": "Travel from Naval toward Cabibihan in Caibiran.",
+      "tip": "Check local water conditions and keep to authorized paths.",
+      "duration": "Half day",
+      "highlights": [
+        "Waterfall setting",
+        "Nature park"
+      ],
+      "source": "https://biliran.gov.ph/2024/11/05/tinago-eco-tourism-park/",
+      "sourceLabel": "Biliran Provincial Government",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/tinago-falls-biliran-final.jpg",
+      "title": "Tinago falls 2010.jpg",
+      "author": "Mississipi BE",
+      "source": "https://commons.wikimedia.org/wiki/File:Tinago_falls_2010.jpg",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Tinago_falls_2010.jpg/1280px-Tinago_falls_2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail"
+    }
+  },
+  {
+    "id": "higatangan-island",
+    "name": "Higatangan Island",
+    "path": "/destinations/higatangan-island/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 41,
+    "record": {
+      "id": "higatangan-island",
+      "name": "Higatangan Island",
+      "province": "Biliran",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Beaches & islands",
+      "summary": "A shifting sandbar and rocky coast distinguish this island near Naval.",
+      "description": "Explore coastal scenery and village life under suitable sea conditions.",
+      "access": "Arrange a boat crossing from Naval with local operators.",
+      "tip": "Check tides and respect private homes and coastal habitats.",
+      "duration": "1–2 days",
+      "highlights": [
+        "Shifting sandbar",
+        "Rocky coast"
+      ],
+      "source": "https://biliran.gov.ph/2024/10/08/higatangan-island/",
+      "sourceLabel": "Biliran Provincial Government",
+      "wikiTitle": "Higatangan Island",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/higatangan-island-visayas.jpg",
+      "title": "Higatangan Island",
+      "author": "Biliran Provincial Government",
+      "source": "https://biliran.gov.ph/2024/10/08/higatangan-island/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://biliran.gov.ph/2024/10/08/higatangan-island/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://biliran.gov.ph/wp-content/uploads/2024/10/Higatangan-Island-1024x576.jpg"
+    }
+  },
+  {
+    "id": "sohoton-caves-basey",
+    "name": "Sohoton Caves and Natural Bridge",
+    "path": "/destinations/sohoton-caves-basey/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Recorded destination source returned HTTP 404/410; replacement needs verification",
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 42,
+    "record": {
+      "id": "sohoton-caves-basey",
+      "name": "Sohoton Caves and Natural Bridge",
+      "province": "Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Adventure",
+      "summary": "River passages and limestone scenery frame a guided Basey adventure.",
+      "description": "Explore the cave-and-river landscape through permitted local tours.",
+      "access": "Travel from Tacloban to Basey and arrange a registered guided visit.",
+      "tip": "Confirm river conditions and avoid touching cave formations.",
+      "duration": "1 day",
+      "highlights": [
+        "Cave tour",
+        "Natural bridge"
+      ],
+      "source": "https://www.pna.gov.ph/articles/1120718",
+      "sourceLabel": "Philippine News Agency · DOT and Samar tourism",
+      "wikiTitle": "Sohoton Caves and Natural Bridge Park",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/sohoton-caves-basey.jpg",
+      "title": "Sohoton Natural Bridge 1.JPG",
+      "author": "Lawrence Ruiz",
+      "source": "https://commons.wikimedia.org/wiki/File:Sohoton_Natural_Bridge_1.JPG",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Photo showing tourists kayaking through Sohoton Natural Bridge via Cadacan River in Sohoton Natural Bridge National Park in Basey, Samar."
+    }
+  },
+  {
+    "id": "lulugayan-falls",
+    "name": "Lulugayan Falls",
+    "path": "/destinations/lulugayan-falls/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 43,
+    "record": {
+      "id": "lulugayan-falls",
+      "name": "Lulugayan Falls",
+      "province": "Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Nature",
+      "summary": "Calbiga’s broad cascades connect nature visits with community tourism.",
+      "description": "Visit the waterfall landscape through locally organized access.",
+      "access": "Travel to Calbiga and coordinate with local tourism groups.",
+      "tip": "Follow guide instructions and avoid unsafe river conditions.",
+      "duration": "1 day",
+      "highlights": [
+        "Waterfall scenery",
+        "Community tourism"
+      ],
+      "source": "https://pia.gov.ph/news/calbiga-eyes-more-tourists-through-pamatron-program/",
+      "sourceLabel": "Philippine Information Agency · Calbiga tourism",
+      "wikiTitle": "Lulugayan Falls",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/lulugayan-falls-final.jpg",
+      "title": "Lulugayan Falls, Calbiga",
+      "author": "RJ Abellera / RJdEXPLORER",
+      "source": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.rjdexplorer.com/lulugayan-falls-calbiga-samar/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.rjdexplorer.com/wp-content/uploads/2026/07/batch_6-3-1024x709.jpg"
+    }
+  },
+  {
+    "id": "tarangban-falls",
+    "name": "Tarangban Falls",
+    "path": "/destinations/tarangban-falls/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "No usable destination photograph",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "image-unusable",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 44,
+    "record": {
+      "id": "tarangban-falls",
+      "name": "Tarangban Falls",
+      "province": "Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Adventure",
+      "summary": "A waterfall excursion adds forest scenery to a Calbayog journey.",
+      "description": "Arrange a locally guided visit from the Tinaplacan area.",
+      "access": "Travel from Calbayog City to Tinaplacan and the local jump-off.",
+      "tip": "Ask about trail conditions and bring suitable footwear.",
+      "duration": "1 day",
+      "highlights": [
+        "Waterfall trek",
+        "Calbayog countryside"
+      ],
+      "source": "https://calbayog.gov.ph/wp-content/uploads/2025/07/LGU-Calbayog-City-Profile-2024.pdf",
+      "sourceLabel": "Calbayog City Government",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/tarangban-falls-final.jpg",
+      "title": "Tarangban Falls, Calbayog",
+      "author": "Edgar Alan Zeta-Yap / eazytraveler, via iTravelRox",
+      "source": "https://www.itravelrox.com/majestic-tarangban-falls-calbayog-city-samar/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.itravelrox.com/majestic-tarangban-falls-calbayog-city-samar/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.itravelrox.com/wp-content/uploads/2017/09/tarangban-falls-calbayog-samar-01.jpg"
+    }
+  },
+  {
+    "id": "calicoan-island",
+    "name": "Calicoan Island",
+    "path": "/destinations/calicoan-island/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 45,
+    "record": {
+      "id": "calicoan-island",
+      "name": "Calicoan Island",
+      "province": "Eastern Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Beaches & islands",
+      "summary": "A coastal island adds another stop to a Guiuan journey.",
+      "description": "Explore Calicoan’s coastal setting using locally advised visitor areas.",
+      "access": "Travel overland through Guiuan toward Calicoan.",
+      "tip": "Seek local guidance on surf and sea conditions before entering the water.",
+      "duration": "1 day",
+      "highlights": [
+        "Island coast",
+        "Guiuan excursion"
+      ],
+      "source": "https://easternsamar.gov.ph/guiuan/",
+      "sourceLabel": "Eastern Samar Provincial Government",
+      "wikiTitle": "Calicoan Island",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/calicoan-island-visayas.jpg",
+      "title": "Calicoan Island aerial view",
+      "author": "Eastern Samar Provincial Government",
+      "source": "https://easternsamar.gov.ph/guiuan/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://easternsamar.gov.ph/guiuan/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://easternsamar.gov.ph/wp-content/uploads/2017/09/Calicoan_Island_aerial_view.jpg"
+    }
+  },
+  {
+    "id": "divinubo-island",
+    "name": "Divinubo Island",
+    "path": "/destinations/divinubo-island/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 46,
+    "record": {
+      "id": "divinubo-island",
+      "name": "Divinubo Island",
+      "province": "Eastern Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Beaches & islands",
+      "summary": "Beach scenery and coral rock formations lie off Borongan.",
+      "description": "Explore the island’s coastal landscape with community guides.",
+      "access": "Travel to Borongan and arrange a local crossing through Lalawigan.",
+      "tip": "Verify sea conditions and avoid collecting coral or shells.",
+      "duration": "1 day",
+      "highlights": [
+        "Island beach",
+        "Coral rock formations"
+      ],
+      "source": "https://easternsamar.gov.ph/divinubo-island/",
+      "sourceLabel": "Eastern Samar Provincial Government",
+      "wikiTitle": "Divinubo Island",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/divinubo-island-visayas.jpg",
+      "title": "Divinubo Island",
+      "author": "Eastern Samar Provincial Government",
+      "source": "https://easternsamar.gov.ph/divinubo-island/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://easternsamar.gov.ph/divinubo-island/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://easternsamar.gov.ph/wp-content/uploads/2017/11/Divinubo-Island.jpg"
+    }
+  },
+  {
+    "id": "guiuan-church",
+    "name": "Immaculate Conception Church, Guiuan",
+    "path": "/destinations/guiuan-church/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 47,
+    "record": {
+      "id": "guiuan-church",
+      "name": "Immaculate Conception Church, Guiuan",
+      "province": "Eastern Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Culture & heritage",
+      "summary": "A historic church anchors a culturally rich Eastern Samar town.",
+      "description": "Visit Guiuan’s church precinct and learn about local religious heritage.",
+      "access": "Travel from Tacloban or Borongan to central Guiuan.",
+      "tip": "Observe services and respect conservation barriers.",
+      "duration": "Half day",
+      "highlights": [
+        "Church heritage",
+        "Town centre"
+      ],
+      "source": "https://easternsamar.gov.ph/guiuan/",
+      "sourceLabel": "Eastern Samar Provincial Government",
+      "wikiTitle": "Guiuan Church",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/guiuan-church-visayas.jpg",
+      "title": "Immaculate Conception Church, Guiuan",
+      "author": "Eastern Samar Provincial Government",
+      "source": "https://easternsamar.gov.ph/guiuan/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://easternsamar.gov.ph/guiuan/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://easternsamar.gov.ph/wp-content/uploads/2017/09/The_Immaculate_Conception_Church_in_Guiuan_Eastern_Samar.jpg"
+    }
+  },
+  {
+    "id": "biri-rock-formations",
+    "name": "Biri Rock Formations",
+    "path": "/destinations/biri-rock-formations/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 48,
+    "record": {
+      "id": "biri-rock-formations",
+      "name": "Biri Rock Formations",
+      "province": "Northern Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Nature",
+      "summary": "Sculpted coastal rocks reveal a dramatic Northern Samar seascape.",
+      "description": "Explore permitted rock-formation routes with local guidance.",
+      "access": "Travel through northern Samar and arrange an authorized crossing to Biri.",
+      "tip": "Follow tide advice and avoid exposed edges during rough seas.",
+      "duration": "1 day",
+      "highlights": [
+        "Coastal geology",
+        "Rock formations"
+      ],
+      "source": "https://pia.gov.ph/press-release/cruise-ships-visit-in-northern-samar-boosts-tourism-potential/",
+      "sourceLabel": "Department of Tourism Region VIII · PIA",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/biri-rock-formations-visayas.jpg",
+      "title": "Biri Rock Formations",
+      "author": "Northern Samar Tourism",
+      "source": "https://tourism.northern-samar.com/biri/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://tourism.northern-samar.com/biri/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://tourism.northern-samar.com/wp-content/themes/woocommerce-theme/assets/images/lgu/biri/hero.jpg"
+    }
+  },
+  {
+    "id": "pinipisakan-falls-las-navas",
+    "name": "Pinipisakan Falls, Las Navas",
+    "path": "/destinations/pinipisakan-falls-las-navas/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "sourced-coordinates-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "unconfirmed",
+    "completionRank": 49,
+    "record": {
+      "id": "pinipisakan-falls-las-navas",
+      "name": "Pinipisakan Falls, Las Navas",
+      "province": "Northern Samar",
+      "region": "Visayas",
+      "adminRegion": "Eastern Visayas",
+      "category": "Adventure",
+      "summary": "A Northern Samar waterfall rewards a locally organized nature journey.",
+      "description": "Plan a guided waterfall visit with the Las Navas tourism community.",
+      "access": "Coordinate current access and guiding through Las Navas.",
+      "tip": "Confirm route and river conditions before starting the excursion.",
+      "duration": "1 day",
+      "highlights": [
+        "Waterfall excursion",
+        "Local guiding"
+      ],
+      "source": "https://pia.gov.ph/news/sinp-nomination-to-unesco-enters-final-submission-stage/",
+      "sourceLabel": "Philippine Information Agency · Samar Island Natural Park",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/pinipisakan-falls-las-navas-final.jpg",
+      "title": "Pinipisakan Falls, Las Navas",
+      "author": "Trails of Abigael · original travel post",
+      "source": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://trailsofabigael.blogspot.com/2015/06/wonders-of-samar-pinipisakan-falls-las.html",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg7V5s1G5HRIv-MLmKfbK00vR3oEuYxgeADaPeaMC1xwJsEzuMaOKFSDrX6wC5LG9NBm28c1eFgzwnnUEtve5YonHKqcj8K61T0yvz073QZOuqYnlDIoMfU-WXkT69jsolPdpGWliwFzI/s640/FB_IMG_1433373727965.jpg"
+    }
+  },
+  {
+    "id": "rizal-shrine-dapitan",
+    "name": "Rizal Shrine, Dapitan",
+    "path": "/destinations/rizal-shrine-dapitan/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 50,
+    "record": {
+      "id": "rizal-shrine-dapitan",
+      "name": "Rizal Shrine, Dapitan",
+      "province": "Zamboanga del Norte",
+      "region": "Mindanao",
+      "adminRegion": "Zamboanga Peninsula",
+      "category": "Culture & heritage",
+      "summary": "Visit the historic grounds associated with José Rizal’s Dapitan exile.",
+      "description": "This national shrine preserves the setting where Rizal lived during his years in Dapitan.",
+      "access": "Travel to the shrine in Dapitan City; confirm museum visiting arrangements.",
+      "tip": "Follow heritage-site rules and keep historic structures free from markings.",
+      "duration": "Half day",
+      "highlights": [
+        "Rizal heritage",
+        "Historic grounds"
+      ],
+      "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-dapitan/",
+      "sourceLabel": "National Historical Commission of the Philippines",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/rizal-shrine-dapitan-backup.jpg",
+      "title": "Rizal Shrine, Dapitan",
+      "author": "National Historical Commission of the Philippines",
+      "source": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-dapitan/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://philhistoricsites.nhcp.gov.ph/registry_database/rizal-shrine-dapitan/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://philhistoricsites.nhcp.gov.ph/wp-content/uploads/2023/06/RSD-1.jpg"
+    }
+  },
+  {
+    "id": "maria-cristina-falls",
+    "name": "Maria Cristina Falls",
+    "path": "/destinations/maria-cristina-falls/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 51,
+    "record": {
+      "id": "maria-cristina-falls",
+      "name": "Maria Cristina Falls",
+      "province": "Iligan City",
+      "region": "Mindanao",
+      "adminRegion": "Northern Mindanao",
+      "category": "Nature",
+      "summary": "See Iligan’s landmark waterfall within a managed hydroelectric complex.",
+      "description": "The powerful waterfall forms part of the Agus hydropower landscape.",
+      "access": "Coordinate with Iligan tourism and the plant operator before traveling to the viewing area.",
+      "tip": "Confirm entry permits and viewing arrangements; follow all operational restrictions.",
+      "duration": "Half day",
+      "highlights": [
+        "Powerful cascade",
+        "Hydropower landscape"
+      ],
+      "source": "https://philippines.travel/spots/maria-cristina-iligan/index",
+      "sourceLabel": "Department of Tourism",
+      "wikiTitle": "Maria Cristina Falls",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/maria-cristina-falls.jpg",
+      "title": "Maria Cristina Falls 2.jpg",
+      "author": "Lawrence Ruiz",
+      "source": "https://commons.wikimedia.org/wiki/File:Maria_Cristina_Falls_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Maria Cristina Falls, the tallest waterfalls in the Philippines, as viewed in November 2018. Photo taken inside the Maria Cristina Falls & Nature Park in Iligan, Lanao del Norte."
+    }
+  },
+  {
+    "id": "tinago-falls",
+    "name": "Tinago Falls",
+    "path": "/destinations/tinago-falls/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 52,
+    "record": {
+      "id": "tinago-falls",
+      "name": "Tinago Falls",
+      "province": "Iligan City / Lanao del Norte",
+      "region": "Mindanao",
+      "adminRegion": "Northern Mindanao",
+      "category": "Nature",
+      "summary": "Descend toward a waterfall pool enclosed by steep greenery.",
+      "description": "Tinago’s basin lies below a substantial stair descent in the Iligan area.",
+      "access": "Arrange local transport to the established Tinago Falls entrance.",
+      "tip": "Assess the stair climb and obey swimming and life-jacket instructions.",
+      "duration": "Half day",
+      "highlights": [
+        "Waterfall basin",
+        "Forest steps"
+      ],
+      "source": "https://philippines.travel/destinations/iligan-city/index",
+      "sourceLabel": "Department of Tourism",
+      "wikiTitle": "Tinago Falls",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/tinago-falls.jpg",
+      "title": "Tinago falls.jpg",
+      "author": "Andrei Martin",
+      "source": "https://commons.wikimedia.org/wiki/File:Tinago_falls.jpg",
+      "license": "Public domain",
+      "licenseURL": "https://commons.wikimedia.org/wiki/File:Tinago_falls.jpg",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "Taken by Andrei Martin Diamante, December 2006"
+    }
+  },
+  {
+    "id": "mimbalot-falls",
+    "name": "Mimbalot Falls",
+    "path": "/destinations/mimbalot-falls/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 53,
+    "record": {
+      "id": "mimbalot-falls",
+      "name": "Mimbalot Falls",
+      "province": "Iligan City",
+      "region": "Mindanao",
+      "adminRegion": "Northern Mindanao",
+      "category": "Nature",
+      "summary": "Pause beside one of Iligan’s accessible waterfall landscapes.",
+      "description": "Mimbalot’s cascades flow through rocky surroundings in the city’s southern area.",
+      "access": "Travel from central Iligan toward the Buru-un area and confirm the visitor entrance.",
+      "tip": "Stay on designated paths and avoid wet rocks near moving water.",
+      "duration": "Half day",
+      "highlights": [
+        "Rocky cascades",
+        "Waterfall scenery"
+      ],
+      "source": "https://philippines.travel/destinations/iligan-city/index",
+      "sourceLabel": "Department of Tourism",
+      "wikiTitle": "Mimbalot Falls",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/mimbalot-falls-final.jpg",
+      "title": "Mimbalot Falls, Iligan City",
+      "author": "Christian Lucas Sangoyo / Lakad Pilipinas",
+      "source": "https://www.lakadpilipinas.com/2013/10/mimbalot-falls-iligan-city.html",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.lakadpilipinas.com/2013/10/mimbalot-falls-iligan-city.html",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiyMv4xGDooQpN-44AVWOjvf7zxEBFaDmwVlg-kLdvaeYcoqPhVSw__DfDRvAj3Kp6i31XcGr_bXOLRRL4stQFkYwnIv6WK8tIRaqxB6BDvNiGJE2heFMN54Y78ZwPqYjlikfsTuE4z91teq53tJ43raVluhPkOGmwpFR8o9WO29-GqioIaXQE_kELQbw/s1600/1.jpg"
+    }
+  },
+  {
+    "id": "timoga-cold-springs",
+    "name": "Timoga Cold Springs",
+    "path": "/destinations/timoga-cold-springs/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 54,
+    "record": {
+      "id": "timoga-cold-springs",
+      "name": "Timoga Cold Springs",
+      "province": "Iligan City",
+      "region": "Mindanao",
+      "adminRegion": "Northern Mindanao",
+      "category": "Nature",
+      "summary": "Unwind at spring-fed pools in Iligan’s Timoga area.",
+      "description": "Timoga is known for cold-spring bathing facilities in the Buru-un district.",
+      "access": "Travel from Iligan to Timoga and choose an operating pool facility.",
+      "tip": "Check individual facility rules and supervise children around pools.",
+      "duration": "Half day",
+      "highlights": [
+        "Cold springs",
+        "Pool visit"
+      ],
+      "source": "https://philippines.travel/destinations/iligan-city/index",
+      "sourceLabel": "Department of Tourism",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/timoga-cold-springs-final.jpg",
+      "title": "Timoga Cold Springs, Iligan City",
+      "author": "Ferdz Decena / Ironwulf En Route, via Explore Iligan",
+      "source": "https://exploreiliganta.wordpress.com/2016/08/11/timoga-cold-springs/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://exploreiliganta.wordpress.com/2016/08/11/timoga-cold-springs/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://exploreiliganta.wordpress.com/wp-content/uploads/2016/08/dscf0306-l.jpg?w=1000"
+    }
+  },
+  {
+    "id": "white-island-camiguin",
+    "name": "White Island",
+    "path": "/destinations/white-island-camiguin/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 55,
+    "record": {
+      "id": "white-island-camiguin",
+      "name": "White Island",
+      "province": "Camiguin",
+      "region": "Mindanao",
+      "adminRegion": "Northern Mindanao",
+      "category": "Beaches & islands",
+      "summary": "Visit a bright sandbar off Mambajao’s coast.",
+      "description": "White Island offers open sand and views toward Camiguin’s volcanic landscape.",
+      "access": "Arrange an authorized boat from the Mambajao area after checking local conditions.",
+      "tip": "Bring sun protection and leave shells and sand in place.",
+      "duration": "Half day",
+      "highlights": [
+        "Sandbar",
+        "Volcano views"
+      ],
+      "source": "https://pia.gov.ph/news/camiguin-town-raises-tourism-standards-as-visitor-arrivals-surge/",
+      "sourceLabel": "Philippine Information Agency",
+      "wikiTitle": "White Island (Philippines)",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/white-island-camiguin-remaining.jpg",
+      "title": "Hibokwhiteisl.jpg",
+      "author": "Klaus Polak",
+      "source": "https://commons.wikimedia.org/wiki/File:Hibokwhiteisl.jpg",
+      "license": "CC BY-SA 2.0 de",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "changes": "Wikimedia thumbnail; responsive display cropping."
+    }
+  },
+  {
+    "id": "dahilayan-adventure-park",
+    "name": "Dahilayan Adventure Park",
+    "path": "/destinations/dahilayan-adventure-park/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "No usable destination photograph",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "image-unusable",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 56,
+    "record": {
+      "id": "dahilayan-adventure-park",
+      "name": "Dahilayan Adventure Park",
+      "province": "Bukidnon",
+      "region": "Mindanao",
+      "adminRegion": "Northern Mindanao",
+      "category": "Adventure",
+      "summary": "Try organized outdoor activities in Bukidnon’s highland setting.",
+      "description": "Dahilayan offers adventure attractions in the upland municipality of Manolo Fortich.",
+      "access": "Travel to Barangay Dahilayan, Manolo Fortich, from Cagayan de Oro or nearby Bukidnon towns.",
+      "tip": "Check activity requirements and follow staff instructions for safety equipment.",
+      "duration": "1 day",
+      "highlights": [
+        "Highland setting",
+        "Outdoor activities"
+      ],
+      "source": "https://dotregion10.com/dahilayan-adventure-park/",
+      "sourceLabel": "Department of Tourism Northern Mindanao",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/dahilayan-adventure-park-backup.jpg",
+      "title": "Dahilayan Adventure Park",
+      "author": "Dahilayan Adventure Park",
+      "source": "https://www.dahilayanadventurepark.com/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://www.dahilayanadventurepark.com/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://static.wixstatic.com/media/d62bd8_b9be0cf537e9430f87889cfd6ac9c51f~mv2.jpg"
+    }
+  },
+  {
+    "id": "malagos-chocolate-museum",
+    "name": "Malagos Chocolate Museum",
+    "path": "/destinations/malagos-chocolate-museum/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 57,
+    "record": {
+      "id": "malagos-chocolate-museum",
+      "name": "Malagos Chocolate Museum",
+      "province": "Davao City",
+      "region": "Mindanao",
+      "adminRegion": "Davao Region",
+      "category": "Culture & heritage",
+      "summary": "Explore the story of cacao and chocolate in Malagos.",
+      "description": "The museum is located within Malagos Garden Resort in Davao City’s cacao-growing district.",
+      "access": "Travel to Malagos Garden Resort in Baguio District and confirm museum entry arrangements.",
+      "tip": "Ask staff before handling exhibits or joining food-related activities.",
+      "duration": "Half day",
+      "highlights": [
+        "Cacao story",
+        "Chocolate heritage"
+      ],
+      "source": "https://malagoschocolate.com/pages/offices",
+      "sourceLabel": "Malagos Chocolate",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/malagos-chocolate-museum-backup.webp",
+      "title": "Malagos Chocolate Museum",
+      "author": "Malagos Garden Resort",
+      "source": "https://www.malagos.com/highlights/2020/9/25/malagos-chocolate-museum-of-what-once-was-and-what-it-will-be",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://www.malagos.com/highlights/2020/9/25/malagos-chocolate-museum-of-what-once-was-and-what-it-will-be",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://images.squarespace-cdn.com/content/v1/5c64dd0a2727be078751d911/1600742214907-DKHX9LZADPAITSYYILA4/89495940_2784943764886617_3038015000514920448_o.jpg"
+    }
+  },
+  {
+    "id": "national-museum-davao",
+    "name": "National Museum of the Philippines – Davao",
+    "path": "/destinations/national-museum-davao/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 58,
+    "record": {
+      "id": "national-museum-davao",
+      "name": "National Museum of the Philippines – Davao",
+      "province": "Davao City",
+      "region": "Mindanao",
+      "adminRegion": "Davao Region",
+      "category": "Culture & heritage",
+      "summary": "Explore regional art, culture, and natural history in central Davao.",
+      "description": "The museum’s durian-inspired building stands in the People’s Park compound.",
+      "access": "Travel to J. Palma Gil Street in central Davao City; check museum visitor guidance.",
+      "tip": "Respect exhibition rules and ask before photographing restricted displays.",
+      "duration": "Half day",
+      "highlights": [
+        "Regional collections",
+        "Distinctive architecture"
+      ],
+      "source": "https://www.nationalmuseum.gov.ph/nmp-davao/",
+      "sourceLabel": "National Museum of the Philippines",
+      "wikiTitle": "National Museum of the Philippines – Davao",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/national-museum-davao.jpg",
+      "title": "National Museum of the Philippines Davao.jpg",
+      "author": "Herbertkikoy",
+      "source": "https://commons.wikimedia.org/wiki/File:National_Museum_of_the_Philippines_Davao.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "National Museum of the Philippines_Davao"
+    }
+  },
+  {
+    "id": "monfort-bat-sanctuary",
+    "name": "Monfort Bat Sanctuary",
+    "path": "/destinations/monfort-bat-sanctuary/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 59,
+    "record": {
+      "id": "monfort-bat-sanctuary",
+      "name": "Monfort Bat Sanctuary",
+      "province": "Davao del Norte",
+      "region": "Mindanao",
+      "adminRegion": "Davao Region",
+      "category": "Nature",
+      "summary": "Visit Samal’s notable bat conservation destination.",
+      "description": "The Monfort site is a recognized conservation and tourism stop on Samal Island.",
+      "access": "Arrange a visit through the operator after reaching Samal from Davao.",
+      "tip": "Keep noise low and avoid flash or any disturbance to roosting bats.",
+      "duration": "Half day",
+      "highlights": [
+        "Bat conservation",
+        "Samal nature"
+      ],
+      "source": "https://www.samalcity.gov.ph/our-city/samal-news/igacos-welcomes-dot-officials-for-regional-tourism-strategic-planning",
+      "sourceLabel": "Island Garden City of Samal",
+      "wikiTitle": "Monfort Bat Sanctuary",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/monfort-bat-sanctuary.jpg",
+      "title": "Monfort Bat Cave Number Three 001.jpg",
+      "author": "RoyKabanlit",
+      "source": "https://commons.wikimedia.org/wiki/File:Monfort_Bat_Cave_Number_Three_001.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "changes": "Wikimedia thumbnail; responsive display cropping.",
+      "description": "The Fruit Bats on the Monfort Bat Cave Number Three."
+    }
+  },
+  {
+    "id": "lake-holon",
+    "name": "Lake Holon",
+    "path": "/destinations/lake-holon/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 60,
+    "record": {
+      "id": "lake-holon",
+      "name": "Lake Holon",
+      "province": "South Cotabato",
+      "region": "Mindanao",
+      "adminRegion": "SOCCSKSARGEN",
+      "category": "Nature",
+      "summary": "Discover T’boli’s mountain lake when authorized visits resume.",
+      "description": "Lake Holon is a highland lake in T’boli; a 2026 government notice announced suspended tourism activities.",
+      "access": "Coordinate with T’boli Tourism before arranging any Lake Holon trek.",
+      "tip": "Confirm reopening; respect any tourism suspension, security restriction, or permit requirement.",
+      "duration": "1–2 days",
+      "highlights": [
+        "Mountain lake",
+        "T’boli landscape"
+      ],
+      "source": "https://southcotabato.gov.ph/tboli-suspends-tourism-activities-amid-security-concerns/",
+      "sourceLabel": "Provincial Government of South Cotabato",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/lake-holon-backup.png",
+      "title": "Lake Holon",
+      "author": "Provincial Government of South Cotabato",
+      "source": "https://southcotabato.gov.ph/lake-holon-opens-to-tourists/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://southcotabato.gov.ph/lake-holon-opens-to-tourists/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://southcotabato.gov.ph/wp-content/uploads/2022/03/holon-1024x682.png"
+    }
+  },
+  {
+    "id": "seven-falls-lake-sebu",
+    "name": "Seven Falls, Lake Sebu",
+    "path": "/destinations/seven-falls-lake-sebu/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 61,
+    "record": {
+      "id": "seven-falls-lake-sebu",
+      "name": "Seven Falls, Lake Sebu",
+      "province": "South Cotabato",
+      "region": "Mindanao",
+      "adminRegion": "SOCCSKSARGEN",
+      "category": "Nature",
+      "summary": "See Lake Sebu’s celebrated waterfall landscape.",
+      "description": "Seven Falls is a major nature attraction where visitor capacity and environmental protection are active management priorities.",
+      "access": "Travel through Lake Sebu and confirm authorized viewing areas with local tourism.",
+      "tip": "Follow capacity limits and weather-related closures; remain within designated areas.",
+      "duration": "1 day",
+      "highlights": [
+        "Waterfall scenery",
+        "Highland landscape"
+      ],
+      "source": "https://southcotabato.gov.ph/south-cotabato-moves-to-protect-seven-falls-with-carrying-capacity-study/",
+      "sourceLabel": "Provincial Government of South Cotabato",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/seven-falls-lake-sebu-backup.jpg",
+      "title": "Seven Falls, Lake Sebu",
+      "author": "Provincial Government of South Cotabato",
+      "source": "https://southcotabato.gov.ph/lake-sebus-7-falls-is-top-tourist-attraction-from-jan-sept-22-in-south-cotabato/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://southcotabato.gov.ph/lake-sebus-7-falls-is-top-tourist-attraction-from-jan-sept-22-in-south-cotabato/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://southcotabato.gov.ph/wp-content/uploads/2022/10/SEVEN-FALLS.jpg"
+    }
+  },
+  {
+    "id": "gumasa-beach",
+    "name": "Gumasa Beach",
+    "path": "/destinations/gumasa-beach/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Brief introduction: human editorial expansion recommended",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 62,
+    "record": {
+      "id": "gumasa-beach",
+      "name": "Gumasa Beach",
+      "province": "Sarangani",
+      "region": "Mindanao",
+      "adminRegion": "SOCCSKSARGEN",
+      "category": "Beaches & islands",
+      "summary": "Enjoy the sandy coastline of Glan’s Gumasa area.",
+      "description": "Gumasa is a well-known beach destination along Sarangani’s southern coast.",
+      "access": "Travel to Glan and arrange access through an operating Gumasa beachfront facility.",
+      "tip": "Check sea conditions and dispose of waste through proper facilities.",
+      "duration": "1 day",
+      "highlights": [
+        "Sandy coast",
+        "Glan scenery"
+      ],
+      "source": "https://glan.gov.ph/",
+      "sourceLabel": "Municipality of Glan",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/gumasa-beach-final.jpg",
+      "title": "Gumasa Beach, Glan",
+      "author": "Jenny Tanedo, via Out of Town Blog",
+      "source": "https://outoftownblog.com/soccsksargen-travel-guide-things-to-do-where-to-stay-and-more/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://outoftownblog.com/soccsksargen-travel-guide-things-to-do-where-to-stay-and-more/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://outoftownblog.com/wp-content/uploads/2019/01/Gumasa-Beach-SOCCSKSARGEN-Travel-Guide-photo-by-Jenny-Tanedo-via-Flickr-CC-600x450.jpg"
+    }
+  },
+  {
+    "id": "baras-bird-sanctuary",
+    "name": "Baras Bird Sanctuary",
+    "path": "/destinations/baras-bird-sanctuary/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 63,
+    "record": {
+      "id": "baras-bird-sanctuary",
+      "name": "Baras Bird Sanctuary",
+      "province": "Sultan Kudarat",
+      "region": "Mindanao",
+      "adminRegion": "SOCCSKSARGEN",
+      "category": "Nature",
+      "summary": "Watch roosting birds in Tacurong’s sanctuary landscape.",
+      "description": "The sanctuary is known for herons and egrets in a managed bird-watching setting.",
+      "access": "Travel from central Tacurong to the sanctuary and confirm visitor arrangements.",
+      "tip": "Keep quiet and never chase, feed, or disturb birds.",
+      "duration": "Half day",
+      "highlights": [
+        "Herons and egrets",
+        "Bird-watching"
+      ],
+      "source": "https://tacurong.gov.ph/destinations/",
+      "sourceLabel": "City Government of Tacurong",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/baras-bird-sanctuary-final.jpg",
+      "title": "Baras Bird Sanctuary, Tacurong",
+      "author": "The Poor Traveler",
+      "source": "https://www.thepoortraveler.net/2013/12/baras-bird-sanctuary-tacurong-city-sultan-kudarat-philippines/",
+      "license": "© source owner · rights retained",
+      "licenseURL": "https://www.thepoortraveler.net/2013/12/baras-bird-sanctuary-tacurong-city-sultan-kudarat-philippines/",
+      "changes": "Source photograph; responsive display cropping.",
+      "imageURL": "https://www.thepoortraveler.net/wp-content/uploads/2013/12/baras-bird-sanctuary.jpg"
+    }
+  },
+  {
+    "id": "lang-dulay-weaving-center",
+    "name": "Lang Dulay Weaving Center",
+    "path": "/destinations/lang-dulay-weaving-center/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 64,
+    "record": {
+      "id": "lang-dulay-weaving-center",
+      "name": "Lang Dulay Weaving Center",
+      "province": "South Cotabato",
+      "region": "Mindanao",
+      "adminRegion": "SOCCSKSARGEN",
+      "category": "Culture & heritage",
+      "summary": "Learn about T’nalak weaving in Lake Sebu.",
+      "description": "The weaving center in Lamdalag carries forward the textile legacy associated with National Living Treasure Lang Dulay.",
+      "access": "Coordinate a visit to the center in Lamdalag, Lake Sebu.",
+      "tip": "Ask permission for portraits and support weavers through respectful direct purchases.",
+      "duration": "Half day",
+      "highlights": [
+        "T’nalak weaving",
+        "Living heritage"
+      ],
+      "source": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "sourceLabel": "Provincial Government of South Cotabato",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/lang-dulay-weaving-center-backup.jpg",
+      "title": "Lang Dulay Weaving Center",
+      "author": "Provincial Government of South Cotabato",
+      "source": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://southcotabato.gov.ph/7-m-tourism-projects-up-for-implementation-in-2023/",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://southcotabato.gov.ph/wp-content/uploads/2023/02/A-lang-dulay.jpg"
+    }
+  },
+  {
+    "id": "tinuy-an-falls",
+    "name": "Tinuy-an Falls",
+    "path": "/destinations/tinuy-an-falls/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 65,
+    "record": {
+      "id": "tinuy-an-falls",
+      "name": "Tinuy-an Falls",
+      "province": "Surigao del Sur",
+      "region": "Mindanao",
+      "adminRegion": "Caraga",
+      "category": "Nature",
+      "summary": "See Bislig’s broad, multi-level waterfall.",
+      "description": "Tinuy-an is a landmark waterfall destination in the forested interior of Bislig City.",
+      "access": "Travel inland from Bislig to the established falls entrance and check local conditions.",
+      "tip": "Follow river and viewing restrictions, especially after heavy rain.",
+      "duration": "1 day",
+      "highlights": [
+        "Broad cascade",
+        "Forest setting"
+      ],
+      "source": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "sourceLabel": "Provincial Government of Surigao del Sur",
+      "wikiTitle": "Tinuy-an Falls",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/tinuy-an-falls-backup.webp",
+      "title": "Tinuy-an Falls",
+      "author": "Provincial Government of Surigao del Sur",
+      "source": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://surigaodelsur.gov.ph/tourism//img/spotlights-page/BISLIG CITY/tinuy-an.webp"
+    }
+  },
+  {
+    "id": "britania-islands",
+    "name": "Britania Islands",
+    "path": "/destinations/britania-islands/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "area-center",
+    "completionRank": 66,
+    "record": {
+      "id": "britania-islands",
+      "name": "Britania Islands",
+      "province": "Surigao del Sur",
+      "region": "Mindanao",
+      "adminRegion": "Caraga",
+      "category": "Beaches & islands",
+      "summary": "Explore a cluster of islands off San Agustin.",
+      "description": "Britania’s offshore scenery combines small islands, sandy shores, and coastal waters.",
+      "access": "Arrange an authorized island-hopping boat in Britania, San Agustin.",
+      "tip": "Confirm sea conditions and keep beaches free of litter.",
+      "duration": "1 day",
+      "highlights": [
+        "Island-hopping",
+        "Sandy shores"
+      ],
+      "source": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "sourceLabel": "Provincial Government of Surigao del Sur",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/britania-islands-backup.webp",
+      "title": "Britania Islands",
+      "author": "surigaodelsur.gov.ph",
+      "source": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://surigaodelsur.gov.ph/tourism//img/spotlights-page/SAN AGUSTIN/britania_04.webp"
+    }
+  },
+  {
+    "id": "cagwait-white-beach",
+    "name": "Cagwait White Beach",
+    "path": "/destinations/cagwait-white-beach/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "No usable destination photograph",
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "image-unusable",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 67,
+    "record": {
+      "id": "cagwait-white-beach",
+      "name": "Cagwait White Beach",
+      "province": "Surigao del Sur",
+      "region": "Mindanao",
+      "adminRegion": "Caraga",
+      "category": "Beaches & islands",
+      "summary": "Visit Cagwait’s curved Pacific-facing beach.",
+      "description": "The beach stretches along the Poblacion coast and is a signature destination of Cagwait.",
+      "access": "Travel to the Poblacion beachfront in Cagwait and use an authorized access point.",
+      "tip": "Ask locals about surf conditions before entering the water.",
+      "duration": "1 day",
+      "highlights": [
+        "Curved shoreline",
+        "Pacific coast"
+      ],
+      "source": "https://surigaodelsur.gov.ph/tourism/cagwait",
+      "sourceLabel": "Provincial Government of Surigao del Sur",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/cagwait-white-beach-backup.jpg",
+      "title": "Cagwait White Beach",
+      "author": "surigaodelsur.gov.ph",
+      "source": "https://surigaodelsur.gov.ph/tourism/cagwait",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://surigaodelsur.gov.ph/tourism/cagwait",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://surigaodelsur.gov.ph/tourism//img/municipalities/Municipality of Cagwait-wOAQJ.jpg"
+    }
+  },
+  {
+    "id": "laswitan-lagoon",
+    "name": "Laswitan Lagoon",
+    "path": "/destinations/laswitan-lagoon/",
+    "existing": true,
+    "status": "editorial-review",
+    "issues": [
+      "Existing photograph reuse permission needs editorial review"
+    ],
+    "indexable": true,
+    "retainedIndexability": true,
+    "missingFields": [
+      "municipality-not-recorded",
+      "entranceFee-needs-confirmation",
+      "openingHours-needs-confirmation",
+      "bestMonths-needs-confirmation"
+    ],
+    "coordinateDisplay": "landmark",
+    "completionRank": 68,
+    "record": {
+      "id": "laswitan-lagoon",
+      "name": "Laswitan Lagoon",
+      "province": "Surigao del Sur",
+      "region": "Mindanao",
+      "adminRegion": "Caraga",
+      "category": "Nature",
+      "summary": "See Cortes’ rocky coastal lagoon landscape.",
+      "description": "Laswitan is a distinctive coastal destination in Barangay Madreliño, shaped by sea and rock formations.",
+      "access": "Travel to Madreliño, Cortes, and confirm managed access with local tourism.",
+      "tip": "Respect wave-related closures and avoid entering water without local authorization.",
+      "duration": "Half day",
+      "highlights": [
+        "Rock formations",
+        "Coastal lagoon"
+      ],
+      "source": "https://surigaodelsur.gov.ph/tourism/cortes",
+      "sourceLabel": "Provincial Government of Surigao del Sur",
+      "wikiTitle": "",
+      "checked": "2026-11-03"
+    },
+    "photo": {
+      "src": "images/laswitan-lagoon-backup.webp",
+      "title": "Laswitan Lagoon",
+      "author": "Provincial Government of Surigao del Sur",
+      "source": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "license": "© respective image owner · source",
+      "licenseURL": "https://surigaodelsur.gov.ph/tourism/spotlight",
+      "changes": "Source image; responsive cropping.",
+      "imageURL": "https://surigaodelsur.gov.ph/tourism//img/spotlights-page/CORTES/LASWITAN.webp"
+    }
+  }
+]

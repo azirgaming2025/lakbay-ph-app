@@ -1,0 +1,96 @@
+[
+  {
+    "id": "lake-danao-ormoc",
+    "sources": [
+      {"url":"https://lawphil.net/executive/proc/proc1998/proc_1155_1998.html","title":"Proclamation No. 1155, s. 1998","publisher":"Presidential proclamation reproduced by the Lawphil Project","checkedDate":"2026-11-06","verificationMethod":"Read full proclamation text through public web retrieval.","verifiedClaims":["Lake Danao and its vicinity in Ormoc City, Leyte were declared a protected Natural Park on February 3, 1998.","The proclamation places administration under DENR and the protected-area framework."]},
+      {"url":"https://www.ormoc.gov.ph/new_site/","title":"Official Website | City of Ormoc — Places of Interest","publisher":"City Government of Ormoc","checkedDate":"2026-11-06","verificationMethod":"Read official city homepage and its Places of Interest section.","verifiedClaims":["The city lists Lake Danao among its places of interest.","The official site locates Ormoc in Eastern Visayas."]}
+    ],
+    "overview":"Lake Danao belongs to Ormoc's protected natural landscape rather than its city-center heritage circuit. A 1998 proclamation established the lake and surrounding area as a Natural Park under DENR administration, and the city continues to list it among local places of interest. Plan a visit around the park's current conservation rules: a tourism listing or proposed improvement project does not establish which water activities are presently permitted.",
+    "location":"Ormoc City, Leyte",
+    "municipality":"Ormoc City",
+    "adminRegion":"Eastern Visayas",
+    "transport":null,
+    "activities":["Learn about the lake's protected-area designation.","Ask park authorities which lakeside areas and activities are currently available before arranging a visit."],
+    "tips":["Confirm current visitor access and water-activity permission directly with the park or Ormoc tourism office.","Keep waste out of the lake and follow the protected area's on-site instructions.","Do not confuse this Ormoc lake with the Lake Danao crater lake in Southern Leyte."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current operating status, water-activity rules and an official visitor transport route were not verified.","Current entrance fees, hours and seasonal access remain unverified.","The DENR PAIS page timed out; the TPB destination page and EMB project PDF returned access errors. Indexed search snippets were not treated as full-page verification."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://r8.emb.gov.ph/wp-content/uploads/2026/04/NOTICE_PDS-Lake-Danao-Natural-Park.pdf","reason":"Environmental project proposal is not evidence of operating permission; actual read of the legal designation and current city attraction listing replaces that inference."}
+  },
+  {
+    "id":"langun-gobingob-caves",
+    "sources":[
+      {"url":"https://faspselib.denr.gov.ph/uploads/materials/fb472053-0fc8-46d9-83e9-30292eff1e17/13ab00e9-fa07-4a3e-b569-a185799b4124.pdf","title":"Samar Island Biodiversity Project / Samar Island Natural Park Annual Accomplishment Report, CY 2008","publisher":"DENR","checkedDate":"2026-11-06","verificationMethod":"Read PDF text including the Calbiga Caves location table and Langun-Gobingob management section.","verifiedClaims":["The report locates Calbiga Caves in Panayuran, Calbiga, Samar.","A code of conduct for Langun-Gobingob was developed with LGU Calbiga in the historical reporting period."]},
+      {"url":"https://trexplore.ph/","title":"Trexplore — Samar Caving Adventures","publisher":"Trexplore, local caving operator","checkedDate":"2026-11-06","verificationMethod":"Read operator homepage, cave-tour section and booking requirements.","verifiedClaims":["The operator identifies Langun-Gobingob with Calbiga, Samar and offers guided cave trips.","Its booking instructions ask visitors to review tour limitations, restrictions and requirements."]}
+    ],
+    "overview":"Langun-Gobingob is a caving destination in Calbiga, Samar, where the route and the visitor's preparation matter more than a quick sightseeing stop. DENR's historical management report places Calbiga Caves in Panayuran and records work with the municipality on a cave code of conduct. Local guided trips provide a starting point for planning, but advertised tours do not replace confirmation of current entry authorization or suitability for a particular visitor.",
+    "location":"Panayuran, Calbiga, Samar",
+    "municipality":"Calbiga",
+    "transport":null,
+    "activities":["Discuss a guided Langun-Gobingob caving itinerary with an experienced local operator.","Review cave conservation instructions and the selected route's requirements before booking."],
+    "tips":["Ask the operator and responsible authorities about current permits, access restrictions and weather-related cancellation rules.","Confirm required fitness, equipment and guide arrangements for the exact route; do not treat the cave system as a self-guided walk.","Do not touch formations, leave litter or disturb cave wildlife."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["No current official entry permit notice, visitor opening schedule, fee ordinance or access transport route was verified.","The DENR annual report is historical evidence, not a present-day operating notice.","The originally nominated BMB conservation plan URL returned HTTP 403; its contents were not claimed as read."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://bmb.gov.ph/downloads/BPKMD/proposed_p/cmpcsap_2019-2028.pdf","reason":"Access denied; replaced with a readable DENR management report and an actual local caving operator, without inferring current permissions."}
+  },
+  {
+    "id":"macarthur-landing-park",
+    "sources":[{"url":"https://philhistoricsites.nhcp.gov.ph/registry_database/leyte-landing/","title":"Leyte Landing","publisher":"National Historical Commission of the Philippines","checkedDate":"2026-11-06","verificationMethod":"Read official historical-site registry, location and marker text.","verifiedClaims":["The site is in Palo, Leyte, Region VIII.","The historical marker commemorates Douglas MacArthur's return on October 20, 1944 with President Sergio Osmeña and members of the government-in-exile.","The registry identifies Leyte Landing as a National Historical Landmark."]}],
+    "overview":"MacArthur Landing Park in Palo commemorates the Leyte landing of October 20, 1944. The NHCP marker also names President Sergio Osmeña and the returning Commonwealth government, giving the stop a wider historical context than MacArthur's familiar return alone. Read the memorial as a place of wartime remembrance and national government restoration, and use the official marker to distinguish documented history from simplified retellings.",
+    "location":"Palo, Leyte",
+    "municipality":"Palo",
+    "adminRegion":"Eastern Visayas",
+    "transport":null,
+    "activities":["Read the NHCP historical marker and learn about the October 1944 landing.","View the memorial from areas open to visitors and reflect on the Commonwealth government's return."],
+    "tips":["Treat the grounds as a commemorative site and follow posted visitor instructions.","Confirm local access arrangements before an anniversary visit, when ceremonies may affect ordinary sightseeing.","Use Palo, Leyte when planning the stop; the destination's name should not be mistaken for the separate municipality of MacArthur."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current park hours, entrance charges, transport services and ceremony access arrangements were not verified."],
+    "blockingIssues":[]
+  },
+  {
+    "id":"magellans-cross",
+    "sources":[{"url":"https://santoninodecebubasilica.org/basilica-minore-del-santo-nino/magellans-cross/","title":"Magellan's Cross","publisher":"Basilica Minore del Santo Niño de Cebu / Augustinian community","checkedDate":"2026-11-06","verificationMethod":"Read caretaker's historical account including its discussion of the original cross's disputed survival and the 2021 cultural designation.","verifiedClaims":["The cross pavilion is a Cebu City religious and pilgrimage site associated with the commemoration of Christianity's arrival in 1521.","The caretaker's account acknowledges debate about the survival of the original 1521 cross.","The cross and basilica were declared a National Cultural Treasure in 2021."]}],
+    "overview":"Magellan's Cross is a Cebu City pilgrimage landmark whose meaning combines devotion and the history of Christianity in the Philippines. The basilica's own account discusses uncertainty about the survival of the original 1521 cross, so the present monument should not be described as conclusively preserved original timber. Visit for the pavilion's religious significance and historical interpretation, with the nearby basilica forming a related but separate part of the visit.",
+    "location":"Cebu City, Cebu",
+    "municipality":"Cebu City",
+    "transport":null,
+    "activities":["View the cross pavilion respectfully and read its historical interpretation.","Learn about the site's relationship to the nearby Basilica Minore del Santo Niño."],
+    "tips":["Keep space for people praying and observe posted photography or visitor restrictions.","Do not touch, chip or remove material from the cross or its protective enclosure.","Confirm pavilion access separately; a basilica museum or Mass schedule does not establish the cross pavilion's hours."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current pavilion opening hours, admission arrangements and specific transport services were not verified.","The survival of original 1521 timber is disputed in the caretaker's account and must not be asserted as settled fact."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://www.cebu.gov.ph/about/","reason":"A broad provincial page is replaced by the specific landmark history published by its religious caretaker."}
+  },
+  {
+    "id":"malalison-island",
+    "sources":[{"url":"https://fo6.dswd.gov.ph/2017/12/the-lure-of-mararison-storm-begets-tourism-environmental-protection/","title":"The lure of Mararison: Storm begets tourism, environmental protection","publisher":"Department of Social Welfare and Development, Field Office VI","checkedDate":"2026-11-06","verificationMethod":"Read the 2017 government field report; historical storm and community-project details are treated as historical, not current operating conditions.","verifiedClaims":["Mararison, also called Malalison, is an island barangay of Culasi, Antique.","The report describes a hilly island community with fishing and tourism livelihoods.","Its account documents storm damage and community coastal-protection work, including a project completed in 2016."]}],
+    "overview":"Malalison, also called Mararison, is an island barangay of Culasi where a visit connects with a small community as well as its coastal landscape. A DSWD account describes the island's hills, fishing livelihoods and developing tourism, alongside the community's response to storm damage and shoreline erosion. That history makes responsible local arrangements especially relevant: ask residents or the municipal tourism office about current access and which areas welcome visitors.",
+    "location":"Malalison / Mararison island barangay, Culasi, Antique",
+    "municipality":"Culasi",
+    "transport":null,
+    "activities":["Arrange a community visit through local tourism contacts.","Ask local guides about permitted hill and coastal viewpoints rather than assuming every route is open."],
+    "tips":["Confirm boat availability, weather suitability and the return arrangement before crossing.","Ask before entering residential areas or photographing residents.","Keep litter off the shoreline and respect coastal-protection structures and local access instructions."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["No current primary boat route instructions, timetable, fares, visitor fees or trail access rules were read.","The municipal tourism URL returned no readable text; its search snippet was not treated as full-page verification.","The readable 2017 report supports identity and community context, not current shoreline condition or operating status."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://culasiantique.gov.ph/malalison-island-2/","reason":"Municipal page returned no readable body; a readable DSWD field report supports identity and community context, with current logistics left unresolved."}
+  },
+  {
+    "id":"malapascua-island",
+    "sources":[
+      {"url":"https://www.tepanee.com/tepanee/reception/how-to-get/","title":"How to get — Tepanee Beach Resort","publisher":"Tepanee Beach Resort, Malapascua","checkedDate":"2026-11-06","verificationMethod":"Read resort directions, public/private transport sections and address. Published fares and timetables are intentionally not promoted as universal current rates.","verifiedClaims":["The resort address identifies Malapascua, Logon, Daanbantayan, Cebu.","Its directions use Mactan-Cebu Airport, a road journey to Maya and a boat crossing to Malapascua.","It describes public buses from Cebu's North Bus Terminal to Maya and a public ferry from Maya; departures depend on passenger numbers."]},
+      {"url":"https://travel.padi.com/diving-in/malapascua/","title":"Diving in Malapascua","publisher":"PADI","checkedDate":"2026-11-06","verificationMethod":"Read destination diving guide and access section; descriptions of possible marine life are not interpreted as guarantees.","verifiedClaims":["Malapascua lies off northern Cebu and is a base for scuba trips to sites including Monad Shoal, Kemod Shoal and Gato Island.","PADI describes both deeper pelagic dives and shallower reef dives."]}
+    ],
+    "overview":"Malapascua is an island off northern Cebu that serves as a base for reef and offshore scuba trips. PADI describes dive sites with different depths and marine environments, including Monad Shoal, Kemod Shoal and Gato Island, so choosing an appropriate itinerary is more useful than treating every trip as interchangeable. Reaching the island also requires planning a road journey to Maya and a separate boat crossing, rather than booking a flight directly to Malapascua.",
+    "location":"Logon, Daanbantayan, Cebu",
+    "municipality":"Daanbantayan",
+    "transport":"From Mactan-Cebu International Airport, arrange a road transfer to Maya Port in northern Cebu, followed by a boat to Malapascua. Tepanee also describes public buses from Cebu's North Bus Terminal to Maya. Confirm the current boat departure cutoff and passenger requirements with the operator before coordinating a flight arrival; road and sea legs require separate time allowances.",
+    "activities":["Arrange scuba trips appropriate to your certification and experience with a local dive operator.","Discuss reef or offshore sites such as Monad Shoal, Kemod Shoal and Gato Island before choosing an itinerary."],
+    "tips":["Ask the dive center about certification, depth, equipment and experience requirements for the exact sites planned.","Treat marine wildlife encounters as possibilities rather than guaranteed sightings, and follow the guide's conservation instructions.","Confirm the road-to-boat connection and current crossing restrictions before committing to same-day onward flights.","Check current port registration and access charges locally rather than relying on a fixed online package total."],
+    "season":null,"fees":null,"hours":null,
+    "verificationGaps":["Current government fee ordinances and official port operating hours were not independently verified; operator-published figures were not generalized.","No guaranteed wildlife sightings or universal suitability of deep dive sites is asserted."],
+    "blockingIssues":[],
+    "sourceReplacement":{"previousURL":"https://tpb.gov.ph/wp-content/uploads/2023/10/R7-Central-Visayas_map.pdf","reason":"Specific operator route instructions and PADI diving information provide more useful, directly read visitor guidance than a regional map alone."}
+  }
+]
